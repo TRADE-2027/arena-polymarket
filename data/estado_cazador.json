@@ -1,0 +1,3415 @@
+{
+ "inicio": "2026-12-13T08:24:07.122838+00:00",
+ "ultima_evolucion": "2026-12-13T08:24:07.122838+00:00",
+ "bots": [
+  {
+   "id": "caza-g0-1ca35c",
+   "familia": "cazador_final",
+   "params": {
+    "tam_pct": 0.1408,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "2026-11-13 00:00",
+   "etiqueta": "en prueba (no aprobó el examen)"
+  },
+  {
+   "id": "caza-g0-cac5b6",
+   "familia": "cazador_final",
+   "params": {
+    "tam_pct": 0.1085,
+    "max_abiertas": 10,
+    "tomar_ganancia": 0.6079,
+    "cortar_perdida": 0.5565,
+    "horas_max": 942.4832,
+    "memoria": 0.2514,
+    "freno_racha": 0.5532,
+    "p_min": 0.9631,
+    "p_max": 0.987,
+    "min_horas_desde_fin": 0.2291,
+    "horas_max_desde_fin": 21.3501
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "2026-11-13 00:00",
+   "etiqueta": "en prueba (no aprobó el examen)"
+  },
+  {
+   "id": "caza-g1-0f844f",
+   "familia": "cazador_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2155,
+    "cortar_perdida": 0.208,
+    "horas_max": 221.9725,
+    "memoria": 0.8343,
+    "freno_racha": 0.9202,
+    "p_min": 0.8734,
+    "p_max": 0.9788,
+    "min_horas_desde_fin": 0.2305,
+    "horas_max_desde_fin": 19.5024
+   },
+   "padres": [
+    "caza-g0-1ca35c"
+   ],
+   "generacion": 1,
+   "nacido": "2026-11-23 00:00",
+   "etiqueta": "en prueba (no aprobó el examen)"
+  }
+ ],
+ "libros": {
+  "caza-g0-1ca35c": {
+   "efectivo": 429.6,
+   "posiciones": {
+    "7785630": {
+     "lado": "NO",
+     "acciones": 77.40516767454646,
+     "entrada": 0.9095,
+     "monto": 70.4,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.26
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7785630"
+   ]
+  },
+  "caza-g0-cac5b6": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "caza-g1-0f844f": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.90764156129742,
+     "entrada": 0.9095,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.32
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7785630"
+   ]
+  }
+ },
+ "azar": [
+  {
+   "id": "azar0",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 0
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar1",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 1
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar2",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 2
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar3",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 3
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar4",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 4
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar5",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 5
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar6",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 6
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar7",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 7
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar8",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 8
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar9",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 9
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar10",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 10
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar11",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 11
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar12",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 12
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar13",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 13
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar14",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 14
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar15",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 15
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar16",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 16
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar17",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 17
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar18",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 18
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar19",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 19
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar20",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 20
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar21",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 21
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar22",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 22
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar23",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 23
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar24",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 24
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar25",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 25
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar26",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 26
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar27",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 27
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar28",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 28
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar29",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 29
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar30",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 30
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar31",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 31
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar32",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 32
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar33",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 33
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar34",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 34
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar35",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 35
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar36",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 36
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar37",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 37
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar38",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 38
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar39",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 39
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar40",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 40
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar41",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 41
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar42",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 42
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar43",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 43
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar44",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 44
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar45",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 45
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar46",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 46
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar47",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 47
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar48",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 48
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  },
+  {
+   "id": "azar49",
+   "familia": "azar_final",
+   "params": {
+    "tam_pct": 0.1308,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938,
+    "p_entrada": 0.3,
+    "semilla": 49
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": ""
+  }
+ ],
+ "libros_azar": {
+  "azar0": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.63
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7733544"
+   ]
+  },
+  "azar1": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "azar2": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.63
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7733542"
+   ]
+  },
+  "azar3": {
+   "efectivo": 369.24838423902014,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.85444283780085,
+     "entrada": 0.9095,
+     "monto": 65.35161576097987,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     498.95
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733542",
+    "7785630"
+   ]
+  },
+  "azar4": {
+   "efectivo": 369.24838423902014,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.85444283780085,
+     "entrada": 0.9095,
+     "monto": 65.35161576097987,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     498.95
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733544",
+    "7785630"
+   ]
+  },
+  "azar5": {
+   "efectivo": 303.9934653648088,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.75581647755918,
+     "entrada": 0.9931171875,
+     "monto": 65.30323152195973,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.80132282928145,
+     "entrada": 0.9095,
+     "monto": 65.30330311323148,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     498.58
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 3,
+   "operados": [
+    "7733542",
+    "7733544",
+    "7785630"
+   ]
+  },
+  "azar6": {
+   "efectivo": 369.24838423902014,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.85444283780085,
+     "entrada": 0.9095,
+     "monto": 65.35161576097987,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     498.95
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733544",
+    "7785630"
+   ]
+  },
+  "azar7": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.63
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7733544"
+   ]
+  },
+  "azar8": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "azar9": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "azar10": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.90764156129742,
+     "entrada": 0.9095,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.32
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7785630"
+   ]
+  },
+  "azar11": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "azar12": {
+   "efectivo": 369.24838423902014,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.85444283780085,
+     "entrada": 0.9095,
+     "monto": 65.35161576097987,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     498.95
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733544",
+    "7785630"
+   ]
+  },
+  "azar13": {
+   "efectivo": 369.2967684780403,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.75581647755918,
+     "entrada": 0.9931171875,
+     "monto": 65.30323152195973,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.26
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733542",
+    "7733544"
+   ]
+  },
+  "azar14": {
+   "efectivo": 369.24838423902014,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.85444283780085,
+     "entrada": 0.9095,
+     "monto": 65.35161576097987,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     498.95
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733544",
+    "7785630"
+   ]
+  },
+  "azar15": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.63
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7733544"
+   ]
+  },
+  "azar16": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.63
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7733544"
+   ]
+  },
+  "azar17": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.63
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7733542"
+   ]
+  },
+  "azar18": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.63
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7733542"
+   ]
+  },
+  "azar19": {
+   "efectivo": 369.24838423902014,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.85444283780085,
+     "entrada": 0.9095,
+     "monto": 65.35161576097987,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     498.95
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733542",
+    "7785630"
+   ]
+  },
+  "azar20": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "azar21": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.90764156129742,
+     "entrada": 0.9095,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.32
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7785630"
+   ]
+  },
+  "azar22": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.63
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7733542"
+   ]
+  },
+  "azar23": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.90764156129742,
+     "entrada": 0.9095,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.32
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7785630"
+   ]
+  },
+  "azar24": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "azar25": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "azar26": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.90764156129742,
+     "entrada": 0.9095,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.32
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7785630"
+   ]
+  },
+  "azar27": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.90764156129742,
+     "entrada": 0.9095,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.32
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7785630"
+   ]
+  },
+  "azar28": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.63
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7733544"
+   ]
+  },
+  "azar29": {
+   "efectivo": 369.24838423902014,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.85444283780085,
+     "entrada": 0.9095,
+     "monto": 65.35161576097987,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     498.95
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733542",
+    "7785630"
+   ]
+  },
+  "azar30": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "azar31": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.63
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7733542"
+   ]
+  },
+  "azar32": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "azar33": {
+   "efectivo": 369.2967684780403,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.75581647755918,
+     "entrada": 0.9931171875,
+     "monto": 65.30323152195973,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.26
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733542",
+    "7733544"
+   ]
+  },
+  "azar34": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "azar35": {
+   "efectivo": 369.2967684780403,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.75581647755918,
+     "entrada": 0.9931171875,
+     "monto": 65.30323152195973,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.26
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733542",
+    "7733544"
+   ]
+  },
+  "azar36": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.90764156129742,
+     "entrada": 0.9095,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.32
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7785630"
+   ]
+  },
+  "azar37": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.90764156129742,
+     "entrada": 0.9095,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.32
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7785630"
+   ]
+  },
+  "azar38": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "azar39": {
+   "efectivo": 369.2967684780403,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.75581647755918,
+     "entrada": 0.9931171875,
+     "monto": 65.30323152195973,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.26
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733542",
+    "7733544"
+   ]
+  },
+  "azar40": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "azar41": {
+   "efectivo": 369.2967684780403,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.75581647755918,
+     "entrada": 0.9931171875,
+     "monto": 65.30323152195973,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.26
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733542",
+    "7733544"
+   ]
+  },
+  "azar42": {
+   "efectivo": 369.24838423902014,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.85444283780085,
+     "entrada": 0.9095,
+     "monto": 65.35161576097987,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     498.95
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733544",
+    "7785630"
+   ]
+  },
+  "azar43": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.90764156129742,
+     "entrada": 0.9095,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.32
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7785630"
+   ]
+  },
+  "azar44": {
+   "efectivo": 369.24838423902014,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.85444283780085,
+     "entrada": 0.9095,
+     "monto": 65.35161576097987,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     498.95
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733542",
+    "7785630"
+   ]
+  },
+  "azar45": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "azar46": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.63
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7733542"
+   ]
+  },
+  "azar47": {
+   "efectivo": 369.24838423902014,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7785630": {
+     "lado": "NO",
+     "acciones": 71.85444283780085,
+     "entrada": 0.9095,
+     "monto": 65.35161576097987,
+     "t_abre": 1797150248,
+     "event_id": "1552520",
+     "ultimo": 0.9,
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     498.95
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733542",
+    "7785630"
+   ]
+  },
+  "azar48": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "azar49": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  }
+ },
+ "radar": {
+  "efectivo": 500.0,
+  "abiertas": [],
+  "cerradas": [],
+  "operados": []
+ },
+ "mercados": {
+  "7766398": {
+   "pregunta": "Nonthaburi 4: Naoya Honda vs Ali Habib",
+   "evento": "1549348"
+  },
+  "7765802": {
+   "pregunta": "M15 Singapore: Imran Daniel Abdul Hazli vs Luke Koh",
+   "evento": "1549176"
+  },
+  "7766396": {
+   "pregunta": "Nonthaburi 4: Christopher Papa vs Josip Simundza",
+   "evento": "1549346"
+  },
+  "7768725": {
+   "pregunta": "Set 2 Winner: Christopher Papa vs Josip Simundza",
+   "evento": "1549346"
+  },
+  "7768730": {
+   "pregunta": "Christopher Papa vs. Josip Simundza: Total Sets O/U 2.5",
+   "evento": "1549346"
+  },
+  "7768735": {
+   "pregunta": "Papa vs. Simundza: Match O/U 21.5",
+   "evento": "1549346"
+  },
+  "7768740": {
+   "pregunta": "Papa vs. Simundza: Match O/U 22.5",
+   "evento": "1549346"
+  },
+  "7768745": {
+   "pregunta": "Papa vs. Simundza: Match O/U 23.5",
+   "evento": "1549346"
+  },
+  "7768755": {
+   "pregunta": "Set Handicap: Josip Simundza (-1.5) vs Christopher Papa (+1.5)",
+   "evento": "1549346"
+  },
+  "7785630": {
+   "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+   "evento": "1552520"
+  },
+  "7628437": {
+   "pregunta": "Exact Score: Urawa Red Diamonds 0 - 3 Kawasaki Frontale?",
+   "evento": "1515972"
+  },
+  "7628482": {
+   "pregunta": "Exact Score: Avispa Fukuoka 1 - 3 FC Tōkyō?",
+   "evento": "1515974"
+  },
+  "7628469": {
+   "pregunta": "Avispa Fukuoka vs. FC Tōkyō: Draw at halftime?",
+   "evento": "1515973"
+  },
+  "7628515": {
+   "pregunta": "Exact Score: Nagoya Grampus 1 - 1 FC Mito Holly Hock?",
+   "evento": "1515976"
+  },
+  "7628508": {
+   "pregunta": "Nagoya Grampus leading at halftime?",
+   "evento": "1515975"
+  },
+  "7412050": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers",
+   "evento": "1471448"
+  },
+  "7755958": {
+   "pregunta": "Spread: Murray State Racers (-4.5)",
+   "evento": "1471448"
+  },
+  "7755961": {
+   "pregunta": "Spread: Murray State Racers (-6.5)",
+   "evento": "1471448"
+  },
+  "7755965": {
+   "pregunta": "Spread: Murray State Racers (-2.5)",
+   "evento": "1471448"
+  },
+  "7755968": {
+   "pregunta": "Spread: Murray State Racers (-8.5)",
+   "evento": "1471448"
+  },
+  "7755971": {
+   "pregunta": "Spread: Murray State Racers (-10.5)",
+   "evento": "1471448"
+  },
+  "7755976": {
+   "pregunta": "Spread: Santa Clara Broncos (-1.5)",
+   "evento": "1471448"
+  },
+  "7755980": {
+   "pregunta": "Spread: Murray State Racers (-12.5)",
+   "evento": "1471448"
+  },
+  "7755984": {
+   "pregunta": "Spread: Santa Clara Broncos (-3.5)",
+   "evento": "1471448"
+  },
+  "7755988": {
+   "pregunta": "Spread: Murray State Racers (-14.5)",
+   "evento": "1471448"
+  },
+  "7755993": {
+   "pregunta": "Spread: Santa Clara Broncos (-5.5)",
+   "evento": "1471448"
+  },
+  "7755997": {
+   "pregunta": "Spread: Murray State Racers (-16.5)",
+   "evento": "1471448"
+  },
+  "7756001": {
+   "pregunta": "Spread: Santa Clara Broncos (-7.5)",
+   "evento": "1471448"
+  },
+  "7756005": {
+   "pregunta": "Spread: Murray State Racers (-18.5)",
+   "evento": "1471448"
+  },
+  "7756010": {
+   "pregunta": "Spread: Santa Clara Broncos (-9.5)",
+   "evento": "1471448"
+  },
+  "7756015": {
+   "pregunta": "Spread: Murray State Racers (-20.5)",
+   "evento": "1471448"
+  },
+  "7756019": {
+   "pregunta": "Spread: Santa Clara Broncos (-11.5)",
+   "evento": "1471448"
+  },
+  "7756023": {
+   "pregunta": "Spread: Murray State Racers (-23.5)",
+   "evento": "1471448"
+  },
+  "7756027": {
+   "pregunta": "Spread: Santa Clara Broncos (-14.5)",
+   "evento": "1471448"
+  },
+  "7756030": {
+   "pregunta": "Spread: Murray State Racers (-26.5)",
+   "evento": "1471448"
+  },
+  "7756033": {
+   "pregunta": "Spread: Santa Clara Broncos (-17.5)",
+   "evento": "1471448"
+  },
+  "7756036": {
+   "pregunta": "Spread: Murray State Racers (-29.5)",
+   "evento": "1471448"
+  },
+  "7756039": {
+   "pregunta": "Spread: Santa Clara Broncos (-20.5)",
+   "evento": "1471448"
+  },
+  "7756042": {
+   "pregunta": "Spread: Murray State Racers (-32.5)",
+   "evento": "1471448"
+  },
+  "7756045": {
+   "pregunta": "Spread: Santa Clara Broncos (-23.5)",
+   "evento": "1471448"
+  },
+  "7756047": {
+   "pregunta": "Spread: Murray State Racers (-35.5)",
+   "evento": "1471448"
+  },
+  "7756049": {
+   "pregunta": "Spread: Santa Clara Broncos (-26.5)",
+   "evento": "1471448"
+  },
+  "7756051": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 165.5",
+   "evento": "1471448"
+  },
+  "7756054": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 167.5",
+   "evento": "1471448"
+  },
+  "7756057": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 163.5",
+   "evento": "1471448"
+  },
+  "7756060": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 169.5",
+   "evento": "1471448"
+  },
+  "7756063": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 161.5",
+   "evento": "1471448"
+  },
+  "7756067": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 171.5",
+   "evento": "1471448"
+  },
+  "7756071": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 159.5",
+   "evento": "1471448"
+  },
+  "7756075": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 173.5",
+   "evento": "1471448"
+  },
+  "7756080": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 157.5",
+   "evento": "1471448"
+  },
+  "7756085": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 175.5",
+   "evento": "1471448"
+  },
+  "7756090": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 155.5",
+   "evento": "1471448"
+  },
+  "7756095": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 177.5",
+   "evento": "1471448"
+  },
+  "7756101": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 153.5",
+   "evento": "1471448"
+  },
+  "7756106": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 179.5",
+   "evento": "1471448"
+  },
+  "7756111": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 151.5",
+   "evento": "1471448"
+  },
+  "7756116": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 181.5",
+   "evento": "1471448"
+  },
+  "7756120": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 149.5",
+   "evento": "1471448"
+  },
+  "7756124": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 184.5",
+   "evento": "1471448"
+  },
+  "7756126": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 146.5",
+   "evento": "1471448"
+  },
+  "7756127": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 187.5",
+   "evento": "1471448"
+  },
+  "7756128": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 143.5",
+   "evento": "1471448"
+  },
+  "7756129": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 190.5",
+   "evento": "1471448"
+  },
+  "7756130": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 140.5",
+   "evento": "1471448"
+  },
+  "7756131": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 193.5",
+   "evento": "1471448"
+  },
+  "7756132": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 137.5",
+   "evento": "1471448"
+  },
+  "7756133": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 196.5",
+   "evento": "1471448"
+  },
+  "7756135": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 134.5",
+   "evento": "1471448"
+  },
+  "7757029": {
+   "pregunta": "Spread: Murray State Racers (-3.5)",
+   "evento": "1471448"
+  },
+  "7757275": {
+   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 166.5",
+   "evento": "1471448"
+  },
+  "7412190": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors",
+   "evento": "1471525"
+  },
+  "7760465": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-11.5)",
+   "evento": "1471525"
+  },
+  "7760466": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-13.5)",
+   "evento": "1471525"
+  },
+  "7760467": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-9.5)",
+   "evento": "1471525"
+  },
+  "7760468": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-15.5)",
+   "evento": "1471525"
+  },
+  "7760469": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-7.5)",
+   "evento": "1471525"
+  },
+  "7760470": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-17.5)",
+   "evento": "1471525"
+  },
+  "7760471": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-5.5)",
+   "evento": "1471525"
+  },
+  "7760472": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-19.5)",
+   "evento": "1471525"
+  },
+  "7760473": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-3.5)",
+   "evento": "1471525"
+  },
+  "7760474": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-21.5)",
+   "evento": "1471525"
+  },
+  "7760475": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-1.5)",
+   "evento": "1471525"
+  },
+  "7760476": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-23.5)",
+   "evento": "1471525"
+  },
+  "7760477": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-25.5)",
+   "evento": "1471525"
+  },
+  "7760478": {
+   "pregunta": "Spread: Southeastern Louisiana Lions (-2.5)",
+   "evento": "1471525"
+  },
+  "7760479": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-27.5)",
+   "evento": "1471525"
+  },
+  "7760480": {
+   "pregunta": "Spread: Southeastern Louisiana Lions (-4.5)",
+   "evento": "1471525"
+  },
+  "7760481": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-30.5)",
+   "evento": "1471525"
+  },
+  "7760482": {
+   "pregunta": "Spread: Southeastern Louisiana Lions (-7.5)",
+   "evento": "1471525"
+  },
+  "7760483": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-33.5)",
+   "evento": "1471525"
+  },
+  "7760484": {
+   "pregunta": "Spread: Southeastern Louisiana Lions (-10.5)",
+   "evento": "1471525"
+  },
+  "7760485": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-36.5)",
+   "evento": "1471525"
+  },
+  "7760486": {
+   "pregunta": "Spread: Southeastern Louisiana Lions (-13.5)",
+   "evento": "1471525"
+  },
+  "7760487": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-39.5)",
+   "evento": "1471525"
+  },
+  "7760488": {
+   "pregunta": "Spread: Southeastern Louisiana Lions (-16.5)",
+   "evento": "1471525"
+  },
+  "7760489": {
+   "pregunta": "Spread: Hawaii Rainbow Warriors (-42.5)",
+   "evento": "1471525"
+  },
+  "7760490": {
+   "pregunta": "Spread: Southeastern Louisiana Lions (-19.5)",
+   "evento": "1471525"
+  },
+  "7760491": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 136.5",
+   "evento": "1471525"
+  },
+  "7760492": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 138.5",
+   "evento": "1471525"
+  },
+  "7760493": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 134.5",
+   "evento": "1471525"
+  },
+  "7760494": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 140.5",
+   "evento": "1471525"
+  },
+  "7760495": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 132.5",
+   "evento": "1471525"
+  },
+  "7760496": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 142.5",
+   "evento": "1471525"
+  },
+  "7760497": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 130.5",
+   "evento": "1471525"
+  },
+  "7760498": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 144.5",
+   "evento": "1471525"
+  },
+  "7760499": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 128.5",
+   "evento": "1471525"
+  },
+  "7760500": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 146.5",
+   "evento": "1471525"
+  },
+  "7760501": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 126.5",
+   "evento": "1471525"
+  },
+  "7760502": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 148.5",
+   "evento": "1471525"
+  },
+  "7760503": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 124.5",
+   "evento": "1471525"
+  },
+  "7760504": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 150.5",
+   "evento": "1471525"
+  },
+  "7760505": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 122.5",
+   "evento": "1471525"
+  },
+  "7760506": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 152.5",
+   "evento": "1471525"
+  },
+  "7760507": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 120.5",
+   "evento": "1471525"
+  },
+  "7760508": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 155.5",
+   "evento": "1471525"
+  },
+  "7760509": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 117.5",
+   "evento": "1471525"
+  },
+  "7760510": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 158.5",
+   "evento": "1471525"
+  },
+  "7760511": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 114.5",
+   "evento": "1471525"
+  },
+  "7760512": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 161.5",
+   "evento": "1471525"
+  },
+  "7760513": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 111.5",
+   "evento": "1471525"
+  },
+  "7760514": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 164.5",
+   "evento": "1471525"
+  },
+  "7760515": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 108.5",
+   "evento": "1471525"
+  },
+  "7760516": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 167.5",
+   "evento": "1471525"
+  },
+  "7760517": {
+   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 105.5",
+   "evento": "1471525"
+  },
+  "7627676": {
+   "pregunta": "Exact Score: Kyōto Sanga FC 1 - 3 JEF United Ichihara Chiba?",
+   "evento": "1515792"
+  },
+  "7627664": {
+   "pregunta": "JEF United Ichihara Chiba leading at halftime?",
+   "evento": "1515791"
+  },
+  "7627370": {
+   "pregunta": "Albirex Niigata leading at halftime?",
+   "evento": "1515722"
+  },
+  "7627339": {
+   "pregunta": "Exact Score: Shōnan Bellmāre 2 - 1 FC Imabari?",
+   "evento": "1515721"
+  },
+  "7627328": {
+   "pregunta": "Shōnan Bellmāre leading at halftime?",
+   "evento": "1515720"
+  },
+  "7763967": {
+   "pregunta": "Game Spread: Max Purcell (-3.5) vs Matthew Dellavedova (+3.5)",
+   "evento": "1548258"
+  },
+  "7765521": {
+   "pregunta": "W15 Singapore: Niyati Hiranandani Bhandari vs Anya Lo",
+   "evento": "1549052"
+  },
+  "7627084": {
+   "pregunta": "Exact Score: Yokohama F·Marinos 1 - 0 V-Varen Nagasaki?",
+   "evento": "1515618"
+  },
+  "7626791": {
+   "pregunta": "Exact Score: Montedio Yamagata 0 - 1 Vanraure Hachinohe FC?",
+   "evento": "1515542"
+  },
+  "7625463": {
+   "pregunta": "Will Vanraure Hachinohe FC win on 2026-12-12?",
+   "evento": "1515154"
+  },
+  "7770405": {
+   "pregunta": "Exact Margin: Hawks by 6-10",
+   "evento": "1549703"
+  },
+  "7785625": {
+   "pregunta": "M25 Tauranga: Zac Hamill vs Stevie YOUNG",
+   "evento": "1552513"
+  },
+  "7785115": {
+   "pregunta": "Ryan Gauld: 1+ goals + assists",
+   "evento": "1542578"
+  },
+  "7765518": {
+   "pregunta": "W15 Singapore: YI ZHUO DONG vs Mahial Rai",
+   "evento": "1549049"
+  },
+  "7493018": {
+   "pregunta": "O/U 0.5 Rounds",
+   "evento": "1487634"
+  },
+  "7493019": {
+   "pregunta": "O/U 1.5 Rounds",
+   "evento": "1487634"
+  },
+  "7493020": {
+   "pregunta": "O/U 2.5 Rounds",
+   "evento": "1487634"
+  },
+  "7779614": {
+   "pregunta": "Eduardo Felicíssimo: 1+ goals + assists",
+   "evento": "1551002"
+  },
+  "7779628": {
+   "pregunta": "Silas Andersen: 1+ goals + assists",
+   "evento": "1551002"
+  },
+  "7779639": {
+   "pregunta": "Maximiliano Araújo: 1+ goals + assists",
+   "evento": "1551002"
+  },
+  "7733542": {
+   "pregunta": "Pablo Fornals: Anytime Goalscorer",
+   "evento": "1541200"
+  },
+  "7733544": {
+   "pregunta": "Antony: Anytime Goalscorer",
+   "evento": "1541200"
+  },
+  "7733554": {
+   "pregunta": "Pablo Fornals: 1+ goals + assists",
+   "evento": "1541200"
+  },
+  "7733560": {
+   "pregunta": "Antony: 1+ goals + assists",
+   "evento": "1541200"
+  },
+  "7775905": {
+   "pregunta": "Vladan Danilović: 1+ goals + assists",
+   "evento": "1550403"
+  },
+  "7775965": {
+   "pregunta": "Gustavo Mancha: 1+ goals + assists",
+   "evento": "1550403"
+  },
+  "7775968": {
+   "pregunta": "Francisco Petrasso: 1+ goals + assists",
+   "evento": "1550403"
+  },
+  "7774917": {
+   "pregunta": "Noël Nkili: Anytime Goalscorer",
+   "evento": "1540566"
+  },
+  "7774954": {
+   "pregunta": "Noël Nkili: 2+ goals",
+   "evento": "1540566"
+  },
+  "7775035": {
+   "pregunta": "Noël Nkili: 1+ goals + assists",
+   "evento": "1540566"
+  },
+  "7775037": {
+   "pregunta": "Noël Nkili: 2+ goals + assists",
+   "evento": "1540566"
+  },
+  "7771241": {
+   "pregunta": "Yanis Begraoui: 1+ goals + assists",
+   "evento": "1549790"
+  },
+  "7771256": {
+   "pregunta": "Jordan Holsgrove: 2+ goals + assists",
+   "evento": "1549790"
+  },
+  "7767099": {
+   "pregunta": "Gursimrat Singh: Anytime Goalscorer",
+   "evento": "1549462"
+  },
+  "7767123": {
+   "pregunta": "Gursimrat Singh: 2+ goals",
+   "evento": "1549462"
+  },
+  "7767124": {
+   "pregunta": "Gursimrat Singh: 3+ goals",
+   "evento": "1549462"
+  },
+  "7748997": {
+   "pregunta": "Game Spread: Federico Agustin Gomez (-3.5) vs Gonzalo Villanueva (+3.5)",
+   "evento": "1545626"
+  },
+  "7765051": {
+   "pregunta": "Andri Fannar Baldursson: 1+ goals + assists",
+   "evento": "1548854"
+  },
+  "7765054": {
+   "pregunta": "Elson Mendes: 1+ goals + assists",
+   "evento": "1548854"
+  },
+  "7765057": {
+   "pregunta": "Jakob Jessen: 1+ goals + assists",
+   "evento": "1548854"
+  },
+  "7765060": {
+   "pregunta": "Ayberk Karapo: 1+ goals + assists",
+   "evento": "1548854"
+  },
+  "7765063": {
+   "pregunta": "Thiémoko Diarra: 1+ goals + assists",
+   "evento": "1548854"
+  },
+  "7765066": {
+   "pregunta": "Jesurun Rak Sakyi: 1+ goals + assists",
+   "evento": "1548854"
+  },
+  "7765069": {
+   "pregunta": "Matei Ilie: 1+ goals + assists",
+   "evento": "1548854"
+  },
+  "7765072": {
+   "pregunta": "Kerem Demirbay: 1+ goals + assists",
+   "evento": "1548854"
+  },
+  "7765075": {
+   "pregunta": "Adrian Benedyczak: 1+ goals + assists",
+   "evento": "1548854"
+  },
+  "7765078": {
+   "pregunta": "Haris Hajradinović: 1+ goals + assists",
+   "evento": "1548854"
+  }
+ },
+ "senales": [
+  {
+   "t": "2026-12-13 08:24",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7785630",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 70.4,
+   "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi"
+  },
+  {
+   "t": "2026-12-13 08:24",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7785630",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 65.4,
+   "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi"
+  }
+ ],
+ "cementerio": [],
+ "graduacion": {
+  "fecha": "2027-01-02",
+  "resultado": null
+ },
+ "actualizado": "2026-12-13T08:24:08.374476+00:00"
+}
