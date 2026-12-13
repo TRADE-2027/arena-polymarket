@@ -8,7 +8,7 @@ import re
 import hashlib
 import json
 import time
-from datetime import date, datetime
+from datetime import timezone, date, datetime
 from pathlib import Path
 
 import requests
@@ -83,6 +83,20 @@ def categorizar(raw: dict) -> str:
     return "otros"
 
 
+def parse_fecha(txt) -> datetime | None:
+    """Fechas de Polymarket en sus distintos formatos ("...Z", "... +00", con o sin microsegundos)."""
+    if not txt or not isinstance(txt, str):
+        return None
+    t = txt.strip().replace("Z", "+00:00").replace(" ", "T", 1)
+    if t.endswith("+00"):
+        t += ":00"
+    try:
+        d = datetime.fromisoformat(t)
+    except ValueError:
+        return None
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
 def parse_mercado(raw: dict) -> Mercado | None:
     tokens = _lista(raw.get("clobTokenIds"))
     if len(tokens) != 2:
@@ -118,6 +132,7 @@ def parse_mercado(raw: dict) -> Mercado | None:
         categoria=categorizar(raw),
         inicio=inicio,
         cerrado=bool(raw.get("closed")),
+        cierre=parse_fecha(raw.get("closedTime")),
     )
 
 
@@ -186,6 +201,22 @@ def bajar_serie(token_id: str, sesion=None, usar_cache: bool = True,
     if usar_cache:
         _guardar(nombre, [[x.t, x.p] for x in puntos])
     return puntos
+
+
+EVENTOS = "https://gamma-api.polymarket.com/events"
+
+
+def bajar_evento(event_id: str, sesion=None, usar_cache: bool = True) -> dict:
+    """Un evento por id (trae ended / finishedTimestamp / score de los partidos)."""
+    nombre = f"eventos/{event_id}.json"
+    if usar_cache:
+        c = _cache_json(nombre)
+        if c is not None:
+            return c
+    datos = _get(sesion, f"{EVENTOS}/{event_id}", None)
+    if usar_cache:
+        _guardar(nombre, datos)
+    return datos
 
 
 def bajar_mercado(mercado_id: str, sesion=None) -> Mercado | None:

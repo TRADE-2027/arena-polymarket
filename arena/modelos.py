@@ -22,3 +22,5 @@ class Mercado:
     categoria: str = ""
     inicio: datetime | None = None   # fecha de apertura del mercado (dato conocido de antemano)
     cerrado: bool = False            # Polymarket ya lo cerró (resuelto o anulado)
+    cierre: datetime | None = None   # cuándo Polymarket lo cerró de verdad (closedTime)
+    termino_en: datetime | None = None   # cuándo terminó el partido/evento (finishedTimestamp)

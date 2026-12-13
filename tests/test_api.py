@@ -94,3 +94,22 @@ def test_categoria_palabras_completas():
     assert categorizar({"question": "Will the Pirates make the playoffs?"}) == "deportes"
     assert categorizar({"question": "Will it be 20°C in Stockholm?"}) == "otros"
     assert categorizar({"question": "Will ETH reach $5k?"}) == "cripto"
+
+
+def test_parse_cierre_dos_formatos():
+    from datetime import datetime, timezone
+    a = parse_mercado({**RAW, "closedTime": "2026-11-14 05:44:54.338946+00"})
+    b = parse_mercado({**RAW, "closedTime": "2026-11-19T07:45:11Z"})
+    assert a.cierre == datetime(2026, 11, 14, 5, 44, 54, 338946, tzinfo=timezone.utc)
+    assert b.cierre == datetime(2026, 11, 19, 7, 45, 11, tzinfo=timezone.utc)
+    assert parse_mercado(RAW).cierre is None and parse_mercado(RAW).termino_en is None
+    assert api.parse_fecha("basura") is None
+
+
+def test_bajar_evento_cache(tmp_path, monkeypatch, sesion_falsa):
+    monkeypatch.setattr(api, "CACHE", tmp_path)
+    s = sesion_falsa([(200, {"id": "ev9", "ended": True, "finishedTimestamp": "2026-11-19T02:34:40.967501Z"})])
+    a = api.bajar_evento("ev9", sesion=s)
+    b = api.bajar_evento("ev9", sesion=s)
+    assert a == b and a["ended"] is True and len(s.llamadas) == 1
+    assert "events/ev9" in s.llamadas[0][0]
