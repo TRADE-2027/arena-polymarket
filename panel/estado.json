@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T08:12:50+00:00",
+ "actualizado": "2026-12-13T13:39:34+00:00",
  "fase": "en_vivo",
  "inicio_vivo": "2026-12-13T05:08",
  "aviso_sesgos": [
@@ -23,7 +23,7 @@
    "generacion": 0,
    "nacido": "",
    "etiqueta": "variedad: mejor de impulso en el historial (397 USD)",
-   "valor": 500.22,
+   "valor": 504.7,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -38,21 +38,25 @@
     [
      1797149570,
      500.22
+    ],
+    [
+     1797169174,
+     504.7
     ]
    ],
    "suerte": {
-    "percentil": 0.99,
+    "percentil": 1.0,
     "color": "gris",
-    "n_cerradas": 1,
-    "pnl": 0.22,
+    "n_cerradas": 3,
+    "pnl": 4.7,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 99,
+    "le_gano_a": 100,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 7,
+   "n_entradas": 9,
    "abiertas": [
     {
      "mercado": "Iran full airspace closure by December 31?",
@@ -62,24 +66,10 @@
      "abre": "2026-12-13 05:20"
     },
     {
-     "mercado": "AI lab announces Riemann Hypothesis solution in 2026?",
-     "lado": "SI",
-     "entrada": 0.99,
-     "monto": 12.79,
-     "abre": "2026-12-13 05:20"
-    },
-    {
      "mercado": "Will Bitcoin dip to $46,000 December 7-13?",
      "lado": "NO",
      "entrada": 0.825,
      "monto": 12.79,
-     "abre": "2026-12-13 05:20"
-    },
-    {
-     "mercado": "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
-     "lado": "SI",
-     "entrada": 0.675,
-     "monto": 12.78,
      "abre": "2026-12-13 05:20"
     },
     {
@@ -95,6 +85,20 @@
      "entrada": 0.355,
      "monto": 12.82,
      "abre": "2026-12-13 06:31"
+    },
+    {
+     "mercado": "Will the price of Bitcoin be above $48,000 on December 13?",
+     "lado": "SI",
+     "entrada": 0.76,
+     "monto": 12.94,
+     "abre": "2026-12-13 13:39"
+    },
+    {
+     "mercado": "Will Ethereum reach $1,500 December 7-13?",
+     "lado": "SI",
+     "entrada": 0.725,
+     "monto": 12.93,
+     "abre": "2026-12-13 13:39"
     }
    ],
    "ultimas_cerradas": [
@@ -110,6 +114,32 @@
      "motivo": "resolucion",
      "abre": "2026-12-13 05:20",
      "cierra": "2026-12-13 06:31"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "AI lab announces Riemann Hypothesis solution in 2026?",
+     "lado": "SI",
+     "entrada": 0.99,
+     "salida": 1.0,
+     "monto": 12.79,
+     "pnl": 0.13,
+     "motivo": "resolucion",
+     "abre": "2026-12-13 05:20",
+     "cierra": "2026-12-13 13:39"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
+     "lado": "SI",
+     "entrada": 0.675,
+     "salida": 1.0,
+     "monto": 12.78,
+     "pnl": 6.16,
+     "motivo": "resolucion",
+     "abre": "2026-12-13 05:20",
+     "cierra": "2026-12-13 13:39"
     }
    ]
   },
@@ -151,242 +181,26 @@
     [
      1797149570,
      500.0
+    ],
+    [
+     1797169174,
+     500.0
     ]
    ],
    "suerte": {
-    "percentil": 0.96,
+    "percentil": 0.98,
     "color": "gris",
     "n_cerradas": 0,
     "pnl": 0.0,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 96,
+    "le_gano_a": 98,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
    "n_entradas": 0,
    "abiertas": [],
-   "ultimas_cerradas": []
-  },
-  {
-   "id": "volu-g6-25cf00",
-   "familia": "volumen",
-   "params": {
-    "tam_pct": 0.0362,
-    "max_abiertas": 13,
-    "tomar_ganancia": 1.4375,
-    "cortar_perdida": 0.1801,
-    "horas_max": 12,
-    "memoria": 0.469,
-    "freno_racha": 0.374,
-    "act_min": 121455.6289,
-    "p_min": 0.8714
-   },
-   "padres": [
-    "volu-g5-3c1bda"
-   ],
-   "generacion": 6,
-   "nacido": "2024-01-14 00:00",
-   "etiqueta": "entrenado 4 años: mejor de volumen en el examen (481 USD)",
-   "valor": 499.26,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797143505,
-     499.26
-    ],
-    [
-     1797149570,
-     499.26
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.92,
-    "color": "gris",
-    "n_cerradas": 0,
-    "pnl": -0.74,
-    "pnl_sin_top3": 0,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 92,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 2,
-   "abiertas": [
-    {
-     "mercado": "US announces end of Iranian blockade by December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.969,
-     "monto": 18.1,
-     "abre": "2026-12-13 06:31"
-    },
-    {
-     "mercado": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.975,
-     "monto": 18.09,
-     "abre": "2026-12-13 06:31"
-    }
-   ],
-   "ultimas_cerradas": []
-  },
-  {
-   "id": "cier-g4-17d30f",
-   "familia": "cierre_cercano",
-   "params": {
-    "tam_pct": 0.02,
-    "max_abiertas": 6,
-    "tomar_ganancia": 0.05,
-    "cortar_perdida": 0.6016,
-    "horas_max": 1478.2284,
-    "memoria": 0.7411,
-    "freno_racha": 0.2431,
-    "horas_cierre": 12,
-    "p_min": 0.7765
-   },
-   "padres": [
-    "cier-g3-b87b63"
-   ],
-   "generacion": 4,
-   "nacido": "2025-04-08 00:00",
-   "etiqueta": "entrenado 4 años: mejor de cierre_cercano en el examen (472 USD)",
-   "valor": 498.93,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797143505,
-     499.13
-    ],
-    [
-     1797149570,
-     498.93
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.92,
-    "color": "gris",
-    "n_cerradas": 0,
-    "pnl": -1.07,
-    "pnl_sin_top3": 0,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 92,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 5,
-   "abiertas": [
-    {
-     "mercado": "Bears vs. Dolphins",
-     "lado": "SI",
-     "entrada": 0.955,
-     "monto": 10.0,
-     "abre": "2026-12-13 06:31"
-    },
-    {
-     "mercado": "Will AFC Bournemouth win on 2026-12-13?",
-     "lado": "NO",
-     "entrada": 0.845,
-     "monto": 10.0,
-     "abre": "2026-12-13 06:31"
-    },
-    {
-     "mercado": "Will the price of Ethereum be above $1,500 on December 13?",
-     "lado": "NO",
-     "entrada": 0.93,
-     "monto": 9.99,
-     "abre": "2026-12-13 06:31"
-    },
-    {
-     "mercado": "Will the price of Bitcoin be above $46,000 on December 13?",
-     "lado": "SI",
-     "entrada": 0.968,
-     "monto": 9.99,
-     "abre": "2026-12-13 06:31"
-    },
-    {
-     "mercado": "SS Lazio vs. AS Roma: O/U 0.5",
-     "lado": "SI",
-     "entrada": 0.975,
-     "monto": 9.98,
-     "abre": "2026-12-13 08:12"
-    }
-   ],
-   "ultimas_cerradas": []
-  },
-  {
-   "id": "impu-g21-bd90b8",
-   "familia": "impulso",
-   "params": {
-    "tam_pct": 0.02,
-    "max_abiertas": 3,
-    "tomar_ganancia": 0.6652,
-    "cortar_perdida": 0.1327,
-    "horas_max": 1562.3125,
-    "memoria": 0.8107,
-    "freno_racha": 0.5211,
-    "horas": 54.7781,
-    "salto": 0.073
-   },
-   "padres": [
-    "impu-g20-735741"
-   ],
-   "generacion": 21,
-   "nacido": "2025-06-07 00:00",
-   "etiqueta": "entrenado 4 años: mejor de impulso en el examen (466 USD)",
-   "valor": 498.23,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797143505,
-     498.23
-    ],
-    [
-     1797149570,
-     498.23
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.92,
-    "color": "gris",
-    "n_cerradas": 0,
-    "pnl": -1.77,
-    "pnl_sin_top3": 0,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 92,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 3,
-   "abiertas": [
-    {
-     "mercado": "US strike on Cuba by December 31?",
-     "lado": "SI",
-     "entrada": 0.169,
-     "monto": 10.0,
-     "abre": "2026-12-13 06:31"
-    },
-    {
-     "mercado": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.748,
-     "monto": 9.98,
-     "abre": "2026-12-13 06:31"
-    },
-    {
-     "mercado": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
-     "lado": "SI",
-     "entrada": 0.625,
-     "monto": 9.97,
-     "abre": "2026-12-13 06:31"
-    }
-   ],
    "ultimas_cerradas": []
   },
   {
@@ -407,7 +221,7 @@
    "generacion": 5,
    "nacido": "2026-05-31 15:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 498.08,
+   "valor": 499.47,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -430,16 +244,20 @@
     [
      1797149570,
      498.08
+    ],
+    [
+     1797169174,
+     499.47
     ]
    ],
    "suerte": {
-    "percentil": 0.92,
+    "percentil": 0.95,
     "color": "gris",
     "n_cerradas": 0,
-    "pnl": -1.92,
+    "pnl": -0.53,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 92,
+    "le_gano_a": 95,
     "de": 100
    },
    "aprobado": false,
@@ -478,6 +296,74 @@
    "ultimas_cerradas": []
   },
   {
+   "id": "volu-g6-25cf00",
+   "familia": "volumen",
+   "params": {
+    "tam_pct": 0.0362,
+    "max_abiertas": 13,
+    "tomar_ganancia": 1.4375,
+    "cortar_perdida": 0.1801,
+    "horas_max": 12,
+    "memoria": 0.469,
+    "freno_racha": 0.374,
+    "act_min": 121455.6289,
+    "p_min": 0.8714
+   },
+   "padres": [
+    "volu-g5-3c1bda"
+   ],
+   "generacion": 6,
+   "nacido": "2024-01-14 00:00",
+   "etiqueta": "entrenado 4 años: mejor de volumen en el examen (481 USD)",
+   "valor": 499.28,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797143505,
+     499.26
+    ],
+    [
+     1797149570,
+     499.26
+    ],
+    [
+     1797169174,
+     499.28
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.95,
+    "color": "gris",
+    "n_cerradas": 0,
+    "pnl": -0.72,
+    "pnl_sin_top3": 0,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 95,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 2,
+   "abiertas": [
+    {
+     "mercado": "US announces end of Iranian blockade by December 31, 2026?",
+     "lado": "NO",
+     "entrada": 0.969,
+     "monto": 18.1,
+     "abre": "2026-12-13 06:31"
+    },
+    {
+     "mercado": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+     "lado": "NO",
+     "entrada": 0.975,
+     "monto": 18.09,
+     "abre": "2026-12-13 06:31"
+    }
+   ],
+   "ultimas_cerradas": []
+  },
+  {
    "id": "cier-g6-cf8ebc",
    "familia": "cierre_cercano",
    "params": {
@@ -495,7 +381,7 @@
    "generacion": 6,
    "nacido": "2026-04-27 00:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 497.8,
+   "valor": 498.43,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -518,16 +404,20 @@
     [
      1797149570,
      497.8
+    ],
+    [
+     1797169174,
+     498.43
     ]
    ],
    "suerte": {
-    "percentil": 0.91,
+    "percentil": 0.92,
     "color": "gris",
     "n_cerradas": 0,
-    "pnl": -2.2,
+    "pnl": -1.57,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 91,
+    "le_gano_a": 92,
     "de": 100
    },
    "aprobado": false,
@@ -583,7 +473,7 @@
    "generacion": 5,
    "nacido": "2026-05-31 15:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 497.44,
+   "valor": 498.33,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -606,16 +496,20 @@
     [
      1797149570,
      497.44
+    ],
+    [
+     1797169174,
+     498.33
     ]
    ],
    "suerte": {
-    "percentil": 0.9,
+    "percentil": 0.92,
     "color": "gris",
     "n_cerradas": 0,
-    "pnl": -2.56,
+    "pnl": -1.67,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 90,
+    "le_gano_a": 92,
     "de": 100
    },
    "aprobado": false,
@@ -678,7 +572,7 @@
    "generacion": 4,
    "nacido": "2026-01-27 00:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 497.41,
+   "valor": 498.17,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -701,16 +595,20 @@
     [
      1797149570,
      497.41
+    ],
+    [
+     1797169174,
+     498.17
     ]
    ],
    "suerte": {
-    "percentil": 0.9,
+    "percentil": 0.91,
     "color": "gris",
     "n_cerradas": 0,
-    "pnl": -2.59,
+    "pnl": -1.83,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 90,
+    "le_gano_a": 91,
     "de": 100
    },
    "aprobado": false,
@@ -773,7 +671,7 @@
    "generacion": 4,
    "nacido": "2026-05-31 15:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 496.75,
+   "valor": 497.46,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -796,16 +694,20 @@
     [
      1797149570,
      496.75
+    ],
+    [
+     1797169174,
+     497.46
     ]
    ],
    "suerte": {
-    "percentil": 0.88,
+    "percentil": 0.91,
     "color": "gris",
     "n_cerradas": 0,
-    "pnl": -3.25,
+    "pnl": -2.54,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 88,
+    "le_gano_a": 91,
     "de": 100
    },
    "aprobado": false,
@@ -865,77 +767,6 @@
    "ultimas_cerradas": []
   },
   {
-   "id": "volu-g0-654821",
-   "familia": "volumen",
-   "params": {
-    "tam_pct": 0.135,
-    "max_abiertas": 11,
-    "tomar_ganancia": 0.2572,
-    "cortar_perdida": 0.1687,
-    "horas_max": 1493.0381,
-    "act_min": 108256.4806,
-    "p_min": 0.7988
-   },
-   "padres": [],
-   "generacion": 0,
-   "nacido": "",
-   "etiqueta": "variedad: mejor de volumen en el historial (270 USD)",
-   "valor": 495.69,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797139235,
-     497.23
-    ],
-    [
-     1797143505,
-     495.69
-    ],
-    [
-     1797149570,
-     495.69
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.87,
-    "color": "gris",
-    "n_cerradas": 0,
-    "pnl": -4.31,
-    "pnl_sin_top3": 0,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 87,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 3,
-   "abiertas": [
-    {
-     "mercado": "US announces end of Iranian blockade by December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.975,
-     "monto": 67.5,
-     "abre": "2026-12-13 05:20"
-    },
-    {
-     "mercado": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.971,
-     "monto": 67.31,
-     "abre": "2026-12-13 05:20"
-    },
-    {
-     "mercado": "Israel x Iran ceasefire continues through December 31?",
-     "lado": "SI",
-     "entrada": 0.935,
-     "monto": 67.11,
-     "abre": "2026-12-13 06:31"
-    }
-   ],
-   "ultimas_cerradas": []
-  },
-  {
    "id": "favo-g1-c4c2e2",
    "familia": "favorito",
    "params": {
@@ -953,7 +784,7 @@
    "generacion": 1,
    "nacido": "",
    "etiqueta": "variedad: mejor de favorito en el historial (384 USD)",
-   "valor": 495.38,
+   "valor": 497.21,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -968,16 +799,20 @@
     [
      1797149570,
      495.38
+    ],
+    [
+     1797169174,
+     497.21
     ]
    ],
    "suerte": {
-    "percentil": 0.87,
+    "percentil": 0.91,
     "color": "gris",
     "n_cerradas": 0,
-    "pnl": -4.62,
+    "pnl": -2.79,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 87,
+    "le_gano_a": 91,
     "de": 100
    },
    "aprobado": false,
@@ -1072,6 +907,102 @@
    "ultimas_cerradas": []
   },
   {
+   "id": "cier-g4-17d30f",
+   "familia": "cierre_cercano",
+   "params": {
+    "tam_pct": 0.02,
+    "max_abiertas": 6,
+    "tomar_ganancia": 0.05,
+    "cortar_perdida": 0.6016,
+    "horas_max": 1478.2284,
+    "memoria": 0.7411,
+    "freno_racha": 0.2431,
+    "horas_cierre": 12,
+    "p_min": 0.7765
+   },
+   "padres": [
+    "cier-g3-b87b63"
+   ],
+   "generacion": 4,
+   "nacido": "2025-04-08 00:00",
+   "etiqueta": "entrenado 4 años: mejor de cierre_cercano en el examen (472 USD)",
+   "valor": 496.5,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797143505,
+     499.13
+    ],
+    [
+     1797149570,
+     498.93
+    ],
+    [
+     1797169174,
+     496.5
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.91,
+    "color": "gris",
+    "n_cerradas": 0,
+    "pnl": -3.5,
+    "pnl_sin_top3": 0,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 91,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 6,
+   "abiertas": [
+    {
+     "mercado": "Bears vs. Dolphins",
+     "lado": "SI",
+     "entrada": 0.955,
+     "monto": 10.0,
+     "abre": "2026-12-13 06:31"
+    },
+    {
+     "mercado": "Will AFC Bournemouth win on 2026-12-13?",
+     "lado": "NO",
+     "entrada": 0.845,
+     "monto": 10.0,
+     "abre": "2026-12-13 06:31"
+    },
+    {
+     "mercado": "Will the price of Ethereum be above $1,500 on December 13?",
+     "lado": "NO",
+     "entrada": 0.93,
+     "monto": 9.99,
+     "abre": "2026-12-13 06:31"
+    },
+    {
+     "mercado": "Will the price of Bitcoin be above $46,000 on December 13?",
+     "lado": "SI",
+     "entrada": 0.968,
+     "monto": 9.99,
+     "abre": "2026-12-13 06:31"
+    },
+    {
+     "mercado": "SS Lazio vs. AS Roma: O/U 0.5",
+     "lado": "SI",
+     "entrada": 0.975,
+     "monto": 9.98,
+     "abre": "2026-12-13 08:12"
+    },
+    {
+     "mercado": "Will Real Madrid CF win on 2026-12-13?",
+     "lado": "SI",
+     "entrada": 0.895,
+     "monto": 9.93,
+     "abre": "2026-12-13 13:39"
+    }
+   ],
+   "ultimas_cerradas": []
+  },
+  {
    "id": "favo-g8-207bbe",
    "familia": "favorito",
    "params": {
@@ -1091,7 +1022,7 @@
    "generacion": 8,
    "nacido": "2025-07-27 12:00",
    "etiqueta": "entrenado 4 años: mejor de favorito en el examen (508 USD)",
-   "valor": 493.91,
+   "valor": 495.35,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -1102,16 +1033,20 @@
     [
      1797149570,
      493.91
+    ],
+    [
+     1797169174,
+     495.35
     ]
    ],
    "suerte": {
-    "percentil": 0.85,
+    "percentil": 0.91,
     "color": "gris",
     "n_cerradas": 0,
-    "pnl": -6.09,
+    "pnl": -4.65,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 85,
+    "le_gano_a": 91,
     "de": 100
    },
    "aprobado": false,
@@ -1199,6 +1134,177 @@
    "ultimas_cerradas": []
   },
   {
+   "id": "volu-g0-654821",
+   "familia": "volumen",
+   "params": {
+    "tam_pct": 0.135,
+    "max_abiertas": 11,
+    "tomar_ganancia": 0.2572,
+    "cortar_perdida": 0.1687,
+    "horas_max": 1493.0381,
+    "act_min": 108256.4806,
+    "p_min": 0.7988
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": "variedad: mejor de volumen en el historial (270 USD)",
+   "valor": 494.89,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797139235,
+     497.23
+    ],
+    [
+     1797143505,
+     495.69
+    ],
+    [
+     1797149570,
+     495.69
+    ],
+    [
+     1797169174,
+     494.89
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.91,
+    "color": "gris",
+    "n_cerradas": 0,
+    "pnl": -5.11,
+    "pnl_sin_top3": 0,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 91,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 4,
+   "abiertas": [
+    {
+     "mercado": "US announces end of Iranian blockade by December 31, 2026?",
+     "lado": "NO",
+     "entrada": 0.975,
+     "monto": 67.5,
+     "abre": "2026-12-13 05:20"
+    },
+    {
+     "mercado": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+     "lado": "NO",
+     "entrada": 0.971,
+     "monto": 67.31,
+     "abre": "2026-12-13 05:20"
+    },
+    {
+     "mercado": "Israel x Iran ceasefire continues through December 31?",
+     "lado": "SI",
+     "entrada": 0.935,
+     "monto": 67.11,
+     "abre": "2026-12-13 06:31"
+    },
+    {
+     "mercado": "Will Bitcoin reach $50,000 December 7-13?",
+     "lado": "NO",
+     "entrada": 0.825,
+     "monto": 67.03,
+     "abre": "2026-12-13 13:39"
+    }
+   ],
+   "ultimas_cerradas": []
+  },
+  {
+   "id": "impu-g21-bd90b8",
+   "familia": "impulso",
+   "params": {
+    "tam_pct": 0.02,
+    "max_abiertas": 3,
+    "tomar_ganancia": 0.6652,
+    "cortar_perdida": 0.1327,
+    "horas_max": 1562.3125,
+    "memoria": 0.8107,
+    "freno_racha": 0.5211,
+    "horas": 54.7781,
+    "salto": 0.073
+   },
+   "padres": [
+    "impu-g20-735741"
+   ],
+   "generacion": 21,
+   "nacido": "2025-06-07 00:00",
+   "etiqueta": "entrenado 4 años: mejor de impulso en el examen (466 USD)",
+   "valor": 493.69,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797143505,
+     498.23
+    ],
+    [
+     1797149570,
+     498.23
+    ],
+    [
+     1797169174,
+     493.69
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.89,
+    "color": "gris",
+    "n_cerradas": 1,
+    "pnl": -6.31,
+    "pnl_sin_top3": 0,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 89,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 4,
+   "abiertas": [
+    {
+     "mercado": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+     "lado": "NO",
+     "entrada": 0.748,
+     "monto": 9.98,
+     "abre": "2026-12-13 06:31"
+    },
+    {
+     "mercado": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
+     "lado": "SI",
+     "entrada": 0.625,
+     "monto": 9.97,
+     "abre": "2026-12-13 06:31"
+    },
+    {
+     "mercado": "Iran full airspace closure by December 31?",
+     "lado": "SI",
+     "entrada": 0.445,
+     "monto": 9.11,
+     "abre": "2026-12-13 13:39"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "impu-g21-bd90b8",
+     "fase": "en vivo",
+     "mercado": "US strike on Cuba by December 31?",
+     "lado": "SI",
+     "entrada": 0.169,
+     "salida": 0.0745,
+     "monto": 10.0,
+     "pnl": -5.59,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-13 06:31",
+     "cierra": "2026-12-13 13:39"
+    }
+   ]
+  },
+  {
    "id": "sorp-g11-a39c9e",
    "familia": "sorpresa",
    "params": {
@@ -1218,7 +1324,7 @@
    "generacion": 11,
    "nacido": "2025-07-07 00:00",
    "etiqueta": "entrenado 4 años: mejor de sorpresa en el examen (442 USD)",
-   "valor": 482.96,
+   "valor": 478.84,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -1229,16 +1335,20 @@
     [
      1797149570,
      482.96
+    ],
+    [
+     1797169174,
+     478.84
     ]
    ],
    "suerte": {
-    "percentil": 0.63,
+    "percentil": 0.6,
     "color": "gris",
     "n_cerradas": 0,
-    "pnl": -17.04,
+    "pnl": -21.16,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 63,
+    "le_gano_a": 60,
     "de": 100
    },
    "aprobado": false,
@@ -1303,7 +1413,7 @@
    "generacion": 5,
    "nacido": "2025-07-27 12:00",
    "etiqueta": "entrenado 4 años: mejor de reversion en el examen (598 USD)",
-   "valor": 468.11,
+   "valor": 476.33,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -1314,21 +1424,25 @@
     [
      1797149570,
      468.11
+    ],
+    [
+     1797169174,
+     476.33
     ]
    ],
    "suerte": {
-    "percentil": 0.31,
+    "percentil": 0.56,
     "color": "gris",
     "n_cerradas": 1,
-    "pnl": -31.89,
+    "pnl": -23.67,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 31,
+    "le_gano_a": 56,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 3,
+   "n_entradas": 4,
    "abiertas": [
     {
      "mercado": "Will there be at least 10000 measles cases in the U.S. in 2026?",
@@ -1343,6 +1457,13 @@
      "entrada": 0.41,
      "monto": 44.0,
      "abre": "2026-12-13 06:31"
+    },
+    {
+     "mercado": "Iran full airspace closure by December 31?",
+     "lado": "NO",
+     "entrada": 0.595,
+     "monto": 44.93,
+     "abre": "2026-12-13 13:39"
     }
    ],
    "ultimas_cerradas": [
@@ -1377,7 +1498,7 @@
    "generacion": 0,
    "nacido": "",
    "etiqueta": "variedad: mejor de reversion en el historial (166 USD)",
-   "valor": 441.17,
+   "valor": 461.79,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -1392,16 +1513,20 @@
     [
      1797149570,
      441.17
+    ],
+    [
+     1797169174,
+     461.79
     ]
    ],
    "suerte": {
-    "percentil": 0.03,
+    "percentil": 0.28,
     "color": "gris",
     "n_cerradas": 1,
-    "pnl": -58.83,
+    "pnl": -38.21,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 3,
+    "le_gano_a": 28,
     "de": 100
    },
    "aprobado": false,
@@ -1448,7 +1573,7 @@
    "generacion": 0,
    "nacido": "",
    "etiqueta": "variedad: mejor de sorpresa en el historial (242 USD)",
-   "valor": 252.46,
+   "valor": 234.5,
    "nivel_vida": "apretado",
    "vivo": true,
    "curva": [
@@ -1463,14 +1588,18 @@
     [
      1797149570,
      252.46
+    ],
+    [
+     1797169174,
+     234.5
     ]
    ],
    "suerte": {
     "percentil": 0.0,
-    "color": "gris",
-    "n_cerradas": 25,
-    "pnl": -247.54,
-    "pnl_sin_top3": -230.45,
+    "color": "rojo",
+    "n_cerradas": 31,
+    "pnl": -265.5,
+    "pnl_sin_top3": -258.25,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 0,
     "de": 100
@@ -1478,129 +1607,8 @@
    "aprobado": false,
    "graduado": false,
    "n_entradas": 31,
-   "abiertas": [
-    {
-     "mercado": "US strike on Cuba by December 31?",
-     "lado": "SI",
-     "entrada": 0.127,
-     "monto": 19.44,
-     "abre": "2026-12-13 05:20"
-    },
-    {
-     "mercado": "US x Iran effective ceasefire continues through December 15, 2026?",
-     "lado": "NO",
-     "entrada": 0.18,
-     "monto": 5.94,
-     "abre": "2026-12-13 06:31"
-    },
-    {
-     "mercado": "Israel x Iran ceasefire continues through December 15?",
-     "lado": "NO",
-     "entrada": 0.038,
-     "monto": 5.28,
-     "abre": "2026-12-13 08:12"
-    },
-    {
-     "mercado": "Will the price of Bitcoin be above $46,000 on December 13?",
-     "lado": "NO",
-     "entrada": 0.072,
-     "monto": 5.23,
-     "abre": "2026-12-13 08:12"
-    },
-    {
-     "mercado": "Will Bitcoin reach $52,000 December 7-13?",
-     "lado": "SI",
-     "entrada": 0.031,
-     "monto": 5.2,
-     "abre": "2026-12-13 08:12"
-    },
-    {
-     "mercado": "Will Ethereum dip to $1,300 December 7-13?",
-     "lado": "SI",
-     "entrada": 0.038,
-     "monto": 5.13,
-     "abre": "2026-12-13 08:12"
-    }
-   ],
+   "abiertas": [],
    "ultimas_cerradas": [
-    {
-     "bot": "sorp-g0-472293",
-     "fase": "en vivo",
-     "mercado": "Israel x Iran ceasefire continues through December 31?",
-     "lado": "NO",
-     "entrada": 0.105,
-     "salida": 0.065,
-     "monto": 13.51,
-     "pnl": -5.15,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-13 06:31",
-     "cierra": "2026-12-13 08:12"
-    },
-    {
-     "bot": "sorp-g0-472293",
-     "fase": "en vivo",
-     "mercado": "Russia military action against an EU country by December 31, 2026?",
-     "lado": "SI",
-     "entrada": 0.079,
-     "salida": 0.039,
-     "monto": 13.41,
-     "pnl": -6.79,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-13 06:31",
-     "cierra": "2026-12-13 08:12"
-    },
-    {
-     "bot": "sorp-g0-472293",
-     "fase": "en vivo",
-     "mercado": "Ukraine signs peace deal with Russia by December 31, 2026?",
-     "lado": "SI",
-     "entrada": 0.047,
-     "salida": 0.01,
-     "monto": 13.27,
-     "pnl": -10.45,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-13 06:31",
-     "cierra": "2026-12-13 08:12"
-    },
-    {
-     "bot": "sorp-g0-472293",
-     "fase": "en vivo",
-     "mercado": "Will the U.S. invade Iran before 2027?",
-     "lado": "SI",
-     "entrada": 0.0405,
-     "salida": 0.01,
-     "monto": 13.04,
-     "pnl": -9.82,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-13 06:31",
-     "cierra": "2026-12-13 08:12"
-    },
-    {
-     "bot": "sorp-g0-472293",
-     "fase": "en vivo",
-     "mercado": "Jensen Huang divorce by December 31, 2026?",
-     "lado": "SI",
-     "entrada": 0.035,
-     "salida": 0.01,
-     "monto": 12.78,
-     "pnl": -9.13,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-13 06:31",
-     "cierra": "2026-12-13 08:12"
-    },
-    {
-     "bot": "sorp-g0-472293",
-     "fase": "en vivo",
-     "mercado": "US announces end of Iranian blockade by December 15, 2026?",
-     "lado": "SI",
-     "entrada": 0.033,
-     "salida": 0.01,
-     "monto": 12.49,
-     "pnl": -8.71,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-13 06:31",
-     "cierra": "2026-12-13 08:12"
-    },
     {
      "bot": "sorp-g0-472293",
      "fase": "en vivo",
@@ -1652,6 +1660,84 @@
      "motivo": "cortar_perdida",
      "abre": "2026-12-13 06:31",
      "cierra": "2026-12-13 08:12"
+    },
+    {
+     "bot": "sorp-g0-472293",
+     "fase": "en vivo",
+     "mercado": "US strike on Cuba by December 31?",
+     "lado": "SI",
+     "entrada": 0.127,
+     "salida": 0.0745,
+     "monto": 19.44,
+     "pnl": -8.04,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-13 05:20",
+     "cierra": "2026-12-13 13:39"
+    },
+    {
+     "bot": "sorp-g0-472293",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through December 15?",
+     "lado": "NO",
+     "entrada": 0.038,
+     "salida": 0.01,
+     "monto": 5.28,
+     "pnl": -3.89,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-13 08:12",
+     "cierra": "2026-12-13 13:39"
+    },
+    {
+     "bot": "sorp-g0-472293",
+     "fase": "en vivo",
+     "mercado": "US x Iran effective ceasefire continues through December 15, 2026?",
+     "lado": "NO",
+     "entrada": 0.18,
+     "salida": 0.125,
+     "monto": 5.94,
+     "pnl": -1.81,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-13 06:31",
+     "cierra": "2026-12-13 13:39"
+    },
+    {
+     "bot": "sorp-g0-472293",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $46,000 on December 13?",
+     "lado": "NO",
+     "entrada": 0.072,
+     "salida": 0.01,
+     "monto": 5.23,
+     "pnl": -4.5,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-13 08:12",
+     "cierra": "2026-12-13 13:39"
+    },
+    {
+     "bot": "sorp-g0-472293",
+     "fase": "en vivo",
+     "mercado": "Will Bitcoin reach $52,000 December 7-13?",
+     "lado": "SI",
+     "entrada": 0.031,
+     "salida": 0.01,
+     "monto": 5.2,
+     "pnl": -3.52,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-13 08:12",
+     "cierra": "2026-12-13 13:39"
+    },
+    {
+     "bot": "sorp-g0-472293",
+     "fase": "en vivo",
+     "mercado": "Will Ethereum dip to $1,300 December 7-13?",
+     "lado": "SI",
+     "entrada": 0.038,
+     "salida": 0.01,
+     "monto": 5.13,
+     "pnl": -3.78,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-13 08:12",
+     "cierra": "2026-12-13 13:39"
     }
    ]
   }
@@ -2014,162 +2100,6 @@
  ],
  "aprobados": [],
  "senales": [
-  {
-   "hora": "2026-12-13 06:31",
-   "bot": "sorp-g0-472293",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-   "mercado_id": "1105744",
-   "monto": 13.98,
-   "precio": 0.055,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-13 06:31",
-   "bot": "sorp-g0-472293",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Bab el-Mandeb Strait effectively closed by December 31?",
-   "mercado_id": "2853074",
-   "monto": 13.83,
-   "precio": 0.015,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-13 06:31",
-   "bot": "sorp-g0-472293",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Israel x Iran ceasefire continues through December 31?",
-   "mercado_id": "3399468",
-   "monto": 13.51,
-   "precio": 0.085,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-13 06:31",
-   "bot": "sorp-g0-472293",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Russia military action against an EU country by December 31, 2026?",
-   "mercado_id": "4713962",
-   "monto": 13.41,
-   "precio": 0.059,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-13 06:31",
-   "bot": "sorp-g0-472293",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Ukraine signs peace deal with Russia by December 31, 2026?",
-   "mercado_id": "665224",
-   "monto": 13.27,
-   "precio": 0.027,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-13 06:31",
-   "bot": "sorp-g0-472293",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Will the U.S. invade Iran before 2027?",
-   "mercado_id": "665374",
-   "monto": 13.04,
-   "precio": 0.021,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-13 06:31",
-   "bot": "sorp-g0-472293",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Jensen Huang divorce by December 31, 2026?",
-   "mercado_id": "6884119",
-   "monto": 12.78,
-   "precio": 0.015,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-13 06:31",
-   "bot": "sorp-g0-472293",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "US announces end of Iranian blockade by December 15, 2026?",
-   "mercado_id": "6907990",
-   "monto": 12.49,
-   "precio": 0.013,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-13 06:31",
-   "bot": "sorp-g0-472293",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-   "mercado_id": "701503",
-   "monto": 12.19,
-   "precio": 0.1,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-13 06:31",
-   "bot": "sorp-g0-472293",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-   "mercado_id": "7287077",
-   "monto": 12.1,
-   "precio": 0.045,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-13 06:31",
-   "bot": "sorp-g0-472293",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
-   "mercado_id": "7403844",
-   "monto": 5.98,
-   "precio": 0.042,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-13 06:31",
-   "bot": "sorp-g0-472293",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "US x Iran effective ceasefire continues through December 15, 2026?",
-   "mercado_id": "7488574",
-   "monto": 5.94,
-   "precio": 0.16,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-13 06:31",
-   "bot": "sorp-g0-472293",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Will the price of Ethereum be above $1,500 on December 13?",
-   "mercado_id": "7638252",
-   "monto": 5.93,
-   "precio": 0.09,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
   {
    "hora": "2026-12-13 06:31",
    "bot": "volu-g0-654821",
@@ -2732,6 +2662,162 @@
    "monto": 9.98,
    "precio": 0.955,
    "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 13:39",
+   "bot": "impu-g0-ce9ff5",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the price of Bitcoin be above $48,000 on December 13?",
+   "mercado_id": "7638297",
+   "monto": 12.94,
+   "precio": 0.74,
+   "motivo": "impulso",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 13:39",
+   "bot": "impu-g0-ce9ff5",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will Ethereum reach $1,500 December 7-13?",
+   "mercado_id": "7729927",
+   "monto": 12.93,
+   "precio": 0.705,
+   "motivo": "impulso",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 13:39",
+   "bot": "sorp-g0-472293",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "US strike on Cuba by December 31?",
+   "mercado_id": "1107582",
+   "monto": 19.44,
+   "precio": 0.095,
+   "motivo": "cortar_perdida",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 13:39",
+   "bot": "sorp-g0-472293",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "Israel x Iran ceasefire continues through December 15?",
+   "mercado_id": "6367369",
+   "monto": 5.28,
+   "precio": 0.016,
+   "motivo": "cortar_perdida",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 13:39",
+   "bot": "sorp-g0-472293",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "US x Iran effective ceasefire continues through December 15, 2026?",
+   "mercado_id": "7488574",
+   "monto": 5.94,
+   "precio": 0.145,
+   "motivo": "cortar_perdida",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 13:39",
+   "bot": "sorp-g0-472293",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "Will the price of Bitcoin be above $46,000 on December 13?",
+   "mercado_id": "7638294",
+   "monto": 5.23,
+   "precio": 0.016,
+   "motivo": "cortar_perdida",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 13:39",
+   "bot": "sorp-g0-472293",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "Will Bitcoin reach $52,000 December 7-13?",
+   "mercado_id": "7650765",
+   "monto": 5.2,
+   "precio": 0.022,
+   "motivo": "cortar_perdida",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 13:39",
+   "bot": "sorp-g0-472293",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "Will Ethereum dip to $1,300 December 7-13?",
+   "mercado_id": "7650811",
+   "monto": 5.13,
+   "precio": 0.007,
+   "motivo": "cortar_perdida",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 13:39",
+   "bot": "volu-g0-654821",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will Bitcoin reach $50,000 December 7-13?",
+   "mercado_id": "7729926",
+   "monto": 67.03,
+   "precio": 0.805,
+   "motivo": "volumen",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 13:39",
+   "bot": "reve-g5-3f5e3b",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Iran full airspace closure by December 31?",
+   "mercado_id": "3128768",
+   "monto": 44.93,
+   "precio": 0.575,
+   "motivo": "reversion",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 13:39",
+   "bot": "cier-g4-17d30f",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will Real Madrid CF win on 2026-12-13?",
+   "mercado_id": "7617630",
+   "monto": 9.93,
+   "precio": 0.875,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 13:39",
+   "bot": "impu-g21-bd90b8",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "US strike on Cuba by December 31?",
+   "mercado_id": "1107582",
+   "monto": 10.0,
+   "precio": 0.095,
+   "motivo": "cortar_perdida",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 13:39",
+   "bot": "impu-g21-bd90b8",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Iran full airspace closure by December 31?",
+   "mercado_id": "3128768",
+   "monto": 9.11,
+   "precio": 0.425,
+   "motivo": "impulso",
    "graduado": false
   }
  ],
