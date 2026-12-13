@@ -1,0 +1,69 @@
+from arena.estrategias import FAMILIAS, PARAMS_BASE, debe_vender
+from arena.vista import VistaMercado
+from tests.helpers import mercado, serie, H
+
+
+def v(precios, t_idx=None, fin_t=10_000 * H, vol=100000.0):
+    s = serie(*precios)
+    t = (t_idx if t_idx is not None else len(precios) - 1) * 3 * H
+    return VistaMercado(mercado(fin_t=fin_t, vol=vol), s, t)
+
+
+def test_familias_completas():
+    assert set(FAMILIAS) == {"favorito", "sorpresa", "impulso", "reversion", "cierre_cercano", "volumen", "aleatorio"}
+    for f, rangos in PARAMS_BASE.items():
+        for k in ("tam_pct", "max_abiertas", "tomar_ganancia", "cortar_perdida", "horas_max"):
+            assert k in rangos, (f, k)
+
+
+def test_favorito():
+    p = {"p_min": 0.80, "p_max": 0.95}
+    assert FAMILIAS["favorito"](p, v([0.85])) == "SI"
+    assert FAMILIAS["favorito"](p, v([0.12])) == "NO"
+    assert FAMILIAS["favorito"](p, v([0.50])) is None
+
+
+def test_sorpresa():
+    p = {"p_max": 0.15, "act_min": 0.0}
+    assert FAMILIAS["sorpresa"](p, v([0.2, 0.1])) == "SI"
+    assert FAMILIAS["sorpresa"](p, v([0.5, 0.5])) is None
+
+
+def test_impulso():
+    p = {"horas": 12, "salto": 0.05}
+    assert FAMILIAS["impulso"](p, v([0.40, 0.42, 0.44, 0.50])) == "SI"
+    assert FAMILIAS["impulso"](p, v([0.50, 0.50, 0.50, 0.50])) is None
+
+
+def test_reversion():
+    p = {"horas": 12, "caida": 0.10}
+    assert FAMILIAS["reversion"](p, v([0.60, 0.55, 0.50, 0.45])) == "SI"
+    assert FAMILIAS["reversion"](p, v([0.60, 0.55, 0.50, 0.45], fin_t=12 * H)) is None
+
+
+def test_cierre_cercano():
+    p = {"horas_cierre": 48, "p_min": 0.70}
+    assert FAMILIAS["cierre_cercano"](p, v([0.80], fin_t=24 * H)) == "SI"
+    assert FAMILIAS["cierre_cercano"](p, v([0.80], fin_t=500 * H)) is None
+
+
+def test_volumen():
+    p = {"act_min": 1.0, "p_min": 0.6}
+    assert FAMILIAS["volumen"](p, v([0.6, 0.7, 0.65, 0.75])) == "SI"
+    assert FAMILIAS["volumen"](p, v([0.75, 0.75, 0.75, 0.75])) is None
+
+
+def test_aleatorio_reproducible():
+    p = {"semilla": 7, "p_entrada": 0.5}
+    vistas = [VistaMercado(mercado(id=f"m{i}"), serie(0.5), 0) for i in range(30)]
+    a = [FAMILIAS["aleatorio"](p, x) for x in vistas]
+    b = [FAMILIAS["aleatorio"](p, x) for x in vistas]
+    assert a == b and {"SI", "NO", None} >= set(a) and a.count(None) < 30
+
+
+def test_debe_vender_tomar_ganancia():
+    p = {"tomar_ganancia": 0.50, "cortar_perdida": 0.30, "horas_max": 100}
+    assert debe_vender(p, 0.40, 0.62, 5) == "tomar_ganancia"
+    assert debe_vender(p, 0.40, 0.25, 5) == "cortar_perdida"
+    assert debe_vender(p, 0.40, 0.41, 150) == "horas_max"
+    assert debe_vender(p, 0.40, 0.41, 5) is None
