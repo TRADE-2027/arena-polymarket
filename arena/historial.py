@@ -1,0 +1,144 @@
+"""Fase 1: los bots compiten con mercados YA resueltos.
+
+- Entrenamiento (primeros 2/3 del periodo): generaciones; mueren los peores,
+  los prósperos tienen hijos.
+- Examen (último 1/3): reglas congeladas, todos arrancan con 500, sin evolución.
+  Aprueba quien termina con ganancia Y su barra de suerte/habilidad sale verde.
+
+Uso:
+  python -m arena.historial --desde 2025-06-01 --hasta 2026-11-30 --max-mercados 2000
+"""
+import argparse
+import json
+import random
+import time
+from datetime import date, datetime, timezone
+from pathlib import Path
+
+from . import api, salida
+from .evolucion import poblacion_inicial, siguiente_generacion
+from .simulador import CAPITAL_INICIAL, Libro, correr, nivel_vida, valor
+from .suerte import evaluar
+
+D = 86400
+PASO = 10800
+
+
+def _bot_dict(b):
+    return {"id": b.id, "familia": b.familia, "generacion": b.generacion, "padres": b.padres,
+            "params": b.params, "nacido": b.nacido}
+
+
+def correr_historial(mercados, series, t_ini: int, t_fin: int, generacion_dias: int = 30,
+                     rng: random.Random | None = None, n_aleatorios: int = 100, log=print) -> dict:
+    rng = rng or random.Random(42)
+    t_corte = t_ini + (t_fin - t_ini) * 2 // 3
+    t_corte -= (t_corte - t_ini) % PASO
+    bots = poblacion_inicial(rng, nacido=salida.iso(t_ini))
+    arbol = {b.id: {**_bot_dict(b), "estado": "vivo"} for b in bots}
+    cementerio = []
+    libros: dict = {}
+    # --- Entrenamiento por generaciones
+    g_ini, gen = t_ini, 0
+    while g_ini < t_corte:
+        g_fin = min(g_ini + generacion_dias * D, t_corte)
+        correr(bots, mercados, series, g_ini, g_fin - PASO, PASO, libros)
+        gen += 1
+        bots, muertos = siguiente_generacion(bots, libros, rng, nacido=salida.iso(g_fin))
+        for c in muertos:
+            c["fase"] = f"entrenamiento (generación {gen})"
+            arbol[c["id"]]["estado"] = "muerto"
+            cementerio.append(c)
+        for b in bots:
+            if b.id not in arbol:
+                arbol[b.id] = {**_bot_dict(b), "estado": "vivo"}
+        log(f"  generación {gen}: {len(bots)} bots vivos, {len(muertos)} murieron")
+        g_ini = g_fin
+    valor_entrenamiento = {b.id: round(valor(libros[b.id]), 2) if b.id in libros else CAPITAL_INICIAL
+                           for b in bots}
+    # --- Examen: reglas congeladas, todos con 500
+    examen = {}
+    correr(bots, mercados, series, t_corte, t_fin + PASO, PASO, examen)
+    filas = []
+    salida_bots, aprobados = [], []
+    for b in bots:
+        lib = examen[b.id]
+        s = evaluar(b, lib, mercados, series, t_corte, t_fin + PASO, n_aleatorios=n_aleatorios)
+        aprobado = s["pnl"] > 0 and s["color"] == "verde" and not lib.muerto
+        if aprobado:
+            aprobados.append(b.id)
+        if lib.muerto:
+            arbol[b.id]["estado"] = "muerto"
+            cementerio.append({"id": b.id, "familia": b.familia, "generacion": b.generacion,
+                               "causa": lib.muerto, "valor_final": round(valor(lib), 2),
+                               "padres": b.padres, "params": b.params, "fase": "examen"})
+        filas += salida.filas_de_libro(b.id, "examen", lib)
+        v = valor(lib)
+        salida_bots.append({
+            **_bot_dict(b), "valor": round(v, 2), "nivel_vida": nivel_vida(v), "vivo": not lib.muerto,
+            "valor_entrenamiento": valor_entrenamiento.get(b.id), "curva": salida.reducir_curva(lib.curva),
+            "suerte": s, "aprobado": aprobado, "n_entradas": lib.n_entradas,
+            "abiertas": [], "ultimas_cerradas": salida.filas_de_libro(b.id, "examen", lib)[-10:],
+        })
+        log(f"  examen {b.id}: valor {v:.2f}, le ganó a {s['le_gano_a']}/{s['de']} al azar, {s['color']}")
+    salida_bots.sort(key=lambda x: -x["valor"])
+    return {
+        "actualizado": salida.ahora_iso(), "fase": "historial",
+        "periodo": {"desde": salida.iso(t_ini), "corte_examen": salida.iso(t_corte), "hasta": salida.iso(t_fin)},
+        "n_mercados": len(mercados), "generaciones": gen,
+        "aviso_sesgos": list(salida.AVISO_SESGOS),
+        "bots": salida_bots, "cementerio": cementerio, "arbol": list(arbol.values()),
+        "aprobados": aprobados, "senales": [], "graduacion": {"fecha": "2027-01-02", "resultado": None},
+        "_filas_bitacora": filas,
+    }
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="Fase 1: historial")
+    ap.add_argument("--desde", default="2025-06-01")
+    ap.add_argument("--hasta", default="2026-11-30")
+    ap.add_argument("--vol-min", type=float, default=50000)
+    ap.add_argument("--max-mercados", type=int, default=2000)
+    ap.add_argument("--generacion-dias", type=int, default=30)
+    ap.add_argument("--aleatorios", type=int, default=100)
+    ap.add_argument("--semilla", type=int, default=42)
+    a = ap.parse_args(argv)
+    desde, hasta = date.fromisoformat(a.desde), date.fromisoformat(a.hasta)
+    t0 = time.time()
+    # Pedimos mercados repartidos en todo el periodo (no solo los primeros por fecha)
+    meses = max(1, (hasta.year - desde.year) * 12 + hasta.month - desde.month)
+    por_mes = max(1, a.max_mercados // meses)
+    mercados = []
+    y, m = desde.year, desde.month
+    while date(y, m, 1) <= hasta:
+        ini = max(date(y, m, 1), desde)
+        y2, m2 = (y + 1, 1) if m == 12 else (y, m + 1)
+        fin = min(date(y2, m2, 1), hasta)
+        lote = api.bajar_mercados(True, ini, fin, a.vol_min, por_mes)
+        mercados += [x for x in lote if x.resuelto_si is not None]
+        y, m = y2, m2
+    print(f"{len(mercados)} mercados resueltos ({time.time()-t0:.0f}s). Bajando precios…")
+    series = {}
+    for i, mk in enumerate(mercados):
+        try:
+            series[mk.id] = api.bajar_serie(mk.token_si)
+        except api.ApiError as e:
+            print("  sin serie:", mk.id, e)
+        if i % 100 == 0:
+            print(f"  {i}/{len(mercados)} series ({time.time()-t0:.0f}s)")
+    mercados = [mk for mk in mercados if len(series.get(mk.id) or []) >= 2]
+    t_ini = int(datetime(desde.year, desde.month, desde.day, tzinfo=timezone.utc).timestamp())
+    t_fin = int(datetime(hasta.year, hasta.month, hasta.day, tzinfo=timezone.utc).timestamp())
+    print(f"Simulando con {len(mercados)} mercados…")
+    est = correr_historial(mercados, series, t_ini, t_fin, a.generacion_dias,
+                           random.Random(a.semilla), a.aleatorios)
+    filas = est.pop("_filas_bitacora")
+    Path("data").mkdir(exist_ok=True)
+    salida.escribir_estado(est, "data/estado_historial.json")
+    salida.escribir_estado(est, "panel/estado.json")
+    salida.escribir_bitacora(filas, "panel/bitacora.xlsx")
+    print(f"Listo en {time.time()-t0:.0f}s. Aprobados: {est['aprobados'] or 'ninguno'}")
+
+
+if __name__ == "__main__":
+    main()
