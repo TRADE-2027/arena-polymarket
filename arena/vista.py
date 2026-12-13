@@ -42,15 +42,23 @@ class VistaMercado:
         return h[-1].p - h[0].p
 
     def actividad(self, horas: int = 72) -> float:
-        """Proxy de volumen en la ventana: movimiento de precio escalado al volumen."""
+        """Proxy de volumen en la ventana (USD aprox.).
+
+        Mitad según el movimiento de precio en la ventana (forma ≤ t) y mitad
+        repartida por tiempo, escalado al volumen final (sesgo documentado).
+        """
         h = self.historia(horas)
-        mov = sum(abs(b.p - a.p) for a, b in zip(h, h[1:]))
-        if mov == 0:
+        if not h:
             return 0.0
+        vida_h = max((self.mercado.fin.timestamp() - self._serie[0].t) / H, 1.0)
+        ventana_h = min(horas, max((self.t - self._serie[0].t) / H, 0.0) + 3)
+        parte_tiempo = min(ventana_h / vida_h, 1.0)
+        mov = sum(abs(b.p - a.p) for a, b in zip(h, h[1:]))
         total = self._mov_total
         if total is None:
             total = sum(abs(b.p - a.p) for a, b in zip(self._serie, self._serie[1:]))
-        return mov * self.mercado.volumen / total if total else 0.0
+        parte_mov = mov / total if total else parte_tiempo
+        return self.mercado.volumen * (0.5 * parte_mov + 0.5 * parte_tiempo)
 
     def horas_para_cierre(self) -> float:
         return (self.mercado.fin.timestamp() - self.t) / H

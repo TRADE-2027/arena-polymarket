@@ -48,7 +48,7 @@ def test_cierre_cercano():
 
 
 def test_volumen():
-    p = {"act_min": 1.0, "p_min": 0.6}
+    p = {"act_min": 1000.0, "p_min": 0.6}
     assert FAMILIAS["volumen"](p, v([0.6, 0.7, 0.65, 0.75])) == "SI"
     assert FAMILIAS["volumen"](p, v([0.75, 0.75, 0.75, 0.75])) is None
 

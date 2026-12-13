@@ -31,3 +31,9 @@ def test_actividad_crece_con_movimiento():
 def test_horas_para_cierre():
     v = VistaMercado(mercado(fin_t=50 * H), serie(0.5), t=20 * H)
     assert v.horas_para_cierre() == 30
+
+
+def test_actividad_mercado_plano_no_es_cero():
+    # Un mercado sin movimiento sigue teniendo volumen: reparte por tiempo.
+    v = VistaMercado(mercado(fin_t=30 * H, vol=1000.0), serie(0.5, 0.5, 0.5), t=6 * H)
+    assert v.actividad(72) > 0
