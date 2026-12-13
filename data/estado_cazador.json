@@ -70,30 +70,49 @@
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 429.6,
+   "efectivo": 435.61884006597035,
    "posiciones": {
-    "7785630": {
+    "7776626": {
      "lado": "NO",
-     "acciones": 77.40516767454646,
+     "acciones": 78.48964003141963,
      "entrada": 0.9095,
-     "monto": 70.4,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
+     "monto": 71.38632760857615,
+     "t_abre": 1797157632,
+     "event_id": "1550529",
      "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
      "categoria": "deportes"
     }
    },
-   "cerradas": [],
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 70.4,
+     "pnl": 7.005167674546456,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
    "curva": [
     [
      1797150248,
      499.26
+    ],
+    [
+     1797157632,
+     506.26
     ]
    ],
    "muerto": null,
-   "n_entradas": 1,
+   "n_entradas": 2,
    "operados": [
+    "7776626",
     "7785630"
    ]
   },
@@ -105,6 +124,10 @@
     [
      1797150248,
      500.0
+    ],
+    [
+     1797157632,
+     500.0
     ]
    ],
    "muerto": null,
@@ -112,30 +135,49 @@
    "operados": []
   },
   "caza-g1-0f844f": {
-   "efectivo": 434.6,
+   "efectivo": 440.2564420450797,
    "posiciones": {
-    "7785630": {
+    "7776626": {
      "lado": "NO",
-     "acciones": 71.90764156129742,
+     "acciones": 72.84353987489577,
      "entrada": 0.9095,
-     "monto": 65.4,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
+     "monto": 66.2511995162177,
+     "t_abre": 1797157632,
+     "event_id": "1550529",
      "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
      "categoria": "deportes"
     }
    },
-   "cerradas": [],
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.4,
+     "pnl": 6.507641561297419,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
    "curva": [
     [
      1797150248,
      499.32
+    ],
+    [
+     1797157632,
+     505.82
     ]
    ],
    "muerto": null,
-   "n_entradas": 1,
+   "n_entradas": 2,
    "operados": [
+    "7776626",
     "7785630"
    ]
   }
@@ -1294,7 +1336,7 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 434.6,
+   "efectivo": 369.2967684780403,
    "posiciones": {
     "7733544": {
      "lado": "NO",
@@ -1306,86 +1348,16 @@
      "ultimo": 0.9875,
      "pregunta": "Antony: Anytime Goalscorer",
      "categoria": "deportes"
-    }
-   },
-   "cerradas": [],
-   "curva": [
-    [
-     1797150248,
-     499.63
-    ]
-   ],
-   "muerto": null,
-   "n_entradas": 1,
-   "operados": [
-    "7733544"
-   ]
-  },
-  "azar1": {
-   "efectivo": 500.0,
-   "posiciones": {},
-   "cerradas": [],
-   "curva": [
-    [
-     1797150248,
-     500.0
-    ]
-   ],
-   "muerto": null,
-   "n_entradas": 0,
-   "operados": []
-  },
-  "azar2": {
-   "efectivo": 434.6,
-   "posiciones": {
-    "7733542": {
-     "lado": "NO",
-     "acciones": 65.85325561088429,
-     "entrada": 0.9931171875,
-     "monto": 65.4,
-     "t_abre": 1797150248,
-     "event_id": "1541200",
-     "ultimo": 0.9875,
-     "pregunta": "Pablo Fornals: Anytime Goalscorer",
-     "categoria": "deportes"
-    }
-   },
-   "cerradas": [],
-   "curva": [
-    [
-     1797150248,
-     499.63
-    ]
-   ],
-   "muerto": null,
-   "n_entradas": 1,
-   "operados": [
-    "7733542"
-   ]
-  },
-  "azar3": {
-   "efectivo": 369.24838423902014,
-   "posiciones": {
-    "7733542": {
-     "lado": "NO",
-     "acciones": 65.85325561088429,
-     "entrada": 0.9931171875,
-     "monto": 65.4,
-     "t_abre": 1797150248,
-     "event_id": "1541200",
-     "ultimo": 0.9875,
-     "pregunta": "Pablo Fornals: Anytime Goalscorer",
-     "categoria": "deportes"
     },
-    "7785630": {
+    "7733542": {
      "lado": "NO",
-     "acciones": 71.85444283780085,
-     "entrada": 0.9095,
-     "monto": 65.35161576097987,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
-     "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "acciones": 65.75581647755918,
+     "entrada": 0.9931171875,
+     "monto": 65.30323152195973,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -1393,18 +1365,157 @@
    "curva": [
     [
      1797150248,
-     498.95
+     499.63
+    ],
+    [
+     1797157632,
+     499.26
     ]
    ],
    "muerto": null,
    "n_entradas": 2,
    "operados": [
     "7733542",
+    "7733544"
+   ]
+  },
+  "azar1": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7776626": {
+     "lado": "NO",
+     "acciones": 71.90764156129742,
+     "entrada": 0.9095,
+     "monto": 65.4,
+     "t_abre": 1797157632,
+     "event_id": "1550529",
+     "ultimo": 0.9,
+     "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ],
+    [
+     1797157632,
+     499.32
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7776626"
+   ]
+  },
+  "azar2": {
+   "efectivo": 369.24838423902014,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7740424": {
+     "lado": "SI",
+     "acciones": 65.3664220726596,
+     "entrada": 0.9997734875,
+     "monto": 65.35161576097987,
+     "t_abre": 1797157632,
+     "event_id": "1543523",
+     "ultimo": 0.9944999999999999,
+     "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.63
+    ],
+    [
+     1797157632,
+     499.29
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733542",
+    "7740424"
+   ]
+  },
+  "azar3": {
+   "efectivo": 374.9006415341929,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7733544": {
+     "lado": "NO",
+     "acciones": 66.66100071158829,
+     "entrada": 0.9931171875,
+     "monto": 66.20218554262806,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.35161576097987,
+     "pnl": 6.502827076820978,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
+   "curva": [
+    [
+     1797150248,
+     498.95
+    ],
+    [
+     1797157632,
+     505.76
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 3,
+   "operados": [
+    "7733542",
+    "7733544",
     "7785630"
    ]
   },
   "azar4": {
-   "efectivo": 369.24838423902014,
+   "efectivo": 441.102827076821,
    "posiciones": {
     "7733544": {
      "lado": "NO",
@@ -1416,24 +1527,31 @@
      "ultimo": 0.9875,
      "pregunta": "Antony: Anytime Goalscorer",
      "categoria": "deportes"
-    },
-    "7785630": {
-     "lado": "NO",
-     "acciones": 71.85444283780085,
-     "entrada": 0.9095,
-     "monto": 65.35161576097987,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
-     "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
-     "categoria": "deportes"
     }
    },
-   "cerradas": [],
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.35161576097987,
+     "pnl": 6.502827076820978,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
    "curva": [
     [
      1797150248,
      498.95
+    ],
+    [
+     1797157632,
+     506.13
     ]
    ],
    "muerto": null,
@@ -1444,6 +1562,394 @@
    ]
   },
   "azar5": {
+   "efectivo": 375.79478819409024,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.75581647755918,
+     "entrada": 0.9931171875,
+     "monto": 65.30323152195973,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.30330311323148,
+     "pnl": 6.498019716049967,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
+   "curva": [
+    [
+     1797150248,
+     498.58
+    ],
+    [
+     1797157632,
+     505.76
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 3,
+   "operados": [
+    "7733542",
+    "7733544",
+    "7785630"
+   ]
+  },
+  "azar6": {
+   "efectivo": 374.9006415341929,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7740424": {
+     "lado": "SI",
+     "acciones": 66.21718456264631,
+     "entrada": 0.9997734875,
+     "monto": 66.20218554262806,
+     "t_abre": 1797157632,
+     "event_id": "1543523",
+     "ultimo": 0.9944999999999999,
+     "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.35161576097987,
+     "pnl": 6.502827076820978,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
+   "curva": [
+    [
+     1797150248,
+     498.95
+    ],
+    [
+     1797157632,
+     505.78
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 3,
+   "operados": [
+    "7733544",
+    "7740424",
+    "7785630"
+   ]
+  },
+  "azar7": {
+   "efectivo": 369.2967684780403,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.75581647755918,
+     "entrada": 0.9931171875,
+     "monto": 65.30323152195973,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     499.63
+    ],
+    [
+     1797157632,
+     499.26
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733542",
+    "7733544"
+   ]
+  },
+  "azar8": {
+   "efectivo": 369.24838423902014,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7740424": {
+     "lado": "SI",
+     "acciones": 65.3664220726596,
+     "entrada": 0.9997734875,
+     "monto": 65.35161576097987,
+     "t_abre": 1797157632,
+     "event_id": "1543523",
+     "ultimo": 0.9944999999999999,
+     "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ],
+    [
+     1797157632,
+     499.29
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733544",
+    "7740424"
+   ]
+  },
+  "azar9": {
+   "efectivo": 369.24838423902014,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7740424": {
+     "lado": "SI",
+     "acciones": 65.3664220726596,
+     "entrada": 0.9997734875,
+     "monto": 65.35161576097987,
+     "t_abre": 1797157632,
+     "event_id": "1543523",
+     "ultimo": 0.9944999999999999,
+     "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ],
+    [
+     1797157632,
+     499.29
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7733544",
+    "7740424"
+   ]
+  },
+  "azar10": {
+   "efectivo": 440.2564420450797,
+   "posiciones": {
+    "7776626": {
+     "lado": "NO",
+     "acciones": 72.84353987489577,
+     "entrada": 0.9095,
+     "monto": 66.2511995162177,
+     "t_abre": 1797157632,
+     "event_id": "1550529",
+     "ultimo": 0.9,
+     "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.4,
+     "pnl": 6.507641561297419,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
+   "curva": [
+    [
+     1797150248,
+     499.32
+    ],
+    [
+     1797157632,
+     505.82
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 2,
+   "operados": [
+    "7776626",
+    "7785630"
+   ]
+  },
+  "azar11": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7776626": {
+     "lado": "NO",
+     "acciones": 71.90764156129742,
+     "entrada": 0.9095,
+     "monto": 65.4,
+     "t_abre": 1797157632,
+     "event_id": "1550529",
+     "ultimo": 0.9,
+     "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [],
+   "curva": [
+    [
+     1797150248,
+     500.0
+    ],
+    [
+     1797157632,
+     499.32
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7776626"
+   ]
+  },
+  "azar12": {
+   "efectivo": 374.9006415341929,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797150248,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7733542": {
+     "lado": "NO",
+     "acciones": 66.66100071158829,
+     "entrada": 0.9931171875,
+     "monto": 66.20218554262806,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.35161576097987,
+     "pnl": 6.502827076820978,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
+   "curva": [
+    [
+     1797150248,
+     498.95
+    ],
+    [
+     1797157632,
+     505.76
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 3,
+   "operados": [
+    "7733542",
+    "7733544",
+    "7785630"
+   ]
+  },
+  "azar13": {
    "efectivo": 303.9934653648088,
    "posiciones": {
     "7733542": {
@@ -1468,234 +1974,15 @@
      "pregunta": "Antony: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7785630": {
+    "7776626": {
      "lado": "NO",
      "acciones": 71.80132282928145,
      "entrada": 0.9095,
      "monto": 65.30330311323148,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
+     "t_abre": 1797157632,
+     "event_id": "1550529",
      "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
-     "categoria": "deportes"
-    }
-   },
-   "cerradas": [],
-   "curva": [
-    [
-     1797150248,
-     498.58
-    ]
-   ],
-   "muerto": null,
-   "n_entradas": 3,
-   "operados": [
-    "7733542",
-    "7733544",
-    "7785630"
-   ]
-  },
-  "azar6": {
-   "efectivo": 369.24838423902014,
-   "posiciones": {
-    "7733544": {
-     "lado": "NO",
-     "acciones": 65.85325561088429,
-     "entrada": 0.9931171875,
-     "monto": 65.4,
-     "t_abre": 1797150248,
-     "event_id": "1541200",
-     "ultimo": 0.9875,
-     "pregunta": "Antony: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7785630": {
-     "lado": "NO",
-     "acciones": 71.85444283780085,
-     "entrada": 0.9095,
-     "monto": 65.35161576097987,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
-     "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
-     "categoria": "deportes"
-    }
-   },
-   "cerradas": [],
-   "curva": [
-    [
-     1797150248,
-     498.95
-    ]
-   ],
-   "muerto": null,
-   "n_entradas": 2,
-   "operados": [
-    "7733544",
-    "7785630"
-   ]
-  },
-  "azar7": {
-   "efectivo": 434.6,
-   "posiciones": {
-    "7733544": {
-     "lado": "NO",
-     "acciones": 65.85325561088429,
-     "entrada": 0.9931171875,
-     "monto": 65.4,
-     "t_abre": 1797150248,
-     "event_id": "1541200",
-     "ultimo": 0.9875,
-     "pregunta": "Antony: Anytime Goalscorer",
-     "categoria": "deportes"
-    }
-   },
-   "cerradas": [],
-   "curva": [
-    [
-     1797150248,
-     499.63
-    ]
-   ],
-   "muerto": null,
-   "n_entradas": 1,
-   "operados": [
-    "7733544"
-   ]
-  },
-  "azar8": {
-   "efectivo": 500.0,
-   "posiciones": {},
-   "cerradas": [],
-   "curva": [
-    [
-     1797150248,
-     500.0
-    ]
-   ],
-   "muerto": null,
-   "n_entradas": 0,
-   "operados": []
-  },
-  "azar9": {
-   "efectivo": 500.0,
-   "posiciones": {},
-   "cerradas": [],
-   "curva": [
-    [
-     1797150248,
-     500.0
-    ]
-   ],
-   "muerto": null,
-   "n_entradas": 0,
-   "operados": []
-  },
-  "azar10": {
-   "efectivo": 434.6,
-   "posiciones": {
-    "7785630": {
-     "lado": "NO",
-     "acciones": 71.90764156129742,
-     "entrada": 0.9095,
-     "monto": 65.4,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
-     "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
-     "categoria": "deportes"
-    }
-   },
-   "cerradas": [],
-   "curva": [
-    [
-     1797150248,
-     499.32
-    ]
-   ],
-   "muerto": null,
-   "n_entradas": 1,
-   "operados": [
-    "7785630"
-   ]
-  },
-  "azar11": {
-   "efectivo": 500.0,
-   "posiciones": {},
-   "cerradas": [],
-   "curva": [
-    [
-     1797150248,
-     500.0
-    ]
-   ],
-   "muerto": null,
-   "n_entradas": 0,
-   "operados": []
-  },
-  "azar12": {
-   "efectivo": 369.24838423902014,
-   "posiciones": {
-    "7733544": {
-     "lado": "NO",
-     "acciones": 65.85325561088429,
-     "entrada": 0.9931171875,
-     "monto": 65.4,
-     "t_abre": 1797150248,
-     "event_id": "1541200",
-     "ultimo": 0.9875,
-     "pregunta": "Antony: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7785630": {
-     "lado": "NO",
-     "acciones": 71.85444283780085,
-     "entrada": 0.9095,
-     "monto": 65.35161576097987,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
-     "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
-     "categoria": "deportes"
-    }
-   },
-   "cerradas": [],
-   "curva": [
-    [
-     1797150248,
-     498.95
-    ]
-   ],
-   "muerto": null,
-   "n_entradas": 2,
-   "operados": [
-    "7733544",
-    "7785630"
-   ]
-  },
-  "azar13": {
-   "efectivo": 369.2967684780403,
-   "posiciones": {
-    "7733542": {
-     "lado": "NO",
-     "acciones": 65.85325561088429,
-     "entrada": 0.9931171875,
-     "monto": 65.4,
-     "t_abre": 1797150248,
-     "event_id": "1541200",
-     "ultimo": 0.9875,
-     "pregunta": "Pablo Fornals: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7733544": {
-     "lado": "NO",
-     "acciones": 65.75581647755918,
-     "entrada": 0.9931171875,
-     "monto": 65.30323152195973,
-     "t_abre": 1797150248,
-     "event_id": "1541200",
-     "ultimo": 0.9875,
-     "pregunta": "Antony: Anytime Goalscorer",
+     "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
      "categoria": "deportes"
     }
    },
@@ -1704,17 +1991,22 @@
     [
      1797150248,
      499.26
+    ],
+    [
+     1797157632,
+     498.58
     ]
    ],
    "muerto": null,
-   "n_entradas": 2,
+   "n_entradas": 3,
    "operados": [
     "7733542",
-    "7733544"
+    "7733544",
+    "7776626"
    ]
   },
   "azar14": {
-   "efectivo": 369.24838423902014,
+   "efectivo": 308.7474337036283,
    "posiciones": {
     "7733544": {
      "lado": "NO",
@@ -1727,34 +2019,65 @@
      "pregunta": "Antony: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7785630": {
+    "7733542": {
      "lado": "NO",
-     "acciones": 71.85444283780085,
-     "entrada": 0.9095,
-     "monto": 65.35161576097987,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
-     "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "acciones": 66.66100071158829,
+     "entrada": 0.9931171875,
+     "monto": 66.20218554262806,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7740424": {
+     "lado": "SI",
+     "acciones": 66.16819575400532,
+     "entrada": 0.9997734875,
+     "monto": 66.1532078305646,
+     "t_abre": 1797157632,
+     "event_id": "1543523",
+     "ultimo": 0.9944999999999999,
+     "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     }
    },
-   "cerradas": [],
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.35161576097987,
+     "pnl": 6.502827076820978,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
    "curva": [
     [
      1797150248,
      498.95
+    ],
+    [
+     1797157632,
+     505.41
     ]
    ],
    "muerto": null,
-   "n_entradas": 2,
+   "n_entradas": 4,
    "operados": [
+    "7733542",
     "7733544",
+    "7740424",
     "7785630"
    ]
   },
   "azar15": {
-   "efectivo": 434.6,
+   "efectivo": 369.2967684780403,
    "posiciones": {
     "7733544": {
      "lado": "NO",
@@ -1766,6 +2089,17 @@
      "ultimo": 0.9875,
      "pregunta": "Antony: Anytime Goalscorer",
      "categoria": "deportes"
+    },
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.75581647755918,
+     "entrada": 0.9931171875,
+     "monto": 65.30323152195973,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
     }
    },
    "cerradas": [],
@@ -1773,11 +2107,16 @@
     [
      1797150248,
      499.63
+    ],
+    [
+     1797157632,
+     499.26
     ]
    ],
    "muerto": null,
-   "n_entradas": 1,
+   "n_entradas": 2,
    "operados": [
+    "7733542",
     "7733544"
    ]
   },
@@ -1801,6 +2140,10 @@
     [
      1797150248,
      499.63
+    ],
+    [
+     1797157632,
+     499.63
     ]
    ],
    "muerto": null,
@@ -1810,7 +2153,7 @@
    ]
   },
   "azar17": {
-   "efectivo": 434.6,
+   "efectivo": 369.24838423902014,
    "posiciones": {
     "7733542": {
      "lado": "NO",
@@ -1822,6 +2165,17 @@
      "ultimo": 0.9875,
      "pregunta": "Pablo Fornals: Anytime Goalscorer",
      "categoria": "deportes"
+    },
+    "7776626": {
+     "lado": "NO",
+     "acciones": 71.85444283780085,
+     "entrada": 0.9095,
+     "monto": 65.35161576097987,
+     "t_abre": 1797157632,
+     "event_id": "1550529",
+     "ultimo": 0.9,
+     "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
+     "categoria": "deportes"
     }
    },
    "cerradas": [],
@@ -1829,12 +2183,17 @@
     [
      1797150248,
      499.63
+    ],
+    [
+     1797157632,
+     498.95
     ]
    ],
    "muerto": null,
-   "n_entradas": 1,
+   "n_entradas": 2,
    "operados": [
-    "7733542"
+    "7733542",
+    "7776626"
    ]
   },
   "azar18": {
@@ -1857,6 +2216,10 @@
     [
      1797150248,
      499.63
+    ],
+    [
+     1797157632,
+     499.63
     ]
    ],
    "muerto": null,
@@ -1866,7 +2229,7 @@
    ]
   },
   "azar19": {
-   "efectivo": 369.24838423902014,
+   "efectivo": 374.9006415341929,
    "posiciones": {
     "7733542": {
      "lado": "NO",
@@ -1879,71 +2242,151 @@
      "pregunta": "Pablo Fornals: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7785630": {
+    "7776626": {
      "lado": "NO",
-     "acciones": 71.85444283780085,
+     "acciones": 72.78964875495114,
      "entrada": 0.9095,
-     "monto": 65.35161576097987,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
+     "monto": 66.20218554262806,
+     "t_abre": 1797157632,
+     "event_id": "1550529",
      "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
      "categoria": "deportes"
     }
    },
-   "cerradas": [],
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.35161576097987,
+     "pnl": 6.502827076820978,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
    "curva": [
     [
      1797150248,
      498.95
+    ],
+    [
+     1797157632,
+     505.44
     ]
    ],
    "muerto": null,
-   "n_entradas": 2,
+   "n_entradas": 3,
    "operados": [
     "7733542",
+    "7776626",
     "7785630"
    ]
   },
   "azar20": {
-   "efectivo": 500.0,
-   "posiciones": {},
+   "efectivo": 434.6,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [],
    "curva": [
     [
      1797150248,
      500.0
-    ]
-   ],
-   "muerto": null,
-   "n_entradas": 0,
-   "operados": []
-  },
-  "azar21": {
-   "efectivo": 434.6,
-   "posiciones": {
-    "7785630": {
-     "lado": "NO",
-     "acciones": 71.90764156129742,
-     "entrada": 0.9095,
-     "monto": 65.4,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
-     "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
-     "categoria": "deportes"
-    }
-   },
-   "cerradas": [],
-   "curva": [
+    ],
     [
-     1797150248,
-     499.32
+     1797157632,
+     499.63
     ]
    ],
    "muerto": null,
    "n_entradas": 1,
    "operados": [
+    "7733544"
+   ]
+  },
+  "azar21": {
+   "efectivo": 307.8977457305796,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 66.71035437720455,
+     "entrada": 0.9931171875,
+     "monto": 66.2511995162177,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7740424": {
+     "lado": "SI",
+     "acciones": 66.21718456264631,
+     "entrada": 0.9997734875,
+     "monto": 66.20218554262806,
+     "t_abre": 1797157632,
+     "event_id": "1543523",
+     "ultimo": 0.9944999999999999,
+     "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
+     "categoria": "deportes"
+    },
+    "7776626": {
+     "lado": "NO",
+     "acciones": 72.7394291059616,
+     "entrada": 0.9095,
+     "monto": 66.15651077187208,
+     "t_abre": 1797157632,
+     "event_id": "1550529",
+     "ultimo": 0.9,
+     "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.4,
+     "pnl": 6.507641561297419,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
+   "curva": [
+    [
+     1797150248,
+     499.32
+    ],
+    [
+     1797157632,
+     505.09
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 4,
+   "operados": [
+    "7733544",
+    "7740424",
+    "7776626",
     "7785630"
    ]
   },
@@ -1967,6 +2410,10 @@
     [
      1797150248,
      499.63
+    ],
+    [
+     1797157632,
+     499.63
     ]
    ],
    "muerto": null,
@@ -1976,25 +2423,31 @@
    ]
   },
   "azar23": {
-   "efectivo": 434.6,
-   "posiciones": {
-    "7785630": {
-     "lado": "NO",
-     "acciones": 71.90764156129742,
-     "entrada": 0.9095,
-     "monto": 65.4,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
-     "ultimo": 0.9,
+   "efectivo": 506.5076415612974,
+   "posiciones": {},
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
      "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
-     "categoria": "deportes"
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.4,
+     "pnl": 6.507641561297419,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
     }
-   },
-   "cerradas": [],
+   ],
    "curva": [
     [
      1797150248,
      499.32
+    ],
+    [
+     1797157632,
+     506.51
     ]
    ],
    "muerto": null,
@@ -2004,45 +2457,17 @@
    ]
   },
   "azar24": {
-   "efectivo": 500.0,
-   "posiciones": {},
-   "cerradas": [],
-   "curva": [
-    [
-     1797150248,
-     500.0
-    ]
-   ],
-   "muerto": null,
-   "n_entradas": 0,
-   "operados": []
-  },
-  "azar25": {
-   "efectivo": 500.0,
-   "posiciones": {},
-   "cerradas": [],
-   "curva": [
-    [
-     1797150248,
-     500.0
-    ]
-   ],
-   "muerto": null,
-   "n_entradas": 0,
-   "operados": []
-  },
-  "azar26": {
    "efectivo": 434.6,
    "posiciones": {
-    "7785630": {
+    "7733542": {
      "lado": "NO",
-     "acciones": 71.90764156129742,
-     "entrada": 0.9095,
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
      "monto": 65.4,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
-     "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -2050,27 +2475,31 @@
    "curva": [
     [
      1797150248,
-     499.32
+     500.0
+    ],
+    [
+     1797157632,
+     499.63
     ]
    ],
    "muerto": null,
    "n_entradas": 1,
    "operados": [
-    "7785630"
+    "7733542"
    ]
   },
-  "azar27": {
+  "azar25": {
    "efectivo": 434.6,
    "posiciones": {
-    "7785630": {
+    "7733542": {
      "lado": "NO",
-     "acciones": 71.90764156129742,
-     "entrada": 0.9095,
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
      "monto": 65.4,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
-     "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -2078,7 +2507,104 @@
    "curva": [
     [
      1797150248,
+     500.0
+    ],
+    [
+     1797157632,
+     499.63
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 1,
+   "operados": [
+    "7733542"
+   ]
+  },
+  "azar26": {
+   "efectivo": 374.05425650245166,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 66.71035437720455,
+     "entrada": 0.9931171875,
+     "monto": 66.2511995162177,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7776626": {
+     "lado": "NO",
+     "acciones": 72.78964875495114,
+     "entrada": 0.9095,
+     "monto": 66.20218554262806,
+     "t_abre": 1797157632,
+     "event_id": "1550529",
+     "ultimo": 0.9,
+     "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.4,
+     "pnl": 6.507641561297419,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
+   "curva": [
+    [
+     1797150248,
      499.32
+    ],
+    [
+     1797157632,
+     505.44
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 3,
+   "operados": [
+    "7733544",
+    "7776626",
+    "7785630"
+   ]
+  },
+  "azar27": {
+   "efectivo": 506.5076415612974,
+   "posiciones": {},
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.4,
+     "pnl": 6.507641561297419,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
+   "curva": [
+    [
+     1797150248,
+     499.32
+    ],
+    [
+     1797157632,
+     506.51
     ]
    ],
    "muerto": null,
@@ -2088,7 +2614,7 @@
    ]
   },
   "azar28": {
-   "efectivo": 434.6,
+   "efectivo": 303.94185641651165,
    "posiciones": {
     "7733544": {
      "lado": "NO",
@@ -2100,6 +2626,28 @@
      "ultimo": 0.9875,
      "pregunta": "Antony: Anytime Goalscorer",
      "categoria": "deportes"
+    },
+    "7740424": {
+     "lado": "SI",
+     "acciones": 65.3664220726596,
+     "entrada": 0.9997734875,
+     "monto": 65.35161576097987,
+     "t_abre": 1797157632,
+     "event_id": "1543523",
+     "ultimo": 0.9944999999999999,
+     "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
+     "categoria": "deportes"
+    },
+    "7776626": {
+     "lado": "NO",
+     "acciones": 71.80486841397308,
+     "entrada": 0.9095,
+     "monto": 65.30652782250851,
+     "t_abre": 1797157632,
+     "event_id": "1550529",
+     "ultimo": 0.9,
+     "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
+     "categoria": "deportes"
     }
    },
    "cerradas": [],
@@ -2107,16 +2655,22 @@
     [
      1797150248,
      499.63
+    ],
+    [
+     1797157632,
+     498.6
     ]
    ],
    "muerto": null,
-   "n_entradas": 1,
+   "n_entradas": 3,
    "operados": [
-    "7733544"
+    "7733544",
+    "7740424",
+    "7776626"
    ]
   },
   "azar29": {
-   "efectivo": 369.24838423902014,
+   "efectivo": 308.7441307623208,
    "posiciones": {
     "7733542": {
      "lado": "NO",
@@ -2129,15 +2683,75 @@
      "pregunta": "Pablo Fornals: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7785630": {
+    "7740424": {
+     "lado": "SI",
+     "acciones": 66.21718456264631,
+     "entrada": 0.9997734875,
+     "monto": 66.20218554262806,
+     "t_abre": 1797157632,
+     "event_id": "1543523",
+     "ultimo": 0.9944999999999999,
+     "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
+     "categoria": "deportes"
+    },
+    "7776626": {
      "lado": "NO",
-     "acciones": 71.85444283780085,
+     "acciones": 72.7394291059616,
      "entrada": 0.9095,
-     "monto": 65.35161576097987,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
+     "monto": 66.15651077187208,
+     "t_abre": 1797157632,
+     "event_id": "1550529",
      "ultimo": 0.9,
+     "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
      "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.35161576097987,
+     "pnl": 6.502827076820978,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
+   "curva": [
+    [
+     1797150248,
+     498.95
+    ],
+    [
+     1797157632,
+     505.09
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 4,
+   "operados": [
+    "7733542",
+    "7740424",
+    "7776626",
+    "7785630"
+   ]
+  },
+  "azar30": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7733542": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Pablo Fornals: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -2145,29 +2759,18 @@
    "curva": [
     [
      1797150248,
-     498.95
-    ]
-   ],
-   "muerto": null,
-   "n_entradas": 2,
-   "operados": [
-    "7733542",
-    "7785630"
-   ]
-  },
-  "azar30": {
-   "efectivo": 500.0,
-   "posiciones": {},
-   "cerradas": [],
-   "curva": [
-    [
-     1797150248,
      500.0
+    ],
+    [
+     1797157632,
+     499.63
     ]
    ],
    "muerto": null,
-   "n_entradas": 0,
-   "operados": []
+   "n_entradas": 1,
+   "operados": [
+    "7733542"
+   ]
   },
   "azar31": {
    "efectivo": 434.6,
@@ -2189,6 +2792,10 @@
     [
      1797150248,
      499.63
+    ],
+    [
+     1797157632,
+     499.63
     ]
    ],
    "muerto": null,
@@ -2204,6 +2811,10 @@
    "curva": [
     [
      1797150248,
+     500.0
+    ],
+    [
+     1797157632,
      500.0
     ]
    ],
@@ -2242,6 +2853,10 @@
     [
      1797150248,
      499.26
+    ],
+    [
+     1797157632,
+     499.26
     ]
    ],
    "muerto": null,
@@ -2258,6 +2873,10 @@
    "curva": [
     [
      1797150248,
+     500.0
+    ],
+    [
+     1797157632,
      500.0
     ]
    ],
@@ -2296,6 +2915,10 @@
     [
      1797150248,
      499.26
+    ],
+    [
+     1797157632,
+     499.26
     ]
    ],
    "muerto": null,
@@ -2306,74 +2929,130 @@
    ]
   },
   "azar36": {
-   "efectivo": 434.6,
+   "efectivo": 440.2564420450797,
    "posiciones": {
-    "7785630": {
+    "7776626": {
      "lado": "NO",
-     "acciones": 71.90764156129742,
+     "acciones": 72.84353987489577,
      "entrada": 0.9095,
-     "monto": 65.4,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
+     "monto": 66.2511995162177,
+     "t_abre": 1797157632,
+     "event_id": "1550529",
      "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
      "categoria": "deportes"
     }
    },
-   "cerradas": [],
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.4,
+     "pnl": 6.507641561297419,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
    "curva": [
     [
      1797150248,
      499.32
+    ],
+    [
+     1797157632,
+     505.82
     ]
    ],
    "muerto": null,
-   "n_entradas": 1,
+   "n_entradas": 2,
    "operados": [
+    "7776626",
     "7785630"
    ]
   },
   "azar37": {
-   "efectivo": 434.6,
+   "efectivo": 440.2564420450797,
    "posiciones": {
-    "7785630": {
+    "7733544": {
      "lado": "NO",
-     "acciones": 71.90764156129742,
-     "entrada": 0.9095,
-     "monto": 65.4,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
-     "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "acciones": 66.71035437720455,
+     "entrada": 0.9931171875,
+     "monto": 66.2511995162177,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
-   "cerradas": [],
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.4,
+     "pnl": 6.507641561297419,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
    "curva": [
     [
      1797150248,
      499.32
+    ],
+    [
+     1797157632,
+     506.13
     ]
    ],
    "muerto": null,
-   "n_entradas": 1,
+   "n_entradas": 2,
    "operados": [
+    "7733544",
     "7785630"
    ]
   },
   "azar38": {
-   "efectivo": 500.0,
-   "posiciones": {},
+   "efectivo": 434.6,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [],
    "curva": [
     [
      1797150248,
      500.0
+    ],
+    [
+     1797157632,
+     499.63
     ]
    ],
    "muerto": null,
-   "n_entradas": 0,
-   "operados": []
+   "n_entradas": 1,
+   "operados": [
+    "7733544"
+   ]
   },
   "azar39": {
    "efectivo": 369.2967684780403,
@@ -2406,6 +3085,10 @@
     [
      1797150248,
      499.26
+    ],
+    [
+     1797157632,
+     499.26
     ]
    ],
    "muerto": null,
@@ -2416,18 +3099,48 @@
    ]
   },
   "azar40": {
-   "efectivo": 500.0,
-   "posiciones": {},
+   "efectivo": 369.24838423902014,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7740424": {
+     "lado": "SI",
+     "acciones": 65.3664220726596,
+     "entrada": 0.9997734875,
+     "monto": 65.35161576097987,
+     "t_abre": 1797157632,
+     "event_id": "1543523",
+     "ultimo": 0.9944999999999999,
+     "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [],
    "curva": [
     [
      1797150248,
      500.0
+    ],
+    [
+     1797157632,
+     499.29
     ]
    ],
    "muerto": null,
-   "n_entradas": 0,
-   "operados": []
+   "n_entradas": 2,
+   "operados": [
+    "7733544",
+    "7740424"
+   ]
   },
   "azar41": {
    "efectivo": 369.2967684780403,
@@ -2460,6 +3173,10 @@
     [
      1797150248,
      499.26
+    ],
+    [
+     1797157632,
+     499.26
     ]
    ],
    "muerto": null,
@@ -2470,7 +3187,7 @@
    ]
   },
   "azar42": {
-   "efectivo": 369.24838423902014,
+   "efectivo": 374.9006415341929,
    "posiciones": {
     "7733544": {
      "lado": "NO",
@@ -2483,52 +3200,77 @@
      "pregunta": "Antony: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7785630": {
-     "lado": "NO",
-     "acciones": 71.85444283780085,
-     "entrada": 0.9095,
-     "monto": 65.35161576097987,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
-     "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+    "7740424": {
+     "lado": "SI",
+     "acciones": 66.21718456264631,
+     "entrada": 0.9997734875,
+     "monto": 66.20218554262806,
+     "t_abre": 1797157632,
+     "event_id": "1543523",
+     "ultimo": 0.9944999999999999,
+     "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     }
    },
-   "cerradas": [],
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.35161576097987,
+     "pnl": 6.502827076820978,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
    "curva": [
     [
      1797150248,
      498.95
+    ],
+    [
+     1797157632,
+     505.78
     ]
    ],
    "muerto": null,
-   "n_entradas": 2,
+   "n_entradas": 3,
    "operados": [
     "7733544",
+    "7740424",
     "7785630"
    ]
   },
   "azar43": {
-   "efectivo": 434.6,
-   "posiciones": {
-    "7785630": {
-     "lado": "NO",
-     "acciones": 71.90764156129742,
-     "entrada": 0.9095,
-     "monto": 65.4,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
-     "ultimo": 0.9,
+   "efectivo": 506.5076415612974,
+   "posiciones": {},
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
      "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
-     "categoria": "deportes"
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.4,
+     "pnl": 6.507641561297419,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
     }
-   },
-   "cerradas": [],
+   ],
    "curva": [
     [
      1797150248,
      499.32
+    ],
+    [
+     1797157632,
+     506.51
     ]
    ],
    "muerto": null,
@@ -2538,7 +3280,7 @@
    ]
   },
   "azar44": {
-   "efectivo": 369.24838423902014,
+   "efectivo": 374.9006415341929,
    "posiciones": {
     "7733542": {
      "lado": "NO",
@@ -2551,15 +3293,63 @@
      "pregunta": "Pablo Fornals: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7785630": {
+    "7733544": {
      "lado": "NO",
-     "acciones": 71.85444283780085,
-     "entrada": 0.9095,
-     "monto": 65.35161576097987,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
-     "ultimo": 0.9,
+     "acciones": 66.66100071158829,
+     "entrada": 0.9931171875,
+     "monto": 66.20218554262806,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
      "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.35161576097987,
+     "pnl": 6.502827076820978,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
+   "curva": [
+    [
+     1797150248,
+     498.95
+    ],
+    [
+     1797157632,
+     505.76
+    ]
+   ],
+   "muerto": null,
+   "n_entradas": 3,
+   "operados": [
+    "7733542",
+    "7733544",
+    "7785630"
+   ]
+  },
+  "azar45": {
+   "efectivo": 434.6,
+   "posiciones": {
+    "7733544": {
+     "lado": "NO",
+     "acciones": 65.85325561088429,
+     "entrada": 0.9931171875,
+     "monto": 65.4,
+     "t_abre": 1797157632,
+     "event_id": "1541200",
+     "ultimo": 0.9875,
+     "pregunta": "Antony: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -2567,32 +3357,21 @@
    "curva": [
     [
      1797150248,
-     498.95
+     500.0
+    ],
+    [
+     1797157632,
+     499.63
     ]
    ],
    "muerto": null,
-   "n_entradas": 2,
+   "n_entradas": 1,
    "operados": [
-    "7733542",
-    "7785630"
+    "7733544"
    ]
   },
-  "azar45": {
-   "efectivo": 500.0,
-   "posiciones": {},
-   "cerradas": [],
-   "curva": [
-    [
-     1797150248,
-     500.0
-    ]
-   ],
-   "muerto": null,
-   "n_entradas": 0,
-   "operados": []
-  },
   "azar46": {
-   "efectivo": 434.6,
+   "efectivo": 303.94185641651165,
    "posiciones": {
     "7733542": {
      "lado": "NO",
@@ -2603,6 +3382,28 @@
      "event_id": "1541200",
      "ultimo": 0.9875,
      "pregunta": "Pablo Fornals: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7740424": {
+     "lado": "SI",
+     "acciones": 65.3664220726596,
+     "entrada": 0.9997734875,
+     "monto": 65.35161576097987,
+     "t_abre": 1797157632,
+     "event_id": "1543523",
+     "ultimo": 0.9944999999999999,
+     "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
+     "categoria": "deportes"
+    },
+    "7776626": {
+     "lado": "NO",
+     "acciones": 71.80486841397308,
+     "entrada": 0.9095,
+     "monto": 65.30652782250851,
+     "t_abre": 1797157632,
+     "event_id": "1550529",
+     "ultimo": 0.9,
+     "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
      "categoria": "deportes"
     }
    },
@@ -2611,16 +3412,22 @@
     [
      1797150248,
      499.63
+    ],
+    [
+     1797157632,
+     498.6
     ]
    ],
    "muerto": null,
-   "n_entradas": 1,
+   "n_entradas": 3,
    "operados": [
-    "7733542"
+    "7733542",
+    "7740424",
+    "7776626"
    ]
   },
   "azar47": {
-   "efectivo": 369.24838423902014,
+   "efectivo": 441.102827076821,
    "posiciones": {
     "7733542": {
      "lado": "NO",
@@ -2632,24 +3439,31 @@
      "ultimo": 0.9875,
      "pregunta": "Pablo Fornals: Anytime Goalscorer",
      "categoria": "deportes"
-    },
-    "7785630": {
-     "lado": "NO",
-     "acciones": 71.85444283780085,
-     "entrada": 0.9095,
-     "monto": 65.35161576097987,
-     "t_abre": 1797150248,
-     "event_id": "1552520",
-     "ultimo": 0.9,
-     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
-     "categoria": "deportes"
     }
    },
-   "cerradas": [],
+   "cerradas": [
+    {
+     "mercado_id": "7785630",
+     "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 65.35161576097987,
+     "pnl": 6.502827076820978,
+     "motivo": "resolucion",
+     "t_abre": 1797150248,
+     "t_cierra": 1797157632
+    }
+   ],
    "curva": [
     [
      1797150248,
      498.95
+    ],
+    [
+     1797157632,
+     506.13
     ]
    ],
    "muerto": null,
@@ -2660,18 +3474,36 @@
    ]
   },
   "azar48": {
-   "efectivo": 500.0,
-   "posiciones": {},
+   "efectivo": 434.6,
+   "posiciones": {
+    "7776626": {
+     "lado": "NO",
+     "acciones": 71.90764156129742,
+     "entrada": 0.9095,
+     "monto": 65.4,
+     "t_abre": 1797157632,
+     "event_id": "1550529",
+     "ultimo": 0.9,
+     "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [],
    "curva": [
     [
      1797150248,
      500.0
+    ],
+    [
+     1797157632,
+     499.32
     ]
    ],
    "muerto": null,
-   "n_entradas": 0,
-   "operados": []
+   "n_entradas": 1,
+   "operados": [
+    "7776626"
+   ]
   },
   "azar49": {
    "efectivo": 500.0,
@@ -2680,6 +3512,10 @@
    "curva": [
     [
      1797150248,
+     500.0
+    ],
+    [
+     1797157632,
      500.0
     ]
    ],
@@ -2695,505 +3531,13 @@
   "operados": []
  },
  "mercados": {
-  "7766398": {
-   "pregunta": "Nonthaburi 4: Naoya Honda vs Ali Habib",
-   "evento": "1549348"
-  },
-  "7765802": {
-   "pregunta": "M15 Singapore: Imran Daniel Abdul Hazli vs Luke Koh",
-   "evento": "1549176"
-  },
-  "7766396": {
-   "pregunta": "Nonthaburi 4: Christopher Papa vs Josip Simundza",
-   "evento": "1549346"
-  },
-  "7768725": {
-   "pregunta": "Set 2 Winner: Christopher Papa vs Josip Simundza",
-   "evento": "1549346"
-  },
-  "7768730": {
-   "pregunta": "Christopher Papa vs. Josip Simundza: Total Sets O/U 2.5",
-   "evento": "1549346"
-  },
-  "7768735": {
-   "pregunta": "Papa vs. Simundza: Match O/U 21.5",
-   "evento": "1549346"
-  },
-  "7768740": {
-   "pregunta": "Papa vs. Simundza: Match O/U 22.5",
-   "evento": "1549346"
-  },
-  "7768745": {
-   "pregunta": "Papa vs. Simundza: Match O/U 23.5",
-   "evento": "1549346"
-  },
-  "7768755": {
-   "pregunta": "Set Handicap: Josip Simundza (-1.5) vs Christopher Papa (+1.5)",
-   "evento": "1549346"
-  },
   "7785630": {
    "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi",
    "evento": "1552520"
   },
-  "7628437": {
-   "pregunta": "Exact Score: Urawa Red Diamonds 0 - 3 Kawasaki Frontale?",
-   "evento": "1515972"
-  },
-  "7628482": {
-   "pregunta": "Exact Score: Avispa Fukuoka 1 - 3 FC Tōkyō?",
-   "evento": "1515974"
-  },
-  "7628469": {
-   "pregunta": "Avispa Fukuoka vs. FC Tōkyō: Draw at halftime?",
-   "evento": "1515973"
-  },
   "7628515": {
    "pregunta": "Exact Score: Nagoya Grampus 1 - 1 FC Mito Holly Hock?",
    "evento": "1515976"
-  },
-  "7628508": {
-   "pregunta": "Nagoya Grampus leading at halftime?",
-   "evento": "1515975"
-  },
-  "7412050": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers",
-   "evento": "1471448"
-  },
-  "7755958": {
-   "pregunta": "Spread: Murray State Racers (-4.5)",
-   "evento": "1471448"
-  },
-  "7755961": {
-   "pregunta": "Spread: Murray State Racers (-6.5)",
-   "evento": "1471448"
-  },
-  "7755965": {
-   "pregunta": "Spread: Murray State Racers (-2.5)",
-   "evento": "1471448"
-  },
-  "7755968": {
-   "pregunta": "Spread: Murray State Racers (-8.5)",
-   "evento": "1471448"
-  },
-  "7755971": {
-   "pregunta": "Spread: Murray State Racers (-10.5)",
-   "evento": "1471448"
-  },
-  "7755976": {
-   "pregunta": "Spread: Santa Clara Broncos (-1.5)",
-   "evento": "1471448"
-  },
-  "7755980": {
-   "pregunta": "Spread: Murray State Racers (-12.5)",
-   "evento": "1471448"
-  },
-  "7755984": {
-   "pregunta": "Spread: Santa Clara Broncos (-3.5)",
-   "evento": "1471448"
-  },
-  "7755988": {
-   "pregunta": "Spread: Murray State Racers (-14.5)",
-   "evento": "1471448"
-  },
-  "7755993": {
-   "pregunta": "Spread: Santa Clara Broncos (-5.5)",
-   "evento": "1471448"
-  },
-  "7755997": {
-   "pregunta": "Spread: Murray State Racers (-16.5)",
-   "evento": "1471448"
-  },
-  "7756001": {
-   "pregunta": "Spread: Santa Clara Broncos (-7.5)",
-   "evento": "1471448"
-  },
-  "7756005": {
-   "pregunta": "Spread: Murray State Racers (-18.5)",
-   "evento": "1471448"
-  },
-  "7756010": {
-   "pregunta": "Spread: Santa Clara Broncos (-9.5)",
-   "evento": "1471448"
-  },
-  "7756015": {
-   "pregunta": "Spread: Murray State Racers (-20.5)",
-   "evento": "1471448"
-  },
-  "7756019": {
-   "pregunta": "Spread: Santa Clara Broncos (-11.5)",
-   "evento": "1471448"
-  },
-  "7756023": {
-   "pregunta": "Spread: Murray State Racers (-23.5)",
-   "evento": "1471448"
-  },
-  "7756027": {
-   "pregunta": "Spread: Santa Clara Broncos (-14.5)",
-   "evento": "1471448"
-  },
-  "7756030": {
-   "pregunta": "Spread: Murray State Racers (-26.5)",
-   "evento": "1471448"
-  },
-  "7756033": {
-   "pregunta": "Spread: Santa Clara Broncos (-17.5)",
-   "evento": "1471448"
-  },
-  "7756036": {
-   "pregunta": "Spread: Murray State Racers (-29.5)",
-   "evento": "1471448"
-  },
-  "7756039": {
-   "pregunta": "Spread: Santa Clara Broncos (-20.5)",
-   "evento": "1471448"
-  },
-  "7756042": {
-   "pregunta": "Spread: Murray State Racers (-32.5)",
-   "evento": "1471448"
-  },
-  "7756045": {
-   "pregunta": "Spread: Santa Clara Broncos (-23.5)",
-   "evento": "1471448"
-  },
-  "7756047": {
-   "pregunta": "Spread: Murray State Racers (-35.5)",
-   "evento": "1471448"
-  },
-  "7756049": {
-   "pregunta": "Spread: Santa Clara Broncos (-26.5)",
-   "evento": "1471448"
-  },
-  "7756051": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 165.5",
-   "evento": "1471448"
-  },
-  "7756054": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 167.5",
-   "evento": "1471448"
-  },
-  "7756057": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 163.5",
-   "evento": "1471448"
-  },
-  "7756060": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 169.5",
-   "evento": "1471448"
-  },
-  "7756063": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 161.5",
-   "evento": "1471448"
-  },
-  "7756067": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 171.5",
-   "evento": "1471448"
-  },
-  "7756071": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 159.5",
-   "evento": "1471448"
-  },
-  "7756075": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 173.5",
-   "evento": "1471448"
-  },
-  "7756080": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 157.5",
-   "evento": "1471448"
-  },
-  "7756085": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 175.5",
-   "evento": "1471448"
-  },
-  "7756090": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 155.5",
-   "evento": "1471448"
-  },
-  "7756095": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 177.5",
-   "evento": "1471448"
-  },
-  "7756101": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 153.5",
-   "evento": "1471448"
-  },
-  "7756106": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 179.5",
-   "evento": "1471448"
-  },
-  "7756111": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 151.5",
-   "evento": "1471448"
-  },
-  "7756116": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 181.5",
-   "evento": "1471448"
-  },
-  "7756120": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 149.5",
-   "evento": "1471448"
-  },
-  "7756124": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 184.5",
-   "evento": "1471448"
-  },
-  "7756126": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 146.5",
-   "evento": "1471448"
-  },
-  "7756127": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 187.5",
-   "evento": "1471448"
-  },
-  "7756128": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 143.5",
-   "evento": "1471448"
-  },
-  "7756129": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 190.5",
-   "evento": "1471448"
-  },
-  "7756130": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 140.5",
-   "evento": "1471448"
-  },
-  "7756131": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 193.5",
-   "evento": "1471448"
-  },
-  "7756132": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 137.5",
-   "evento": "1471448"
-  },
-  "7756133": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 196.5",
-   "evento": "1471448"
-  },
-  "7756135": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 134.5",
-   "evento": "1471448"
-  },
-  "7757029": {
-   "pregunta": "Spread: Murray State Racers (-3.5)",
-   "evento": "1471448"
-  },
-  "7757275": {
-   "pregunta": "Santa Clara Broncos vs. Murray State Racers: O/U 166.5",
-   "evento": "1471448"
-  },
-  "7412190": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors",
-   "evento": "1471525"
-  },
-  "7760465": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-11.5)",
-   "evento": "1471525"
-  },
-  "7760466": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-13.5)",
-   "evento": "1471525"
-  },
-  "7760467": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-9.5)",
-   "evento": "1471525"
-  },
-  "7760468": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-15.5)",
-   "evento": "1471525"
-  },
-  "7760469": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-7.5)",
-   "evento": "1471525"
-  },
-  "7760470": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-17.5)",
-   "evento": "1471525"
-  },
-  "7760471": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-5.5)",
-   "evento": "1471525"
-  },
-  "7760472": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-19.5)",
-   "evento": "1471525"
-  },
-  "7760473": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-3.5)",
-   "evento": "1471525"
-  },
-  "7760474": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-21.5)",
-   "evento": "1471525"
-  },
-  "7760475": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-1.5)",
-   "evento": "1471525"
-  },
-  "7760476": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-23.5)",
-   "evento": "1471525"
-  },
-  "7760477": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-25.5)",
-   "evento": "1471525"
-  },
-  "7760478": {
-   "pregunta": "Spread: Southeastern Louisiana Lions (-2.5)",
-   "evento": "1471525"
-  },
-  "7760479": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-27.5)",
-   "evento": "1471525"
-  },
-  "7760480": {
-   "pregunta": "Spread: Southeastern Louisiana Lions (-4.5)",
-   "evento": "1471525"
-  },
-  "7760481": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-30.5)",
-   "evento": "1471525"
-  },
-  "7760482": {
-   "pregunta": "Spread: Southeastern Louisiana Lions (-7.5)",
-   "evento": "1471525"
-  },
-  "7760483": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-33.5)",
-   "evento": "1471525"
-  },
-  "7760484": {
-   "pregunta": "Spread: Southeastern Louisiana Lions (-10.5)",
-   "evento": "1471525"
-  },
-  "7760485": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-36.5)",
-   "evento": "1471525"
-  },
-  "7760486": {
-   "pregunta": "Spread: Southeastern Louisiana Lions (-13.5)",
-   "evento": "1471525"
-  },
-  "7760487": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-39.5)",
-   "evento": "1471525"
-  },
-  "7760488": {
-   "pregunta": "Spread: Southeastern Louisiana Lions (-16.5)",
-   "evento": "1471525"
-  },
-  "7760489": {
-   "pregunta": "Spread: Hawaii Rainbow Warriors (-42.5)",
-   "evento": "1471525"
-  },
-  "7760490": {
-   "pregunta": "Spread: Southeastern Louisiana Lions (-19.5)",
-   "evento": "1471525"
-  },
-  "7760491": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 136.5",
-   "evento": "1471525"
-  },
-  "7760492": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 138.5",
-   "evento": "1471525"
-  },
-  "7760493": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 134.5",
-   "evento": "1471525"
-  },
-  "7760494": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 140.5",
-   "evento": "1471525"
-  },
-  "7760495": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 132.5",
-   "evento": "1471525"
-  },
-  "7760496": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 142.5",
-   "evento": "1471525"
-  },
-  "7760497": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 130.5",
-   "evento": "1471525"
-  },
-  "7760498": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 144.5",
-   "evento": "1471525"
-  },
-  "7760499": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 128.5",
-   "evento": "1471525"
-  },
-  "7760500": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 146.5",
-   "evento": "1471525"
-  },
-  "7760501": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 126.5",
-   "evento": "1471525"
-  },
-  "7760502": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 148.5",
-   "evento": "1471525"
-  },
-  "7760503": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 124.5",
-   "evento": "1471525"
-  },
-  "7760504": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 150.5",
-   "evento": "1471525"
-  },
-  "7760505": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 122.5",
-   "evento": "1471525"
-  },
-  "7760506": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 152.5",
-   "evento": "1471525"
-  },
-  "7760507": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 120.5",
-   "evento": "1471525"
-  },
-  "7760508": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 155.5",
-   "evento": "1471525"
-  },
-  "7760509": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 117.5",
-   "evento": "1471525"
-  },
-  "7760510": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 158.5",
-   "evento": "1471525"
-  },
-  "7760511": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 114.5",
-   "evento": "1471525"
-  },
-  "7760512": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 161.5",
-   "evento": "1471525"
-  },
-  "7760513": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 111.5",
-   "evento": "1471525"
-  },
-  "7760514": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 164.5",
-   "evento": "1471525"
-  },
-  "7760515": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 108.5",
-   "evento": "1471525"
-  },
-  "7760516": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 167.5",
-   "evento": "1471525"
-  },
-  "7760517": {
-   "pregunta": "Southeastern Louisiana Lions vs. Hawaii Rainbow Warriors: O/U 105.5",
-   "evento": "1471525"
   },
   "7627676": {
    "pregunta": "Exact Score: Kyōto Sanga FC 1 - 3 JEF United Ichihara Chiba?",
@@ -3207,10 +3551,6 @@
    "pregunta": "Albirex Niigata leading at halftime?",
    "evento": "1515722"
   },
-  "7627339": {
-   "pregunta": "Exact Score: Shōnan Bellmāre 2 - 1 FC Imabari?",
-   "evento": "1515721"
-  },
   "7627328": {
    "pregunta": "Shōnan Bellmāre leading at halftime?",
    "evento": "1515720"
@@ -3223,22 +3563,6 @@
    "pregunta": "W15 Singapore: Niyati Hiranandani Bhandari vs Anya Lo",
    "evento": "1549052"
   },
-  "7627084": {
-   "pregunta": "Exact Score: Yokohama F·Marinos 1 - 0 V-Varen Nagasaki?",
-   "evento": "1515618"
-  },
-  "7626791": {
-   "pregunta": "Exact Score: Montedio Yamagata 0 - 1 Vanraure Hachinohe FC?",
-   "evento": "1515542"
-  },
-  "7625463": {
-   "pregunta": "Will Vanraure Hachinohe FC win on 2026-12-12?",
-   "evento": "1515154"
-  },
-  "7770405": {
-   "pregunta": "Exact Margin: Hawks by 6-10",
-   "evento": "1549703"
-  },
   "7785625": {
    "pregunta": "M25 Tauranga: Zac Hamill vs Stevie YOUNG",
    "evento": "1552513"
@@ -3246,10 +3570,6 @@
   "7785115": {
    "pregunta": "Ryan Gauld: 1+ goals + assists",
    "evento": "1542578"
-  },
-  "7765518": {
-   "pregunta": "W15 Singapore: YI ZHUO DONG vs Mahial Rai",
-   "evento": "1549049"
   },
   "7493018": {
    "pregunta": "O/U 0.5 Rounds",
@@ -3382,6 +3702,646 @@
   "7765078": {
    "pregunta": "Haris Hajradinović: 1+ goals + assists",
    "evento": "1548854"
+  },
+  "7740424": {
+   "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
+   "evento": "1543523"
+  },
+  "7777229": {
+   "pregunta": "Guanzate: Martin Borisiouk vs Hunter Heck",
+   "evento": "1550677"
+  },
+  "7777411": {
+   "pregunta": "Set 1 Winner: Martin Borisiouk vs Hunter Heck",
+   "evento": "1550677"
+  },
+  "7777414": {
+   "pregunta": "Set 2 Winner: Martin Borisiouk vs Hunter Heck",
+   "evento": "1550677"
+  },
+  "7777417": {
+   "pregunta": "Martin Borisiouk vs. Hunter Heck: Total Sets O/U 2.5",
+   "evento": "1550677"
+  },
+  "7777420": {
+   "pregunta": "Borisiouk vs. Heck: Match O/U 21.5",
+   "evento": "1550677"
+  },
+  "7777423": {
+   "pregunta": "Borisiouk vs. Heck: Match O/U 22.5",
+   "evento": "1550677"
+  },
+  "7777426": {
+   "pregunta": "Borisiouk vs. Heck: Match O/U 23.5",
+   "evento": "1550677"
+  },
+  "7777429": {
+   "pregunta": "Set Handicap: Martin Borisiouk (-1.5) vs Hunter Heck (+1.5)",
+   "evento": "1550677"
+  },
+  "7777433": {
+   "pregunta": "Set Handicap: Hunter Heck (-1.5) vs Martin Borisiouk (+1.5)",
+   "evento": "1550677"
+  },
+  "7789896": {
+   "pregunta": "Germán Ferreyra: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789897": {
+   "pregunta": "Germán Ferreyra: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789898": {
+   "pregunta": "Germán Ferreyra: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789899": {
+   "pregunta": "Angus Thurgate: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789900": {
+   "pregunta": "Angus Thurgate: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789901": {
+   "pregunta": "Angus Thurgate: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789902": {
+   "pregunta": "Jarrod Carluccio: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789903": {
+   "pregunta": "Jarrod Carluccio: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789904": {
+   "pregunta": "Jarrod Carluccio: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789905": {
+   "pregunta": "Nicolas Milanovic: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789906": {
+   "pregunta": "Nicolas Milanovic: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789907": {
+   "pregunta": "Nicolas Milanovic: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789908": {
+   "pregunta": "Dylan Scicluna: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789909": {
+   "pregunta": "Dylan Scicluna: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789910": {
+   "pregunta": "Dylan Scicluna: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789911": {
+   "pregunta": "Miguel Di Pizio: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789912": {
+   "pregunta": "Miguel Di Pizio: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789913": {
+   "pregunta": "Miguel Di Pizio: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789914": {
+   "pregunta": "Nathan Barrie: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789915": {
+   "pregunta": "Nathan Barrie: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789916": {
+   "pregunta": "Nathan Barrie: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789917": {
+   "pregunta": "Aydan Hammond: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789918": {
+   "pregunta": "Aydan Hammond: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789919": {
+   "pregunta": "Aydan Hammond: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789920": {
+   "pregunta": "Brandon Borrello: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789921": {
+   "pregunta": "Brandon Borrello: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789922": {
+   "pregunta": "Brandon Borrello: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789923": {
+   "pregunta": "Panashe Madanha: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789924": {
+   "pregunta": "Panashe Madanha: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789925": {
+   "pregunta": "Panashe Madanha: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789926": {
+   "pregunta": "Bryce Duke: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789927": {
+   "pregunta": "Bryce Duke: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789928": {
+   "pregunta": "Bryce Duke: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789929": {
+   "pregunta": "Matthew Sheridan: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789930": {
+   "pregunta": "Matthew Sheridan: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789931": {
+   "pregunta": "Matthew Sheridan: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789932": {
+   "pregunta": "Corban Piper: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789933": {
+   "pregunta": "Corban Piper: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789934": {
+   "pregunta": "Corban Piper: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789935": {
+   "pregunta": "Lukas Kelly-Heald: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789936": {
+   "pregunta": "Lukas Kelly-Heald: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789937": {
+   "pregunta": "Lukas Kelly-Heald: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789938": {
+   "pregunta": "Rafa Durán: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789939": {
+   "pregunta": "Rafa Durán: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789940": {
+   "pregunta": "Rafa Durán: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789941": {
+   "pregunta": "Max Anderson: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789942": {
+   "pregunta": "Max Anderson: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789943": {
+   "pregunta": "Max Anderson: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789944": {
+   "pregunta": "James McGarry: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789945": {
+   "pregunta": "James McGarry: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789946": {
+   "pregunta": "James McGarry: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789947": {
+   "pregunta": "Bill Tuiloma: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789948": {
+   "pregunta": "Bill Tuiloma: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789949": {
+   "pregunta": "Bill Tuiloma: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789950": {
+   "pregunta": "Alex Rufer: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789951": {
+   "pregunta": "Alex Rufer: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789952": {
+   "pregunta": "Alex Rufer: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789953": {
+   "pregunta": "Kazuki Nagasawa: 1+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789954": {
+   "pregunta": "Kazuki Nagasawa: 2+ goals + assists",
+   "evento": "1553590"
+  },
+  "7789955": {
+   "pregunta": "Kazuki Nagasawa: 3+ goals + assists",
+   "evento": "1553590"
+  },
+  "7488955": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 0 - 0 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488956": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 0 - 1 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488957": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 1 - 0 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488959": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 0 - 2 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488960": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 1 - 1 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488962": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 2 - 0 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488964": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 0 - 3 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488965": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 1 - 2 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488967": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 2 - 1 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488969": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 3 - 0 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488970": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 0 - 4 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488972": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 1 - 3 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488973": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 2 - 2 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488975": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 3 - 1 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488976": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 4 - 0 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488979": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 0 - 5 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488982": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 1 - 4 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488984": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 2 - 3 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488986": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 3 - 2 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488987": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 4 - 1 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488989": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 5 - 0 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488991": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 1 - 5 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488992": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 2 - 4 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488994": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 3 - 3 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488996": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 4 - 2 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7488999": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 5 - 1 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7489001": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 2 - 5 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7489003": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 3 - 4 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7489005": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 4 - 3 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7489006": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 5 - 2 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7489008": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 3 - 5 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7489010": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 4 - 4 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7489011": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 5 - 3 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7489015": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 4 - 5 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7489018": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 5 - 4 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7489020": {
+   "pregunta": "Exact Score: Western Sydney Wanderers FC 5 - 5 Wellington Phoenix FC?",
+   "evento": "1486550"
+  },
+  "7489023": {
+   "pregunta": "Exact Score: Any Other Score?",
+   "evento": "1486550"
+  },
+  "7488944": {
+   "pregunta": "Western Sydney Wanderers FC leading at halftime?",
+   "evento": "1486549"
+  },
+  "7488946": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Draw at halftime?",
+   "evento": "1486549"
+  },
+  "7488948": {
+   "pregunta": "Wellington Phoenix FC leading at halftime?",
+   "evento": "1486549"
+  },
+  "7479859": {
+   "pregunta": "Spread: Western Sydney Wanderers FC (-1.5)",
+   "evento": "1485298"
+  },
+  "7479860": {
+   "pregunta": "Spread: Wellington Phoenix FC (-1.5)",
+   "evento": "1485298"
+  },
+  "7479862": {
+   "pregunta": "Spread: Western Sydney Wanderers FC (-2.5)",
+   "evento": "1485298"
+  },
+  "7479863": {
+   "pregunta": "Spread: Wellington Phoenix FC (-2.5)",
+   "evento": "1485298"
+  },
+  "7479864": {
+   "pregunta": "Spread: Western Sydney Wanderers FC (-3.5)",
+   "evento": "1485298"
+  },
+  "7479865": {
+   "pregunta": "Spread: Wellington Phoenix FC (-3.5)",
+   "evento": "1485298"
+  },
+  "7479867": {
+   "pregunta": "Spread: Western Sydney Wanderers FC (-4.5)",
+   "evento": "1485298"
+  },
+  "7479868": {
+   "pregunta": "Spread: Wellington Phoenix FC (-4.5)",
+   "evento": "1485298"
+  },
+  "7479869": {
+   "pregunta": "Spread: Western Sydney Wanderers FC (-5.5)",
+   "evento": "1485298"
+  },
+  "7479870": {
+   "pregunta": "Spread: Wellington Phoenix FC (-5.5)",
+   "evento": "1485298"
+  },
+  "7479871": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: O/U 0.5",
+   "evento": "1485298"
+  },
+  "7479873": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: O/U 1.5",
+   "evento": "1485298"
+  },
+  "7479874": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: O/U 2.5",
+   "evento": "1485298"
+  },
+  "7479875": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: O/U 3.5",
+   "evento": "1485298"
+  },
+  "7479876": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: O/U 4.5",
+   "evento": "1485298"
+  },
+  "7479878": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: O/U 5.5",
+   "evento": "1485298"
+  },
+  "7479879": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: O/U 6.5",
+   "evento": "1485298"
+  },
+  "7479880": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: O/U 7.5",
+   "evento": "1485298"
+  },
+  "7479881": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: O/U 8.5",
+   "evento": "1485298"
+  },
+  "7479882": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Both Teams to Score",
+   "evento": "1485298"
+  },
+  "7479884": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: 1st Half O/U 0.5",
+   "evento": "1485298"
+  },
+  "7479885": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: 1st Half O/U 1.5",
+   "evento": "1485298"
+  },
+  "7479886": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: 1st Half O/U 2.5",
+   "evento": "1485298"
+  },
+  "7479887": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: 1st Half O/U 3.5",
+   "evento": "1485298"
+  },
+  "7479889": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: 1st Half O/U 4.5",
+   "evento": "1485298"
+  },
+  "7479890": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Western Sydney Wanderers FC O/U 0.5",
+   "evento": "1485298"
+  },
+  "7479891": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Western Sydney Wanderers FC O/U 1.5",
+   "evento": "1485298"
+  },
+  "7479892": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Western Sydney Wanderers FC O/U 2.5",
+   "evento": "1485298"
+  },
+  "7479894": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Western Sydney Wanderers FC O/U 3.5",
+   "evento": "1485298"
+  },
+  "7479895": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Western Sydney Wanderers FC O/U 4.5",
+   "evento": "1485298"
+  },
+  "7479896": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Western Sydney Wanderers FC O/U 5.5",
+   "evento": "1485298"
+  },
+  "7479897": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Wellington Phoenix FC O/U 0.5",
+   "evento": "1485298"
+  },
+  "7479898": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Wellington Phoenix FC O/U 1.5",
+   "evento": "1485298"
+  },
+  "7479900": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Wellington Phoenix FC O/U 2.5",
+   "evento": "1485298"
+  },
+  "7479901": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Wellington Phoenix FC O/U 3.5",
+   "evento": "1485298"
+  },
+  "7479902": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Wellington Phoenix FC O/U 4.5",
+   "evento": "1485298"
+  },
+  "7479903": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Wellington Phoenix FC O/U 5.5",
+   "evento": "1485298"
+  },
+  "7479905": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Western Sydney Wanderers FC 1st Half O/U 0.5",
+   "evento": "1485298"
+  },
+  "7479906": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Western Sydney Wanderers FC 1st Half O/U 1.5",
+   "evento": "1485298"
+  },
+  "7479907": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Western Sydney Wanderers FC 1st Half O/U 2.5",
+   "evento": "1485298"
+  },
+  "7479908": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Western Sydney Wanderers FC 1st Half O/U 3.5",
+   "evento": "1485298"
+  },
+  "7479909": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Wellington Phoenix FC 1st Half O/U 0.5",
+   "evento": "1485298"
+  },
+  "7479911": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Wellington Phoenix FC 1st Half O/U 1.5",
+   "evento": "1485298"
+  },
+  "7479912": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Wellington Phoenix FC 1st Half O/U 2.5",
+   "evento": "1485298"
+  },
+  "7479913": {
+   "pregunta": "Western Sydney Wanderers FC vs. Wellington Phoenix FC: Wellington Phoenix FC 1st Half O/U 3.5",
+   "evento": "1485298"
+  },
+  "7460066": {
+   "pregunta": "Will Western Sydney Wanderers FC win on 2026-12-13?",
+   "evento": "1480700"
+  },
+  "7460067": {
+   "pregunta": "Will Western Sydney Wanderers FC vs. Wellington Phoenix FC end in a draw?",
+   "evento": "1480700"
+  },
+  "7460068": {
+   "pregunta": "Will Wellington Phoenix FC win on 2026-12-13?",
+   "evento": "1480700"
+  },
+  "7776626": {
+   "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
+   "evento": "1550529"
+  },
+  "7776628": {
+   "pregunta": "M15 Monastir: Aristotelis Bezianis vs Eoghan Jennings",
+   "evento": "1550534"
   }
  },
  "senales": [
@@ -3404,6 +4364,26 @@
    "precio": 0.9,
    "monto": 65.4,
    "pregunta": "M25 Tauranga: Austen Childs vs Eric Tripathi"
+  },
+  {
+   "t": "2026-12-13 10:27",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7776626",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 71.39,
+   "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan"
+  },
+  {
+   "t": "2026-12-13 10:27",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7776626",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 66.25,
+   "pregunta": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan"
   }
  ],
  "cementerio": [],
@@ -3411,5 +4391,5 @@
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2026-12-13T08:24:08.374476+00:00"
+ "actualizado": "2026-12-13T10:27:12.547046+00:00"
 }
