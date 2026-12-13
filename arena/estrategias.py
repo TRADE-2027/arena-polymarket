@@ -8,6 +8,8 @@ from dataclasses import dataclass
 
 from .vista import VistaMercado
 
+CATEGORIAS = ("deportes", "politica", "economia", "cripto", "otros")
+
 # Parámetros comunes a todas las familias (rango mínimo, máximo)
 COMUNES = {
     "tam_pct": (0.02, 0.15),        # % del capital por apuesta
@@ -26,6 +28,12 @@ PARAMS_BASE: dict[str, dict] = {
     "reversion": {**COMUNES, "horas": (6, 72), "caida": (0.05, 0.30)},
     "cierre_cercano": {**COMUNES, "horas_cierre": (12, 168), "p_min": (0.55, 0.92)},
     "volumen": {**COMUNES, "act_min": (1000, 200000), "p_min": (0.50, 0.90)},
+    # Familias del entrenador (13-dic-2026), salidas del análisis de calibración del periodo
+    # de entrenamiento. Las "puertas" cat_* (0–1) evolucionan: >0.5 = entra en esa categoría.
+    "contra_favorito": {**COMUNES, **{f"cat_{c}": (0.0, 1.0) for c in CATEGORIAS},
+                        "f_min": (0.70, 0.90), "f_max": (0.88, 0.97), "h_min": (2, 48), "h_max": (24, 168)},
+    "favorito_largo": {**COMUNES, **{f"cat_{c}": (0.0, 1.0) for c in CATEGORIAS},
+                       "p_min": (0.75, 0.90), "p_max": (0.90, 0.98), "h_min": (72, 168), "h_max": (168, 400)},
     "aleatorio": {**COMUNES, "p_entrada": (0.001, 0.2), "semilla": (0, 10**6)},
 }
 
@@ -98,6 +106,34 @@ def volumen(params, v: VistaMercado):
     return _lado_en_rango(p, params["p_min"], 0.97)
 
 
+def _puerta(params, v: VistaMercado) -> bool:
+    return params.get(f"cat_{v.mercado.categoria or 'otros'}", 1.0) > 0.5
+
+
+def contra_favorito(params, v: VistaMercado):
+    """Compra al de abajo cuando el favorito parece sobrevalorado cerca del cierre.
+    (Entrenamiento: en política y "otros" el favorito de 0.70–0.95 ganó menos de lo que costaba.)"""
+    p = v.precio()
+    if p is None or not _puerta(params, v):
+        return None
+    h = v.horas_para_cierre()
+    if not (params["h_min"] <= h <= params["h_max"]):
+        return None
+    fav = _lado_en_rango(p, params["f_min"], params["f_max"])
+    return None if fav is None else ("NO" if fav == "SI" else "SI")
+
+
+def favorito_largo(params, v: VistaMercado):
+    """Compra al favorito claro con días de anticipación y lo aguanta.
+    (Entrenamiento: a 7 días, favoritos de 0.80–0.95 ganaron un poco más que su precio.)"""
+    p = v.precio()
+    if p is None or not _puerta(params, v):
+        return None
+    if not (params["h_min"] <= v.horas_para_cierre() <= params["h_max"]):
+        return None
+    return _lado_en_rango(p, params["p_min"], params["p_max"])
+
+
 def aleatorio(params, v: VistaMercado):
     """Control: entra al azar, pero reproducible (misma semilla → mismas apuestas)."""
     if v.precio() is None:
@@ -112,6 +148,7 @@ def aleatorio(params, v: VistaMercado):
 FAMILIAS = {
     "favorito": favorito, "sorpresa": sorpresa, "impulso": impulso, "reversion": reversion,
     "cierre_cercano": cierre_cercano, "volumen": volumen, "aleatorio": aleatorio,
+    "contra_favorito": contra_favorito, "favorito_largo": favorito_largo,
 }
 
 

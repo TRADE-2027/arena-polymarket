@@ -10,7 +10,8 @@ def v(precios, t_idx=None, fin_t=10_000 * H, vol=100000.0):
 
 
 def test_familias_completas():
-    assert set(FAMILIAS) == {"favorito", "sorpresa", "impulso", "reversion", "cierre_cercano", "volumen", "aleatorio"}
+    assert set(FAMILIAS) == {"favorito", "sorpresa", "impulso", "reversion", "cierre_cercano", "volumen", "aleatorio",
+                                "contra_favorito", "favorito_largo"}
     for f, rangos in PARAMS_BASE.items():
         for k in ("tam_pct", "max_abiertas", "tomar_ganancia", "cortar_perdida", "horas_max"):
             assert k in rangos, (f, k)
@@ -67,3 +68,42 @@ def test_debe_vender_tomar_ganancia():
     assert debe_vender(p, 0.40, 0.25, 5) == "cortar_perdida"
     assert debe_vender(p, 0.40, 0.41, 150) == "horas_max"
     assert debe_vender(p, 0.40, 0.41, 5) is None
+
+
+from dataclasses import replace as _replace
+GATES_ON = {f"cat_{c}": 1.0 for c in ("deportes", "politica", "economia", "cripto", "otros")}
+
+
+def vc(p, horas_cierre, cat="politica", **gates):
+    m = _replace(mercado(fin_t=6 * H + horas_cierre * H), categoria=cat)
+    return VistaMercado(m, serie(p, p, p), 6 * H)
+
+
+def test_contra_favorito_compra_al_de_abajo():
+    f = FAMILIAS["contra_favorito"]
+    p = {**GATES_ON, "f_min": 0.80, "f_max": 0.95, "h_min": 2, "h_max": 48}
+    assert f(p, vc(0.85, 24)) == "NO"      # favorito es SÍ → compra NO
+    assert f(p, vc(0.15, 24)) == "SI"
+    assert f(p, vc(0.60, 24)) is None      # no hay favorito claro
+    assert f(p, vc(0.85, 100)) is None     # demasiado lejos del cierre
+    assert f(p, vc(0.85, 1)) is None       # demasiado cerca
+
+
+def test_puerta_de_categoria():
+    f = FAMILIAS["contra_favorito"]
+    p = {**GATES_ON, "cat_politica": 0.2, "f_min": 0.80, "f_max": 0.95, "h_min": 2, "h_max": 48}
+    assert f(p, vc(0.85, 24, cat="politica")) is None
+    assert f(p, vc(0.85, 24, cat="otros")) == "NO"
+
+
+def test_favorito_largo():
+    f = FAMILIAS["favorito_largo"]
+    p = {**GATES_ON, "p_min": 0.80, "p_max": 0.95, "h_min": 100, "h_max": 300}
+    assert f(p, vc(0.88, 168)) == "SI"
+    assert f(p, vc(0.12, 168)) == "NO"
+    assert f(p, vc(0.88, 24)) is None
+
+
+def test_familias_nuevas_tienen_parametros():
+    for fam in ("contra_favorito", "favorito_largo"):
+        assert {"cat_politica", "cat_otros", "tam_pct"} <= set(PARAMS_BASE[fam])
