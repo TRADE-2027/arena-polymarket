@@ -83,7 +83,12 @@ function tablaAbiertas(filas) {
 function arbolHTML(arbol) {
   if (!arbol || !arbol.length) return "";
   const hijos = {};
-  arbol.forEach((a) => (a.padres && a.padres.length ? a.padres.slice(0, 1) : ["_raiz"]).forEach((p) => (hijos[p] = hijos[p] || []).push(a)));
+  const ids = new Set(arbol.map((a) => a.id));
+  // raíz = sin padres, o cuyos padres quedaron en una fase anterior
+  arbol.forEach((a) => {
+    const p = a.padres && a.padres.length && ids.has(a.padres[0]) ? a.padres[0] : "_raiz";
+    (hijos[p] = hijos[p] || []).push(a);
+  });
   const rama = (lista) => `<ul>${lista.map((a) => `<li><span class="${a.estado === "muerto" ? "x" : ""}">${esc(a.id)}</span>
      <span class="sub">${FAM[a.familia] || a.familia} · gen ${a.generacion}${a.padres && a.padres.length > 1 ? " · cruce" : ""}</span>
      ${hijos[a.id] ? rama(hijos[a.id]) : ""}</li>`).join("")}</ul>`;

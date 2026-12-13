@@ -167,3 +167,21 @@ def test_serie_mala_de_mercado_no_tenido_se_salta(rutas):
 def test_main_paso_sin_iniciar_sale_limpio(rutas, capsys):
     assert en_vivo.main(["--paso"]) == 0
     assert "todavía no" in capsys.readouterr().out.lower()
+
+
+def test_universo_incluye_cortos_sin_duplicar(rutas):
+    en_vivo.RUTA_HIST.write_text(json.dumps(historial(["b1"])), encoding="utf-8")
+    en_vivo.iniciar(ahora=ts(2026, 12, 14))
+    largo = mercado(id="L", fin_t=int(ts(2026, 12, 31).timestamp()), resuelto=None, vol=10**7)
+    corto = mercado(id="C", fin_t=int(ts(2026, 12, 16).timestamp()), resuelto=None, vol=10**6)
+    llamadas = []
+
+    class Fuente(ApiFalsa):
+        def bajar_mercados(self, cerrados, desde, hasta, *a, **k):
+            llamadas.append((desde, hasta, k.get("orden")))
+            return [largo, corto] if (hasta - desde).days > 7 else [corto]
+
+    est = en_vivo.paso_vivo(ahora=ts(2026, 12, 14), fuente=Fuente([]))
+    assert len(llamadas) == 2
+    ids = [s["mercado_id"] for s in est["senales"] if s["bot"] == "b1" and s["accion"] == "COMPRAR"]
+    assert len(ids) == len(set(ids))

@@ -25,6 +25,7 @@ RUTA_BITACORA = Path("panel/bitacora.xlsx")
 FECHA_GRADUACION = datetime(2027, 1, 2, tzinfo=timezone.utc)
 N_AZAR = 100
 MAX_MERCADOS = 150
+MAX_CORTOS = 100
 DIAS_EVOLUCION = 7
 
 
@@ -119,8 +120,13 @@ def paso_vivo(ahora: datetime | None = None, fuente=api) -> dict:
 
     # 1) Mercados abiertos (toda la red primero: si algo falla, no se toca el estado)
     hoy = ahora.date()
-    abiertos = fuente.bajar_mercados(False, hoy, hoy + timedelta(days=60), 50000, MAX_MERCADOS,
-                                     usar_cache=False, orden="volumeNum", ascendente=False)
+    grandes = fuente.bajar_mercados(False, hoy, hoy + timedelta(days=60), 50000, MAX_MERCADOS,
+                                    usar_cache=False, orden="volumeNum", ascendente=False)
+    # También los que cierran en los próximos 7 días (deportes, eventos cortos):
+    # sin ellos, en 3 semanas casi no cerrarían apuestas.
+    cortos = fuente.bajar_mercados(False, hoy, hoy + timedelta(days=7), 10000, MAX_CORTOS,
+                                   usar_cache=False, orden="volumeNum", ascendente=False)
+    abiertos = list({m.id: m for m in grandes + cortos}.values())
     abiertos = [m for m in abiertos if m.fin.timestamp() > t]
     ids_abiertos = {m.id for m in abiertos}
     tenidos = {mid for l in list(libros.values()) + list(libros_azar.values()) for mid in l.posiciones}
