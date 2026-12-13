@@ -96,6 +96,93 @@
    "generacion": 5,
    "nacido": "2026-05-31 15:00",
    "etiqueta": "en prueba (no aprobó historial)"
+  },
+  {
+   "id": "favo-g1-c4c2e2",
+   "familia": "favorito",
+   "params": {
+    "tam_pct": 0.0248,
+    "max_abiertas": 12,
+    "tomar_ganancia": 0.5976,
+    "cortar_perdida": 0.2146,
+    "horas_max": 12,
+    "p_min": 0.8568,
+    "p_max": 0.9435
+   },
+   "padres": [
+    "favo-g0-a3b179"
+   ],
+   "generacion": 1,
+   "nacido": "",
+   "etiqueta": "variedad: mejor de favorito en el historial (384 USD)"
+  },
+  {
+   "id": "impu-g0-ce9ff5",
+   "familia": "impulso",
+   "params": {
+    "tam_pct": 0.0256,
+    "max_abiertas": 9,
+    "tomar_ganancia": 0.231,
+    "cortar_perdida": 0.834,
+    "horas_max": 168.6548,
+    "horas": 25.3498,
+    "salto": 0.1369
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": "variedad: mejor de impulso en el historial (397 USD)"
+  },
+  {
+   "id": "reve-g0-3b982e",
+   "familia": "reversion",
+   "params": {
+    "tam_pct": 0.1326,
+    "max_abiertas": 8,
+    "tomar_ganancia": 0.7074,
+    "cortar_perdida": 0.759,
+    "horas_max": 335.3563,
+    "horas": 29.4479,
+    "caida": 0.2175
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": "variedad: mejor de reversion en el historial (166 USD)"
+  },
+  {
+   "id": "sorp-g0-472293",
+   "familia": "sorpresa",
+   "params": {
+    "tam_pct": 0.0402,
+    "max_abiertas": 14,
+    "tomar_ganancia": 0.5381,
+    "cortar_perdida": 0.1288,
+    "horas_max": 204.2722,
+    "p_max": 0.1741,
+    "act_min": 30186.3016
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": "variedad: mejor de sorpresa en el historial (242 USD)"
+  },
+  {
+   "id": "volu-g0-654821",
+   "familia": "volumen",
+   "params": {
+    "tam_pct": 0.135,
+    "max_abiertas": 11,
+    "tomar_ganancia": 0.2572,
+    "cortar_perdida": 0.1687,
+    "horas_max": 1493.0381,
+    "act_min": 108256.4806,
+    "p_min": 0.7988
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": "variedad: mejor de volumen en el historial (270 USD)"
   }
  ],
  "libros": {
@@ -473,6 +560,51 @@
     "7181819",
     "7403844"
    ]
+  },
+  "favo-g1-c4c2e2": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "impu-g0-ce9ff5": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "reve-g0-3b982e": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "sorp-g0-472293": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
+  },
+  "volu-g0-654821": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
   }
  },
  "azar": {
@@ -2903,6 +3035,98 @@
    "generacion": 5,
    "nacido": "2026-05-31 15:00",
    "etiqueta": "en prueba (no aprobó historial)",
+   "estado": "vivo"
+  },
+  {
+   "id": "favo-g1-c4c2e2",
+   "familia": "favorito",
+   "params": {
+    "tam_pct": 0.0248,
+    "max_abiertas": 12,
+    "tomar_ganancia": 0.5976,
+    "cortar_perdida": 0.2146,
+    "horas_max": 12,
+    "p_min": 0.8568,
+    "p_max": 0.9435
+   },
+   "padres": [
+    "favo-g0-a3b179"
+   ],
+   "generacion": 1,
+   "nacido": "",
+   "etiqueta": "variedad: mejor de favorito en el historial (384 USD)",
+   "estado": "vivo"
+  },
+  {
+   "id": "impu-g0-ce9ff5",
+   "familia": "impulso",
+   "params": {
+    "tam_pct": 0.0256,
+    "max_abiertas": 9,
+    "tomar_ganancia": 0.231,
+    "cortar_perdida": 0.834,
+    "horas_max": 168.6548,
+    "horas": 25.3498,
+    "salto": 0.1369
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": "variedad: mejor de impulso en el historial (397 USD)",
+   "estado": "vivo"
+  },
+  {
+   "id": "reve-g0-3b982e",
+   "familia": "reversion",
+   "params": {
+    "tam_pct": 0.1326,
+    "max_abiertas": 8,
+    "tomar_ganancia": 0.7074,
+    "cortar_perdida": 0.759,
+    "horas_max": 335.3563,
+    "horas": 29.4479,
+    "caida": 0.2175
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": "variedad: mejor de reversion en el historial (166 USD)",
+   "estado": "vivo"
+  },
+  {
+   "id": "sorp-g0-472293",
+   "familia": "sorpresa",
+   "params": {
+    "tam_pct": 0.0402,
+    "max_abiertas": 14,
+    "tomar_ganancia": 0.5381,
+    "cortar_perdida": 0.1288,
+    "horas_max": 204.2722,
+    "p_max": 0.1741,
+    "act_min": 30186.3016
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": "variedad: mejor de sorpresa en el historial (242 USD)",
+   "estado": "vivo"
+  },
+  {
+   "id": "volu-g0-654821",
+   "familia": "volumen",
+   "params": {
+    "tam_pct": 0.135,
+    "max_abiertas": 11,
+    "tomar_ganancia": 0.2572,
+    "cortar_perdida": 0.1687,
+    "horas_max": 1493.0381,
+    "act_min": 108256.4806,
+    "p_min": 0.7988
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": "variedad: mejor de volumen en el historial (270 USD)",
    "estado": "vivo"
   }
  ],
