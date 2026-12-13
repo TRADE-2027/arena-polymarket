@@ -197,6 +197,7 @@ function renderCazador(vivo, hist) {
 }
 
 // --- Analista de noticias (papel): último análisis + marcador ---
+const urlSegura = (u) => (/^https?:\/\//i.test(String(u || "")) ? esc(u) : "#");
 const pct = (x) => (x == null ? "—" : (x * 100).toFixed(0) + " %");
 function renderAnalista(hoy, b) {
   $("#sub").textContent = hoy ? `Analista de noticias · último análisis ${hace(hoy.creado)}` : "Analista de noticias";
@@ -206,26 +207,26 @@ function renderAnalista(hoy, b) {
   if (b) {
     html += `<section><h2>Marcador</h2><div class="kpis">
       <div class="kpi"><div class="n">${usd(b.valor)}</div><div class="l">valor en papel (de $500) · le ganó a ${b.le_gano_a}/${b.de} al azar</div></div>
-      <div class="kpi"><div class="n">${b.mov_24h.pct ?? "—"}${b.mov_24h.pct != null ? " %" : ""}</div><div class="l">el precio se movió hacia el analista en 24 h (${b.mov_24h.n} casos)</div></div>
-      <div class="kpi"><div class="n">${b.mov_7d.pct ?? "—"}${b.mov_7d.pct != null ? " %" : ""}</div><div class="l">en 7 días (${b.mov_7d.n} casos)</div></div>
-      <div class="kpi"><div class="n">${b.brier.analista ?? "—"} / ${b.brier.mercado ?? "—"}</div><div class="l">error Brier analista / mercado (menor es mejor, ${b.brier.n} resueltos)</div></div>
+      <div class="kpi"><div class="n">${b.mov_24h?.pct ?? "—"}${b.mov_24h?.pct != null ? " %" : ""}</div><div class="l">el precio se movió hacia el analista en 24 h (${b.mov_24h?.n ?? 0} casos)</div></div>
+      <div class="kpi"><div class="n">${b.mov_7d?.pct ?? "—"}${b.mov_7d?.pct != null ? " %" : ""}</div><div class="l">en 7 días (${b.mov_7d?.n ?? 0} casos)</div></div>
+      <div class="kpi"><div class="n">${b.brier?.analista ?? "—"} / ${b.brier?.mercado ?? "—"}</div><div class="l">error Brier analista / mercado (menor es mejor, ${b.brier?.n} resueltos)</div></div>
       </div></section>`;
   }
   if (hoy) {
-    const filaA = (a) => `<tr><td><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.pregunta)}</a></td>
+    const filaA = (a) => `<tr><td><a href="${urlSegura(a.url)}" target="_blank" rel="noopener">${esc(a.pregunta)}</a></td>
       <td class="num">${pct(a.precio_si)}</td><td class="num">${pct(a.prob_si)}</td><td>${esc(a.confianza)}</td>
       <td>${a.senal ? `<b>${esc(a.lado)}</b>${a.muy_buena ? " ★" : ""}` : "—"}</td>
-      <td>${esc(a.razon)}<br><span class="sub">${(a.fuentes_detalle || []).map((n) => `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.fuente || "fuente")}</a>`).join(" · ")}</span></td></tr>`;
+      <td>${esc(a.razon)}<br><span class="sub">${(a.fuentes_detalle || []).map((n) => `<a href="${urlSegura(n.url)}" target="_blank" rel="noopener">${esc(n.fuente || "fuente")}</a>`).join(" · ")}</span></td></tr>`;
     const al = hoy.alertas || [];
     html += `<section><h2>Oportunidades muy buenas ★</h2>${al.length ? `<p class="sub">Diferencia ≥ 20 puntos, confianza alta, 2+ fuentes distintas y volumen.</p>` : `<p class="sub">Ninguna en el último análisis.</p>`}</section>`;
     html += `<section><h2>Último análisis</h2><div class="scroll"><table><tr><th>Mercado</th><th>Precio</th><th>Analista</th><th>Confianza</th><th>Señal</th><th>Por qué</th></tr>
       ${(hoy.analisis || []).slice().sort((x, y) => Math.abs(y.diferencia) - Math.abs(x.diferencia)).map(filaA).join("")}</table></div></section>`;
   }
   if (b) {
-    html += `<section><h2>Apuestas abiertas (papel)</h2>${b.abiertas.length ? `<div class="scroll"><table><tr><th>Mercado</th><th>Lado</th><th>Entrada</th><th>Ahora</th><th>Monto</th></tr>
-      ${b.abiertas.map(([id, p]) => `<tr><td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.pregunta)}</a></td><td>${esc(p.lado)}</td><td class="num">${p.entrada.toFixed(3)}</td><td class="num">${p.ultimo.toFixed(3)}</td><td class="num">${usd(p.monto)}</td></tr>`).join("")}</table></div>` : `<p class="sub">Ninguna.</p>`}</section>`;
-    html += `<section><h2>Cerradas</h2>${b.cerradas.length ? `<div class="scroll"><table><tr><th>Mercado</th><th>Lado</th><th>Resultado</th><th>Motivo</th></tr>
-      ${b.cerradas.map((c) => `<tr><td>${esc(c.pregunta)}</td><td>${esc(c.lado)}</td><td class="num">${usd(c.pnl)}</td><td>${esc(c.motivo)}</td></tr>`).join("")}</table></div>` : `<p class="sub">Todavía ninguna.</p>`}</section>`;
+    html += `<section><h2>Apuestas abiertas (papel)</h2>${(b.abiertas || []).length ? `<div class="scroll"><table><tr><th>Mercado</th><th>Lado</th><th>Entrada</th><th>Ahora</th><th>Monto</th></tr>
+      ${(b.abiertas || []).map(([id, p]) => `<tr><td><a href="${urlSegura(p.url)}" target="_blank" rel="noopener">${esc(p.pregunta)}</a></td><td>${esc(p.lado)}</td><td class="num">${p.entrada.toFixed(3)}</td><td class="num">${p.ultimo.toFixed(3)}</td><td class="num">${usd(p.monto)}</td></tr>`).join("")}</table></div>` : `<p class="sub">Ninguna.</p>`}</section>`;
+    html += `<section><h2>Cerradas</h2>${(b.cerradas || []).length ? `<div class="scroll"><table><tr><th>Mercado</th><th>Lado</th><th>Resultado</th><th>Motivo</th></tr>
+      ${(b.cerradas || []).map((c) => `<tr><td>${esc(c.pregunta)}</td><td>${esc(c.lado)}</td><td class="num">${usd(c.pnl)}</td><td>${esc(c.motivo)}</td></tr>`).join("")}</table></div>` : `<p class="sub">Todavía ninguna.</p>`}</section>`;
   }
   $("#app").innerHTML = html;
 }

@@ -8,7 +8,7 @@
 import json
 import re
 import xml.etree.ElementTree as ET
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from urllib.parse import quote_plus
 
@@ -23,6 +23,19 @@ RSS = "https://news.google.com/rss/search?q={q}+when:2d&hl=en-US&gl=US&ceid=US:e
 
 _CIRCULAR = re.compile(r"\b(polymarket|kalshi|odds|momios|betting|bettors?|prediction markets?)\b", re.I)
 _TWEETS = re.compile(r"\btweets?\b|#\s*tweets", re.I)
+# Geopolítica: solo para elegir el universo del analista (no cambia las categorías de la arena).
+_GEO = re.compile(r"\b(iran|israel|gaza|ukraine|russia|china|taiwan|venezuela|north korea|airspace|strait|hormuz|"
+                  r"military|sanctions?|nato|missile|troops|invasion|coup|government shutdown|ceasefire|nuclear deal)\b",
+                  re.I)
+
+
+def es_tema(m: dict) -> bool:
+    cat = categorizar(m)
+    if cat in ("politica", "economia"):
+        return True
+    return cat == "otros" and bool(_GEO.search(m.get("question") or ""))
+
+
 _DEPORTES_TAGS = {"sports", "nba", "nfl", "soccer", "esports", "tennis", "nhl", "mlb", "ufc", "cricket", "golf", "f1"}
 
 
@@ -65,7 +78,7 @@ def universo(eventos_raw: list[dict], ahora: datetime, n: int = 25) -> list[dict
             if m.get("bestBid") is None or m.get("bestAsk") is None:
                 continue
             q = m.get("question") or ""
-            if _TWEETS.search(q) or categorizar(m) not in ("politica", "economia"):
+            if _TWEETS.search(q) or not es_tema(m):
                 continue
             p = _precio_si(m)
             if p is None:
@@ -113,6 +126,8 @@ def buscar_noticias(consulta: str, ahora: datetime, horas: int = 48, sesion=None
             hora = parsedate_to_datetime(it.findtext("pubDate") or "")
         except (TypeError, ValueError):
             continue
+        if hora.tzinfo is None:
+            hora = hora.replace(tzinfo=timezone.utc)
         if not titulo or es_circular(titulo) or hora < ahora - timedelta(hours=horas) or hora > ahora:
             continue
         out.append({"titulo": titulo, "fuente": fuente, "hora_iso": hora.isoformat(), "url": it.findtext("link") or ""})

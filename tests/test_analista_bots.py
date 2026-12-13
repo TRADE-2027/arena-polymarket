@@ -118,3 +118,70 @@ def test_control_azar_mismo_tamano(rutas):
         assert all(abs(p["monto"] - 25.0) < 1e-9 for p in lib["posiciones"].values())
         lados |= {p["lado"] for p in lib["posiciones"].values()}
     assert lados == {"SI", "NO"}
+
+
+# --- Revisión final ---
+def test_entra_a_precio_actual_y_salta_si_ya_se_movio(rutas):
+    analisis(rutas, T0, [fila("a", precio=0.40, prob=0.60), fila("b", precio=0.40, prob=0.60)])
+    est = ab.paso(T0 + timedelta(hours=20), Fuente({"a": raw(0.62), "b": raw(0.45)}))
+    pos = est["libro"]["posiciones"]
+    assert "a" not in pos                                    # el mercado ya llegó: no hay ventaja
+    assert abs(pos["b"]["entrada"] - (0.45 + 0.005)) < 1e-9   # entra al precio de ahora, no al del análisis
+    assert est["libro"]["cerradas"] == []
+    assert all("a" not in l["posiciones"] for l in est["azar"])
+
+
+def test_creado_sin_zona_no_truena(rutas):
+    (ab.DIR / "2026-12-13-1400.json").write_text(json.dumps(
+        {"creado": "2026-12-13T14:00:00", "analisis": [fila("a")], "alertas": []}), encoding="utf-8")
+    est = ab.paso(T0 + timedelta(minutes=30), Fuente({"a": raw(0.25)}))
+    assert "a" in est["libro"]["posiciones"]
+
+
+def test_archivo_roto_o_mercado_roto_no_detienen_la_corrida(rutas):
+    (ab.DIR / "2026-12-13-1500.json").write_text("{no es json", encoding="utf-8")
+    analisis(rutas, T0, [fila("a"), fila("b")])
+
+    class Rara(Fuente):
+        def mercado(self, mid):
+            if mid == "a":
+                raise ValueError("respuesta no JSON")
+            return super().mercado(mid)
+    est = ab.paso(T0 + timedelta(hours=1, minutes=30), Rara({"b": raw(0.25)}))
+    assert "b" in est["libro"]["posiciones"]
+
+
+def test_libro_vacio_no_cierra_en_falso(rutas):
+    analisis(rutas, T0, [fila("a", precio=0.25, prob=0.45)])
+    ab.paso(T0 + timedelta(minutes=30), Fuente({"a": raw(0.25)}))
+    vacio = raw(0.25)
+    vacio.update(bestBid=0.0, bestAsk=1.0)                   # sin libro: el medio sería 0.5
+    est = ab.paso(T0 + timedelta(hours=2), Fuente({"a": vacio}))
+    assert "a" in est["libro"]["posiciones"]
+
+
+def test_control_solo_abre_si_el_bot_abrio(rutas):
+    analisis(rutas, T0, [fila("a", tasa=0.0, precio=0.25, prob=0.45)])
+    casi = raw(0.999)                                        # compra ≥ 1: el bot no entra
+    est = ab.paso(T0 + timedelta(minutes=30), Fuente({"a": casi}))
+    assert est["libro"]["posiciones"] == {} and all(l["posiciones"] == {} for l in est["azar"])
+
+
+def test_brier_sin_tope_de_8_dias_y_medicion_permanente(rutas):
+    analisis(rutas, T0, [fila("a", precio=0.6, prob=0.8, senal=False)])
+    f = Fuente({"a": raw(0.7)})
+    ab.paso(T0 + timedelta(minutes=30), f)
+    ab.paso(T0 + timedelta(days=8), f)                        # mide 24 h y 7 d
+    est = ab.paso(T0 + timedelta(days=40), Fuente({"a": raw(1.0, closed=True, precios='["1", "0"]')}))
+    assert len(est["brier"]) == 1
+    p = ab.panel(est)
+    assert p["mov_24h"]["n"] == 1 and p["mov_7d"]["n"] == 1   # lo medido no se pierde al resolverse
+
+
+def test_un_registro_por_mercado_por_dia(rutas):
+    analisis(rutas, T0, [fila("a", senal=False)])
+    f = Fuente({"a": raw(0.25)})
+    ab.paso(T0 + timedelta(minutes=30), f)
+    analisis(rutas, T0 + timedelta(hours=12), [fila("a", senal=False)])
+    est = ab.paso(T0 + timedelta(hours=12, minutes=30), f)
+    assert len(est["seguimiento"]["a"]) == 1

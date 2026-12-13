@@ -17,10 +17,19 @@ def ev(id, titulo, ms, dias=20, vol=100000, tags=()):
             "tags": [{"slug": t} for t in tags], "markets": ms}
 
 
-def test_categorizar_geopolitica():
-    assert categorizar({"question": "Iran full airspace closure by January?"}) == "politica"
-    assert categorizar({"question": "Israel x Iran ceasefire continues through March?"}) == "politica"
-    assert categorizar({"question": "Strait of Hormuz traffic returns to normal?"}) == "politica"
+def test_tema_geopolitica_sin_cambiar_categorias_de_la_arena():
+    assert nt.es_tema({"question": "Iran full airspace closure by January?"})
+    assert nt.es_tema({"question": "Strait of Hormuz traffic returns to normal?"})
+    assert nt.es_tema({"question": "Fed rate cut in January?"})
+    assert not nt.es_tema({"question": "Will Bitcoin hit $200k?"})
+    assert categorizar({"question": "Will Hollywood writers strikes end?"}) == "otros"   # la arena no cambia
+    assert categorizar({"question": "Iran full airspace closure by January?"}) == "otros"
+
+
+def test_noticia_sin_zona_horaria():
+    rss = RSS.replace("Sat, 13 Dec 2026 08:10:00 GMT", "Sat, 13 Dec 2026 08:10:00 -0000")
+    n = nt.buscar_noticias("x", AHORA, sesion=Ses(rss))
+    assert [x["fuente"] for x in n] == ["AP", "Reuters"]
 
 
 def test_universo_filtra():

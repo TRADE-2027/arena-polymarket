@@ -22,7 +22,9 @@ SPREAD = 0.005
 TAM = 0.05
 TAM_ALTA = 0.10
 VIGENCIA = timedelta(hours=24)
-DIAS_SEGUIMIENTO = 8
+UMBRAL = 0.10            # misma regla que el analista: ventaja mínima al precio de AHORA
+SPREAD_MAX = 0.20        # libro más abierto que esto = sin libro real: se usa el último precio
+HORAS_ENTRE_MEDICIONES = 20
 N_AZAR = 20
 
 
@@ -37,7 +39,12 @@ def _libro():
 
 def _estado_nuevo(ahora):
     return {"inicio": ahora.isoformat(), "libro": _libro(), "azar": [_libro() for _ in range(N_AZAR)],
-            "seguimiento": {}, "brier": [], "usados": [], "precios": {}}
+            "seguimiento": {}, "historial": [], "brier": [], "usados": [], "precios": {}}
+
+
+def _fecha(txt: str) -> datetime:
+    d = datetime.fromisoformat(txt)
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
 
 
 def _valor(lib) -> float:
@@ -50,7 +57,8 @@ def _costo(p: float, tasa: float) -> float:
 
 def _precio(raw: dict):
     try:
-        if raw.get("bestBid") is not None and raw.get("bestAsk") is not None:
+        bid, ask = raw.get("bestBid"), raw.get("bestAsk")
+        if bid is not None and ask is not None and 0 < float(ask) - float(bid) <= SPREAD_MAX:
             return (float(raw["bestBid"]) + float(raw["bestAsk"])) / 2
         v = raw.get("outcomePrices")
         v = json.loads(v) if isinstance(v, str) else v
@@ -61,20 +69,21 @@ def _precio(raw: dict):
 
 def _abrir(lib, fila, lado, base_valor, ahora, archivo):
     if fila["mercado_id"] in lib["posiciones"]:
-        return
+        return False
     p_si = fila["precio_si"]
     precio = p_si if lado == "SI" else 1 - p_si
     compra = precio + _costo(precio, fila.get("tasa") or 0.0)
     if compra >= 1.0:
-        return
+        return False
     monto = min(base_valor * (TAM_ALTA if fila["confianza"] == "alta" else TAM), lib["efectivo"])
     if monto < 1:
-        return
+        return False
     lib["efectivo"] -= monto
     lib["posiciones"][fila["mercado_id"]] = {
         "lado": lado, "acciones": monto / compra, "entrada": compra, "monto": monto, "ultimo": precio,
         "abre": ahora.isoformat(), "pregunta": fila["pregunta"], "url": fila.get("url", ""),
         "prob": fila["prob_si"], "tasa": fila.get("tasa") or 0.0, "analisis": archivo}
+    return True
 
 
 def _cerrar(lib, mid, precio_salida, ahora, motivo, restar_costo=True):
@@ -95,15 +104,17 @@ def _lado_azar(k: int, mid: str, archivo: str) -> str:
 
 
 def _ultimo_analisis(ahora):
-    archivos = sorted(DIR.glob("2*.json"))
-    if not archivos:
-        return None, None
-    a = archivos[-1]
-    d = json.loads(a.read_text(encoding="utf-8"))
-    creado = datetime.fromisoformat(d["creado"])
-    if ahora - creado > VIGENCIA or creado > ahora:
-        return None, None
-    return a.name, d
+    for a in sorted(DIR.glob("2*.json"), reverse=True):
+        try:
+            d = json.loads(a.read_text(encoding="utf-8"))
+            creado = _fecha(d["creado"])
+            d["creado"] = creado.isoformat()
+        except (OSError, ValueError, KeyError, TypeError):
+            continue                                   # archivo roto: se salta, no detiene la corrida
+        if ahora - creado > VIGENCIA or creado > ahora:
+            return None, None
+        return a.name, d
+    return None, None
 
 
 def _hacia(prob, precio0, p) -> bool:
@@ -114,33 +125,51 @@ def paso(ahora: datetime | None = None, fuente=None) -> dict:
     ahora = ahora or datetime.now(timezone.utc)
     fuente = fuente or FuenteApi()
     est = json.loads(RUTA.read_text(encoding="utf-8")) if RUTA.exists() else _estado_nuevo(ahora)
+    est.setdefault("historial", [])
     libros = [est["libro"]] + est["azar"]
 
-    # 1) Análisis nuevo: abrir señales y empezar a medir todos sus mercados
+    crudos = {}
+
+    def leer(mid):
+        if mid not in crudos:
+            try:
+                raw = fuente.mercado(mid)
+                crudos[mid] = (raw, api.parse_mercado(raw) if raw else None)
+            except Exception:                          # API caída o respuesta rara: solo este mercado
+                crudos[mid] = (None, None)
+        return crudos[mid]
+
+    # 1) Análisis nuevo: abrir señales al precio de AHORA y empezar a medir sus mercados
     archivo, an = _ultimo_analisis(ahora)
     vigente = {}
     if an:
-        vigente = {f["mercado_id"]: f for f in an.get("analisis", [])}
+        vigente = {f["mercado_id"]: f for f in an.get("analisis", []) if isinstance(f, dict) and "mercado_id" in f}
         if archivo not in est["usados"]:
-            est["usados"].append(archivo)
+            est["usados"] = (est["usados"] + [archivo])[-60:]
             bases = [_valor(l) for l in libros]
-            for f in an.get("analisis", []):
-                est["seguimiento"].setdefault(f["mercado_id"], []).append(
-                    {"t": an["creado"], "prob": f["prob_si"], "precio0": f["precio_si"],
-                     "pregunta": f["pregunta"], "mov_24h": None, "mov_7d": None})
-                if f.get("senal") and f.get("lado"):
-                    _abrir(est["libro"], f, f["lado"], bases[0], ahora, archivo)
+            for mid, f in vigente.items():
+                filas = est["seguimiento"].setdefault(mid, [])
+                if not filas or _fecha(an["creado"]) - _fecha(filas[-1]["t"]) >= timedelta(hours=HORAS_ENTRE_MEDICIONES):
+                    filas.append({"t": an["creado"], "prob": f["prob_si"], "precio0": f["precio_si"],
+                                  "pregunta": f["pregunta"], "mov_24h": None, "mov_7d": None})
+                if not (f.get("senal") and f.get("lado")):
+                    continue
+                raw, m = leer(mid)
+                p = _precio(raw) if (m is not None and not m.cerrado) else None
+                if p is None:
+                    continue
+                dif = f["prob_si"] - p
+                if abs(dif) <= UMBRAL or ("SI" if dif > 0 else "NO") != f["lado"]:
+                    continue                           # el mercado ya se movió: no queda ventaja
+                ahora_f = {**f, "precio_si": p}
+                if _abrir(est["libro"], ahora_f, f["lado"], bases[0], ahora, archivo):
                     for k, lib in enumerate(est["azar"]):
-                        _abrir(lib, f, _lado_azar(k, f["mercado_id"], archivo), bases[k + 1], ahora, archivo)
+                        _abrir(lib, ahora_f, _lado_azar(k, mid, archivo), bases[k + 1], ahora, archivo)
 
     # 2) Revisar mercados abiertos y en seguimiento
     ids = set(est["seguimiento"]) | {m for l in libros for m in l["posiciones"]}
     for mid in sorted(ids):
-        try:
-            raw = fuente.mercado(mid)
-        except api.ApiError:
-            continue
-        m = api.parse_mercado(raw) if raw else None
+        raw, m = leer(mid)
         if m is None:
             continue
         if m.cerrado:
@@ -151,43 +180,39 @@ def paso(ahora: datetime | None = None, fuente=None) -> dict:
                 if mid in lib["posiciones"]:
                     lado = lib["posiciones"][mid]["lado"]
                     _cerrar(lib, mid, pago if lado == "SI" else 1 - pago, ahora, "resolucion", restar_costo=False)
-            for s in est["seguimiento"].pop(mid, []):
-                est["brier"].append({"mercado_id": mid, "pregunta": s["pregunta"], "t": s["t"], "prob": s["prob"],
-                                     "precio": s["precio0"], "resultado": pago,
-                                     "b_analista": round((s["prob"] - pago) ** 2, 6),
-                                     "b_mercado": round((s["precio0"] - pago) ** 2, 6)})
+            for s_ in est["seguimiento"].pop(mid, []):
+                est["historial"].append({**s_, "mercado_id": mid, "resultado": pago})
+                est["brier"].append({"mercado_id": mid, "pregunta": s_["pregunta"], "t": s_["t"], "prob": s_["prob"],
+                                     "precio": s_["precio0"], "resultado": pago,
+                                     "b_analista": round((s_["prob"] - pago) ** 2, 6),
+                                     "b_mercado": round((s_["precio0"] - pago) ** 2, 6)})
             continue
         p = _precio(raw)
         if p is None:
             continue
         est["precios"][mid] = p
-        for s in est["seguimiento"].get(mid, []):
-            edad = ahora - datetime.fromisoformat(s["t"])
-            if s["mov_24h"] is None and edad >= timedelta(hours=24):
-                s["mov_24h"] = _hacia(s["prob"], s["precio0"], p)
-            if s["mov_7d"] is None and edad >= timedelta(days=7):
-                s["mov_7d"] = _hacia(s["prob"], s["precio0"], p)
+        for s_ in est["seguimiento"].get(mid, []):
+            edad = ahora - _fecha(s_["t"])
+            if s_["mov_24h"] is None and edad >= timedelta(hours=24):
+                s_["mov_24h"] = _hacia(s_["prob"], s_["precio0"], p)
+            if s_["mov_7d"] is None and edad >= timedelta(days=7):
+                s_["mov_7d"] = _hacia(s_["prob"], s_["precio0"], p)
+        pos = est["libro"]["posiciones"].get(mid)
         for lib in libros:
-            pos = lib["posiciones"].get(mid)
-            if not pos:
-                continue
-            pos["ultimo"] = p if pos["lado"] == "SI" else 1 - p
-            f = vigente.get(mid)
-            if lib is est["libro"] and f is not None:
-                cruzo = f["prob_si"] <= p if pos["lado"] == "SI" else f["prob_si"] >= p
-                if cruzo:
-                    _cerrar(lib, mid, pos["ultimo"], ahora, "estimacion_cruzo")
-    # Seguimiento viejo ya medido a 7 días y sin resolver: se deja de consultar
-    for mid in list(est["seguimiento"]):
-        est["seguimiento"][mid] = [s for s in est["seguimiento"][mid]
-                                   if ahora - datetime.fromisoformat(s["t"]) <= timedelta(days=DIAS_SEGUIMIENTO)]
-        if not est["seguimiento"][mid]:
-            del est["seguimiento"][mid]
-    for lib in est["azar"]:          # el control al azar sale cuando sale el bot principal
-        for mid in list(lib["posiciones"]):
-            if mid not in est["libro"]["posiciones"] and any(
-                    c["mercado_id"] == mid and c["motivo"] == "estimacion_cruzo" for c in est["libro"]["cerradas"]):
-                _cerrar(lib, mid, lib["posiciones"][mid]["ultimo"], ahora, "estimacion_cruzo")
+            if mid in lib["posiciones"]:
+                q = lib["posiciones"][mid]
+                q["ultimo"] = p if q["lado"] == "SI" else 1 - p
+        f = vigente.get(mid)
+        if pos and f is not None:
+            cruzo = f["prob_si"] <= p if pos["lado"] == "SI" else f["prob_si"] >= p
+            if cruzo:                                       # el bot sale; sus controles al azar salen con él
+                origen = pos["analisis"]
+                _cerrar(est["libro"], mid, pos["ultimo"], ahora, "estimacion_cruzo")
+                for lib in est["azar"]:
+                    q = lib["posiciones"].get(mid)
+                    if q and q["analisis"] == origen:
+                        _cerrar(lib, mid, q["ultimo"], ahora, "estimacion_cruzo")
+    est["precios"] = {k: v for k, v in est["precios"].items() if k in ids}
 
     est["actualizado"] = ahora.isoformat()
     RUTA.parent.mkdir(parents=True, exist_ok=True)
@@ -202,14 +227,14 @@ def _pct(xs):
 
 
 def panel(est) -> dict:
-    segs = [s for v in est["seguimiento"].values() for s in v]
-    hist = segs + [{"mov_24h": None, "mov_7d": None}]
+    hist = [s for v in est["seguimiento"].values() for s in v] + est.get("historial", [])
     br = est["brier"]
     v = _valor(est["libro"])
     azar = sorted(_valor(l) for l in est["azar"])
     return {"actualizado": est.get("actualizado"), "inicio": est["inicio"], "valor": round(v, 2),
             "azar_valores": [round(x, 2) for x in azar], "le_gano_a": sum(1 for x in azar if x < v), "de": len(azar),
             "mov_24h": _pct([s["mov_24h"] for s in hist]), "mov_7d": _pct([s["mov_7d"] for s in hist]),
+            "mercados_medidos": len(set(est["seguimiento"]) | {s["mercado_id"] for s in est.get("historial", [])}),
             "brier": {"n": len(br), "analista": round(sum(b["b_analista"] for b in br) / len(br), 4) if br else None,
                       "mercado": round(sum(b["b_mercado"] for b in br) / len(br), 4) if br else None,
                       "ultimos": br[-15:][::-1]},
