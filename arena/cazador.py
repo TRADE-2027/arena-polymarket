@@ -132,3 +132,58 @@ def correr_cazador(bots, mercados, series, t_ini: int, t_fin: int, paso: int = H
             al_paso(t, libros)
         t += paso
     return libros
+
+
+# --- ¿Suerte o habilidad? Control al azar DENTRO del mismo universo post-final ---------------
+import hashlib  # noqa: E402
+
+from .suerte import COMUNES, color, prueba_sin_top3  # noqa: E402
+from .simulador import CAPITAL_INICIAL, Bot  # noqa: E402
+
+P_FAVORITO_AZAR = 0.85
+
+
+def azar_final(params, v: VistaMercado):
+    """Control: tras el final, si hay favorito claro (≥ 0.85), entra al azar comprando el favorito."""
+    p = v.precio()
+    if p is None or not v.ya_termino():
+        return None
+    h = hashlib.md5(f"{params['semilla']}|{v.mercado.id}|{v.t}".encode()).digest()
+    if int.from_bytes(h[:8], "big") / 2**64 >= params["p_entrada"]:
+        return None
+    if p >= P_FAVORITO_AZAR:
+        return "SI"
+    if 1 - p >= P_FAVORITO_AZAR:
+        return "NO"
+    return None
+
+
+FAMILIAS["azar_final"] = azar_final
+
+
+def _oportunidades(mercados, series, t_ini, t_fin, paso):
+    total = 0
+    for m in mercados:
+        s = series.get(m.id) or []
+        if not s or m.termino_en is None:
+            continue
+        a, b = max(t_ini, m.termino_en.timestamp(), s[0].t), min(t_fin, _fin_mercado(m))
+        if b > a:
+            total += int((b - a) // paso) + 1
+    return total
+
+
+def evaluar_cazador(bot, libro, mercados, series, t_ini, t_fin, n_aleatorios=100, paso=H,
+                    factor_costo=1.0) -> dict:
+    pnl = valor(libro) - CAPITAL_INICIAL
+    p_entrada = min(1.0, max(1e-6, libro.n_entradas / max(1, _oportunidades(mercados, series, t_ini, t_fin, paso))))
+    base = {k: bot.params.get(k, 0.0) for k in COMUNES}
+    azar = [Bot(f"azar{k}", "azar_final", {**base, "p_entrada": p_entrada, "semilla": k}, [], 0, "")
+            for k in range(n_aleatorios)]
+    libs = correr_cazador(azar, mercados, series, t_ini, t_fin, paso, factor_costo)
+    pnls = [valor(libs[b.id]) - CAPITAL_INICIAL for b in azar]
+    percentil = sum(1 for x in pnls if x < pnl) / len(pnls) if pnls else 0.0
+    sin3, sigue = prueba_sin_top3(libro.cerradas)
+    return {"percentil": round(percentil, 4), "color": color(percentil, len(libro.cerradas)),
+            "n_cerradas": len(libro.cerradas), "pnl": round(pnl, 2), "pnl_sin_top3": sin3,
+            "sigue_ganando_sin_top3": sigue, "le_gano_a": sum(1 for x in pnls if x < pnl), "de": len(pnls)}

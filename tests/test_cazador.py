@@ -91,3 +91,27 @@ def test_precio_viejo_no_entra():
     s = serie(0.97, 0.97, paso=H)          # último precio a la hora 1
     lib = correr_cazador([bot()], [m], {"m1": s}, 0, 10 * H)["c1"]
     assert lib.n_entradas == 0
+
+
+def test_azar_final_solo_post_final():
+    from arena.cazador import azar_final
+    from arena.vista import VistaMercado
+    p = {"p_entrada": 1.0, "semilla": 1}
+    antes = VistaMercado(mk(termino=5), serie(*[0.97] * 12, paso=H), 3 * H)
+    despues = VistaMercado(mk(termino=2), serie(*[0.97] * 12, paso=H), 3 * H)
+    reñido = VistaMercado(mk(termino=2), serie(*[0.6] * 12, paso=H), 3 * H)
+    assert azar_final(p, antes) is None
+    assert azar_final(p, despues) == "SI"          # compra el favorito
+    assert azar_final(p, reñido) is None           # sin favorito claro (≥ 0.85) no entra
+    assert azar_final({"p_entrada": 0.0, "semilla": 1}, despues) is None
+
+
+def test_evaluar_cazador_campos():
+    from arena.cazador import evaluar_cazador
+    ms = [mk(id=f"m{i}", ev=f"e{i}", resuelto=(i % 2 == 0)) for i in range(6)]
+    ss = {m.id: serie(*[0.97] * 12, paso=H) for m in ms}
+    b = bot()
+    lib = correr_cazador([b], ms, ss, 0, 11 * H)["c1"]
+    r = evaluar_cazador(b, lib, ms, ss, 0, 11 * H, n_aleatorios=10)
+    assert {"percentil", "color", "n_cerradas", "pnl", "le_gano_a", "de"} <= set(r)
+    assert r["de"] == 10 and r["color"] == "gris"
