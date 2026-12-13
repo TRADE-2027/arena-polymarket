@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T05:08:36+00:00",
+ "actualizado": "2026-12-13T05:11:48+00:00",
  "fase": "en_vivo",
  "inicio_vivo": "2026-12-13T05:08",
  "aviso_sesgos": [
@@ -7,49 +7,6 @@
   "En vivo hasta el 2-ene solo cierran mercados cortos o ventas anticipadas: favorece a bots de corto plazo."
  ],
  "bots": [
-  {
-   "id": "cier-g6-cf8ebc",
-   "familia": "cierre_cercano",
-   "params": {
-    "tam_pct": 0.0713,
-    "max_abiertas": 4,
-    "tomar_ganancia": 0.3057,
-    "cortar_perdida": 0.6953,
-    "horas_max": 2000,
-    "horas_cierre": 113.1512,
-    "p_min": 0.8581
-   },
-   "padres": [
-    "cier-g5-8da010"
-   ],
-   "generacion": 6,
-   "nacido": "2026-04-27 00:00",
-   "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 500.0,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797138516,
-     500.0
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.11,
-    "color": "gris",
-    "n_cerradas": 0,
-    "pnl": 0.0,
-    "pnl_sin_top3": 0,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 11,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 0,
-   "abiertas": [],
-   "ultimas_cerradas": []
-  },
   {
    "id": "cier-g5-6e6981",
    "familia": "cierre_cercano",
@@ -68,29 +25,69 @@
    "generacion": 5,
    "nacido": "2026-05-31 15:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 500.0,
+   "valor": 498.87,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
     [
      1797138516,
      500.0
+    ],
+    [
+     1797138708,
+     498.87
     ]
    ],
    "suerte": {
-    "percentil": 0.11,
+    "percentil": 0.14,
     "color": "gris",
     "n_cerradas": 0,
-    "pnl": 0.0,
+    "pnl": -1.13,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 11,
+    "le_gano_a": 14,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 0,
-   "abiertas": [],
+   "n_entradas": 5,
+   "abiertas": [
+    {
+     "mercado": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+     "lado": "SI",
+     "entrada": 0.905,
+     "monto": 10.0,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "No change in Bank of England’s interest rates after December 2026 meeting?",
+     "lado": "NO",
+     "entrada": 0.867,
+     "monto": 10.0,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "Next Claude Opus (5.6+) released by December 15, 2026?",
+     "lado": "NO",
+     "entrada": 0.89,
+     "monto": 9.99,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+     "lado": "NO",
+     "entrada": 0.97,
+     "monto": 9.99,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "Clippers vs. Spurs",
+     "lado": "NO",
+     "entrada": 0.815,
+     "monto": 9.98,
+     "abre": "2026-12-13 05:11"
+    }
+   ],
    "ultimas_cerradas": []
   },
   {
@@ -111,72 +108,83 @@
    "generacion": 4,
    "nacido": "2026-05-31 15:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 500.0,
+   "valor": 498.43,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
     [
      1797138516,
      500.0
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.11,
-    "color": "gris",
-    "n_cerradas": 0,
-    "pnl": 0.0,
-    "pnl_sin_top3": 0,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 11,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 0,
-   "abiertas": [],
-   "ultimas_cerradas": []
-  },
-  {
-   "id": "cier-g4-5e9953",
-   "familia": "cierre_cercano",
-   "params": {
-    "tam_pct": 0.0439,
-    "max_abiertas": 5,
-    "tomar_ganancia": 0.1821,
-    "cortar_perdida": 0.6715,
-    "horas_max": 2000,
-    "horas_cierre": 114.0856,
-    "p_min": 0.8488
-   },
-   "padres": [
-    "cier-g3-b7e99a"
-   ],
-   "generacion": 4,
-   "nacido": "2026-01-27 00:00",
-   "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 500.0,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
+    ],
     [
-     1797138516,
-     500.0
+     1797138708,
+     498.43
     ]
    ],
    "suerte": {
-    "percentil": 0.11,
+    "percentil": 0.14,
     "color": "gris",
     "n_cerradas": 0,
-    "pnl": 0.0,
+    "pnl": -1.57,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 11,
+    "le_gano_a": 14,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 0,
-   "abiertas": [],
+   "n_entradas": 7,
+   "abiertas": [
+    {
+     "mercado": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+     "lado": "SI",
+     "entrada": 0.905,
+     "monto": 10.0,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "Next Claude Opus (5.6+) released by December 15, 2026?",
+     "lado": "NO",
+     "entrada": 0.89,
+     "monto": 10.0,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+     "lado": "NO",
+     "entrada": 0.97,
+     "monto": 9.99,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "Clippers vs. Spurs",
+     "lado": "NO",
+     "entrada": 0.815,
+     "monto": 9.99,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "Bears vs. Dolphins",
+     "lado": "SI",
+     "entrada": 0.945,
+     "monto": 9.98,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "US x Iran effective ceasefire continues through December 15, 2026?",
+     "lado": "SI",
+     "entrada": 0.89,
+     "monto": 9.98,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "Will AFC Bournemouth win on 2026-12-13?",
+     "lado": "NO",
+     "entrada": 0.845,
+     "monto": 9.97,
+     "abre": "2026-12-13 05:11"
+    }
+   ],
    "ultimas_cerradas": []
   },
   {
@@ -197,29 +205,221 @@
    "generacion": 5,
    "nacido": "2026-05-31 15:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 500.0,
+   "valor": 497.67,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
     [
      1797138516,
      500.0
+    ],
+    [
+     1797138708,
+     497.67
     ]
    ],
    "suerte": {
-    "percentil": 0.11,
+    "percentil": 0.14,
     "color": "gris",
     "n_cerradas": 0,
-    "pnl": 0.0,
+    "pnl": -2.33,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 11,
+    "le_gano_a": 14,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 0,
-   "abiertas": [],
+   "n_entradas": 4,
+   "abiertas": [
+    {
+     "mercado": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+     "lado": "SI",
+     "entrada": 0.905,
+     "monto": 26.4,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "No change in Bank of England’s interest rates after December 2026 meeting?",
+     "lado": "NO",
+     "entrada": 0.867,
+     "monto": 26.37,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "Next Claude Opus (5.6+) released by December 15, 2026?",
+     "lado": "NO",
+     "entrada": 0.89,
+     "monto": 26.34,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+     "lado": "NO",
+     "entrada": 0.97,
+     "monto": 26.31,
+     "abre": "2026-12-13 05:11"
+    }
+   ],
+   "ultimas_cerradas": []
+  },
+  {
+   "id": "cier-g4-5e9953",
+   "familia": "cierre_cercano",
+   "params": {
+    "tam_pct": 0.0439,
+    "max_abiertas": 5,
+    "tomar_ganancia": 0.1821,
+    "cortar_perdida": 0.6715,
+    "horas_max": 2000,
+    "horas_cierre": 114.0856,
+    "p_min": 0.8488
+   },
+   "padres": [
+    "cier-g3-b7e99a"
+   ],
+   "generacion": 4,
+   "nacido": "2026-01-27 00:00",
+   "etiqueta": "en prueba (no aprobó historial)",
+   "valor": 497.62,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797138516,
+     500.0
+    ],
+    [
+     1797138708,
+     497.62
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.14,
+    "color": "gris",
+    "n_cerradas": 0,
+    "pnl": -2.38,
+    "pnl_sin_top3": 0,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 14,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 5,
+   "abiertas": [
+    {
+     "mercado": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+     "lado": "SI",
+     "entrada": 0.905,
+     "monto": 21.95,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "Next Claude Opus (5.6+) released by December 15, 2026?",
+     "lado": "NO",
+     "entrada": 0.89,
+     "monto": 21.93,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+     "lado": "NO",
+     "entrada": 0.97,
+     "monto": 21.91,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "Bears vs. Dolphins",
+     "lado": "SI",
+     "entrada": 0.945,
+     "monto": 21.89,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "US x Iran effective ceasefire continues through December 15, 2026?",
+     "lado": "SI",
+     "entrada": 0.89,
+     "monto": 21.87,
+     "abre": "2026-12-13 05:11"
+    }
+   ],
+   "ultimas_cerradas": []
+  },
+  {
+   "id": "cier-g6-cf8ebc",
+   "familia": "cierre_cercano",
+   "params": {
+    "tam_pct": 0.0713,
+    "max_abiertas": 4,
+    "tomar_ganancia": 0.3057,
+    "cortar_perdida": 0.6953,
+    "horas_max": 2000,
+    "horas_cierre": 113.1512,
+    "p_min": 0.8581
+   },
+   "padres": [
+    "cier-g5-8da010"
+   ],
+   "generacion": 6,
+   "nacido": "2026-04-27 00:00",
+   "etiqueta": "en prueba (no aprobó historial)",
+   "valor": 496.93,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797138516,
+     500.0
+    ],
+    [
+     1797138708,
+     496.93
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.14,
+    "color": "gris",
+    "n_cerradas": 0,
+    "pnl": -3.07,
+    "pnl_sin_top3": 0,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 14,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 4,
+   "abiertas": [
+    {
+     "mercado": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+     "lado": "SI",
+     "entrada": 0.905,
+     "monto": 35.65,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "Next Claude Opus (5.6+) released by December 15, 2026?",
+     "lado": "NO",
+     "entrada": 0.89,
+     "monto": 35.59,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+     "lado": "NO",
+     "entrada": 0.97,
+     "monto": 35.54,
+     "abre": "2026-12-13 05:11"
+    },
+    {
+     "mercado": "Bears vs. Dolphins",
+     "lado": "SI",
+     "entrada": 0.945,
+     "monto": 35.48,
+     "abre": "2026-12-13 05:11"
+    }
+   ],
    "ultimas_cerradas": []
   }
  ],
@@ -327,7 +527,308 @@
   }
  ],
  "aprobados": [],
- "senales": [],
+ "senales": [
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g6-cf8ebc",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+   "mercado_id": "5673503",
+   "monto": 35.65,
+   "precio": 0.885,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g6-cf8ebc",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Next Claude Opus (5.6+) released by December 15, 2026?",
+   "mercado_id": "7181819",
+   "monto": 35.59,
+   "precio": 0.87,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g6-cf8ebc",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+   "mercado_id": "7403844",
+   "monto": 35.54,
+   "precio": 0.95,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g6-cf8ebc",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Bears vs. Dolphins",
+   "mercado_id": "7442363",
+   "monto": 35.48,
+   "precio": 0.925,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-6e6981",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+   "mercado_id": "5673503",
+   "monto": 10.0,
+   "precio": 0.885,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-6e6981",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "No change in Bank of England’s interest rates after December 2026 meeting?",
+   "mercado_id": "5727013",
+   "monto": 10.0,
+   "precio": 0.847,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-6e6981",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Next Claude Opus (5.6+) released by December 15, 2026?",
+   "mercado_id": "7181819",
+   "monto": 9.99,
+   "precio": 0.87,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-6e6981",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+   "mercado_id": "7403844",
+   "monto": 9.99,
+   "precio": 0.95,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-6e6981",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Clippers vs. Spurs",
+   "mercado_id": "7442272",
+   "monto": 9.98,
+   "precio": 0.795,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+   "mercado_id": "5673503",
+   "monto": 10.0,
+   "precio": 0.885,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Next Claude Opus (5.6+) released by December 15, 2026?",
+   "mercado_id": "7181819",
+   "monto": 10.0,
+   "precio": 0.87,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+   "mercado_id": "7403844",
+   "monto": 9.99,
+   "precio": 0.95,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Clippers vs. Spurs",
+   "mercado_id": "7442272",
+   "monto": 9.99,
+   "precio": 0.795,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Bears vs. Dolphins",
+   "mercado_id": "7442363",
+   "monto": 9.98,
+   "precio": 0.925,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "US x Iran effective ceasefire continues through December 15, 2026?",
+   "mercado_id": "7488574",
+   "monto": 9.98,
+   "precio": 0.87,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will AFC Bournemouth win on 2026-12-13?",
+   "mercado_id": "7607117",
+   "monto": 9.97,
+   "precio": 0.825,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-5e9953",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+   "mercado_id": "5673503",
+   "monto": 21.95,
+   "precio": 0.885,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-5e9953",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Next Claude Opus (5.6+) released by December 15, 2026?",
+   "mercado_id": "7181819",
+   "monto": 21.93,
+   "precio": 0.87,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-5e9953",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+   "mercado_id": "7403844",
+   "monto": 21.91,
+   "precio": 0.95,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-5e9953",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Bears vs. Dolphins",
+   "mercado_id": "7442363",
+   "monto": 21.89,
+   "precio": 0.925,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-5e9953",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "US x Iran effective ceasefire continues through December 15, 2026?",
+   "mercado_id": "7488574",
+   "monto": 21.87,
+   "precio": 0.87,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-b572f3",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+   "mercado_id": "5673503",
+   "monto": 26.4,
+   "precio": 0.885,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-b572f3",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "No change in Bank of England’s interest rates after December 2026 meeting?",
+   "mercado_id": "5727013",
+   "monto": 26.37,
+   "precio": 0.847,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-b572f3",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Next Claude Opus (5.6+) released by December 15, 2026?",
+   "mercado_id": "7181819",
+   "monto": 26.34,
+   "precio": 0.87,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-b572f3",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+   "mercado_id": "7403844",
+   "monto": 26.31,
+   "precio": 0.95,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  }
+ ],
  "graduacion": {
   "fecha": "2027-01-02",
   "resultado": null

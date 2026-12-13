@@ -100,78 +100,383 @@
  ],
  "libros": {
   "cier-g6-cf8ebc": {
-   "efectivo": 500.0,
-   "posiciones": {},
+   "efectivo": 357.7348500255836,
+   "posiciones": {
+    "5673503": {
+     "lado": "SI",
+     "acciones": 39.392265193370164,
+     "entrada": 0.905,
+     "monto": 35.65,
+     "t_abre": 1797138708,
+     "event_id": "1185010",
+     "ultimo": 0.885,
+     "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?"
+    },
+    "7181819": {
+     "lado": "NO",
+     "acciones": 39.99306362902726,
+     "entrada": 0.89,
+     "monto": 35.59382662983426,
+     "t_abre": 1797138708,
+     "event_id": "1071679",
+     "ultimo": 0.87,
+     "pregunta": "Next Claude Opus (5.6+) released by December 15, 2026?"
+    },
+    "7403844": {
+     "lado": "NO",
+     "acciones": 36.654766911912596,
+     "entrada": 0.9695,
+     "monto": 35.53679652109926,
+     "t_abre": 1797138708,
+     "event_id": "1373408",
+     "ultimo": 0.9495,
+     "pregunta": "Another NVIDIA board member announced resignation or removal by December 15, 2026?"
+    },
+    "7442363": {
+     "lado": "SI",
+     "acciones": 37.54976383437341,
+     "entrada": 0.9450000000000001,
+     "monto": 35.484526823482874,
+     "t_abre": 1797138708,
+     "event_id": "1477102",
+     "ultimo": 0.925,
+     "pregunta": "Bears vs. Dolphins"
+    }
+   },
    "cerradas": [],
    "curva": [
     [
      1797138516,
      500.0
+    ],
+    [
+     1797138708,
+     496.93
     ]
    ],
    "muerto": null,
-   "n_entradas": 0,
-   "operados": []
+   "n_entradas": 4,
+   "operados": [
+    "5673503",
+    "7181819",
+    "7403844",
+    "7442363"
+   ]
   },
   "cier-g5-6e6981": {
-   "efectivo": 500.0,
-   "posiciones": {},
+   "efectivo": 450.04462315564797,
+   "posiciones": {
+    "5673503": {
+     "lado": "SI",
+     "acciones": 11.049723756906078,
+     "entrada": 0.905,
+     "monto": 10.0,
+     "t_abre": 1797138708,
+     "event_id": "1185010",
+     "ultimo": 0.885,
+     "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?"
+    },
+    "5727013": {
+     "lado": "NO",
+     "acciones": 11.53558004673657,
+     "entrada": 0.8665,
+     "monto": 9.995580110497238,
+     "t_abre": 1797138708,
+     "event_id": "1193553",
+     "ultimo": 0.8465,
+     "pregunta": "No change in Bank of England’s interest rates after December 2026 meeting?"
+    },
+    "7181819": {
+     "lado": "NO",
+     "acciones": 11.225804357841058,
+     "entrada": 0.89,
+     "monto": 9.990965878478542,
+     "t_abre": 1797138708,
+     "event_id": "1071679",
+     "ultimo": 0.87,
+     "pregunta": "Next Claude Opus (5.6+) released by December 15, 2026?"
+    },
+    "7403844": {
+     "lado": "NO",
+     "acciones": 10.300645236447039,
+     "entrada": 0.9695,
+     "monto": 9.986475556735405,
+     "t_abre": 1797138708,
+     "event_id": "1373408",
+     "ultimo": 0.9495,
+     "pregunta": "Another NVIDIA board member announced resignation or removal by December 15, 2026?"
+    },
+    "7442272": {
+     "lado": "NO",
+     "acciones": 12.248288709988742,
+     "entrada": 0.8150000000000001,
+     "monto": 9.982355298640826,
+     "t_abre": 1797138708,
+     "event_id": "1477089",
+     "ultimo": 0.795,
+     "pregunta": "Clippers vs. Spurs"
+    }
+   },
    "cerradas": [],
    "curva": [
     [
      1797138516,
      500.0
+    ],
+    [
+     1797138708,
+     498.87
     ]
    ],
    "muerto": null,
-   "n_entradas": 0,
-   "operados": []
+   "n_entradas": 5,
+   "operados": [
+    "5673503",
+    "5727013",
+    "7181819",
+    "7403844",
+    "7442272"
+   ]
   },
   "cier-g4-4f2d47": {
-   "efectivo": 500.0,
-   "posiciones": {},
+   "efectivo": 430.0931095397823,
+   "posiciones": {
+    "5673503": {
+     "lado": "SI",
+     "acciones": 11.049723756906078,
+     "entrada": 0.905,
+     "monto": 10.0,
+     "t_abre": 1797138708,
+     "event_id": "1185010",
+     "ultimo": 0.885,
+     "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?"
+    },
+    "7181819": {
+     "lado": "NO",
+     "acciones": 11.230988888199144,
+     "entrada": 0.89,
+     "monto": 9.995580110497238,
+     "t_abre": 1797138708,
+     "event_id": "1071679",
+     "ultimo": 0.87,
+     "pregunta": "Next Claude Opus (5.6+) released by December 15, 2026?"
+    },
+    "7403844": {
+     "lado": "NO",
+     "acciones": 10.30540249091486,
+     "entrada": 0.9695,
+     "monto": 9.991087714941957,
+     "t_abre": 1797138708,
+     "event_id": "1373408",
+     "ultimo": 0.9495,
+     "pregunta": "Another NVIDIA board member announced resignation or removal by December 15, 2026?"
+    },
+    "7442272": {
+     "lado": "NO",
+     "acciones": 12.253945464963914,
+     "entrada": 0.8150000000000001,
+     "monto": 9.986965553945591,
+     "t_abre": 1797138708,
+     "event_id": "1477089",
+     "ultimo": 0.795,
+     "pregunta": "Clippers vs. Spurs"
+    },
+    "7442363": {
+     "lado": "SI",
+     "acciones": 10.563030662179477,
+     "entrada": 0.9450000000000001,
+     "monto": 9.982063975759607,
+     "t_abre": 1797138708,
+     "event_id": "1477102",
+     "ultimo": 0.925,
+     "pregunta": "Bears vs. Dolphins"
+    },
+    "7488574": {
+     "lado": "SI",
+     "acciones": 11.211054790443521,
+     "entrada": 0.89,
+     "monto": 9.977838763494734,
+     "t_abre": 1797138708,
+     "event_id": "1486517",
+     "ultimo": 0.87,
+     "pregunta": "US x Iran effective ceasefire continues through December 15, 2026?"
+    },
+    "7607117": {
+     "lado": "NO",
+     "acciones": 11.802786203051546,
+     "entrada": 0.845,
+     "monto": 9.973354341578556,
+     "t_abre": 1797138708,
+     "event_id": "1511728",
+     "ultimo": 0.825,
+     "pregunta": "Will AFC Bournemouth win on 2026-12-13?"
+    }
+   },
    "cerradas": [],
    "curva": [
     [
      1797138516,
      500.0
+    ],
+    [
+     1797138708,
+     498.43
     ]
    ],
    "muerto": null,
-   "n_entradas": 0,
-   "operados": []
+   "n_entradas": 7,
+   "operados": [
+    "5673503",
+    "7181819",
+    "7403844",
+    "7442272",
+    "7442363",
+    "7488574",
+    "7607117"
+   ]
   },
   "cier-g4-5e9953": {
-   "efectivo": 500.0,
-   "posiciones": {},
+   "efectivo": 390.46009413089376,
+   "posiciones": {
+    "5673503": {
+     "lado": "SI",
+     "acciones": 24.25414364640884,
+     "entrada": 0.905,
+     "monto": 21.95,
+     "t_abre": 1797138708,
+     "event_id": "1185010",
+     "ultimo": 0.885,
+     "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?"
+    },
+    "7181819": {
+     "lado": "NO",
+     "acciones": 24.638994226829723,
+     "entrada": 0.89,
+     "monto": 21.928704861878455,
+     "t_abre": 1797138708,
+     "event_id": "1071679",
+     "ultimo": 0.87,
+     "pregunta": "Next Claude Opus (5.6+) released by December 15, 2026?"
+    },
+    "7403844": {
+     "lado": "NO",
+     "acciones": 22.596257684319028,
+     "entrada": 0.9695,
+     "monto": 21.907071824947298,
+     "t_abre": 1797138708,
+     "event_id": "1373408",
+     "ultimo": 0.9495,
+     "pregunta": "Another NVIDIA board member announced resignation or removal by December 15, 2026?"
+    },
+    "7442363": {
+     "lado": "SI",
+     "acciones": 23.161092392275624,
+     "entrada": 0.9450000000000001,
+     "monto": 21.887232310700465,
+     "t_abre": 1797138708,
+     "event_id": "1477102",
+     "ultimo": 0.925,
+     "pregunta": "Bears vs. Dolphins"
+    },
+    "7488574": {
+     "lado": "SI",
+     "acciones": 24.569547046719155,
+     "entrada": 0.89,
+     "monto": 21.86689687158005,
+     "t_abre": 1797138708,
+     "event_id": "1486517",
+     "ultimo": 0.87,
+     "pregunta": "US x Iran effective ceasefire continues through December 15, 2026?"
+    }
+   },
    "cerradas": [],
    "curva": [
     [
      1797138516,
      500.0
+    ],
+    [
+     1797138708,
+     497.62
     ]
    ],
    "muerto": null,
-   "n_entradas": 0,
-   "operados": []
+   "n_entradas": 5,
+   "operados": [
+    "5673503",
+    "7181819",
+    "7403844",
+    "7442363",
+    "7488574"
+   ]
   },
   "cier-g5-b572f3": {
-   "efectivo": 500.0,
-   "posiciones": {},
+   "efectivo": 394.5879360103136,
+   "posiciones": {
+    "5673503": {
+     "lado": "SI",
+     "acciones": 29.17127071823204,
+     "entrada": 0.905,
+     "monto": 26.4,
+     "t_abre": 1797138708,
+     "event_id": "1185010",
+     "ultimo": 0.885,
+     "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?"
+    },
+    "5727013": {
+     "lado": "NO",
+     "acciones": 30.431846668345695,
+     "entrada": 0.8665,
+     "monto": 26.369195138121547,
+     "t_abre": 1797138708,
+     "event_id": "1193553",
+     "ultimo": 0.8465,
+     "pregunta": "No change in Bank of England’s interest rates after December 2026 meeting?"
+    },
+    "7181819": {
+     "lado": "NO",
+     "acciones": 29.592201244988516,
+     "entrada": 0.89,
+     "monto": 26.337059108039778,
+     "t_abre": 1797138708,
+     "event_id": "1071679",
+     "ultimo": 0.87,
+     "pregunta": "Next Claude Opus (5.6+) released by December 15, 2026?"
+    },
+    "7403844": {
+     "lado": "NO",
+     "acciones": 27.133377765368813,
+     "entrada": 0.9695,
+     "monto": 26.305809743525064,
+     "t_abre": 1797138708,
+     "event_id": "1373408",
+     "ultimo": 0.9495,
+     "pregunta": "Another NVIDIA board member announced resignation or removal by December 15, 2026?"
+    }
+   },
    "cerradas": [],
    "curva": [
     [
      1797138516,
      500.0
+    ],
+    [
+     1797138708,
+     497.67
     ]
    ],
    "muerto": null,
-   "n_entradas": 0,
-   "operados": []
+   "n_entradas": 4,
+   "operados": [
+    "5673503",
+    "5727013",
+    "7181819",
+    "7403844"
+   ]
   }
  },
  "azar": {
-  "p_entrada": 0.0005,
+  "p_entrada": 0.011111111111111112,
   "libros": {
    "azar0": {
     "efectivo": 500.0,
@@ -180,6 +485,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -195,6 +504,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -208,6 +521,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -223,6 +540,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -236,6 +557,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -251,6 +576,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -264,6 +593,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -290,6 +623,10 @@
      [
       1797138516,
       500.11
+     ],
+     [
+      1797138708,
+      500.11
      ]
     ],
     "muerto": null,
@@ -306,6 +643,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -319,6 +660,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -334,6 +679,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -348,6 +697,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -355,18 +708,35 @@
     "operados": []
    },
    "azar12": {
-    "efectivo": 500.0,
-    "posiciones": {},
+    "efectivo": 478.05,
+    "posiciones": {
+     "3399468": {
+      "lado": "NO",
+      "acciones": 231.05263157894746,
+      "entrada": 0.09499999999999996,
+      "monto": 21.95,
+      "t_abre": 1797138708,
+      "event_id": "711714",
+      "ultimo": 0.07499999999999996,
+      "pregunta": "Israel x Iran ceasefire continues through December 31?"
+     }
+    },
     "cerradas": [],
     "curva": [
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      495.38
      ]
     ],
     "muerto": null,
-    "n_entradas": 0,
-    "operados": []
+    "n_entradas": 1,
+    "operados": [
+     "3399468"
+    ]
    },
    "azar13": {
     "efectivo": 500.0,
@@ -376,6 +746,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -383,24 +757,30 @@
     "operados": []
    },
    "azar14": {
-    "efectivo": 478.05,
-    "posiciones": {
-     "1131170": {
+    "efectivo": 487.3904255319149,
+    "posiciones": {},
+    "cerradas": [
+     {
+      "mercado_id": "1131170",
+      "pregunta": "Human moon landing in 2026?",
       "lado": "SI",
-      "acciones": 934.0425531914893,
       "entrada": 0.0235,
+      "salida": 0.01,
       "monto": 21.95,
+      "pnl": -12.609574468085105,
+      "motivo": "cortar_perdida",
       "t_abre": 1797138516,
-      "event_id": "149812",
-      "ultimo": 0.0035,
-      "pregunta": "Human moon landing in 2026?"
+      "t_cierra": 1797138708
      }
-    },
-    "cerradas": [],
+    ],
     "curva": [
      [
       1797138516,
       481.32
+     ],
+     [
+      1797138708,
+      487.39
      ]
     ],
     "muerto": null,
@@ -410,7 +790,7 @@
     ]
    },
    "azar15": {
-    "efectivo": 478.05,
+    "efectivo": 456.1470051219512,
     "posiciones": {
      "2299955": {
       "lado": "NO",
@@ -421,6 +801,16 @@
       "event_id": "500753",
       "ultimo": 0.39,
       "pregunta": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?"
+     },
+     "2126461": {
+      "lado": "NO",
+      "acciones": 22.124237250554323,
+      "entrada": 0.99,
+      "monto": 21.90299487804878,
+      "t_abre": 1797138708,
+      "event_id": "435099",
+      "ultimo": 0.9975,
+      "pregunta": "Will Crude Oil reach a new all-time high by December 31?"
      }
     },
     "cerradas": [],
@@ -428,11 +818,16 @@
      [
       1797138516,
       498.93
+     ],
+     [
+      1797138708,
+      499.1
      ]
     ],
     "muerto": null,
-    "n_entradas": 1,
+    "n_entradas": 2,
     "operados": [
+     "2126461",
      "2299955"
     ]
    },
@@ -443,6 +838,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -458,6 +857,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -471,6 +874,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -486,6 +893,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -499,6 +910,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -514,6 +929,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -527,6 +946,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -542,6 +965,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -555,6 +982,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -570,6 +1001,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -577,24 +1012,30 @@
     "operados": []
    },
    "azar26": {
-    "efectivo": 478.05,
-    "posiciones": {
-     "2176270": {
+    "efectivo": 487.0091836734694,
+    "posiciones": {},
+    "cerradas": [
+     {
+      "mercado_id": "2176270",
+      "pregunta": "Strait of Hormuz traffic returns to normal by December 31?",
       "lado": "SI",
-      "acciones": 895.9183673469387,
       "entrada": 0.0245,
+      "salida": 0.01,
       "monto": 21.95,
+      "pnl": -12.990816326530613,
+      "motivo": "cortar_perdida",
       "t_abre": 1797138516,
-      "event_id": "455875",
-      "ultimo": 0.0045,
-      "pregunta": "Strait of Hormuz traffic returns to normal by December 31?"
+      "t_cierra": 1797138708
      }
-    },
-    "cerradas": [],
+    ],
     "curva": [
      [
       1797138516,
       482.08
+     ],
+     [
+      1797138708,
+      487.01
      ]
     ],
     "muerto": null,
@@ -611,6 +1052,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -625,6 +1070,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -632,18 +1081,35 @@
     "operados": []
    },
    "azar29": {
-    "efectivo": 500.0,
-    "posiciones": {},
+    "efectivo": 478.05,
+    "posiciones": {
+     "616910": {
+      "lado": "NO",
+      "acciones": 22.17171717171717,
+      "entrada": 0.99,
+      "monto": 21.95,
+      "t_abre": 1797138708,
+      "event_id": "51456",
+      "ultimo": 0.9995,
+      "pregunta": "Will 8 Fed rate cuts happen in 2026?"
+     }
+    },
     "cerradas": [],
     "curva": [
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.21
      ]
     ],
     "muerto": null,
-    "n_entradas": 0,
-    "operados": []
+    "n_entradas": 1,
+    "operados": [
+     "616910"
+    ]
    },
    "azar30": {
     "efectivo": 500.0,
@@ -652,6 +1118,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -667,6 +1137,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -680,6 +1154,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -697,7 +1175,7 @@
       "monto": 21.95,
       "t_abre": 1797138516,
       "event_id": "89502",
-      "ultimo": 0.9935,
+      "ultimo": 0.9915,
       "pregunta": "Will Bitcoin reach $90,000 by December 31, 2026?"
      }
     },
@@ -706,6 +1184,10 @@
      [
       1797138516,
       500.08
+     ],
+     [
+      1797138708,
+      500.03
      ]
     ],
     "muerto": null,
@@ -722,6 +1204,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -735,6 +1221,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -761,6 +1251,10 @@
      [
       1797138516,
       500.14
+     ],
+     [
+      1797138708,
+      500.14
      ]
     ],
     "muerto": null,
@@ -770,18 +1264,35 @@
     ]
    },
    "azar37": {
-    "efectivo": 500.0,
-    "posiciones": {},
+    "efectivo": 478.05,
+    "posiciones": {
+     "4570947": {
+      "lado": "NO",
+      "acciones": 975.5555555555578,
+      "entrada": 0.022499999999999947,
+      "monto": 21.95,
+      "t_abre": 1797138708,
+      "event_id": "1025305",
+      "ultimo": 0.0024999999999999467,
+      "pregunta": "Will the ECB announce a 25 bps increase at the December 2026 meeting?"
+     }
+    },
     "cerradas": [],
     "curva": [
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      480.49
      ]
     ],
     "muerto": null,
-    "n_entradas": 0,
-    "operados": []
+    "n_entradas": 1,
+    "operados": [
+     "4570947"
+    ]
    },
    "azar38": {
     "efectivo": 500.0,
@@ -790,6 +1301,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -805,6 +1320,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -819,6 +1338,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -826,18 +1349,35 @@
     "operados": []
    },
    "azar41": {
-    "efectivo": 500.0,
-    "posiciones": {},
+    "efectivo": 478.05,
+    "posiciones": {
+     "7667340": {
+      "lado": "NO",
+      "acciones": 28.32258064516129,
+      "entrada": 0.775,
+      "monto": 21.95,
+      "t_abre": 1797138708,
+      "event_id": "1525187",
+      "ultimo": 0.755,
+      "pregunta": "Exact Score: Any Other Score?"
+     }
+    },
     "cerradas": [],
     "curva": [
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      499.43
      ]
     ],
     "muerto": null,
-    "n_entradas": 0,
-    "operados": []
+    "n_entradas": 1,
+    "operados": [
+     "7667340"
+    ]
    },
    "azar42": {
     "efectivo": 500.0,
@@ -846,6 +1386,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -861,6 +1405,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -874,6 +1422,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -889,6 +1441,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -903,6 +1459,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -910,35 +1470,69 @@
     "operados": []
    },
    "azar47": {
-    "efectivo": 500.0,
-    "posiciones": {},
+    "efectivo": 478.05,
+    "posiciones": {
+     "1105753": {
+      "lado": "SI",
+      "acciones": 1070.7317073170732,
+      "entrada": 0.0205,
+      "monto": 21.95,
+      "t_abre": 1797138708,
+      "event_id": "143443",
+      "ultimo": 0.0005,
+      "pregunta": "Will Dan Caine be the leader of Venezuela end of 2026?"
+     }
+    },
     "cerradas": [],
     "curva": [
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      478.59
      ]
     ],
     "muerto": null,
-    "n_entradas": 0,
-    "operados": []
+    "n_entradas": 1,
+    "operados": [
+     "1105753"
+    ]
    },
    "azar48": {
-    "efectivo": 500.0,
-    "posiciones": {},
+    "efectivo": 478.05,
+    "posiciones": {
+     "3128886": {
+      "lado": "NO",
+      "acciones": 22.628865979381445,
+      "entrada": 0.97,
+      "monto": 21.95,
+      "t_abre": 1797138708,
+      "event_id": "699735",
+      "ultimo": 0.95,
+      "pregunta": "US announces end of Iranian blockade by December 31, 2026?"
+     }
+    },
     "cerradas": [],
     "curva": [
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      499.55
      ]
     ],
     "muerto": null,
-    "n_entradas": 0,
-    "operados": []
+    "n_entradas": 1,
+    "operados": [
+     "3128886"
+    ]
    },
    "azar49": {
-    "efectivo": 478.05,
+    "efectivo": 456.09075328535357,
     "posiciones": {
      "616913": {
       "lado": "NO",
@@ -949,6 +1543,16 @@
       "event_id": "51456",
       "ultimo": 0.9995,
       "pregunta": "Will 11 Fed rate cuts happen in 2026?"
+     },
+     "1144471": {
+      "lado": "NO",
+      "acciones": 22.181057287521682,
+      "entrada": 0.99,
+      "monto": 21.959246714646465,
+      "t_abre": 1797138708,
+      "event_id": "153719",
+      "ultimo": 0.9865,
+      "pregunta": "Will Satoshi move any Bitcoin in 2026?"
      }
     },
     "cerradas": [],
@@ -956,16 +1560,21 @@
      [
       1797138516,
       500.21
+     ],
+     [
+      1797138708,
+      500.13
      ]
     ],
     "muerto": null,
-    "n_entradas": 1,
+    "n_entradas": 2,
     "operados": [
+     "1144471",
      "616913"
     ]
    },
    "azar50": {
-    "efectivo": 456.684003030303,
+    "efectivo": 465.7759166344294,
     "posiciones": {
      "609655": {
       "lado": "SI",
@@ -976,23 +1585,30 @@
       "event_id": "48802",
       "ultimo": 0.013,
       "pregunta": "US recession by end of 2026?"
-     },
-     "701495": {
-      "lado": "SI",
-      "acciones": 909.191360412637,
-      "entrada": 0.0235,
-      "monto": 21.36599696969697,
-      "t_abre": 1797138516,
-      "event_id": "89502",
-      "ultimo": 0.0035,
-      "pregunta": "Will Bitcoin reach $110,000 by December 31, 2026?"
      }
     },
-    "cerradas": [],
+    "cerradas": [
+     {
+      "mercado_id": "701495",
+      "pregunta": "Will Bitcoin reach $110,000 by December 31, 2026?",
+      "lado": "SI",
+      "entrada": 0.0235,
+      "salida": 0.01,
+      "monto": 21.36599696969697,
+      "pnl": -12.274083365570599,
+      "motivo": "cortar_perdida",
+      "t_abre": 1797138516,
+      "t_cierra": 1797138708
+     }
+    ],
     "curva": [
      [
       1797138516,
       468.51
+     ],
+     [
+      1797138708,
+      474.42
      ]
     ],
     "muerto": null,
@@ -1003,30 +1619,48 @@
     ]
    },
    "azar51": {
-    "efectivo": 478.05,
+    "efectivo": 464.5587460714286,
     "posiciones": {
-     "2299952": {
-      "lado": "SI",
-      "acciones": 783.9285714285713,
-      "entrada": 0.028,
-      "monto": 21.95,
-      "t_abre": 1797138516,
-      "event_id": "500753",
-      "ultimo": 0.008,
-      "pregunta": "Will Anthropic's valuation hit (HIGH) $3.0T by December 31?"
+     "701493": {
+      "lado": "NO",
+      "acciones": 21.54599963924964,
+      "entrada": 0.99,
+      "monto": 21.330539642857143,
+      "t_abre": 1797138708,
+      "event_id": "89502",
+      "ultimo": 0.997,
+      "pregunta": "Will Bitcoin reach $130,000 by December 31, 2026?"
      }
     },
-    "cerradas": [],
+    "cerradas": [
+     {
+      "mercado_id": "2299952",
+      "pregunta": "Will Anthropic's valuation hit (HIGH) $3.0T by December 31?",
+      "lado": "SI",
+      "entrada": 0.028,
+      "salida": 0.01,
+      "monto": 21.95,
+      "pnl": -14.110714285714286,
+      "motivo": "cortar_perdida",
+      "t_abre": 1797138516,
+      "t_cierra": 1797138708
+     }
+    ],
     "curva": [
      [
       1797138516,
       484.32
+     ],
+     [
+      1797138708,
+      486.04
      ]
     ],
     "muerto": null,
-    "n_entradas": 1,
+    "n_entradas": 2,
     "operados": [
-     "2299952"
+     "2299952",
+     "701493"
     ]
    },
    "azar52": {
@@ -1037,6 +1671,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1044,18 +1682,8 @@
     "operados": []
    },
    "azar53": {
-    "efectivo": 456.8137814814815,
+    "efectivo": 444.0721608098453,
     "posiciones": {
-     "1057916": {
-      "lado": "SI",
-      "acciones": 812.9629629629629,
-      "entrada": 0.027,
-      "monto": 21.95,
-      "t_abre": 1797138516,
-      "event_id": "89502",
-      "ultimo": 0.007,
-      "pregunta": "Will Bitcoin dip to $15,000 by December 31, 2026?"
-     },
      "1535973": {
       "lado": "SI",
       "acciones": 537.6257852789498,
@@ -1065,20 +1693,48 @@
       "event_id": "255195",
       "ultimo": 0.0195,
       "pregunta": "Iran leadership change by December 31, 2026?"
+     },
+     "7762431": {
+      "lado": "SI",
+      "acciones": 39.01168280610434,
+      "entrada": 0.535,
+      "monto": 20.87125030126582,
+      "t_abre": 1797138708,
+      "event_id": "1548029",
+      "ultimo": 0.515,
+      "pregunta": "Kk Cacak 94 vs. OKK Beograd"
      }
     },
-    "cerradas": [],
+    "cerradas": [
+     {
+      "mercado_id": "1057916",
+      "pregunta": "Will Bitcoin dip to $15,000 by December 31, 2026?",
+      "lado": "SI",
+      "entrada": 0.027,
+      "salida": 0.01,
+      "monto": 21.95,
+      "pnl": -13.82037037037037,
+      "motivo": "cortar_perdida",
+      "t_abre": 1797138516,
+      "t_cierra": 1797138708
+     }
+    ],
     "curva": [
      [
       1797138516,
       472.99
+     ],
+     [
+      1797138708,
+      474.65
      ]
     ],
     "muerto": null,
-    "n_entradas": 2,
+    "n_entradas": 3,
     "operados": [
      "1057916",
-     "1535973"
+     "1535973",
+     "7762431"
     ]
    },
    "azar54": {
@@ -1089,6 +1745,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1096,28 +1756,8 @@
     "operados": []
    },
    "azar55": {
-    "efectivo": 436.5566639929302,
+    "efectivo": 455.18741562083716,
     "posiciones": {
-     "665531": {
-      "lado": "SI",
-      "acciones": 877.9999999999999,
-      "entrada": 0.025,
-      "monto": 21.95,
-      "t_abre": 1797138516,
-      "event_id": "73236",
-      "ultimo": 0.005,
-      "pregunta": "Metamask FDV above $700M one day after launch?"
-     },
-     "676742": {
-      "lado": "SI",
-      "acciones": 985.0751627906976,
-      "entrada": 0.021500000000000002,
-      "monto": 21.179116,
-      "t_abre": 1797138516,
-      "event_id": "79041",
-      "ultimo": 0.0015,
-      "pregunta": "Will Alphabet be the largest company in the world by market cap on December 31?"
-     },
      "677407": {
       "lado": "NO",
       "acciones": 20.51941414855532,
@@ -1129,11 +1769,40 @@
       "pregunta": "China x Taiwan military clash before 2027?"
      }
     },
-    "cerradas": [],
+    "cerradas": [
+     {
+      "mercado_id": "665531",
+      "pregunta": "Metamask FDV above $700M one day after launch?",
+      "lado": "SI",
+      "entrada": 0.025,
+      "salida": 0.01,
+      "monto": 21.95,
+      "pnl": -13.17,
+      "motivo": "cortar_perdida",
+      "t_abre": 1797138516,
+      "t_cierra": 1797138708
+     },
+     {
+      "mercado_id": "676742",
+      "pregunta": "Will Alphabet be the largest company in the world by market cap on December 31?",
+      "lado": "SI",
+      "entrada": 0.021500000000000002,
+      "salida": 0.01,
+      "monto": 21.179116,
+      "pnl": -11.328364372093024,
+      "motivo": "cortar_perdida",
+      "t_abre": 1797138516,
+      "t_cierra": 1797138708
+     }
+    ],
     "curva": [
      [
       1797138516,
       462.76
+     ],
+     [
+      1797138708,
+      475.52
      ]
     ],
     "muerto": null,
@@ -1152,6 +1821,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1165,6 +1838,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -1190,6 +1867,10 @@
     "curva": [
      [
       1797138516,
+      500.21
+     ],
+     [
+      1797138708,
       500.21
      ]
     ],
@@ -1218,6 +1899,10 @@
      [
       1797138516,
       500.21
+     ],
+     [
+      1797138708,
+      500.21
      ]
     ],
     "muerto": null,
@@ -1234,6 +1919,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1247,6 +1936,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -1273,6 +1966,10 @@
      [
       1797138516,
       500.21
+     ],
+     [
+      1797138708,
+      500.21
      ]
     ],
     "muerto": null,
@@ -1289,6 +1986,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1303,6 +2004,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1316,6 +2021,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -1342,6 +2051,10 @@
      [
       1797138516,
       495.38
+     ],
+     [
+      1797138708,
+      495.38
      ]
     ],
     "muerto": null,
@@ -1358,6 +2071,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1371,6 +2088,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -1386,6 +2107,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1400,6 +2125,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1413,6 +2142,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -1430,7 +2163,7 @@
       "monto": 21.95,
       "t_abre": 1797138516,
       "event_id": "79222",
-      "ultimo": 0.993,
+      "ultimo": 0.9935,
       "pregunta": "Iran Nuke before 2027?"
      }
     },
@@ -1439,6 +2172,10 @@
      [
       1797138516,
       500.07
+     ],
+     [
+      1797138708,
+      500.08
      ]
     ],
     "muerto": null,
@@ -1455,6 +2192,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1468,6 +2209,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -1483,6 +2228,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1496,6 +2245,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -1511,6 +2264,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1518,24 +2275,30 @@
     "operados": []
    },
    "azar78": {
-    "efectivo": 478.05,
-    "posiciones": {
-     "1105755": {
+    "efectivo": 487.3904255319149,
+    "posiciones": {},
+    "cerradas": [
+     {
+      "mercado_id": "1105755",
+      "pregunta": "Will there be no head of state of Venezuela end of 2026?",
       "lado": "SI",
-      "acciones": 934.0425531914893,
       "entrada": 0.0235,
+      "salida": 0.01,
       "monto": 21.95,
+      "pnl": -12.609574468085105,
+      "motivo": "cortar_perdida",
       "t_abre": 1797138516,
-      "event_id": "143443",
-      "ultimo": 0.0035,
-      "pregunta": "Will there be no head of state of Venezuela end of 2026?"
+      "t_cierra": 1797138708
      }
-    },
-    "cerradas": [],
+    ],
     "curva": [
      [
       1797138516,
       481.32
+     ],
+     [
+      1797138708,
+      487.39
      ]
     ],
     "muerto": null,
@@ -1554,7 +2317,7 @@
       "monto": 21.95,
       "t_abre": 1797138516,
       "event_id": "73056",
-      "ultimo": 0.0265,
+      "ultimo": 0.035,
       "pregunta": "Ukraine signs peace deal with Russia by December 31, 2026?"
      },
      "703257": {
@@ -1573,6 +2336,10 @@
      [
       1797138516,
       490.66
+     ],
+     [
+      1797138708,
+      494.67
      ]
     ],
     "muerto": null,
@@ -1590,6 +2357,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1603,6 +2374,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -1618,6 +2393,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1631,6 +2410,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -1646,6 +2429,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1659,6 +2446,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -1674,6 +2465,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1687,6 +2482,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -1702,6 +2501,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1715,6 +2518,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -1730,6 +2537,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1744,6 +2555,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1757,6 +2572,10 @@
     "curva": [
      [
       1797138516,
+      500.0
+     ],
+     [
+      1797138708,
       500.0
      ]
     ],
@@ -1783,6 +2602,10 @@
      [
       1797138516,
       500.21
+     ],
+     [
+      1797138708,
+      500.21
      ]
     ],
     "muerto": null,
@@ -1799,6 +2622,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1813,6 +2640,10 @@
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      500.0
      ]
     ],
     "muerto": null,
@@ -1820,41 +2651,61 @@
     "operados": []
    },
    "azar96": {
-    "efectivo": 457.0401024390244,
+    "efectivo": 456.14111359918695,
     "posiciones": {
-     "1469749": {
+     "609655": {
       "lado": "SI",
-      "acciones": 1070.7317073170732,
-      "entrada": 0.0205,
-      "monto": 21.95,
-      "t_abre": 1797138516,
-      "event_id": "237598",
-      "ultimo": 0.0005,
-      "pregunta": "Will Mostafa Pourmohammadi be head of state in Iran end of 2026?"
-     },
-     "2126461": {
-      "lado": "SI",
-      "acciones": 933.7732249322495,
-      "entrada": 0.0225,
-      "monto": 21.009897560975613,
-      "t_abre": 1797138516,
-      "event_id": "435099",
-      "ultimo": 0.0025,
-      "pregunta": "Will Crude Oil reach a new all-time high by December 31?"
+      "acciones": 634.6678231009279,
+      "entrada": 0.033,
+      "monto": 20.94403816233062,
+      "t_abre": 1797138708,
+      "event_id": "48802",
+      "ultimo": 0.013,
+      "pregunta": "US recession by end of 2026?"
      }
     },
-    "cerradas": [],
+    "cerradas": [
+     {
+      "mercado_id": "1469749",
+      "pregunta": "Will Mostafa Pourmohammadi be head of state in Iran end of 2026?",
+      "lado": "SI",
+      "entrada": 0.0205,
+      "salida": 0.01,
+      "monto": 21.95,
+      "pnl": -11.242682926829268,
+      "motivo": "cortar_perdida",
+      "t_abre": 1797138516,
+      "t_cierra": 1797138708
+     },
+     {
+      "mercado_id": "2126461",
+      "pregunta": "Will Crude Oil reach a new all-time high by December 31?",
+      "lado": "SI",
+      "entrada": 0.0225,
+      "salida": 0.01,
+      "monto": 21.009897560975613,
+      "pnl": -11.672165311653117,
+      "motivo": "cortar_perdida",
+      "t_abre": 1797138516,
+      "t_cierra": 1797138708
+     }
+    ],
     "curva": [
      [
       1797138516,
       459.91
+     ],
+     [
+      1797138708,
+      464.39
      ]
     ],
     "muerto": null,
-    "n_entradas": 2,
+    "n_entradas": 3,
     "operados": [
      "1469749",
-     "2126461"
+     "2126461",
+     "609655"
     ]
    },
    "azar97": {
@@ -1876,6 +2727,10 @@
      [
       1797138516,
       500.21
+     ],
+     [
+      1797138708,
+      500.21
      ]
     ],
     "muerto": null,
@@ -1885,18 +2740,35 @@
     ]
    },
    "azar98": {
-    "efectivo": 500.0,
-    "posiciones": {},
+    "efectivo": 478.05,
+    "posiciones": {
+     "7403844": {
+      "lado": "SI",
+      "acciones": 311.3475177304964,
+      "entrada": 0.07050000000000001,
+      "monto": 21.95,
+      "t_abre": 1797138708,
+      "event_id": "1373408",
+      "ultimo": 0.0505,
+      "pregunta": "Another NVIDIA board member announced resignation or removal by December 15, 2026?"
+     }
+    },
     "cerradas": [],
     "curva": [
      [
       1797138516,
       500.0
+     ],
+     [
+      1797138708,
+      493.77
      ]
     ],
     "muerto": null,
-    "n_entradas": 0,
-    "operados": []
+    "n_entradas": 1,
+    "operados": [
+     "7403844"
+    ]
    },
    "azar99": {
     "efectivo": 478.05,
@@ -1916,6 +2788,10 @@
     "curva": [
      [
       1797138516,
+      500.13
+     ],
+     [
+      1797138708,
       500.13
      ]
     ],
@@ -2030,7 +2906,308 @@
    "estado": "vivo"
   }
  ],
- "senales": [],
+ "senales": [
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g6-cf8ebc",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+   "mercado_id": "5673503",
+   "monto": 35.65,
+   "precio": 0.885,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g6-cf8ebc",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Next Claude Opus (5.6+) released by December 15, 2026?",
+   "mercado_id": "7181819",
+   "monto": 35.59,
+   "precio": 0.87,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g6-cf8ebc",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+   "mercado_id": "7403844",
+   "monto": 35.54,
+   "precio": 0.95,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g6-cf8ebc",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Bears vs. Dolphins",
+   "mercado_id": "7442363",
+   "monto": 35.48,
+   "precio": 0.925,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-6e6981",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+   "mercado_id": "5673503",
+   "monto": 10.0,
+   "precio": 0.885,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-6e6981",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "No change in Bank of England’s interest rates after December 2026 meeting?",
+   "mercado_id": "5727013",
+   "monto": 10.0,
+   "precio": 0.847,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-6e6981",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Next Claude Opus (5.6+) released by December 15, 2026?",
+   "mercado_id": "7181819",
+   "monto": 9.99,
+   "precio": 0.87,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-6e6981",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+   "mercado_id": "7403844",
+   "monto": 9.99,
+   "precio": 0.95,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-6e6981",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Clippers vs. Spurs",
+   "mercado_id": "7442272",
+   "monto": 9.98,
+   "precio": 0.795,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+   "mercado_id": "5673503",
+   "monto": 10.0,
+   "precio": 0.885,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Next Claude Opus (5.6+) released by December 15, 2026?",
+   "mercado_id": "7181819",
+   "monto": 10.0,
+   "precio": 0.87,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+   "mercado_id": "7403844",
+   "monto": 9.99,
+   "precio": 0.95,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Clippers vs. Spurs",
+   "mercado_id": "7442272",
+   "monto": 9.99,
+   "precio": 0.795,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Bears vs. Dolphins",
+   "mercado_id": "7442363",
+   "monto": 9.98,
+   "precio": 0.925,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "US x Iran effective ceasefire continues through December 15, 2026?",
+   "mercado_id": "7488574",
+   "monto": 9.98,
+   "precio": 0.87,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will AFC Bournemouth win on 2026-12-13?",
+   "mercado_id": "7607117",
+   "monto": 9.97,
+   "precio": 0.825,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-5e9953",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+   "mercado_id": "5673503",
+   "monto": 21.95,
+   "precio": 0.885,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-5e9953",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Next Claude Opus (5.6+) released by December 15, 2026?",
+   "mercado_id": "7181819",
+   "monto": 21.93,
+   "precio": 0.87,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-5e9953",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+   "mercado_id": "7403844",
+   "monto": 21.91,
+   "precio": 0.95,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-5e9953",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Bears vs. Dolphins",
+   "mercado_id": "7442363",
+   "monto": 21.89,
+   "precio": 0.925,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g4-5e9953",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "US x Iran effective ceasefire continues through December 15, 2026?",
+   "mercado_id": "7488574",
+   "monto": 21.87,
+   "precio": 0.87,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-b572f3",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+   "mercado_id": "5673503",
+   "monto": 26.4,
+   "precio": 0.885,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-b572f3",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "No change in Bank of England’s interest rates after December 2026 meeting?",
+   "mercado_id": "5727013",
+   "monto": 26.37,
+   "precio": 0.847,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-b572f3",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Next Claude Opus (5.6+) released by December 15, 2026?",
+   "mercado_id": "7181819",
+   "monto": 26.34,
+   "precio": 0.87,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-13 05:11",
+   "bot": "cier-g5-b572f3",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+   "mercado_id": "7403844",
+   "monto": 26.31,
+   "precio": 0.95,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  }
+ ],
  "mercados": {},
  "graduacion": {
   "fecha": "2027-01-02",
