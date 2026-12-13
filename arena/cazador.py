@@ -167,3 +167,157 @@ def evaluar_cazador(bot, libro, mercados, series, t_ini, t_fin, n_aleatorios=100
     return {"percentil": round(percentil, 4), "color": color(percentil, len(libro.cerradas)),
             "n_cerradas": len(libro.cerradas), "pnl": round(pnl, 2), "pnl_sin_top3": sin3,
             "sigue_ganando_sin_top3": sigue, "le_gano_a": sum(1 for x in pnls if x < pnl), "de": len(pnls)}
+
+
+# --- Examen con historial ------------------------------------------------------------------
+import random  # noqa: E402
+
+from . import salida  # noqa: E402
+from .evolucion import _nuevo_id, _params_al_azar, siguiente_generacion  # noqa: E402
+from .historial import aprueba, periodos_ganados  # noqa: E402
+
+D = 86400
+FAMILIA = "cazador_final"
+
+
+def _bot_dict(b):
+    return {"id": b.id, "familia": b.familia, "generacion": b.generacion, "padres": b.padres,
+            "params": b.params, "nacido": b.nacido}
+
+
+def poblacion_cazadores(rng, n: int = 12, nacido: str = ""):
+    return [Bot(_nuevo_id(FAMILIA, 0, rng), FAMILIA, _params_al_azar(FAMILIA, rng), [], 0, nacido)
+            for _ in range(n)]
+
+
+def examen_cazador(mercados, series, t_ini: int, t_corte: int, t_fin: int, rng: random.Random,
+                   n_aleatorios: int = 100, generacion_dias: float = 5, poblacion: int = 12, log=print) -> dict:
+    """Entrena por generaciones hasta t_corte; examen con reglas congeladas de t_corte a t_fin."""
+    bots = poblacion_cazadores(rng, poblacion, salida.iso(t_ini))
+    arbol = {b.id: {**_bot_dict(b), "estado": "vivo"} for b in bots}
+    cementerio, libros = [], {}
+    g_ini, gen = t_ini, 0
+    while g_ini < t_corte:
+        g_fin = min(g_ini + int(generacion_dias * D), t_corte)
+        correr_cazador(bots, mercados, series, g_ini, g_fin - H, H, libros=libros)
+        gen += 1
+        bots, muertos = siguiente_generacion(bots, libros, rng, tope=poblacion, nacido=salida.iso(g_fin),
+                                             familias=[FAMILIA], minimo=poblacion)
+        for c in muertos:
+            c["fase"] = f"entrenamiento (generación {gen})"
+            arbol[c["id"]]["estado"] = "muerto"
+            cementerio.append(c)
+        for b in bots:
+            arbol.setdefault(b.id, {**_bot_dict(b), "estado": "vivo"})
+        log(f"  generación {gen}: {len(bots)} cazadores, {len(muertos)} murieron")
+        g_ini = g_fin
+    examen = correr_cazador(bots, mercados, series, t_corte, t_fin, H)
+    doble = correr_cazador(bots, mercados, series, t_corte, t_fin, H, factor_costo=2.0)
+    salida_bots, aprobados, filas = [], [], []
+    for b in bots:
+        lib = examen[b.id]
+        s = evaluar_cazador(b, lib, mercados, series, t_corte, t_fin, n_aleatorios)
+        pnl_doble = round(valor(doble[b.id]) - CAPITAL_INICIAL, 2)
+        ganados = periodos_ganados(lib.curva, t_corte, t_fin)
+        s["pnl_costo_doble"], s["tramos_ganados"] = pnl_doble, ganados
+        ok = aprueba(s, not lib.muerto, pnl_doble, ganados)
+        if ok:
+            aprobados.append(b.id)
+        v = valor(lib)
+        filas += salida.filas_de_libro(b.id, "examen", lib)
+        salida_bots.append({**_bot_dict(b), "valor": round(v, 2), "nivel_vida": nivel_vida(v),
+                            "vivo": not lib.muerto, "curva": salida.reducir_curva(lib.curva), "suerte": s,
+                            "aprobado": ok, "n_entradas": lib.n_entradas,
+                            "ultimas_cerradas": salida.filas_de_libro(b.id, "examen", lib)[-15:]})
+        log(f"  examen {b.id}: valor {v:.2f}, {s['n_cerradas']} cerradas, le ganó a {s['le_gano_a']}/{s['de']} "
+            f"(azar post-final), {s['color']}, costo doble {pnl_doble:+.2f}, tramos {ganados}/3")
+    salida_bots.sort(key=lambda x: -x["valor"])
+    return {"actualizado": salida.ahora_iso(), "fase": "historial_cazador",
+            "periodo": {"desde": salida.iso(t_ini), "corte_examen": salida.iso(t_corte), "hasta": salida.iso(t_fin)},
+            "n_mercados": len(mercados), "generaciones": gen,
+            "aviso_sesgos": ["Costo real de Polymarket: comisión 0.05·p·(1−p) + spread 0.005 por lado; "
+                             "costo doble = 2× eso.",
+                             "Precios cada hora: entre corridas se pierde parte del hueco real."],
+            "bots": salida_bots, "cementerio": cementerio, "arbol": list(arbol.values()),
+            "aprobados": aprobados, "senales": [], "graduacion": {"fecha": "2027-01-02", "resultado": None},
+            "_filas_bitacora": filas}
+
+
+# --- Datos del último mes y línea de comandos ------------------------------------------------
+import json  # noqa: E402
+import time  # noqa: E402
+from dataclasses import replace as _replace  # noqa: E402
+from datetime import date, datetime, timedelta, timezone  # noqa: E402
+from pathlib import Path  # noqa: E402
+
+from . import api  # noqa: E402
+
+
+def cargar_mes(desde: date, hasta: date, vol_min: float = 50000, n: int = 5000, hilos: int = 6, log=print):
+    """Mercados resueltos del periodo (caché de Gamma, día por día), los n de mayor volumen,
+    con `cierre`, y para los deportivos la hora real de fin del partido (`termino_en`)."""
+    from concurrent.futures import ThreadPoolExecutor
+    ms, vistos, d = [], set(), desde
+    while d < hasta:
+        for m in api.bajar_mercados(True, d, d + timedelta(days=1), vol_min, 1900):
+            if m.resuelto_si is not None and m.id not in vistos:
+                vistos.add(m.id)
+                ms.append(m)
+        d += timedelta(days=1)
+    ms = sorted(ms, key=lambda m: -m.volumen)[:n]
+    eventos = sorted({m.event_id for m in ms if m.categoria == "deportes"})
+    log(f"{len(ms)} mercados; {len(eventos)} eventos deportivos por revisar")
+
+    def ev(eid):
+        try:
+            return eid, api.bajar_evento(eid)
+        except api.ApiError:
+            return eid, {}
+    with ThreadPoolExecutor(hilos) as ex:
+        info = dict(ex.map(ev, eventos))
+    salida_ms = []
+    for m in ms:
+        e = info.get(m.event_id) or {}
+        te = api.parse_fecha(e.get("finishedTimestamp")) if e.get("ended") else None
+        salida_ms.append(_replace(m, termino_en=te))
+
+    def serie(m):
+        try:
+            return m.id, api.bajar_serie(m.token_si, bucket=3600)
+        except api.ApiError:
+            return m.id, []
+    with ThreadPoolExecutor(hilos) as ex:
+        series = dict(ex.map(serie, salida_ms))
+    return salida_ms, series
+
+
+def main(argv=None):
+    import argparse
+    ap = argparse.ArgumentParser(description="Cazador de casi-seguros")
+    ap.add_argument("--historial", action="store_true", help="entrena y examina con el último mes")
+    ap.add_argument("--desde", default="2026-11-13")
+    ap.add_argument("--corte", default="2026-12-03")
+    ap.add_argument("--hasta", default="2026-12-13")
+    ap.add_argument("--aleatorios", type=int, default=100)
+    a = ap.parse_args(argv)
+    if not a.historial:
+        ap.print_help()
+        return 0
+    t0 = time.time()
+    desde, corte, hasta = (date.fromisoformat(x) for x in (a.desde, a.corte, a.hasta))
+    ms, series = cargar_mes(desde - timedelta(days=1), hasta + timedelta(days=1))
+    con_fin = [m for m in ms if m.termino_en is not None and series.get(m.id)]
+    print(f"{len(con_fin)} mercados con hora de fin del partido ({time.time()-t0:.0f}s)", flush=True)
+    ts = lambda d_: int(datetime(d_.year, d_.month, d_.day, tzinfo=timezone.utc).timestamp())  # noqa: E731
+    est = examen_cazador(con_fin, series, ts(desde), ts(corte), ts(hasta), random.Random(42), a.aleatorios)
+    filas = est.pop("_filas_bitacora")
+    Path("data").mkdir(exist_ok=True)
+    salida.escribir_estado(est, "data/estado_cazador_hist.json")
+    salida.escribir_estado(est, "panel/cazador_hist.json")
+    salida.escribir_bitacora(filas, "panel/bitacora_cazador.xlsx")
+    print(f"Listo en {time.time()-t0:.0f}s. Aprobados: {est['aprobados'] or 'ninguno'}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

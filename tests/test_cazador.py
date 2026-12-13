@@ -115,3 +115,20 @@ def test_evaluar_cazador_campos():
     r = evaluar_cazador(b, lib, ms, ss, 0, 11 * H, n_aleatorios=10)
     assert {"percentil", "color", "n_cerradas", "pnl", "le_gano_a", "de"} <= set(r)
     assert r["de"] == 10 and r["color"] == "gris"
+
+
+def test_examen_cazador_pequeno():
+    import random
+    from arena.cazador import examen_cazador
+    ms, ss = [], {}
+    for d in range(12):                            # 12 partidos, uno cada 4 h, ganan casi todos
+        base = d * 4
+        m = mk(id=f"m{d}", ev=f"e{d}", fin=base, termino=base + 1, cierre=base + 4, resuelto=(d != 5))
+        ms.append(m)
+        ss[m.id] = serie(*[0.96] * (base + 6), paso=H)
+    est = examen_cazador(ms, ss, 0, 24 * H, 50 * H, random.Random(1), n_aleatorios=5,
+                         generacion_dias=0.5, poblacion=6, log=lambda *_: None)
+    assert est["fase"] == "historial_cazador" and len(est["bots"]) == 6
+    assert {"suerte", "aprobado", "valor", "curva"} <= set(est["bots"][0])
+    assert {"pnl_costo_doble", "tramos_ganados"} <= set(est["bots"][0]["suerte"])
+    assert est["generaciones"] >= 2 and isinstance(est["aprobados"], list)
