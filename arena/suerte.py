@@ -3,7 +3,7 @@ en los mismos mercados, fechas, costos y con el mismo ritmo y tamaño de apuesta
 from .simulador import CAPITAL_INICIAL, Bot, correr, valor
 
 N_MIN = 30
-COMUNES = ("tam_pct", "max_abiertas", "tomar_ganancia", "cortar_perdida", "horas_max")
+COMUNES = ("tam_pct", "max_abiertas", "tomar_ganancia", "cortar_perdida", "horas_max", "memoria", "freno_racha")
 
 
 def color(percentil: float, n_cerradas: int) -> str:
@@ -38,7 +38,7 @@ def _pnls_aleatorios(bot: Bot, libro, mercados, series, t_ini, t_fin, n=100,
                      paso_seg=10800) -> list[float]:
     oportunidades = max(1, _pasos_mercado(mercados, series, t_ini, t_fin, paso_seg))
     p_entrada = min(1.0, max(1e-6, libro.n_entradas / oportunidades))
-    base = {k: bot.params[k] for k in COMUNES}
+    base = {k: bot.params.get(k, 0.0) for k in COMUNES}
     azar = [Bot(f"azar{k}", "aleatorio", {**base, "p_entrada": p_entrada, "semilla": k}, [], 0, "")
             for k in range(n)]
     libros = correr(azar, mercados, series, t_ini, t_fin, paso_seg)

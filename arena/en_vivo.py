@@ -53,7 +53,7 @@ def _bot_a_dict(b: Bot) -> dict:
 
 def _azar_bots(bots: list[Bot], p_entrada: float) -> list[Bot]:
     """Bots al azar de referencia con la mediana de tamaño/salidas de la población viva."""
-    base = {k: median(b.params[k] for b in bots) if bots else 0.05 for k in COMUNES}
+    base = {k: median(b.params.get(k, 0.0) for b in bots) if bots else 0.05 for k in COMUNES}
     base["max_abiertas"] = int(round(base["max_abiertas"]))
     return [Bot(f"azar{k}", "aleatorio", {**base, "p_entrada": p_entrada, "semilla": k}, [], 0, "")
             for k in range(N_AZAR)]

@@ -15,6 +15,8 @@ COMUNES = {
     "tomar_ganancia": (0.05, 1.50), # vende si gana este % sobre lo invertido
     "cortar_perdida": (0.05, 0.90), # vende si pierde este %
     "horas_max": (12, 2000),        # vende tras tantas horas abierta
+    "memoria": (0.0, 1.0),          # cuánto aprende de sus pérdidas por categoría
+    "freno_racha": (0.0, 1.0),      # cuánto frena tras pérdidas seguidas
 }
 
 PARAMS_BASE: dict[str, dict] = {

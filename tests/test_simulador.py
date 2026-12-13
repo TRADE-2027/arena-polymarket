@@ -95,3 +95,54 @@ def test_correr_es_deterministico():
     b = correr(bots, ms, ss, 0, 45 * 3 * H)
     assert {k: round(valor(v), 6) for k, v in a.items()} == {k: round(valor(v), 6) for k, v in b.items()}
     assert all(not v.posiciones for v in a.values())   # todo liquidado al final
+
+
+from dataclasses import replace
+from arena.simulador import factor_memoria
+
+
+def perdidas(cat, n, pnl=-10):
+    return [{"categoria": cat, "pnl": pnl} for _ in range(n)]
+
+
+def test_memoria_reduce_apuesta_en_categoria_perdedora():
+    lib = Libro(); lib.cerradas = perdidas("deportes", 5)
+    p = {"memoria": 1.0, "freno_racha": 0.0}
+    assert factor_memoria(p, lib, "deportes") == 0.0
+    assert factor_memoria(p, lib, "politica") == 1.0
+
+
+def test_memoria_cero_no_cambia():
+    lib = Libro(); lib.cerradas = perdidas("deportes", 5)
+    assert factor_memoria({"memoria": 0.0, "freno_racha": 0.0}, lib, "deportes") == 1.0
+    assert factor_memoria({}, lib, "deportes") == 1.0       # bots viejos sin estos parámetros
+
+
+def test_racha_frena():
+    lib = Libro(); lib.cerradas = perdidas("politica", 1, 5) + perdidas("deportes", 1) + perdidas("cripto", 1) + perdidas("otros", 1)
+    f = factor_memoria({"memoria": 0.0, "freno_racha": 1.0}, lib, "economia")
+    assert 0.25 <= f < 1.0
+
+
+def test_memoria_aplicada_en_paso():
+    m = replace(mercado(vol=10**9), categoria="deportes")
+    s = serie(0.5, 0.5, 0.5)
+    b, lib = bot(tam_pct=0.2, memoria=1.0, freno_racha=0.0), Libro()
+    lib.cerradas = perdidas("deportes", 5)
+    paso(b, lib, vistas([(m, s)], 2 * 3 * H), 2 * 3 * H)
+    assert not lib.posiciones
+
+
+def test_aleatorio_entra_al_ritmo_pedido_y_rapido():
+    import time
+    ms = [(mercado(id=f"m{i:04d}", vol=10**9), serie(0.5, 0.5, 0.5)) for i in range(2000)]
+    vs = vistas(ms, 2 * 3 * H)
+    b = Bot("r", "aleatorio", {**BASE, "tam_pct": 0.0001, "max_abiertas": 10**6, "p_entrada": 0.05, "semilla": 3}, [], 0, "t0")
+    t0 = time.time()
+    for k in range(20):
+        lib = Libro(efectivo=10**9)
+        b.params["semilla"] = k
+        paso(b, lib, vs, 2 * 3 * H)
+    dur = time.time() - t0
+    assert 50 <= len(lib.posiciones) <= 150      # ~5 % de 2000
+    assert dur < 1.0, dur

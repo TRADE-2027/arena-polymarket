@@ -43,6 +43,31 @@ def nivel_vida(v: float) -> str:
     return "normal"
 
 
+def factor_memoria(params: dict, lib: Libro, categoria: str) -> float:
+    """Aprende de sus errores: apuesta menos (o nada) donde le ha ido mal.
+
+    - memoria: si en las últimas 10 apuestas de esta categoría perdió más de la
+      mitad, reduce el tamaño (con memoria=1 y todo perdido, ya no entra).
+    - freno_racha: tras varias pérdidas seguidas (en cualquier mercado), apuesta menos.
+    """
+    memoria = params.get("memoria", 0.0)
+    freno = params.get("freno_racha", 0.0)
+    f = 1.0
+    if memoria:
+        ult = [c["pnl"] for c in lib.cerradas if c.get("categoria") == categoria][-10:]
+        if len(ult) >= 3:
+            frac_perdida = sum(1 for x in ult if x < 0) / len(ult)
+            f *= 1 - memoria * max(0.0, (frac_perdida - 0.5) * 2)
+    if freno:
+        racha = 0
+        for c in reversed(lib.cerradas):
+            if c["pnl"] >= 0:
+                break
+            racha += 1
+        f *= max(0.25, 1 - freno * 0.15 * racha)
+    return max(0.0, f)
+
+
 def _clip(p):
     return min(0.99, max(0.01, p))
 
@@ -60,6 +85,7 @@ def _cerrar(lib: Libro, mid: str, precio_cobro: float, t: int, motivo: str):
     cobro = pos["acciones"] * precio_cobro
     lib.efectivo += cobro
     lib.cerradas.append({"mercado_id": mid, "pregunta": pos.get("pregunta", ""), "lado": pos["lado"],
+                         "categoria": pos.get("categoria", ""),
                          "entrada": pos["entrada"], "salida": precio_cobro, "monto": pos["monto"],
                          "pnl": cobro - pos["monto"], "motivo": motivo,
                          "t_abre": pos["t_abre"], "t_cierra": t})
@@ -98,6 +124,7 @@ def paso(bot: Bot, lib: Libro, vistas: dict, t: int) -> list[Orden]:
             continue
         precio = v.precio()
         tam = p["tam_pct"] * (0.5 if nivel_vida(valor(lib)) == "apretado" else 1.0)
+        tam *= factor_memoria(p, lib, v.mercado.categoria)
         monto = min(valor(lib) * tam, lib.efectivo, TOPE_ACTIVIDAD * v.actividad())
         if monto < MINIMO:
             continue
@@ -107,7 +134,8 @@ def paso(bot: Bot, lib: Libro, vistas: dict, t: int) -> list[Orden]:
         lib.operados.add(mid)
         lib.posiciones[mid] = {"lado": lado, "acciones": monto / compra, "entrada": compra,
                                "monto": monto, "t_abre": t, "event_id": v.mercado.event_id,
-                               "ultimo": precio_lado(precio, lado), "pregunta": v.mercado.pregunta}
+                               "ultimo": precio_lado(precio, lado), "pregunta": v.mercado.pregunta,
+                               "categoria": v.mercado.categoria}
         eventos.add(v.mercado.event_id)
         ordenes.append(Orden(mid, v.mercado.event_id, lado, "COMPRAR", monto, bot.familia))
     # 3) Muerte

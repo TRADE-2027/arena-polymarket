@@ -7,7 +7,9 @@ from .simulador import Bot, valor
 FAMILIAS_COMPITEN = [f for f in PARAMS_BASE if f != "aleatorio"]
 FRACCION_MUERE = 0.25
 PROSPERO = 750.0
-MINIMO = 12
+MINIMO = 24          # población mínima
+POR_FAMILIA = 2      # nunca menos de 2 bots de cada familia
+POBLACION = 24
 
 
 def _nuevo_id(familia: str, gen: int, rng: random.Random) -> str:
@@ -24,10 +26,10 @@ def _params_al_azar(familia: str, rng: random.Random) -> dict:
 
 
 def poblacion_inicial(rng: random.Random, nacido: str = "") -> list[Bot]:
-    """12 bots: 2 por familia (6 familias). El aleatorio no compite, es referencia."""
+    """24 bots repartidos entre las familias. El aleatorio no compite, es referencia."""
     bots = []
     for f in FAMILIAS_COMPITEN:
-        for _ in range(12 // len(FAMILIAS_COMPITEN)):
+        for _ in range(max(POR_FAMILIA, POBLACION // len(FAMILIAS_COMPITEN))):
             bots.append(Bot(_nuevo_id(f, 0, rng), f, _params_al_azar(f, rng), [], 0, nacido))
     return bots
 
@@ -51,7 +53,7 @@ def cruzar(a: Bot, b: Bot, rng: random.Random, nacido: str = "") -> Bot:
     return hijo
 
 
-def siguiente_generacion(bots: list[Bot], libros: dict, rng: random.Random, tope: int = 20,
+def siguiente_generacion(bots: list[Bot], libros: dict, rng: random.Random, tope: int = POBLACION,
                          nacido: str = "") -> tuple[list[Bot], list[dict]]:
     orden = sorted(bots, key=lambda b: valor(libros[b.id]))
     n_matar = round(len(orden) * FRACCION_MUERE)
@@ -65,8 +67,16 @@ def siguiente_generacion(bots: list[Bot], libros: dict, rng: random.Random, tope
                                "causa": causa, "valor_final": round(valor(lib), 2),
                                "padres": b.padres, "params": b.params})
     vivos = [b for b in reversed(orden) if b.id not in matar]   # mejor primero
-    prosperos = [b for b in vivos if valor(libros[b.id]) > PROSPERO]
     hijos = []
+    # Variedad: cada familia conserva al menos POR_FAMILIA bots (hijos de su mejor miembro).
+    for f in FAMILIAS_COMPITEN:
+        de_f = [b for b in vivos if b.familia == f]
+        mejor_f = de_f[0] if de_f else next((b for b in reversed(orden) if b.familia == f), None)
+        if mejor_f is None:
+            continue
+        for _ in range(POR_FAMILIA - len(de_f)):
+            hijos.append(mutar(mejor_f, rng, nacido=nacido))
+    prosperos = [b for b in vivos if valor(libros[b.id]) > PROSPERO]
     if prosperos:
         i = 0
         while len(vivos) + len(hijos) < tope:
