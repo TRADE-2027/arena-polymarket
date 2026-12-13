@@ -110,6 +110,28 @@ def sumar_variedad() -> dict:
     return est
 
 
+def sumar_entrenados() -> dict:
+    """Suma a la fase en vivo el mejor bot del examen de cada familia (por capital final),
+    solo si hizo apuestas en el examen. No repite bots que ya estén en vivo."""
+    h = json.loads(RUTA_HIST.read_text(encoding="utf-8"))
+    est = json.loads(RUTA_VIVO.read_text(encoding="utf-8"))
+    ya = {b["id"] for b in est["bots"]}
+    hechas = {b["familia"] for b in h.get("bots", []) if b["id"] in ya}   # familia de este examen ya en vivo
+    mejor = {}
+    for b in h.get("bots", []):
+        if b["familia"] in hechas or b["familia"] == "aleatorio" or not (b.get("suerte") or {}).get("n_cerradas"):
+            continue
+        if b["familia"] not in mejor or b.get("valor", 0) > mejor[b["familia"]].get("valor", 0):
+            mejor[b["familia"]] = b
+    for f, b in sorted(mejor.items(), key=lambda x: -x[1].get("valor", 0)):
+        bot = _bot_de_dict({**b, "etiqueta": f"entrenado 4 años: mejor de {f} en el examen ({b.get('valor', 0):.0f} USD)"})
+        est["bots"].append(_bot_a_dict(bot))
+        est["libros"][bot.id] = _libro_a_dict(Libro())
+        est["arbol"].append({**_bot_a_dict(bot), "estado": "vivo"})
+    salida.escribir_estado(est, RUTA_VIVO)
+    return est
+
+
 def decidir_graduacion(s: dict, vivo: bool) -> tuple[str, str]:
     if not vivo:
         return "no se gradúa", "murió"
@@ -283,10 +305,15 @@ def main(argv=None):
     g.add_argument("--iniciar", action="store_true")
     g.add_argument("--paso", action="store_true")
     g.add_argument("--variedad", action="store_true", help="suma el mejor bot de cada familia faltante")
+    g.add_argument("--entrenados", action="store_true", help="suma el mejor de cada familia del examen")
     a = ap.parse_args(argv)
     if a.iniciar:
         est = iniciar()
         print(f"En vivo iniciado con {len(est['bots'])} bots.")
+        return 0
+    if a.entrenados:
+        est = sumar_entrenados()
+        print(f"Ahora hay {len(est['bots'])} bots en vivo.")
         return 0
     if a.variedad:
         est = sumar_variedad()

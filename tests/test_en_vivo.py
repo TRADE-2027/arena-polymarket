@@ -203,3 +203,25 @@ def test_sumar_variedad_agrega_mejor_de_cada_familia(rutas):
     assert est["libros"]["imp-b"]["efectivo"] == 500
     assert "variedad" in est["bots"][1]["etiqueta"]
     assert en_vivo.sumar_variedad()["bots"] == est["bots"]   # no duplica si se corre dos veces
+
+
+def test_sumar_entrenados_mejor_por_familia_que_aposto(rutas):
+    h = historial(["b0"])
+    en_vivo.RUTA_HIST.write_text(json.dumps(h), encoding="utf-8")
+    en_vivo.iniciar(ahora=ts(2026, 12, 14))                 # en vivo: b0
+    base = h["bots"][0]["params"]
+    h["bots"] = [
+        {**h["bots"][0]},                                    # ya está en vivo: no se repite
+        {"id": "imp-1", "familia": "impulso", "generacion": 3, "padres": [], "params": base, "valor": 470,
+         "suerte": {"n_cerradas": 40}},
+        {"id": "imp-2", "familia": "impulso", "generacion": 3, "padres": [], "params": base, "valor": 450,
+         "suerte": {"n_cerradas": 40}},
+        {"id": "con-1", "familia": "contra_favorito", "generacion": 2, "padres": [], "params": base,
+         "valor": 500, "suerte": {"n_cerradas": 0}},         # nunca apostó: no entra
+    ]
+    en_vivo.RUTA_HIST.write_text(json.dumps(h), encoding="utf-8")
+    est = en_vivo.sumar_entrenados()
+    assert [b["id"] for b in est["bots"]] == ["b0", "imp-1"]
+    assert est["libros"]["imp-1"]["efectivo"] == 500
+    assert "entrenado" in est["bots"][1]["etiqueta"]
+    assert en_vivo.sumar_entrenados()["bots"] == est["bots"]
