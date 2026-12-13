@@ -1,66 +1,7 @@
 {
- "actualizado": "2026-12-13T15:04:33.553329+00:00",
+ "actualizado": "2026-12-13T16:06:53.426486+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
-  {
-   "id": "caza-g0-1ca35c",
-   "etiqueta": "en prueba (no aprobó el examen)",
-   "params": {
-    "tam_pct": 0.1408,
-    "max_abiertas": 14,
-    "tomar_ganancia": 1.2559,
-    "cortar_perdida": 0.3114,
-    "horas_max": 127.1552,
-    "memoria": 0.878,
-    "freno_racha": 0.9469,
-    "p_min": 0.8603,
-    "p_max": 0.9821,
-    "min_horas_desde_fin": 0.1384,
-    "horas_max_desde_fin": 18.4938
-   },
-   "valor": 514.11,
-   "abiertas": 0,
-   "cerradas": 2,
-   "ganadas": 2,
-   "perdidas": 0,
-   "suerte": {
-    "pnl": 14.11,
-    "percentil": 1.0,
-    "color": "gris",
-    "n_cerradas": 2,
-    "le_gano_a": 50,
-    "de": 50
-   },
-   "muerto": null,
-   "ultimas": [
-    {
-     "bot": "caza-g0-1ca35c",
-     "fase": "en vivo",
-     "mercado": "M25 Tauranga: Austen Childs vs Eric Tripathi",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 70.4,
-     "pnl": 7.01,
-     "motivo": "resolucion",
-     "abre": "2026-12-13 08:24",
-     "cierra": "2026-12-13 10:27"
-    },
-    {
-     "bot": "caza-g0-1ca35c",
-     "fase": "en vivo",
-     "mercado": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 71.39,
-     "pnl": 7.1,
-     "motivo": "resolucion",
-     "abre": "2026-12-13 10:27",
-     "cierra": "2026-12-13 12:04"
-    }
-   ]
-  },
   {
    "id": "caza-g1-0f844f",
    "etiqueta": "en prueba (no aprobó el examen)",
@@ -77,17 +18,17 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 513.1,
-   "abiertas": 0,
+   "valor": 511.7,
+   "abiertas": 2,
    "cerradas": 2,
    "ganadas": 2,
    "perdidas": 0,
    "suerte": {
-    "pnl": 13.1,
-    "percentil": 1.0,
+    "pnl": 11.7,
+    "percentil": 0.06,
     "color": "gris",
     "n_cerradas": 2,
-    "le_gano_a": 50,
+    "le_gano_a": 3,
     "de": 50
    },
    "muerto": null,
@@ -121,6 +62,65 @@
    ]
   },
   {
+   "id": "caza-g0-1ca35c",
+   "etiqueta": "en prueba (no aprobó el examen)",
+   "params": {
+    "tam_pct": 0.1408,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2559,
+    "cortar_perdida": 0.3114,
+    "horas_max": 127.1552,
+    "memoria": 0.878,
+    "freno_racha": 0.9469,
+    "p_min": 0.8603,
+    "p_max": 0.9821,
+    "min_horas_desde_fin": 0.1384,
+    "horas_max_desde_fin": 18.4938
+   },
+   "valor": 508.8,
+   "abiertas": 8,
+   "cerradas": 2,
+   "ganadas": 2,
+   "perdidas": 0,
+   "suerte": {
+    "pnl": 8.8,
+    "percentil": 0.0,
+    "color": "gris",
+    "n_cerradas": 2,
+    "le_gano_a": 0,
+    "de": 50
+   },
+   "muerto": null,
+   "ultimas": [
+    {
+     "bot": "caza-g0-1ca35c",
+     "fase": "en vivo",
+     "mercado": "M25 Tauranga: Austen Childs vs Eric Tripathi",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 70.4,
+     "pnl": 7.01,
+     "motivo": "resolucion",
+     "abre": "2026-12-13 08:24",
+     "cierra": "2026-12-13 10:27"
+    },
+    {
+     "bot": "caza-g0-1ca35c",
+     "fase": "en vivo",
+     "mercado": "M15 Monastir: Luka Ajder vs Ashwin Vaithianathan",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 71.39,
+     "pnl": 7.1,
+     "motivo": "resolucion",
+     "abre": "2026-12-13 10:27",
+     "cierra": "2026-12-13 12:04"
+    }
+   ]
+  },
+  {
    "id": "caza-g0-cac5b6",
    "etiqueta": "en prueba (no aprobó el examen)",
    "params": {
@@ -143,10 +143,10 @@
    "perdidas": 0,
    "suerte": {
     "pnl": 0.0,
-    "percentil": 0.48,
+    "percentil": 0.0,
     "color": "gris",
     "n_cerradas": 0,
-    "le_gano_a": 24,
+    "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
@@ -154,6 +154,106 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-13 16:06",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7793154",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 66.93,
+   "pregunta": "Modibo Sagnan: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-13 16:06",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7793136",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 67.11,
+   "pregunta": "Siaka Bakayoko: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-13 16:06",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7744108",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 9.91,
+   "pregunta": "Hákon Arnar Haraldsson: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-13 16:06",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7744105",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 71.76,
+   "pregunta": "Jean-Victor Makengo: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-13 16:06",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7744088",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 71.76,
+   "pregunta": "Nicolò Barella: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-13 16:06",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7744056",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 71.97,
+   "pregunta": "Marcus Thuram: Anytime Goalscorer"
+  },
+  {
+   "t": "2026-12-13 16:06",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7744050",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 72.07,
+   "pregunta": "Declan Rice: Anytime Goalscorer"
+  },
+  {
+   "t": "2026-12-13 16:06",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7744031",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 71.97,
+   "pregunta": "Morgan Gibbs-White: Anytime Goalscorer"
+  },
+  {
+   "t": "2026-12-13 16:06",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7744030",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 72.28,
+   "pregunta": "Kiernan Dewsbury Hall: Anytime Goalscorer"
+  },
+  {
+   "t": "2026-12-13 16:06",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7744029",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 72.39,
+   "pregunta": "Brian Brobbey: Anytime Goalscorer"
+  },
   {
    "t": "2026-12-13 10:27",
    "bot": "caza-g1-0f844f",
