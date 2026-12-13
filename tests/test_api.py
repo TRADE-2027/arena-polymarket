@@ -62,3 +62,10 @@ def test_nombre_cache_corto_para_tokens_largos(tmp_path, monkeypatch, sesion_fal
     bajar_serie("9" * 77, sesion=s)
     nombres = [f.name for f in (tmp_path / "series").iterdir()]
     assert len(nombres) == 1 and len(nombres[0]) <= 40
+
+
+def test_cursor_repetido_no_cicla(tmp_path, monkeypatch, sesion_falsa):
+    monkeypatch.setattr(api, "CACHE", tmp_path)
+    s = sesion_falsa([(200, {"data": [{"timestamp": 1, "price": 0.5}], "pagination": {"has_more": True, "next_cursor": "igual"}})])
+    puntos = bajar_serie("444", sesion=s)
+    assert len(s.llamadas) <= 2 and puntos == [Punto(1, 0.5)]

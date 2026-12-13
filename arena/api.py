@@ -132,7 +132,7 @@ def bajar_serie(token_id: str, sesion=None, usar_cache: bool = True,
         c = _cache_json(nombre)
         if c is not None:
             return [Punto(t, p) for t, p in c]
-    puntos, cursor = [], None
+    puntos, cursor, vistos = [], None, set()
     while True:
         params = {"token_id": token_id, "interval": intervalo, "bucket_seconds": 10800, "limit": 1000}
         if cursor:
@@ -141,9 +141,10 @@ def bajar_serie(token_id: str, sesion=None, usar_cache: bool = True,
         puntos += [Punto(int(d["timestamp"]), float(d["price"])) for d in datos.get("data", [])]
         pagina = datos.get("pagination") or {}
         cursor = pagina.get("next_cursor")
-        if not pagina.get("has_more") or not cursor:
+        if not pagina.get("has_more") or not cursor or cursor in vistos or len(vistos) > 50:
             break
-    puntos.sort(key=lambda x: x.t)
+        vistos.add(cursor)
+    puntos = sorted({x.t: x for x in puntos}.values(), key=lambda x: x.t)
     if usar_cache:
         _guardar(nombre, [[x.t, x.p] for x in puntos])
     return puntos
