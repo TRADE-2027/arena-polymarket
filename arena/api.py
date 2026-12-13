@@ -66,7 +66,11 @@ _PALABRAS = [
                   "unemployment", "s&p", "nasdaq", "stocks?", "tariffs?", "earnings", "rate cut", "rate hike")),
     ("politica", ("election", "president", "presidential", "trump", "biden", "senate", "congress", "minister",
                   "governor", "vote", "parliament", "mayor", "ceasefire", "war", "invade", "nominee", "primary",
-                  "democrat", "republican", "warren", "putin", "zelensky", "netanyahu")),
+                  "democrat", "republican", "warren", "putin", "zelensky", "netanyahu",
+                  # geopolítica (13-dic-2026, analista de noticias)
+                  "iran", "israel", "gaza", "ukraine", "russia", "china", "taiwan", "venezuela", "north korea",
+                  "airspace", "strait", "hormuz", "strikes?", "attack", "military", "sanctions?", "nato",
+                  "nuclear", "missile", "troops", "invasion", "coup", "regime", "government shutdown")),
 ]
 _REGEX = [(cat, re.compile(r"(?<![\w])(" + "|".join(t if "\\" in t or "?" in t else re.escape(t) for t in ts)
                             + r")(?![\w])", re.I)) for cat, ts in _PALABRAS]
