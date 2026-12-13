@@ -162,16 +162,17 @@ def bajar_mercados(cerrados: bool, desde: date, hasta: date, vol_min: float,
 
 
 def bajar_serie(token_id: str, sesion=None, usar_cache: bool = True,
-                intervalo: str = "max") -> list[Punto]:
-    """Historial de precios (cada 3 h) de un token, del más viejo al más nuevo."""
-    nombre = "series/" + hashlib.md5(f"{token_id}_{intervalo}".encode()).hexdigest() + ".json"
+                intervalo: str = "max", bucket: int = 10800) -> list[Punto]:
+    """Historial de precios (cada `bucket` segundos; 3 h por omisión) de un token, del más viejo al más nuevo."""
+    llave = f"{token_id}_{intervalo}" + ("" if bucket == 10800 else f"_{bucket}")
+    nombre = "series/" + hashlib.md5(llave.encode()).hexdigest() + ".json"
     if usar_cache:
         c = _cache_json(nombre)
         if c is not None:
             return [Punto(t, p) for t, p in c]
     puntos, cursor, vistos = [], None, set()
     while True:
-        params = {"token_id": token_id, "interval": intervalo, "bucket_seconds": 10800, "limit": 1000}
+        params = {"token_id": token_id, "interval": intervalo, "bucket_seconds": bucket, "limit": 1000}
         if cursor:
             params["cursor"] = cursor
         datos = _get(sesion, HISTORIA, params)
