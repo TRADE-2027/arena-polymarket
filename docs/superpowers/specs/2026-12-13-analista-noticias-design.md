@@ -113,3 +113,27 @@ Las apuestas reales las coloca Patrick, nunca el sistema. El analista solo da se
   - (B) se mide desde el precio del momento de la señal.
 - **Cuando se llega al tope diario:** primero se revisan los mercados con posición abierta, para que siempre se pueda decidir la salida. Después siguen los que tienen noticias nuevas, ordenados por volumen.
   - Las revisiones de posiciones abiertas pueden pasar el tope hasta en un 20 %. De ahí no pasa nada.
+
+## CAMBIO DE ARQUITECTURA (13-dic, decidido por Patrick) — reemplaza "Costo" y la parte de la API
+
+**Ya no se usa la API de Anthropic ni ninguna clave.** El analista es Claude Code, usado como uso normal del plan mensual de Patrick:
+
+1. **Tarea programada de la app de Claude** en la compu de Patrick, **2 veces al día: 8:00 y 20:00 de Mérida**. Si la compu está apagada, esa corrida se salta y los bots siguen con el último análisis. Patrick también puede pedir una corrida a mano ("analiza Irán").
+2. **En cada corrida:**
+   - Un script del repositorio baja los **~25 mercados** del universo y sus noticias, quitando las circulares.
+   - Claude lee y escribe su análisis en `data/analisis/AAAA-MM-DD-HHMM.json`. Por mercado incluye: probabilidad, confianza, noticias usadas (fuente, hora, enlace), razón en español y la noticia que cree que el mercado no ha incorporado.
+   - Después hace commit y push.
+3. **Bots en GitHub** (flujo `analista.yml`, cada hora): leen el análisis más reciente de menos de 24 h.
+   - Abren y cierran apuestas en papel con las reglas de "Cómo funciona" (diferencia > 10 puntos, confianza ≠ baja).
+   - Miden (A) y (B) contra el control al azar.
+   - Publican la sección del panel.
+4. **WhatsApp por la conexión de Minion** (API oficial de WhatsApp de Meta, la ya configurada en la compu de Patrick): lo manda la corrida local, solo si la oportunidad es **muy buena**:
+   - diferencia ≥ 20 puntos;
+   - confianza alta;
+   - ≥ 2 fuentes independientes;
+   - mercado con libro de órdenes y volumen.
+
+   El mensaje lleva pregunta, precio, estimación, lado, fuentes y enlace.
+   - La clave de Meta se lee de la variable de entorno que ya existe; nunca se imprime ni se escribe.
+   - **Por verificar al construir:** la ventana de 24 h de Meta. Fuera de ella se necesita una plantilla aprobada; si es así, se pide a Patrick que la apruebe en Meta.
+5. **Costo:** $0 extra. Consume límites del plan de Patrick, por eso son solo 2 corridas y ~25 mercados.
