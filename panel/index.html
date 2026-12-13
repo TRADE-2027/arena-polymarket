@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arena Polymarket · Panel</title>
+<style>
+  :root{
+    --plano:#0b0b0b; --sup:#191919; --sup2:#222; --borde:#2c2c2c;
+    --tinta:#efefef; --tinta2:#9c9c9c; --acento:#FCD116; --serie:#338ced;
+    --bien:#0aac23; --aviso:#fbb315; --grave:#dc3c3d; --gris:#5a5a5a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--plano);color:var(--tinta);font:15px/1.45 "Helvetica Neue",Helvetica,Arial,sans-serif}
+  header{padding:18px 16px 10px;border-bottom:3px solid var(--acento)}
+  h1{margin:0;font-size:22px;letter-spacing:.5px}
+  h1 b{color:var(--acento)}
+  .sub{color:var(--tinta2);font-size:13px}
+  main{max-width:1100px;margin:0 auto;padding:12px 12px 90px}
+  section{background:var(--sup);border:1px solid var(--borde);border-radius:10px;padding:14px;margin:14px 0}
+  h2{margin:0 0 10px;font-size:16px;color:var(--acento);text-transform:uppercase;letter-spacing:1px}
+  .avisos li{color:var(--tinta2);font-size:13px}
+  .kpis{display:flex;gap:10px;flex-wrap:wrap}
+  .kpi{flex:1 1 140px;background:var(--sup2);border-radius:8px;padding:10px}
+  .kpi .n{font-size:24px;font-weight:700}
+  .kpi .l{font-size:12px;color:var(--tinta2)}
+  .bot{border-top:1px solid var(--borde);padding:12px 0;display:grid;grid-template-columns:1fr;gap:6px}
+  .bot:first-of-type{border-top:0}
+  .fila1{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .nombre{font-weight:700}
+  .fam{color:var(--tinta2);font-size:13px}
+  .valor{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}
+  .chip{display:inline-block;font-size:11px;padding:2px 8px;border-radius:99px;background:var(--sup2);color:var(--tinta2);margin-left:6px}
+  .chip.ok{background:#0aac2333;color:#7fe08e}
+  .chip.muerto{background:#dc3c3d33;color:#f08a8a}
+  .barra{position:relative;height:12px;border-radius:6px;background:linear-gradient(90deg,#dc3c3d55 0 80%,#fbb31555 80% 95%,#0aac2355 95%)}
+  .barra.gris{background:#333}
+  .marca{position:absolute;top:-4px;width:4px;height:20px;border-radius:2px;background:var(--tinta);transform:translateX(-2px)}
+  .barra-ext{display:flex;justify-content:space-between;font-size:11px;color:var(--tinta2)}
+  .lectura{font-size:13px}
+  .lectura .c-verde{color:#7fe08e}.lectura .c-amarillo{color:#fbb315}.lectura .c-rojo{color:#f08a8a}.lectura .c-gris{color:var(--tinta2)}
+  svg.spark{width:100%;height:64px;display:block;cursor:crosshair}
+  .tip{position:fixed;pointer-events:none;background:#000;border:1px solid var(--borde);border-radius:6px;padding:4px 8px;font-size:12px;display:none;z-index:9}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{text-align:left;padding:6px 4px;border-bottom:1px solid var(--borde);vertical-align:top}
+  th{color:var(--tinta2);font-weight:400}
+  td.num{text-align:right;font-variant-numeric:tabular-nums}
+  .comprar{color:#7fe08e;font-weight:700}.vender{color:#f08a8a;font-weight:700}
+  .arbol ul{list-style:none;margin:0;padding-left:18px;border-left:1px dashed var(--borde)}
+  .arbol>ul{padding-left:0;border:0}
+  .arbol li{margin:3px 0;font-size:13px}
+  .arbol .x{color:var(--tinta2);text-decoration:line-through}
+  .vacio{color:var(--tinta2);padding:30px;text-align:center}
+  details summary{cursor:pointer;color:var(--tinta2);font-size:13px}
+  footer{position:fixed;bottom:0;left:0;right:0;background:#000;border-top:1px solid var(--borde);color:var(--tinta2);font-size:12px;padding:8px 12px;text-align:center}
+  a{color:var(--acento)}
+  .scroll{overflow-x:auto}
+</style>
+</head>
+<body>
+<header>
+  <h1>ARENA <b>POLYMARKET</b></h1>
+  <div class="sub" id="sub">Cargando…</div>
+</header>
+<main id="app"><div class="vacio">Cargando…</div></main>
+<div class="tip" id="tip"></div>
+<footer>Simulación con dinero ficticio. No es consejo de inversión. Las apuestas reales las decides y colocas tú.</footer>
+<script src="app.js"></script>
+</body>
+</html>

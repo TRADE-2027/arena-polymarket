@@ -7,6 +7,7 @@ from .simulador import Bot, valor
 FAMILIAS_COMPITEN = [f for f in PARAMS_BASE if f != "aleatorio"]
 FRACCION_MUERE = 0.25
 PROSPERO = 750.0
+MINIMO = 12
 
 
 def _nuevo_id(familia: str, gen: int, rng: random.Random) -> str:
@@ -76,6 +77,9 @@ def siguiente_generacion(bots: list[Bot], libros: dict, rng: random.Random, tope
             else:
                 hijos.append(mutar(padre, rng, nacido=nacido))
             i += 1
-    elif vivos and len(vivos) < tope:
-        hijos.append(mutar(vivos[0], rng, nacido=nacido))
+    # La población nunca baja de MINIMO: los mejores vivos reponen a los muertos.
+    i = 0
+    while vivos and len(vivos) + len(hijos) < min(MINIMO, tope):
+        hijos.append(mutar(vivos[i % max(1, min(3, len(vivos)))], rng, nacido=nacido))
+        i += 1
     return vivos + hijos, cementerio

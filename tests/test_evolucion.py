@@ -59,10 +59,12 @@ def test_tope_20_y_hijos_registran_padres():
     assert hijos and all(b.generacion >= 1 for b in hijos)
 
 
-def test_sin_prosperos_el_mejor_se_reproduce_una_vez():
+def test_sin_prosperos_los_mejores_reponen_hasta_12():
     rng = random.Random(6)
     bots = poblacion_inicial(rng)
     libros = libros_con(bots, [400.0 + i for i in range(12)])
     nuevos, _ = siguiente_generacion(bots, libros, rng)
     hijos = [b for b in nuevos if b.padres]
-    assert len(hijos) == 1 and hijos[0].padres[0] == bots[-1].id
+    assert len(nuevos) == 12 and len(hijos) == 3
+    mejores = {b.id for b in bots[-3:]}
+    assert {h.padres[0] for h in hijos} <= mejores
