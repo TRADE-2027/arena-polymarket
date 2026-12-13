@@ -4,7 +4,7 @@ import random
 from .estrategias import ENTEROS, PARAMS_BASE
 from .simulador import Bot, valor
 
-FAMILIAS_COMPITEN = [f for f in PARAMS_BASE if f != "aleatorio"]
+FAMILIAS_COMPITEN = [f for f in PARAMS_BASE if f not in ("aleatorio", "cazador_final")]
 FRACCION_MUERE = 0.25
 PROSPERO = 750.0
 MINIMO = 24          # población mínima
@@ -54,7 +54,10 @@ def cruzar(a: Bot, b: Bot, rng: random.Random, nacido: str = "") -> Bot:
 
 
 def siguiente_generacion(bots: list[Bot], libros: dict, rng: random.Random, tope: int = POBLACION,
-                         nacido: str = "") -> tuple[list[Bot], list[dict]]:
+                         nacido: str = "", familias: list[str] | None = None,
+                         minimo: int | None = None) -> tuple[list[Bot], list[dict]]:
+    familias = FAMILIAS_COMPITEN if familias is None else familias
+    minimo = MINIMO if minimo is None else minimo
     orden = sorted(bots, key=lambda b: valor(libros[b.id]))
     n_matar = round(len(orden) * FRACCION_MUERE)
     matar = {b.id for b in orden[:n_matar]} | {b.id for b in orden if libros[b.id].muerto}
@@ -69,7 +72,7 @@ def siguiente_generacion(bots: list[Bot], libros: dict, rng: random.Random, tope
     vivos = [b for b in reversed(orden) if b.id not in matar]   # mejor primero
     hijos = []
     # Variedad: cada familia conserva al menos POR_FAMILIA bots (hijos de su mejor miembro).
-    for f in FAMILIAS_COMPITEN:
+    for f in familias:
         de_f = [b for b in vivos if b.familia == f]
         mejor_f = de_f[0] if de_f else next((b for b in reversed(orden) if b.familia == f), None)
         if mejor_f is None:
@@ -89,7 +92,7 @@ def siguiente_generacion(bots: list[Bot], libros: dict, rng: random.Random, tope
             i += 1
     # La población nunca baja de MINIMO: los mejores vivos reponen a los muertos.
     i = 0
-    while vivos and len(vivos) + len(hijos) < min(MINIMO, tope):
+    while vivos and len(vivos) + len(hijos) < min(minimo, tope):
         hijos.append(mutar(vivos[i % max(1, min(3, len(vivos)))], rng, nacido=nacido))
         i += 1
     return vivos + hijos, cementerio

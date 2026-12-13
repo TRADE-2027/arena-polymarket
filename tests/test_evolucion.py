@@ -1,5 +1,5 @@
 import random
-from arena.evolucion import poblacion_inicial, mutar, cruzar, siguiente_generacion
+from arena.evolucion import FAMILIAS_COMPITEN, poblacion_inicial, mutar, cruzar, siguiente_generacion
 from arena.estrategias import PARAMS_BASE
 from arena.simulador import Libro
 
@@ -15,7 +15,7 @@ def test_poblacion_inicial():
     bots = poblacion_inicial(random.Random(1))
     fams = {b.familia for b in bots}
     assert len(bots) == 24 and "aleatorio" not in fams
-    assert fams == set(PARAMS_BASE) - {"aleatorio"}
+    assert fams == set(FAMILIAS_COMPITEN)
     assert len({b.id for b in bots}) == 24
 
 
@@ -57,7 +57,7 @@ def test_siempre_quedan_2_por_familia():
     nuevos, _ = siguiente_generacion(bots, libros, rng)
     from collections import Counter
     c = Counter(b.familia for b in nuevos)
-    assert all(c[f] >= 2 for f in set(PARAMS_BASE) - {"aleatorio"}), c
+    assert all(c[f] >= 2 for f in set(FAMILIAS_COMPITEN)), c
     assert len(nuevos) == 24
 
 
@@ -77,3 +77,14 @@ def test_sin_prosperos_los_mejores_reponen_hasta_24():
     libros = libros_con(bots, [400.0 + i for i in range(24)])
     nuevos, _ = siguiente_generacion(bots, libros, rng)
     assert len(nuevos) == 24 and len([b for b in nuevos if b.padres]) == 6
+
+
+def test_generacion_solo_cazadores():
+    from arena.evolucion import _params_al_azar
+    from arena.simulador import Bot
+    rng = random.Random(9)
+    bots = [Bot(f"c{i}", "cazador_final", _params_al_azar("cazador_final", rng), [], 0, "") for i in range(12)]
+    libros = libros_con(bots, [400.0 + 10 * i for i in range(12)])
+    nuevos, muertos = siguiente_generacion(bots, libros, rng, tope=12, familias=["cazador_final"], minimo=12)
+    assert len(nuevos) == 12 and len(muertos) == 3
+    assert {b.familia for b in nuevos} == {"cazador_final"}

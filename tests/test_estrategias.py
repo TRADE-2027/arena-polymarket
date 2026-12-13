@@ -11,7 +11,7 @@ def v(precios, t_idx=None, fin_t=10_000 * H, vol=100000.0):
 
 def test_familias_completas():
     assert set(FAMILIAS) == {"favorito", "sorpresa", "impulso", "reversion", "cierre_cercano", "volumen", "aleatorio",
-                                "contra_favorito", "favorito_largo"}
+                                "contra_favorito", "favorito_largo", "cazador_final"}
     for f, rangos in PARAMS_BASE.items():
         for k in ("tam_pct", "max_abiertas", "tomar_ganancia", "cortar_perdida", "horas_max"):
             assert k in rangos, (f, k)
@@ -107,3 +107,40 @@ def test_favorito_largo():
 def test_familias_nuevas_tienen_parametros():
     for fam in ("contra_favorito", "favorito_largo"):
         assert {"cat_politica", "cat_otros", "tam_pct"} <= set(PARAMS_BASE[fam])
+
+
+from datetime import datetime as _dt, timezone as _tz
+
+
+def vf(p, termino_h, t_h=10):
+    """Mercado cuyo partido terminó en termino_h (None = no ha terminado); vista en t_h."""
+    m = _replace(mercado(fin_t=5 * H), termino_en=None if termino_h is None
+                 else _dt.fromtimestamp(termino_h * H, _tz.utc))
+    return VistaMercado(m, serie(*[p] * 30, paso=H), t_h * H)
+
+
+PC = {"p_min": 0.90, "p_max": 0.99, "min_horas_desde_fin": 0.5, "horas_max_desde_fin": 6}
+
+
+def test_cazador_no_entra_antes_del_final():
+    f = FAMILIAS["cazador_final"]
+    assert f(PC, vf(0.97, None)) is None
+    assert f(PC, vf(0.97, 12)) is None            # termina después de t: no se sabe todavía
+    assert vf(0.97, 12).horas_desde_fin() is None and not vf(0.97, 12).ya_termino()
+
+
+def test_cazador_rango_precio_y_horas():
+    f = FAMILIAS["cazador_final"]
+    assert f(PC, vf(0.97, 8)) == "SI"             # 2 h después del final
+    assert f(PC, vf(0.03, 8)) == "NO"
+    assert f(PC, vf(0.995, 8)) is None            # demasiado caro
+    assert f(PC, vf(0.80, 8)) is None             # no está decidido
+    assert f(PC, vf(0.97, 9.8)) is None           # 0.2 h: todavía no se asienta
+    assert f(PC, vf(0.97, 2)) is None             # 8 h: demasiado tarde
+
+
+def test_arena_general_no_incluye_cazador():
+    from arena.evolucion import FAMILIAS_COMPITEN, poblacion_inicial
+    import random
+    assert "cazador_final" in PARAMS_BASE and "cazador_final" not in FAMILIAS_COMPITEN
+    assert all(b.familia != "cazador_final" for b in poblacion_inicial(random.Random(1)))

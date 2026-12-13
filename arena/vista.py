@@ -64,5 +64,15 @@ class VistaMercado:
         ritmo = (mov_ventana / max(ventana_h, 3.0)) / (mov_pasado / horas_pasado)
         return base * min(2.0, max(0.5, ritmo))
 
+    def ya_termino(self) -> bool:
+        """¿El partido/evento ya terminó en el momento t? (dato público de Polymarket)."""
+        te = self.mercado.termino_en
+        return te is not None and te.timestamp() <= self.t
+
+    def horas_desde_fin(self) -> float | None:
+        if not self.ya_termino():
+            return None
+        return (self.t - self.mercado.termino_en.timestamp()) / H
+
     def horas_para_cierre(self) -> float:
         return (self.mercado.fin.timestamp() - self.t) / H

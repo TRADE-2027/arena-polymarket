@@ -34,6 +34,10 @@ PARAMS_BASE: dict[str, dict] = {
                         "f_min": (0.70, 0.90), "f_max": (0.88, 0.97), "h_min": (2, 48), "h_max": (24, 168)},
     "favorito_largo": {**COMUNES, **{f"cat_{c}": (0.0, 1.0) for c in CATEGORIAS},
                        "p_min": (0.75, 0.90), "p_max": (0.90, 0.98), "h_min": (72, 168), "h_max": (168, 400)},
+    # Cazador de casi-seguros (13-dic-2026): compra el lado ya decidido tras el final del partido.
+    # Compite en su propia arena (arena/cazador.py), no en la general.
+    "cazador_final": {**COMUNES, "p_min": (0.85, 0.97), "p_max": (0.97, 0.995),
+                      "min_horas_desde_fin": (0.0, 2.0), "horas_max_desde_fin": (1.0, 24.0)},
     "aleatorio": {**COMUNES, "p_entrada": (0.001, 0.2), "semilla": (0, 10**6)},
 }
 
@@ -134,6 +138,17 @@ def favorito_largo(params, v: VistaMercado):
     return _lado_en_rango(p, params["p_min"], params["p_max"])
 
 
+def cazador_final(params, v: VistaMercado):
+    """El partido ya terminó y el favorito cotiza en [p_min, p_max]: compra el favorito."""
+    h = v.horas_desde_fin()
+    p = v.precio()
+    if h is None or p is None:
+        return None
+    if not (params["min_horas_desde_fin"] <= h <= params["horas_max_desde_fin"]):
+        return None
+    return _lado_en_rango(p, params["p_min"], params["p_max"])
+
+
 def aleatorio(params, v: VistaMercado):
     """Control: entra al azar, pero reproducible (misma semilla → mismas apuestas)."""
     if v.precio() is None:
@@ -149,6 +164,7 @@ FAMILIAS = {
     "favorito": favorito, "sorpresa": sorpresa, "impulso": impulso, "reversion": reversion,
     "cierre_cercano": cierre_cercano, "volumen": volumen, "aleatorio": aleatorio,
     "contra_favorito": contra_favorito, "favorito_largo": favorito_largo,
+    "cazador_final": cazador_final,
 }
 
 
