@@ -3,7 +3,8 @@ const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const usd = (n) => (n == null ? "—" : n.toLocaleString("es-MX", { style: "currency", currency: "USD", maximumFractionDigits: 2 }));
 const FAM = { favorito: "Favorito", sorpresa: "Sorpresa", impulso: "Impulso", reversion: "Reversión",
-  cierre_cercano: "Cierre cercano", volumen: "Volumen", aleatorio: "Aleatorio" };
+  cierre_cercano: "Cierre cercano", volumen: "Volumen", aleatorio: "Aleatorio",
+  contra_favorito: "Contra favorito", favorito_largo: "Favorito largo", cazador_final: "Cazador de casi-seguros" };
 const COLOR_TXT = { verde: "Habilidad (verde)", amarillo: "Dudoso (amarillo)", rojo: "Parece suerte (rojo)", gris: "Aún no hay datos suficientes" };
 
 function hace(iso) {
@@ -133,7 +134,8 @@ function render(e) {
   html += `<section class="arbol"><h2>Árbol genealógico</h2>${arbolHTML(e.arbol)}</section>`;
   const hist = ARCHIVO === "historial.json";
   html += `<section><h2>Bitácora</h2><p><a href="${hist ? "bitacora_historial.xlsx" : "bitacora.xlsx"}" download>Descargar bitácora en Excel</a> — todas las apuestas cerradas.</p>
-    <p>${hist ? '<a href="./">← Volver a la fase en vivo</a>' : '<a href="?f=historial">Ver el entrenamiento con historial →</a>'}</p></section>`;
+    <p>${hist ? '<a href="./">← Volver a la fase en vivo</a>' : '<a href="?f=historial">Ver el entrenamiento con historial →</a>'}</p>
+    <p><a href="?f=cazador">Ver el cazador de casi-seguros →</a></p></section>`;
   $("#app").innerHTML = html;
   activarTooltips(e);
 }
@@ -157,6 +159,49 @@ function activarTooltips(e) {
 }
 
 const ARCHIVO = new URLSearchParams(location.search).get("f") === "historial" ? "historial.json" : "estado.json";
+
+// --- Cazador de casi-seguros: examen del último mes + fase en vivo + radar ---
+function renderCazador(vivo, hist) {
+  $("#sub").textContent = vivo ? `Cazador de casi-seguros · actualizado ${hace(vivo.actualizado)}` : "Cazador de casi-seguros · examen con historial";
+  let html = `<section><p class="sub">Compra el lado ya decidido <b>después</b> de que termina el partido y antes de que Polymarket pague.
+    Costos reales de Polymarket (comisión + diferencia de precios). Todo es dinero de papel.</p>
+    <p><a href="./">← Volver a la arena</a></p></section>`;
+  if (hist) {
+    html += `<section><h2>Examen con el último mes</h2><p class="sub">Entrenamiento ${esc(hist.periodo.desde)} → examen ${esc(hist.periodo.corte_examen)} → ${esc(hist.periodo.hasta)}
+      · ${hist.n_mercados} mercados con hora de fin · ${hist.generaciones} generaciones · aprobaron: <b>${(hist.aprobados || []).length}</b></p>
+      <div class="scroll"><table><tr><th>Bot</th><th>Valor</th><th>Apuestas</th><th>Le ganó al azar</th><th>Costo doble</th><th>Tramos</th><th>Aprobó</th></tr>
+      ${hist.bots.map((b) => `<tr><td>${esc(b.id)}</td><td class="num">${usd(b.valor)}</td><td class="num">${b.suerte.n_cerradas}</td>
+        <td><span class="c-${b.suerte.color}">${b.suerte.le_gano_a}/${b.suerte.de}</span></td><td class="num">${usd(b.suerte.pnl_costo_doble)}</td>
+        <td class="num">${b.suerte.tramos_ganados}/3</td><td>${b.aprobado ? "✔" : "✘"}</td></tr>`).join("")}</table></div></section>`;
+  }
+  if (vivo) {
+    html += `<section><h2>En vivo (cada hora)</h2><div class="scroll"><table><tr><th>Bot</th><th>Valor</th><th>Abiertas</th><th>Ganadas</th><th>Perdidas</th><th>Suerte o habilidad</th></tr>
+      ${vivo.bots.map((b) => `<tr><td>${esc(b.id)} <span class="sub">${esc(b.etiqueta || "")}</span></td><td class="num">${usd(b.valor)}</td><td class="num">${b.abiertas}</td>
+        <td class="num">${b.ganadas}</td><td class="num">${b.perdidas}</td><td><span class="c-${b.suerte.color}">${COLOR_TXT[b.suerte.color]}</span> · ${b.suerte.le_gano_a}/${b.suerte.de}</td></tr>`).join("")}</table></div></section>`;
+    const r = vivo.radar || {};
+    html += `<section><h2>Radar</h2><p class="sub">Mercados con resultado ya propuesto y canastas donde las opciones no suman 100 %. Cartera propia de $500.</p>
+      <div class="kpis"><div class="kpi"><div class="n">${usd(r.valor)}</div><div class="l">valor del radar</div></div>
+      <div class="kpi"><div class="n">${r.abiertas ?? 0}</div><div class="l">abiertas</div></div>
+      <div class="kpi"><div class="n">${r.ganadas ?? 0} / ${r.perdidas ?? 0}</div><div class="l">ganadas / perdidas</div></div>
+      <div class="kpi"><div class="n">${usd(r.peor)}</div><div class="l">peor resultado</div></div></div></section>`;
+    const sen = vivo.senales || [];
+    html += `<section><h2>Señales</h2>${sen.length ? `<div class="scroll"><table><tr><th>Hora (UTC)</th><th>Quién</th><th>Acción</th><th>Mercado</th><th>Lado</th><th>Monto</th></tr>
+      ${sen.slice(0, 40).map((s) => `<tr><td>${esc(s.t)}</td><td>${esc(s.bot)}</td><td class="${s.accion === "COMPRAR" ? "comprar" : "vender"}">${esc(s.accion)}</td>
+        <td>${esc(s.pregunta || s.mercado_id || "")}</td><td>${esc(s.lado || s.tipo || "")}</td><td class="num">${usd(s.monto)}</td></tr>`).join("")}</table></div>`
+      : `<p class="sub">Todavía no hay señales.</p>`}</section>`;
+  } else {
+    html += `<section><p class="sub">La fase en vivo del cazador todavía no arranca.</p></section>`;
+  }
+  $("#app").innerHTML = html;
+}
+
+if (new URLSearchParams(location.search).get("f") === "cazador") {
+  const leer = (f) => fetch(f, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  Promise.all([leer("cazador.json"), leer("cazador_hist.json")]).then(([v, h]) => {
+    if (!v && !h) { $("#sub").textContent = "Sin datos todavía"; $("#app").innerHTML = '<div class="vacio">Sin datos del cazador todavía.</div>'; return; }
+    renderCazador(v, h);
+  });
+} else {
 fetch(ARCHIVO, { cache: "no-store" })
   .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
   .then(render)
@@ -164,3 +209,4 @@ fetch(ARCHIVO, { cache: "no-store" })
     $("#sub").textContent = "Sin datos todavía";
     $("#app").innerHTML = '<div class="vacio">Sin datos todavía. El panel se llena cuando corre la simulación.</div>';
   });
+}
