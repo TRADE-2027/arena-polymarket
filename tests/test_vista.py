@@ -1,3 +1,4 @@
+from datetime import datetime, timezone
 from arena.vista import VistaMercado
 from arena.modelos import Punto
 from tests.helpers import mercado, serie, H
@@ -37,3 +38,24 @@ def test_actividad_mercado_plano_no_es_cero():
     # Un mercado sin movimiento sigue teniendo volumen: reparte por tiempo.
     v = VistaMercado(mercado(fin_t=30 * H, vol=1000.0), serie(0.5, 0.5, 0.5), t=6 * H)
     assert v.actividad(72) > 0
+
+
+def test_actividad_no_depende_del_futuro():
+    # Misma historia hasta t; después uno gana y otro pierde. La actividad en t debe ser igual.
+    pasado = [0.88, 0.90, 0.89, 0.90]
+    gana = serie(*(pasado + [0.95, 1.0]))
+    pierde = serie(*(pasado + [0.40, 0.0]))
+    t = 3 * 3 * H
+    m = mercado(fin_t=20 * H, vol=100000.0)
+    a = VistaMercado(m, gana, t, mov_total=sum(abs(b.p - a.p) for a, b in zip(gana, gana[1:]))).actividad(72)
+    b = VistaMercado(m, pierde, t, mov_total=sum(abs(b.p - a.p) for a, b in zip(pierde, pierde[1:]))).actividad(72)
+    assert a == b
+
+
+def test_actividad_usa_inicio_del_mercado_no_de_la_serie():
+    from dataclasses import replace
+    m = replace(mercado(fin_t=100 * H, vol=1000.0), inicio=datetime.fromtimestamp(0, timezone.utc))
+    completa = serie(*[0.5] * 30)
+    recortada = [p for p in completa if p.t >= 15 * 3 * H]
+    t = 20 * 3 * H
+    assert VistaMercado(m, completa, t).actividad(72) == VistaMercado(m, recortada, t).actividad(72)

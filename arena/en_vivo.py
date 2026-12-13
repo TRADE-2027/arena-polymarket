@@ -124,18 +124,29 @@ def paso_vivo(ahora: datetime | None = None, fuente=api) -> dict:
     abiertos = [m for m in abiertos if m.fin.timestamp() > t]
     ids_abiertos = {m.id for m in abiertos}
     tenidos = {mid for l in list(libros.values()) + list(libros_azar.values()) for mid in l.posiciones}
-    cerrados = {}
+    por_liquidar = []
     for mid in sorted(tenidos - ids_abiertos):
         m = fuente.bajar_mercado(mid)
-        if m is not None:
-            cerrados[mid] = m
-    series = {m.id: fuente.bajar_serie(m.token_si, usar_cache=False, intervalo="1w") for m in abiertos}
+        if m is None:
+            continue
+        if m.resuelto_si is not None or m.cerrado:
+            por_liquidar.append(m)          # resuelto, o cerrado y anulado
+        else:
+            abiertos.append(m)              # sigue abierto aunque salió del top: se sigue revisando
+    series = {}
+    for m in abiertos:
+        try:
+            series[m.id] = fuente.bajar_serie(m.token_si, usar_cache=False, intervalo="1w")
+        except api.ApiError:
+            if m.id in tenidos:
+                raise                       # sin precio de algo que tenemos: mejor no tocar nada
+            continue                        # un mercado nuevo con datos malos no detiene todo
+    abiertos = [m for m in abiertos if m.id in series]
 
-    # 2) Liquidar lo que ya se resolvió (o se anuló)
-    for mid, m in cerrados.items():
-        if m.resuelto_si is not None or m.fin.timestamp() <= t:
-            for l in list(libros.values()) + list(libros_azar.values()):
-                liquidar(l, m, t)
+    # 2) Liquidar lo que ya se resolvió (o se anuló). Vencido pero sin resolver: se espera.
+    for m in por_liquidar:
+        for l in list(libros.values()) + list(libros_azar.values()):
+            liquidar(l, m, t)
 
     # 3) Decisiones
     vistas = {m.id: VistaMercado(m, series[m.id], t) for m in sorted(abiertos, key=lambda x: x.id)}

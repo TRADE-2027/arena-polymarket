@@ -20,3 +20,5 @@ class Mercado:
     resuelto_si: bool | None   # True=ganó SÍ, False=ganó NO, None=abierto/anulado
     volumen: float
     categoria: str = ""
+    inicio: datetime | None = None   # fecha de apertura del mercado (dato conocido de antemano)
+    cerrado: bool = False            # Polymarket ya lo cerró (resuelto o anulado)

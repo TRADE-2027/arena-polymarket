@@ -107,3 +107,58 @@ def test_sin_datos_suficientes():
     assert r[0] == "sin datos suficientes"
     assert en_vivo.decidir_graduacion({"pnl": 50, "color": "verde", "n_cerradas": 31}, vivo=True)[0] == "GRADUADO"
     assert en_vivo.decidir_graduacion({"pnl": -5, "color": "verde", "n_cerradas": 31}, vivo=True)[0] == "no se gradúa"
+
+
+def test_vencido_sin_resolver_no_se_liquida(rutas):
+    en_vivo.RUTA_HIST.write_text(json.dumps(historial(["b1"])), encoding="utf-8")
+    en_vivo.iniciar(ahora=ts(2026, 12, 14))
+    m = mercado(id="x1", fin_t=int(ts(2026, 12, 30).timestamp()), resuelto=None, vol=10**7)
+    f = ApiFalsa([m])
+    en_vivo.paso_vivo(ahora=ts(2026, 12, 14), fuente=f)
+    f.mercados = []
+    f.cerrados["x1"] = mercado(id="x1", fin_t=int(ts(2026, 12, 15).timestamp()), resuelto=None, vol=10**7)  # cerrado=False
+    est = en_vivo.paso_vivo(ahora=ts(2026, 12, 16), fuente=f)
+    assert "x1" in est["libros"]["b1"]["posiciones"]
+
+
+def test_anulado_cerrado_se_liquida_al_ultimo_precio(rutas):
+    from dataclasses import replace
+    en_vivo.RUTA_HIST.write_text(json.dumps(historial(["b1"])), encoding="utf-8")
+    en_vivo.iniciar(ahora=ts(2026, 12, 14))
+    m = mercado(id="x1", fin_t=int(ts(2026, 12, 30).timestamp()), resuelto=None, vol=10**7)
+    f = ApiFalsa([m])
+    en_vivo.paso_vivo(ahora=ts(2026, 12, 14), fuente=f)
+    f.mercados = []
+    f.cerrados["x1"] = replace(m, cerrado=True)
+    est = en_vivo.paso_vivo(ahora=ts(2026, 12, 16), fuente=f)
+    assert not est["libros"]["b1"]["posiciones"]
+
+
+def test_posicion_fuera_del_top_sigue_revisandose(rutas):
+    en_vivo.RUTA_HIST.write_text(json.dumps(historial(["b1"])), encoding="utf-8")
+    en_vivo.iniciar(ahora=ts(2026, 12, 14))
+    m = mercado(id="x1", fin_t=int(ts(2026, 12, 30).timestamp()), resuelto=None, vol=10**7)
+    f = ApiFalsa([m])
+    en_vivo.paso_vivo(ahora=ts(2026, 12, 14), fuente=f)
+    f.mercados = []                 # ya no está en el top
+    f.cerrados["x1"] = m            # sigue abierto
+    f.bajar_serie = lambda *a, **k: serie(0.5, 0.6, 0.7, 0.20, t0=int(ts(2026, 12, 16).timestamp()) - 9 * H)
+    est = en_vivo.paso_vivo(ahora=ts(2026, 12, 16), fuente=f)
+    lib = est["libros"]["b1"]
+    assert not lib["posiciones"] and lib["cerradas"][0]["motivo"] != "resolucion"
+
+
+def test_serie_mala_de_mercado_no_tenido_se_salta(rutas):
+    en_vivo.RUTA_HIST.write_text(json.dumps(historial(["b1"])), encoding="utf-8")
+    en_vivo.iniciar(ahora=ts(2026, 12, 14))
+    bueno = mercado(id="x1", fin_t=int(ts(2026, 12, 30).timestamp()), resuelto=None, vol=10**7)
+    malo = mercado(id="x2", fin_t=int(ts(2026, 12, 30).timestamp()), resuelto=None, vol=10**7)
+    f = ApiFalsa([bueno, malo])
+    orig = f.bajar_serie
+    def serie_falla(token, **k):
+        if token == "sx2":
+            raise ApiError("400")
+        return orig(token, **k)
+    f.bajar_serie = serie_falla
+    est = en_vivo.paso_vivo(ahora=ts(2026, 12, 14), fuente=f)
+    assert "x1" in est["libros"]["b1"]["posiciones"]

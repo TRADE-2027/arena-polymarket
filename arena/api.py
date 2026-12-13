@@ -71,6 +71,12 @@ def parse_mercado(raw: dict) -> Mercado | None:
         fin = datetime.fromisoformat(fin_txt.replace("Z", "+00:00"))
     except ValueError:
         return None
+    inicio = None
+    if raw.get("startDate"):
+        try:
+            inicio = datetime.fromisoformat(raw["startDate"].replace("Z", "+00:00"))
+        except ValueError:
+            inicio = None
     return Mercado(
         id=str(raw.get("id")),
         event_id=str(eventos[0].get("id") or raw.get("id")),
@@ -81,6 +87,8 @@ def parse_mercado(raw: dict) -> Mercado | None:
         resuelto_si=resuelto,
         volumen=float(raw.get("volumeNum") or raw.get("volume") or 0),
         categoria=raw.get("category") or "",
+        inicio=inicio,
+        cerrado=bool(raw.get("closed")),
     )
 
 

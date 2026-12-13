@@ -1,7 +1,7 @@
 """Lo único que un bot puede ver de un mercado: precios hasta el momento t.
 
 Regla anti-trampa: nada de esta clase devuelve información posterior a t,
-salvo la escala de volumen (volumen final), sesgo documentado en el diseño.
+salvo el volumen final como escala (sesgo documentado en el diseño).
 """
 from bisect import bisect_right
 
@@ -42,23 +42,27 @@ class VistaMercado:
         return h[-1].p - h[0].p
 
     def actividad(self, horas: int = 72) -> float:
-        """Proxy de volumen en la ventana (USD aprox.).
+        """Proxy de volumen en la ventana (USD aprox.), usando SOLO datos hasta t.
 
-        Mitad según el movimiento de precio en la ventana (forma ≤ t) y mitad
-        repartida por tiempo, escalado al volumen final (sesgo documentado).
+        Base: volumen final repartido por tiempo de vida del mercado (el volumen
+        final es el único sesgo documentado). Se ajusta ×0.5–×2 según si el precio
+        se movió más o menos que su ritmo pasado (solo puntos ≤ t).
         """
         h = self.historia(horas)
         if not h:
             return 0.0
-        vida_h = max((self.mercado.fin.timestamp() - self._serie[0].t) / H, 1.0)
-        ventana_h = min(horas, max((self.t - self._serie[0].t) / H, 0.0) + 3)
-        parte_tiempo = min(ventana_h / vida_h, 1.0)
-        mov = sum(abs(b.p - a.p) for a, b in zip(h, h[1:]))
-        total = self._mov_total
-        if total is None:
-            total = sum(abs(b.p - a.p) for a, b in zip(self._serie, self._serie[1:]))
-        parte_mov = mov / total if total else parte_tiempo
-        return self.mercado.volumen * (0.5 * parte_mov + 0.5 * parte_tiempo)
+        inicio = self.mercado.inicio.timestamp() if self.mercado.inicio else self._serie[0].t
+        vida_h = max((self.mercado.fin.timestamp() - inicio) / H, 1.0)
+        ventana_h = min(horas, max((self.t - inicio) / H, 0.0) + 3)
+        base = self.mercado.volumen * min(ventana_h / vida_h, 1.0)
+        pasado = self._serie[:self._n]
+        mov_pasado = sum(abs(b.p - a.p) for a, b in zip(pasado, pasado[1:]))
+        if mov_pasado == 0:
+            return base
+        horas_pasado = max((self.t - pasado[0].t) / H, 3.0)
+        mov_ventana = sum(abs(b.p - a.p) for a, b in zip(h, h[1:]))
+        ritmo = (mov_ventana / max(ventana_h, 3.0)) / (mov_pasado / horas_pasado)
+        return base * min(2.0, max(0.5, ritmo))
 
     def horas_para_cierre(self) -> float:
         return (self.mercado.fin.timestamp() - self.t) / H
