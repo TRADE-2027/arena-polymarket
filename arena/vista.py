@@ -30,6 +30,12 @@ class VistaMercado:
             return None
         return ult.p
 
+    def edad_precio(self) -> int | None:
+        """Segundos desde el último precio visible (None si no hay)."""
+        if self._n == 0:
+            return None
+        return self.t - self._serie[self._n - 1].t
+
     def historia(self, horas: int) -> list[Punto]:
         ini = bisect_right(self._ts, self.t - horas * H - 1, 0, self._n)
         return self._serie[ini:self._n]
