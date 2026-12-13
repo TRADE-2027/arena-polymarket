@@ -93,6 +93,41 @@ def correr_historial(mercados, series, t_ini: int, t_fin: int, generacion_dias: 
     }
 
 
+def descargar(desde: date, hasta: date, vol_min: float, max_mercados: int, hilos: int = 4):
+    """Baja mercados resueltos repartidos mes a mes y sus precios (con caché)."""
+    from concurrent.futures import ThreadPoolExecutor
+    t0 = time.time()
+    meses = max(1, (hasta.year - desde.year) * 12 + hasta.month - desde.month)
+    por_mes = max(1, max_mercados // meses)
+    mercados = []
+    y, m = desde.year, desde.month
+    while date(y, m, 1) <= hasta:
+        ini = max(date(y, m, 1), desde)
+        y2, m2 = (y + 1, 1) if m == 12 else (y, m + 1)
+        fin = min(date(y2, m2, 1), hasta)
+        lote = api.bajar_mercados(True, ini, fin, vol_min, por_mes)
+        mercados += [x for x in lote if x.resuelto_si is not None]
+        y, m = y2, m2
+    vistos = set()
+    mercados = [x for x in mercados if not (x.id in vistos or vistos.add(x.id))]
+    print(f"{len(mercados)} mercados resueltos ({time.time()-t0:.0f}s). Bajando precios…", flush=True)
+
+    def una(mk):
+        try:
+            return mk.id, api.bajar_serie(mk.token_si)
+        except api.ApiError as e:
+            print("  sin serie:", mk.id, e, flush=True)
+            return mk.id, []
+
+    series = {}
+    with ThreadPoolExecutor(max_workers=hilos) as ex:
+        for i, (mid, s_) in enumerate(ex.map(una, mercados)):
+            series[mid] = s_
+            if i % 250 == 0:
+                print(f"  {i}/{len(mercados)} series ({time.time()-t0:.0f}s)", flush=True)
+    return mercados, series
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Fase 1: historial")
     ap.add_argument("--desde", default="2025-06-01")
@@ -102,30 +137,15 @@ def main(argv=None):
     ap.add_argument("--generacion-dias", type=int, default=30)
     ap.add_argument("--aleatorios", type=int, default=100)
     ap.add_argument("--semilla", type=int, default=42)
+    ap.add_argument("--hilos", type=int, default=4)
+    ap.add_argument("--solo-descargar", action="store_true")
     a = ap.parse_args(argv)
     desde, hasta = date.fromisoformat(a.desde), date.fromisoformat(a.hasta)
     t0 = time.time()
-    # Pedimos mercados repartidos en todo el periodo (no solo los primeros por fecha)
-    meses = max(1, (hasta.year - desde.year) * 12 + hasta.month - desde.month)
-    por_mes = max(1, a.max_mercados // meses)
-    mercados = []
-    y, m = desde.year, desde.month
-    while date(y, m, 1) <= hasta:
-        ini = max(date(y, m, 1), desde)
-        y2, m2 = (y + 1, 1) if m == 12 else (y, m + 1)
-        fin = min(date(y2, m2, 1), hasta)
-        lote = api.bajar_mercados(True, ini, fin, a.vol_min, por_mes)
-        mercados += [x for x in lote if x.resuelto_si is not None]
-        y, m = y2, m2
-    print(f"{len(mercados)} mercados resueltos ({time.time()-t0:.0f}s). Bajando precios…")
-    series = {}
-    for i, mk in enumerate(mercados):
-        try:
-            series[mk.id] = api.bajar_serie(mk.token_si)
-        except api.ApiError as e:
-            print("  sin serie:", mk.id, e)
-        if i % 100 == 0:
-            print(f"  {i}/{len(mercados)} series ({time.time()-t0:.0f}s)")
+    mercados, series = descargar(desde, hasta, a.vol_min, a.max_mercados, a.hilos)
+    if a.solo_descargar:
+        print(f"Descarga lista: {len(series)} series ({time.time()-t0:.0f}s)")
+        return
     mercados = [mk for mk in mercados if len(series.get(mk.id) or []) >= 2]
     t_ini = int(datetime(desde.year, desde.month, desde.day, tzinfo=timezone.utc).timestamp())
     t_fin = int(datetime(hasta.year, hasta.month, hasta.day, tzinfo=timezone.utc).timestamp())

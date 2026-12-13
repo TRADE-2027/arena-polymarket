@@ -69,3 +69,17 @@ def test_cursor_repetido_no_cicla(tmp_path, monkeypatch, sesion_falsa):
     s = sesion_falsa([(200, {"data": [{"timestamp": 1, "price": 0.5}], "pagination": {"has_more": True, "next_cursor": "igual"}})])
     puntos = bajar_serie("444", sesion=s)
     assert len(s.llamadas) <= 2 and puntos == [Punto(1, 0.5)]
+
+
+def test_categoria_por_tipo_y_palabras():
+    from arena.api import categorizar
+    assert categorizar({"sportsMarketType": "moneyline", "question": "Bears vs. Dolphins"}) == "deportes"
+    assert categorizar({"question": "Will Bitcoin reach $150k by March?"}) == "cripto"
+    assert categorizar({"question": "Will the Fed cut interest rates in March?"}) == "economia"
+    assert categorizar({"question": "Will Trump win the 2028 election?"}) == "politica"
+    assert categorizar({"question": "Will it snow in Paris?"}) == "otros"
+
+
+def test_parse_incluye_categoria():
+    m = parse_mercado({**RAW, "question": "Lakers vs. Celtics", "sportsMarketType": "moneyline"})
+    assert m.categoria == "deportes"

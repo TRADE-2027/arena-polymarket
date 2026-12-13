@@ -54,6 +54,28 @@ def _lista(v):
     return v or []
 
 
+_PALABRAS = [
+    ("cripto", ("bitcoin", "btc", "ethereum", "eth ", "solana", "crypto", "xrp", "doge", "token", "coin")),
+    ("economia", ("fed ", "interest rate", "rates", "cpi", "inflation", "gdp", "recession", "bank of",
+                  "central bank", "unemployment", "s&p", "nasdaq", "stock", "tariff", "earnings")),
+    ("politica", ("election", "president", "trump", "biden", "senate", "congress", "minister", "governor",
+                  "vote", "parliament", "mayor", "ceasefire", "war", "invade", "nominee", "primary")),
+    ("deportes", (" vs. ", " vs ", "win on", "o/u", "spread", "nba", "nfl", "mlb", "nhl", "ufc", "premier league",
+                  "champions league", "grand prix", "open", "super bowl", "world cup", "match")),
+]
+
+
+def categorizar(raw: dict) -> str:
+    """Tipo de mercado, con datos conocidos desde que el mercado abre."""
+    if raw.get("sportsMarketType") or raw.get("gameStartTime"):
+        return "deportes"
+    q = " " + (raw.get("question") or "").lower() + " "
+    for cat, palabras in _PALABRAS:
+        if any(p in q for p in palabras):
+            return cat
+    return "otros"
+
+
 def parse_mercado(raw: dict) -> Mercado | None:
     tokens = _lista(raw.get("clobTokenIds"))
     if len(tokens) != 2:
@@ -86,7 +108,7 @@ def parse_mercado(raw: dict) -> Mercado | None:
         fin=fin,
         resuelto_si=resuelto,
         volumen=float(raw.get("volumeNum") or raw.get("volume") or 0),
-        categoria=raw.get("category") or "",
+        categoria=categorizar(raw),
         inicio=inicio,
         cerrado=bool(raw.get("closed")),
     )
