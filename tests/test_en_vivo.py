@@ -185,3 +185,21 @@ def test_universo_incluye_cortos_sin_duplicar(rutas):
     assert len(llamadas) == 2
     ids = [s["mercado_id"] for s in est["senales"] if s["bot"] == "b1" and s["accion"] == "COMPRAR"]
     assert len(ids) == len(set(ids))
+
+
+def test_sumar_variedad_agrega_mejor_de_cada_familia(rutas):
+    h = historial(["b1"])
+    base = h["bots"][0]["params"]
+    h["cementerio"] = [
+        {"id": "imp-a", "familia": "impulso", "generacion": 1, "padres": [], "valor_final": 300, "params": {**base, "horas": 12, "salto": 0.1}},
+        {"id": "imp-b", "familia": "impulso", "generacion": 2, "padres": ["imp-a"], "valor_final": 450, "params": {**base, "horas": 24, "salto": 0.1}},
+        {"id": "fav-x", "familia": "favorito", "generacion": 0, "padres": [], "valor_final": 900, "params": base},
+    ]
+    en_vivo.RUTA_HIST.write_text(json.dumps(h), encoding="utf-8")
+    en_vivo.iniciar(ahora=ts(2026, 12, 14))       # b1 es "favorito": esa familia ya está
+    est = en_vivo.sumar_variedad()
+    ids = [b["id"] for b in est["bots"]]
+    assert ids == ["b1", "imp-b"]
+    assert est["libros"]["imp-b"]["efectivo"] == 500
+    assert "variedad" in est["bots"][1]["etiqueta"]
+    assert en_vivo.sumar_variedad()["bots"] == est["bots"]   # no duplica si se corre dos veces

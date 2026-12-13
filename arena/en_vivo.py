@@ -83,6 +83,33 @@ def iniciar(ahora: datetime | None = None) -> dict:
     return est
 
 
+def sumar_variedad() -> dict:
+    """Suma a la fase en vivo el mejor bot de cada familia que no esté representada.
+
+    Busca entre los bots del examen y, si su familia se extinguió, en el cementerio
+    del historial (por su valor final). Entran con 500 y la etiqueta de variedad.
+    """
+    h = json.loads(RUTA_HIST.read_text(encoding="utf-8"))
+    est = json.loads(RUTA_VIVO.read_text(encoding="utf-8"))
+    presentes = {b["familia"] for b in est["bots"]}
+    candidatos = [(b.get("valor", 0), b) for b in h.get("bots", [])]
+    candidatos += [(c.get("valor_final", 0), c) for c in h.get("cementerio", []) if c.get("params")]
+    mejor = {}
+    for v, b in candidatos:
+        f = b["familia"]
+        if f in presentes or f == "aleatorio":
+            continue
+        if f not in mejor or v > mejor[f][0]:
+            mejor[f] = (v, b)
+    for f, (v, b) in sorted(mejor.items()):
+        bot = _bot_de_dict({**b, "etiqueta": f"variedad: mejor de {f} en el historial ({v:.0f} USD)"})
+        est["bots"].append(_bot_a_dict(bot))
+        est["libros"][bot.id] = _libro_a_dict(Libro())
+        est["arbol"].append({**_bot_a_dict(bot), "estado": "vivo"})
+    salida.escribir_estado(est, RUTA_VIVO)
+    return est
+
+
 def decidir_graduacion(s: dict, vivo: bool) -> tuple[str, str]:
     if not vivo:
         return "no se gradúa", "murió"
@@ -255,10 +282,15 @@ def main(argv=None):
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--iniciar", action="store_true")
     g.add_argument("--paso", action="store_true")
+    g.add_argument("--variedad", action="store_true", help="suma el mejor bot de cada familia faltante")
     a = ap.parse_args(argv)
     if a.iniciar:
         est = iniciar()
         print(f"En vivo iniciado con {len(est['bots'])} bots.")
+        return 0
+    if a.variedad:
+        est = sumar_variedad()
+        print(f"Ahora hay {len(est['bots'])} bots en vivo.")
         return 0
     if not RUTA_VIVO.exists():
         print("La fase en vivo todavía no se ha iniciado (falta --iniciar). No hago nada.")
