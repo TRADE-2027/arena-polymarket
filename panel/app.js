@@ -135,7 +135,8 @@ function render(e) {
   const hist = ARCHIVO === "historial.json";
   html += `<section><h2>Bitácora</h2><p><a href="${hist ? "bitacora_historial.xlsx" : "bitacora.xlsx"}" download>Descargar bitácora en Excel</a> — todas las apuestas cerradas.</p>
     <p>${hist ? '<a href="./">← Volver a la fase en vivo</a>' : '<a href="?f=historial">Ver el entrenamiento con historial →</a>'}</p>
-    <p><a href="?f=cazador">Ver el cazador de casi-seguros →</a></p></section>`;
+    <p><a href="?f=cazador">Ver el cazador de casi-seguros →</a></p>
+    <p><a href="?f=analista">Ver el analista de noticias →</a></p></section>`;
   $("#app").innerHTML = html;
   activarTooltips(e);
 }
@@ -195,7 +196,47 @@ function renderCazador(vivo, hist) {
   $("#app").innerHTML = html;
 }
 
-if (new URLSearchParams(location.search).get("f") === "cazador") {
+// --- Analista de noticias (papel): último análisis + marcador ---
+const pct = (x) => (x == null ? "—" : (x * 100).toFixed(0) + " %");
+function renderAnalista(hoy, b) {
+  $("#sub").textContent = hoy ? `Analista de noticias · último análisis ${hace(hoy.creado)}` : "Analista de noticias";
+  let html = `<section><p class="sub">Dos veces al día Claude lee noticias de ~25 mercados de política, geopolítica y economía y estima
+    la probabilidad <b>antes</b> de ver el precio. Si difiere del mercado más de 10 puntos, los bots apuestan en papel.
+    Son señales de un simulador: tú decides.</p><p><a href="./">← Volver a la arena</a></p></section>`;
+  if (b) {
+    html += `<section><h2>Marcador</h2><div class="kpis">
+      <div class="kpi"><div class="n">${usd(b.valor)}</div><div class="l">valor en papel (de $500) · le ganó a ${b.le_gano_a}/${b.de} al azar</div></div>
+      <div class="kpi"><div class="n">${b.mov_24h.pct ?? "—"}${b.mov_24h.pct != null ? " %" : ""}</div><div class="l">el precio se movió hacia el analista en 24 h (${b.mov_24h.n} casos)</div></div>
+      <div class="kpi"><div class="n">${b.mov_7d.pct ?? "—"}${b.mov_7d.pct != null ? " %" : ""}</div><div class="l">en 7 días (${b.mov_7d.n} casos)</div></div>
+      <div class="kpi"><div class="n">${b.brier.analista ?? "—"} / ${b.brier.mercado ?? "—"}</div><div class="l">error Brier analista / mercado (menor es mejor, ${b.brier.n} resueltos)</div></div>
+      </div></section>`;
+  }
+  if (hoy) {
+    const filaA = (a) => `<tr><td><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.pregunta)}</a></td>
+      <td class="num">${pct(a.precio_si)}</td><td class="num">${pct(a.prob_si)}</td><td>${esc(a.confianza)}</td>
+      <td>${a.senal ? `<b>${esc(a.lado)}</b>${a.muy_buena ? " ★" : ""}` : "—"}</td>
+      <td>${esc(a.razon)}<br><span class="sub">${(a.fuentes_detalle || []).map((n) => `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.fuente || "fuente")}</a>`).join(" · ")}</span></td></tr>`;
+    const al = hoy.alertas || [];
+    html += `<section><h2>Oportunidades muy buenas ★</h2>${al.length ? `<p class="sub">Diferencia ≥ 20 puntos, confianza alta, 2+ fuentes distintas y volumen.</p>` : `<p class="sub">Ninguna en el último análisis.</p>`}</section>`;
+    html += `<section><h2>Último análisis</h2><div class="scroll"><table><tr><th>Mercado</th><th>Precio</th><th>Analista</th><th>Confianza</th><th>Señal</th><th>Por qué</th></tr>
+      ${(hoy.analisis || []).slice().sort((x, y) => Math.abs(y.diferencia) - Math.abs(x.diferencia)).map(filaA).join("")}</table></div></section>`;
+  }
+  if (b) {
+    html += `<section><h2>Apuestas abiertas (papel)</h2>${b.abiertas.length ? `<div class="scroll"><table><tr><th>Mercado</th><th>Lado</th><th>Entrada</th><th>Ahora</th><th>Monto</th></tr>
+      ${b.abiertas.map(([id, p]) => `<tr><td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.pregunta)}</a></td><td>${esc(p.lado)}</td><td class="num">${p.entrada.toFixed(3)}</td><td class="num">${p.ultimo.toFixed(3)}</td><td class="num">${usd(p.monto)}</td></tr>`).join("")}</table></div>` : `<p class="sub">Ninguna.</p>`}</section>`;
+    html += `<section><h2>Cerradas</h2>${b.cerradas.length ? `<div class="scroll"><table><tr><th>Mercado</th><th>Lado</th><th>Resultado</th><th>Motivo</th></tr>
+      ${b.cerradas.map((c) => `<tr><td>${esc(c.pregunta)}</td><td>${esc(c.lado)}</td><td class="num">${usd(c.pnl)}</td><td>${esc(c.motivo)}</td></tr>`).join("")}</table></div>` : `<p class="sub">Todavía ninguna.</p>`}</section>`;
+  }
+  $("#app").innerHTML = html;
+}
+
+if (new URLSearchParams(location.search).get("f") === "analista") {
+  const leer = (f) => fetch(f, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  Promise.all([leer("analista_hoy.json"), leer("analista.json")]).then(([h, b]) => {
+    if (!h && !b) { $("#sub").textContent = "Sin datos todavía"; $("#app").innerHTML = '<div class="vacio">El analista todavía no publica su primer análisis.</div>'; return; }
+    renderAnalista(h, b);
+  });
+} else if (new URLSearchParams(location.search).get("f") === "cazador") {
   const leer = (f) => fetch(f, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   Promise.all([leer("cazador.json"), leer("cazador_hist.json")]).then(([v, h]) => {
     if (!v && !h) { $("#sub").textContent = "Sin datos todavía"; $("#app").innerHTML = '<div class="vacio">Sin datos del cazador todavía.</div>'; return; }

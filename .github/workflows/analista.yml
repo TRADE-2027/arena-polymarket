@@ -1,0 +1,45 @@
+# Bots de papel del analista de noticias: cada hora, solo datos PÚBLICOS. Sin claves.
+# Solo lee datos PÚBLICOS de Polymarket. No usa claves, wallets ni secrets.
+name: Analista en vivo
+
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write   # para guardar el estado en este mismo repositorio
+  pages: write
+  id-token: write
+
+concurrency:
+  group: analista
+  cancel-in-progress: false
+
+jobs:
+  paso:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Paso del analista
+        run: python -m arena.analista_bots --paso
+      - name: Guardar estado
+        run: |
+          git config user.name "arena-bot"
+          git config user.email "arena-bot@users.noreply.github.com"
+          git add data/estado_analista.json panel/analista.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "analista: paso $(date -u +'%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do git pull --rebase --autostash && git push && break; sleep 10; done
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: panel
+      - id: deployment
+        uses: actions/deploy-pages@v4
