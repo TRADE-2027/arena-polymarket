@@ -160,11 +160,31 @@ def aleatorio(params, v: VistaMercado):
     return "SI" if h[8] % 2 == 0 else "NO"
 
 
+P_FAVORITO_AZAR = 0.85
+
+
+def azar_final(params, v: VistaMercado):
+    """Control: tras el final, si hay favorito claro (≥ 0.85), entra al azar comprando el favorito."""
+    p = v.precio()
+    if p is None or not v.ya_termino():
+        return None
+    h = hashlib.md5(f"{params['semilla']}|{v.mercado.id}|{v.t}".encode()).digest()
+    if int.from_bytes(h[:8], "big") / 2**64 >= params["p_entrada"]:
+        return None
+    if p >= P_FAVORITO_AZAR:
+        return "SI"
+    if 1 - p >= P_FAVORITO_AZAR:
+        return "NO"
+    return None
+
+
+
+
 FAMILIAS = {
     "favorito": favorito, "sorpresa": sorpresa, "impulso": impulso, "reversion": reversion,
     "cierre_cercano": cierre_cercano, "volumen": volumen, "aleatorio": aleatorio,
     "contra_favorito": contra_favorito, "favorito_largo": favorito_largo,
-    "cazador_final": cazador_final,
+    "cazador_final": cazador_final, "azar_final": azar_final,
 }
 
 

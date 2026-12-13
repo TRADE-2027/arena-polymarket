@@ -11,7 +11,8 @@ def v(precios, t_idx=None, fin_t=10_000 * H, vol=100000.0):
 
 def test_familias_completas():
     assert set(FAMILIAS) == {"favorito", "sorpresa", "impulso", "reversion", "cierre_cercano", "volumen", "aleatorio",
-                                "contra_favorito", "favorito_largo", "cazador_final"}
+                                "contra_favorito", "favorito_largo", "cazador_final", "azar_final"}
+    assert "azar_final" not in PARAMS_BASE      # control: no evoluciona ni compite
     for f, rangos in PARAMS_BASE.items():
         for k in ("tam_pct", "max_abiertas", "tomar_ganancia", "cortar_perdida", "horas_max"):
             assert k in rangos, (f, k)

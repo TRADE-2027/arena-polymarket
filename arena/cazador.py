@@ -135,30 +135,10 @@ def correr_cazador(bots, mercados, series, t_ini: int, t_fin: int, paso: int = H
 
 
 # --- ¿Suerte o habilidad? Control al azar DENTRO del mismo universo post-final ---------------
-import hashlib  # noqa: E402
-
 from .suerte import COMUNES, color, prueba_sin_top3  # noqa: E402
 from .simulador import CAPITAL_INICIAL, Bot  # noqa: E402
 
-P_FAVORITO_AZAR = 0.85
-
-
-def azar_final(params, v: VistaMercado):
-    """Control: tras el final, si hay favorito claro (≥ 0.85), entra al azar comprando el favorito."""
-    p = v.precio()
-    if p is None or not v.ya_termino():
-        return None
-    h = hashlib.md5(f"{params['semilla']}|{v.mercado.id}|{v.t}".encode()).digest()
-    if int.from_bytes(h[:8], "big") / 2**64 >= params["p_entrada"]:
-        return None
-    if p >= P_FAVORITO_AZAR:
-        return "SI"
-    if 1 - p >= P_FAVORITO_AZAR:
-        return "NO"
-    return None
-
-
-FAMILIAS["azar_final"] = azar_final
+from .estrategias import azar_final  # noqa: E402,F401  (control post-final)
 
 
 def _oportunidades(mercados, series, t_ini, t_fin, paso):
