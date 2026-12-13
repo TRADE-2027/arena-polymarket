@@ -1,0 +1,148 @@
+"""Lectura de datos PÚBLICOS de Polymarket (sin cuenta, sin claves).
+
+- Gamma API: lista de mercados y resultado final.
+- Data API v2: historial de precios por token.
+Todo se guarda en caché en data/cache/ para no repetir descargas.
+"""
+import hashlib
+import json
+import time
+from datetime import date, datetime
+from pathlib import Path
+
+import requests
+
+from .modelos import Mercado, Punto
+
+GAMMA = "https://gamma-api.polymarket.com/markets"
+HISTORIA = "https://data-api.polymarket.com/v2/prices-history"
+CACHE = Path("data/cache")
+ESPERA_BASE = 2.0
+INTENTOS = 3
+
+
+class ApiError(RuntimeError):
+    pass
+
+
+def _get(sesion, url, params):
+    """GET con reintentos ante 429/5xx. Lanza ApiError si se agotan."""
+    sesion = sesion or requests.Session()
+    ultimo = None
+    for i in range(INTENTOS):
+        try:
+            r = sesion.get(url, params=params, timeout=30)
+        except requests.RequestException as e:  # red caída
+            ultimo = str(e)
+        else:
+            if r.status_code == 200:
+                return r.json()
+            ultimo = f"HTTP {r.status_code}"
+            if r.status_code < 500 and r.status_code != 429:
+                break
+        if i < INTENTOS - 1:
+            time.sleep(ESPERA_BASE * (2 ** i))
+    raise ApiError(f"{url} falló: {ultimo}")
+
+
+def _lista(v):
+    if isinstance(v, str):
+        try:
+            return json.loads(v)
+        except json.JSONDecodeError:
+            return []
+    return v or []
+
+
+def parse_mercado(raw: dict) -> Mercado | None:
+    tokens = _lista(raw.get("clobTokenIds"))
+    if len(tokens) != 2:
+        return None
+    precios = [str(x) for x in _lista(raw.get("outcomePrices"))]
+    resuelto = None
+    if raw.get("closed"):
+        if precios == ["1", "0"]:
+            resuelto = True
+        elif precios == ["0", "1"]:
+            resuelto = False
+    eventos = raw.get("events") or [{}]
+    fin_txt = raw.get("endDate") or "1970-01-01T00:00:00Z"
+    try:
+        fin = datetime.fromisoformat(fin_txt.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return Mercado(
+        id=str(raw.get("id")),
+        event_id=str(eventos[0].get("id") or raw.get("id")),
+        pregunta=raw.get("question", ""),
+        token_si=str(tokens[0]),
+        token_no=str(tokens[1]),
+        fin=fin,
+        resuelto_si=resuelto,
+        volumen=float(raw.get("volumeNum") or raw.get("volume") or 0),
+        categoria=raw.get("category") or "",
+    )
+
+
+def _cache_json(nombre: str):
+    f = CACHE / nombre
+    if f.exists():
+        return json.loads(f.read_text(encoding="utf-8"))
+    return None
+
+
+def _guardar(nombre: str, data):
+    f = CACHE / nombre
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(json.dumps(data), encoding="utf-8")
+
+
+def bajar_mercados(cerrados: bool, desde: date, hasta: date, vol_min: float,
+                   limite: int, sesion=None, usar_cache: bool = True) -> list[Mercado]:
+    """Mercados con fecha de cierre entre desde y hasta y volumen >= vol_min."""
+    salida, offset, pag = [], 0, 100
+    while len(salida) < limite:
+        params = {"closed": str(cerrados).lower(), "limit": pag, "offset": offset,
+                  "end_date_min": desde.isoformat(), "end_date_max": hasta.isoformat(),
+                  "volume_num_min": vol_min, "order": "endDate", "ascending": "true"}
+        clave = "gamma_" + hashlib.md5(json.dumps(params, sort_keys=True).encode()).hexdigest() + ".json"
+        datos = _cache_json(clave) if usar_cache else None
+        if datos is None:
+            datos = _get(sesion, GAMMA, params)
+            if usar_cache:
+                _guardar(clave, datos)
+        if not datos:
+            break
+        for raw in datos:
+            m = parse_mercado(raw)
+            if m is not None:
+                salida.append(m)
+        if len(datos) < pag:
+            break
+        offset += pag
+    return salida[:limite]
+
+
+def bajar_serie(token_id: str, sesion=None, usar_cache: bool = True,
+                intervalo: str = "max") -> list[Punto]:
+    """Historial de precios (cada 3 h) de un token, del más viejo al más nuevo."""
+    nombre = "series/" + hashlib.md5(f"{token_id}_{intervalo}".encode()).hexdigest() + ".json"
+    if usar_cache:
+        c = _cache_json(nombre)
+        if c is not None:
+            return [Punto(t, p) for t, p in c]
+    puntos, cursor = [], None
+    while True:
+        params = {"token_id": token_id, "interval": intervalo, "bucket_seconds": 10800, "limit": 1000}
+        if cursor:
+            params["cursor"] = cursor
+        datos = _get(sesion, HISTORIA, params)
+        puntos += [Punto(int(d["timestamp"]), float(d["price"])) for d in datos.get("data", [])]
+        pagina = datos.get("pagination") or {}
+        cursor = pagina.get("next_cursor")
+        if not pagina.get("has_more") or not cursor:
+            break
+    puntos.sort(key=lambda x: x.t)
+    if usar_cache:
+        _guardar(nombre, [[x.t, x.p] for x in puntos])
+    return puntos

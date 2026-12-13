@@ -1,0 +1,22 @@
+"""Estructuras de datos compartidas por toda la arena."""
+from dataclasses import dataclass, field
+from datetime import datetime
+
+
+@dataclass(frozen=True)
+class Punto:
+    t: int      # segundos epoch (UTC)
+    p: float    # precio del token SÍ
+
+
+@dataclass
+class Mercado:
+    id: str
+    event_id: str
+    pregunta: str
+    token_si: str
+    token_no: str
+    fin: datetime
+    resuelto_si: bool | None   # True=ganó SÍ, False=ganó NO, None=abierto/anulado
+    volumen: float
+    categoria: str = ""
