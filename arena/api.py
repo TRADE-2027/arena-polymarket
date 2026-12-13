@@ -98,13 +98,14 @@ def _guardar(nombre: str, data):
 
 
 def bajar_mercados(cerrados: bool, desde: date, hasta: date, vol_min: float,
-                   limite: int, sesion=None, usar_cache: bool = True) -> list[Mercado]:
+                   limite: int, sesion=None, usar_cache: bool = True,
+                   orden: str = "endDate", ascendente: bool = True) -> list[Mercado]:
     """Mercados con fecha de cierre entre desde y hasta y volumen >= vol_min."""
     salida, offset, pag = [], 0, 100
     while len(salida) < limite:
         params = {"closed": str(cerrados).lower(), "limit": pag, "offset": offset,
                   "end_date_min": desde.isoformat(), "end_date_max": hasta.isoformat(),
-                  "volume_num_min": vol_min, "order": "endDate", "ascending": "true"}
+                  "volume_num_min": vol_min, "order": orden, "ascending": str(ascendente).lower()}
         clave = "gamma_" + hashlib.md5(json.dumps(params, sort_keys=True).encode()).hexdigest() + ".json"
         datos = _cache_json(clave) if usar_cache else None
         if datos is None:
@@ -146,3 +147,8 @@ def bajar_serie(token_id: str, sesion=None, usar_cache: bool = True,
     if usar_cache:
         _guardar(nombre, [[x.t, x.p] for x in puntos])
     return puntos
+
+
+def bajar_mercado(mercado_id: str, sesion=None) -> Mercado | None:
+    """Un mercado por id (para saber si ya se resolvió). Sin caché."""
+    return parse_mercado(_get(sesion, f"{GAMMA}/{mercado_id}", None))
