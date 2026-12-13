@@ -24,3 +24,4 @@ class Mercado:
     cerrado: bool = False            # Polymarket ya lo cerró (resuelto o anulado)
     cierre: datetime | None = None   # cuándo Polymarket lo cerró de verdad (closedTime)
     termino_en: datetime | None = None   # cuándo terminó el partido/evento (finishedTimestamp)
+    pago_si: float | None = None     # al cerrar: lo que paga el SÍ (1, 0, 0.5 si se anuló 50-50…)

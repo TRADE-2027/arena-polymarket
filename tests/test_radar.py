@@ -18,8 +18,9 @@ def test_comision():
 
 
 def test_propuestos_umbral():
-    c = buscar_propuestos([mraw("a", uma="proposed", precio=0.97), mraw("b", uma="proposed", precio=0.995),
-                           mraw("c", uma=None, precio=0.97), mraw("d", uma="proposed", precio=0.02)])
+    lb = {"ask": 0.5, "bid": 0.4}                      # con libro de órdenes
+    c = buscar_propuestos([mraw("a", uma="proposed", precio=0.97, **lb), mraw("b", uma="proposed", precio=0.995, **lb),
+                           mraw("c", uma=None, precio=0.97, **lb), mraw("d", uma="proposed", precio=0.02, **lb)])
     assert [(x["mercado_id"], x["lado"]) for x in c] == [("a", "SI"), ("d", "NO")]
     assert abs(c[1]["precio"] - 0.98) < 1e-9
 
@@ -62,10 +63,27 @@ def test_no_todas_paga_n_menos_1():
 
 def test_propuesto_abre_y_liquida():
     r = Radar()
-    c = buscar_propuestos([mraw("a", uma="proposed", precio=0.97, tasa=0)])[0]
+    c = buscar_propuestos([mraw("a", uma="proposed", precio=0.97, ask=0.975, bid=0.965, tasa=0)])[0]
     r.abrir(c, AHORA)
     assert abs(r.efectivo - 475) < 1e-9                          # 5 % de 500
     r.liquidar("a", True, AHORA)
     assert abs(r.cerradas[0]["pnl"] - (25 / (0.97 + 0.005) - 25)) < 1e-6
     r.abrir(c, AHORA)                                            # no repite un mercado ya operado
     assert r.efectivo == 500 + r.cerradas[0]["pnl"]
+
+
+def test_propuesto_exige_090_y_libro():
+    c = buscar_propuestos([mraw("a", uma="proposed", precio=0.7, ask=0.71, bid=0.69),
+                           mraw("b", uma="proposed", precio=0.5),                      # sin libro
+                           mraw("c", uma="proposed", precio=0.95),                     # sin bid/ask
+                           mraw("d", uma="proposed", precio=0.95, ask=0.955, bid=0.945),
+                           mraw("e", uma="disputed", precio=0.95, ask=0.955, bid=0.945)])
+    assert [x["mercado_id"] for x in c] == ["d"]
+
+
+def test_radar_liquida_50_50():
+    r = Radar()
+    c = buscar_propuestos([mraw("d", uma="proposed", precio=0.95, ask=0.955, bid=0.945, tasa=0)])[0]
+    r.abrir(c, AHORA)
+    r.liquidar("d", None, AHORA, pago_si=0.5)
+    assert abs(r.cerradas[0]["cobro"] - 25 / (0.95 + 0.005) * 0.5) < 0.01

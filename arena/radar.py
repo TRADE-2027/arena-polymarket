@@ -16,6 +16,7 @@ from .api import parse_fecha
 CAPITAL = 500.0
 SPREAD = 0.005
 PRECIO_MAX = 0.99
+PRECIO_MIN_PROPUESTO = 0.90   # entre 0.5 y 0.9 suele ser señal de disputa, no casi-seguro
 PCT_PROPUESTO = 0.05
 TOPE_CANASTA = 50.0
 PCT_CANASTA = 0.20
@@ -50,11 +51,13 @@ def buscar_propuestos(mercados_raw: list[dict]) -> list[dict]:
     for m in mercados_raw:
         if m.get("closed") or m.get("umaResolutionStatus") != "proposed":
             continue
+        if m.get("bestBid") is None or m.get("bestAsk") is None:
+            continue                                   # sin libro de órdenes no hay precio real
         p = _precio_si(m)
         if p is None:
             continue
         lado, precio = ("SI", p) if p >= 0.5 else ("NO", 1 - p)
-        if 0.5 <= precio <= PRECIO_MAX:
+        if PRECIO_MIN_PROPUESTO <= precio <= PRECIO_MAX:
             out.append({"tipo": "propuesto", "mercado_id": str(m["id"]), "pregunta": m.get("question", ""),
                         "evento": str((m.get("events") or [{}])[0].get("id", "")), "lado": lado,
                         "precio": precio, "tasa": _tasa(m)})
@@ -130,13 +133,17 @@ class Radar:
         self.abiertas.append(a)
         return a
 
-    def liquidar(self, mercado_id: str, gano_si: bool | None, ahora: datetime, ultimo: float | None = None):
-        """gano_si: True/False si se resolvió; None si se anuló (paga el último precio o el de compra)."""
+    def liquidar(self, mercado_id: str, gano_si: bool | None, ahora: datetime, ultimo: float | None = None,
+                 pago_si: float | None = None):
+        """gano_si: True/False si se resolvió; None si no quedó 1/0: paga pago_si (p. ej. 0.5),
+        o el último precio, o el de compra."""
         for a in list(self.abiertas):
             for leg in a["legs"]:
                 if leg["mercado_id"] != mercado_id or leg.get("pago") is not None:
                     continue
-                if gano_si is None:
+                if gano_si is None and pago_si is not None:
+                    leg["pago"] = leg["acciones"] * (pago_si if leg["lado"] == "SI" else 1.0 - pago_si)
+                elif gano_si is None:
                     precio = ultimo if ultimo is not None else leg["precio"]
                     leg["pago"] = leg["acciones"] * precio
                 else:

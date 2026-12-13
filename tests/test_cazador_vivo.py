@@ -107,3 +107,11 @@ def test_radar_abre_canasta_en_paso(rutas):
 def test_paso_sin_iniciar_sale_limpio(rutas, capsys):
     assert cv.main(["--paso"]) == 0
     assert "todavía no" in capsys.readouterr().out
+
+
+def test_suerte_hijo_compara_desde_su_nacimiento():
+    from arena.simulador import Libro
+    viejo = Libro(); viejo.efectivo = 600.0; viejo.curva = [(0, 500.0), (100, 600.0)]
+    hijo = Libro(); hijo.efectivo = 510.0; hijo.curva = [(100, 500.0), (200, 510.0)]
+    s = cv._suerte(hijo, {"a": viejo})
+    assert s["le_gano_a"] == 1                         # el azar no ganó nada desde t=100

@@ -113,3 +113,11 @@ def test_bajar_evento_cache(tmp_path, monkeypatch, sesion_falsa):
     b = api.bajar_evento("ev9", sesion=s)
     assert a == b and a["ended"] is True and len(s.llamadas) == 1
     assert "events/ev9" in s.llamadas[0][0]
+
+
+def test_pago_si_numerico_al_cerrar():
+    a = parse_mercado({**RAW, "closed": True, "outcomePrices": '["0.5", "0.5"]'})
+    assert a.resuelto_si is None and a.pago_si == 0.5
+    b = parse_mercado({**RAW, "closed": True, "outcomePrices": '["1", "0"]'})
+    assert b.resuelto_si is True and b.pago_si == 1.0
+    assert parse_mercado({**RAW, "closed": False}).pago_si is None

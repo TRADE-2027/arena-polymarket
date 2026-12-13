@@ -161,6 +161,7 @@ def aleatorio(params, v: VistaMercado):
 
 
 P_FAVORITO_AZAR = 0.85
+P_MAX_AZAR = 0.995   # mismo techo que el cazador más caro posible
 
 
 def azar_final(params, v: VistaMercado):
@@ -171,9 +172,9 @@ def azar_final(params, v: VistaMercado):
     h = hashlib.md5(f"{params['semilla']}|{v.mercado.id}|{v.t}".encode()).digest()
     if int.from_bytes(h[:8], "big") / 2**64 >= params["p_entrada"]:
         return None
-    if p >= P_FAVORITO_AZAR:
+    if P_FAVORITO_AZAR <= p <= P_MAX_AZAR:
         return "SI"
-    if 1 - p >= P_FAVORITO_AZAR:
+    if P_FAVORITO_AZAR <= 1 - p <= P_MAX_AZAR:
         return "NO"
     return None
 

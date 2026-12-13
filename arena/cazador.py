@@ -72,10 +72,12 @@ def paso_cazador(bot, lib: Libro, vistas: dict, t: int, factor_costo: float = 1.
         tam = p["tam_pct"] * (0.5 if nivel_vida(val) == "apretado" else 1.0)
         tam *= factor_memoria(p, lib, v.mercado.categoria)
         tope_evento = EXPOSICION_EVENTO * p["tam_pct"] * val - sum(por_evento.get(ev, []))
-        monto = min(val * tam, lib.efectivo, TOPE_ACTIVIDAD * v.actividad(), tope_evento)
-        if monto < MINIMO:
+        # Sin tope por actividad: en vivo muchos submercados no traen volumen, y las apuestas
+        # (≤ ~$75) son chicas frente a mercados deportivos de ≥ $50k de volumen.
+        monto = min(val * tam, lib.efectivo, tope_evento)
+        compra = precio + factor_costo * costo_real(precio)
+        if monto < MINIMO or compra >= 1.0:          # si con costos cuesta ≥ 1, no hay nada que ganar
             continue
-        compra = min(0.999, precio + factor_costo * costo_real(precio))
         lib.efectivo -= monto
         lib.n_entradas += 1
         lib.operados.add(mid)
@@ -97,7 +99,11 @@ def liquidar_cazador(lib: Libro, m, t: int):
     if not pos:
         return
     if m.resuelto_si is None:
-        cobro = pos["ultimo"]
+        pago = getattr(m, "pago_si", None)
+        if pago is None:
+            cobro = pos["ultimo"]
+        else:
+            cobro = pago if pos["lado"] == "SI" else 1.0 - pago
     else:
         cobro = 1.0 if (pos["lado"] == "SI") == m.resuelto_si else 0.0
     _cerrar(lib, m.id, cobro, t, "resolucion")
@@ -141,22 +147,36 @@ from .simulador import CAPITAL_INICIAL, Bot  # noqa: E402
 from .estrategias import azar_final  # noqa: E402,F401  (control post-final)
 
 
+_MEMO_OPORT: dict = {}
+
+
 def _oportunidades(mercados, series, t_ini, t_fin, paso):
+    """Horas-mercado en las que el control al azar PODRÍA entrar (mismo filtro que azar_final)."""
     total = 0
-    for m in mercados:
-        s = series.get(m.id) or []
-        if not s or m.termino_en is None:
-            continue
-        a, b = max(t_ini, m.termino_en.timestamp(), s[0].t), min(t_fin, _fin_mercado(m))
-        if b > a:
-            total += int((b - a) // paso) + 1
+    t = t_ini
+    activos = [(m, series[m.id], [x.t for x in series[m.id]]) for m in mercados
+               if series.get(m.id) and m.termino_en is not None]
+    while t <= t_fin:
+        for m, s, ts in activos:
+            if not (m.termino_en.timestamp() <= t < _fin_mercado(m)) or s[0].t > t:
+                continue
+            v = VistaMercado(m, s, t, ts=ts)
+            p, e = v.precio(), v.edad_precio()
+            if p is None or e is None or e > MAX_EDAD_PRECIO:
+                continue
+            if azar_final({"p_entrada": 1.0, "semilla": 0}, v) is not None:
+                total += 1
+        t += paso
     return total
 
 
 def evaluar_cazador(bot, libro, mercados, series, t_ini, t_fin, n_aleatorios=100, paso=H,
                     factor_costo=1.0) -> dict:
     pnl = valor(libro) - CAPITAL_INICIAL
-    p_entrada = min(1.0, max(1e-6, libro.n_entradas / max(1, _oportunidades(mercados, series, t_ini, t_fin, paso))))
+    clave = (id(mercados), len(mercados), t_ini, t_fin, paso)
+    if clave not in _MEMO_OPORT:
+        _MEMO_OPORT[clave] = _oportunidades(mercados, series, t_ini, t_fin, paso)
+    p_entrada = min(1.0, max(1e-6, libro.n_entradas / max(1, _MEMO_OPORT[clave])))
     base = {k: bot.params.get(k, 0.0) for k in COMUNES}
     azar = [Bot(f"azar{k}", "azar_final", {**base, "p_entrada": p_entrada, "semilla": k}, [], 0, "")
             for k in range(n_aleatorios)]
@@ -260,7 +280,7 @@ def cargar_mes(desde: date, hasta: date, vol_min: float = 50000, n: int = 5000, 
     ms, vistos, d = [], set(), desde
     while d < hasta:
         for m in api.bajar_mercados(True, d, d + timedelta(days=1), vol_min, 1900):
-            if m.resuelto_si is not None and m.id not in vistos:
+            if m.pago_si is not None and m.id not in vistos:
                 vistos.add(m.id)
                 ms.append(m)
         d += timedelta(days=1)

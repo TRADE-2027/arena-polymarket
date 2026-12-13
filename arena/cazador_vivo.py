@@ -189,7 +189,7 @@ def paso(ahora: datetime | None = None, fuente=None) -> dict:
         except api.ApiError:
             continue
         if m is not None and m.cerrado:
-            radar.liquidar(mid, m.resuelto_si, ahora)
+            radar.liquidar(mid, m.resuelto_si, ahora, pago_si=m.pago_si)
     try:
         candidatos = buscar_propuestos(list(crudos.values()) + fuente.mercados_vencidos(ahora))
         candidatos += buscar_sumas(fuente.eventos_sumas(ahora), ahora)
@@ -229,9 +229,22 @@ def paso(ahora: datetime | None = None, fuente=None) -> dict:
     return est
 
 
+def _valor_en(curva, t) -> float:
+    """Valor de un libro al momento t (último punto ≤ t; 500 si aún no empezaba)."""
+    v = CAPITAL_INICIAL
+    for tt, x in curva:
+        if tt > t:
+            break
+        v = x
+    return v
+
+
 def _suerte(lib: Libro, libros_azar: dict) -> dict:
+    """Compara la ganancia del bot contra la de los bots al azar DESDE QUE NACIÓ el bot."""
     pnl = valor(lib) - CAPITAL_INICIAL
-    azar = [valor(x) - CAPITAL_INICIAL for x in libros_azar.values()]
+    desde = lib.curva[0][0] if lib.curva else None
+    azar = [valor(x) - (CAPITAL_INICIAL if desde is None else _valor_en(x.curva, desde))
+            for x in libros_azar.values()]
     pct = sum(1 for x in azar if x < pnl) / len(azar) if azar else 0.0
     return {"pnl": round(pnl, 2), "percentil": round(pct, 4), "color": color(pct, len(lib.cerradas)),
             "n_cerradas": len(lib.cerradas), "le_gano_a": sum(1 for x in azar if x < pnl), "de": len(azar)}

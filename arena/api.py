@@ -108,6 +108,12 @@ def parse_mercado(raw: dict) -> Mercado | None:
             resuelto = True
         elif precios == ["0", "1"]:
             resuelto = False
+    pago_si = None
+    if raw.get("closed") and precios:
+        try:
+            pago_si = float(precios[0])
+        except ValueError:
+            pago_si = None
     eventos = raw.get("events") or [{}]
     fin_txt = raw.get("endDate") or "1970-01-01T00:00:00Z"
     try:
@@ -133,6 +139,7 @@ def parse_mercado(raw: dict) -> Mercado | None:
         inicio=inicio,
         cerrado=bool(raw.get("closed")),
         cierre=parse_fecha(raw.get("closedTime")),
+        pago_si=pago_si,
     )
 
 

@@ -132,3 +132,39 @@ def test_examen_cazador_pequeno():
     assert {"suerte", "aprobado", "valor", "curva"} <= set(est["bots"][0])
     assert {"pnl_costo_doble", "tramos_ganados"} <= set(est["bots"][0]["suerte"])
     assert est["generaciones"] >= 2 and isinstance(est["aprobados"], list)
+
+
+# --- Arreglos de la revisión final ---------------------------------------------------------
+def test_no_compra_si_el_costo_pasa_de_1():
+    m = mk()
+    s = {"m1": serie(*[0.995] * 12, paso=H)}
+    assert correr_cazador([bot(p_max=0.995)], [m], s, 0, 3 * H)["c1"].n_entradas == 0
+    s2 = {"m1": serie(*[0.99] * 12, paso=H)}          # 0.99 + 2×costo ≥ 1 → no entra con costo doble
+    assert correr_cazador([bot()], [m], s2, 0, 3 * H, factor_costo=2.0)["c1"].n_entradas == 0
+
+
+def test_azar_final_tope_0995():
+    from arena.estrategias import azar_final
+    from arena.vista import VistaMercado
+    v = VistaMercado(mk(termino=2), serie(*[0.998] * 12, paso=H), 3 * H)
+    assert azar_final({"p_entrada": 1.0, "semilla": 1}, v) is None
+
+
+def test_oportunidades_solo_horas_aceptables():
+    from arena.cazador import _oportunidades
+    caro = mk(id="a", ev="ea", termino=2, cierre=8)       # favorito a 0.999: azar no entraría
+    bueno = mk(id="b", ev="eb", termino=2, cierre=8)
+    ss = {"a": serie(*[0.999] * 12, paso=H), "b": serie(*[0.96] * 12, paso=H)}
+    assert _oportunidades([caro, bueno], ss, 0, 11 * H, H) == 6    # horas 2..7 de "b"
+
+
+def test_entra_sin_volumen_reportado():
+    m = replace(mk(), volumen=0.0)                        # en vivo muchos submercados no traen volumen
+    lib = correr_cazador([bot()], [m], {"m1": serie(*[0.97] * 12, paso=H)}, 0, 3 * H)["c1"]
+    assert lib.n_entradas == 1
+
+
+def test_mercado_50_50_paga_medio():
+    m = replace(mk(resuelto=None), pago_si=0.5)
+    lib = correr_cazador([bot()], [m], {"m1": serie(*[0.97] * 12, paso=H)}, 0, 11 * H)["c1"]
+    assert lib.cerradas[0]["salida"] == 0.5
