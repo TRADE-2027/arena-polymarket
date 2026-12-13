@@ -4,6 +4,7 @@
 - Data API v2: historial de precios por token.
 Todo se guarda en caché en data/cache/ para no repetir descargas.
 """
+import re
 import hashlib
 import json
 import time
@@ -54,24 +55,30 @@ def _lista(v):
     return v or []
 
 
+# Se revisan en este orden; cada término se busca como palabra completa.
 _PALABRAS = [
-    ("cripto", ("bitcoin", "btc", "ethereum", "eth ", "solana", "crypto", "xrp", "doge", "token", "coin")),
-    ("economia", ("fed ", "interest rate", "rates", "cpi", "inflation", "gdp", "recession", "bank of",
-                  "central bank", "unemployment", "s&p", "nasdaq", "stock", "tariff", "earnings")),
-    ("politica", ("election", "president", "trump", "biden", "senate", "congress", "minister", "governor",
-                  "vote", "parliament", "mayor", "ceasefire", "war", "invade", "nominee", "primary")),
-    ("deportes", (" vs. ", " vs ", "win on", "o/u", "spread", "nba", "nfl", "mlb", "nhl", "ufc", "premier league",
-                  "champions league", "grand prix", "open", "super bowl", "world cup", "match")),
+    ("deportes", (r"vs\.?", "nba", "nfl", "mlb", "nhl", "ufc", "fifa", "uefa", "premier league", "champions league",
+                  "grand prix", "super bowl", "world cup", "playoffs?", "o/u", "win on", "stanley cup", "finals",
+                  "warriors", "lakers", "celtics", "pirates", "yankees", "tennis", "golf", "f1", "match")),
+    ("cripto", ("bitcoin", "btc", "ethereum", "eth", "solana", "sol", "crypto", "xrp", "doge", "dogecoin",
+                "memecoin", "stablecoin", "binance", "coinbase")),
+    ("economia", ("fed", "interest rates?", "cpi", "inflation", "gdp", "recession", "bank of", "central bank",
+                  "unemployment", "s&p", "nasdaq", "stocks?", "tariffs?", "earnings", "rate cut", "rate hike")),
+    ("politica", ("election", "president", "presidential", "trump", "biden", "senate", "congress", "minister",
+                  "governor", "vote", "parliament", "mayor", "ceasefire", "war", "invade", "nominee", "primary",
+                  "democrat", "republican", "warren", "putin", "zelensky", "netanyahu")),
 ]
+_REGEX = [(cat, re.compile(r"(?<![\w])(" + "|".join(t if "\\" in t or "?" in t else re.escape(t) for t in ts)
+                            + r")(?![\w])", re.I)) for cat, ts in _PALABRAS]
 
 
 def categorizar(raw: dict) -> str:
     """Tipo de mercado, con datos conocidos desde que el mercado abre."""
     if raw.get("sportsMarketType") or raw.get("gameStartTime"):
         return "deportes"
-    q = " " + (raw.get("question") or "").lower() + " "
-    for cat, palabras in _PALABRAS:
-        if any(p in q for p in palabras):
+    q = raw.get("question") or ""
+    for cat, rx in _REGEX:
+        if rx.search(q):
             return cat
     return "otros"
 

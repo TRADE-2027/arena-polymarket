@@ -4,7 +4,7 @@ Usa SOLO mercados que cerraron antes de la fecha de corte (periodo de entrenamie
 para no contaminar el examen. Para cada mercado mira el precio del favorito a varias
 horas del cierre y compara la probabilidad que implicaba con lo que realmente pasó.
 
-  python -m arena.analisis --desde 2022-11-20 --corte 2025-07-28
+  python -m arena.analisis --desde 2022-11-20 --corte 2025-07-27   (corte del examen: 2025-07-27 12:00 UTC; usar el día anterior o ese mismo día a las 00:00)
 """
 import argparse
 from bisect import bisect_right

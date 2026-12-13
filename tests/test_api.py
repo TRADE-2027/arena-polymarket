@@ -83,3 +83,14 @@ def test_categoria_por_tipo_y_palabras():
 def test_parse_incluye_categoria():
     m = parse_mercado({**RAW, "question": "Lakers vs. Celtics", "sportsMarketType": "moneyline"})
     assert m.categoria == "deportes"
+
+
+def test_categoria_palabras_completas():
+    from arena.api import categorizar
+    assert categorizar({"question": "Will Elizabeth Warren run for president?"}) == "politica"
+    assert categorizar({"question": "Will Seth Rogen host SNL?"}) == "otros"
+    assert categorizar({"question": "Will OpenAI release GPT-5?"}) == "otros"
+    assert categorizar({"question": "Golden State Warriors to win NBA title?"}) == "deportes"
+    assert categorizar({"question": "Will the Pirates make the playoffs?"}) == "deportes"
+    assert categorizar({"question": "Will it be 20°C in Stockholm?"}) == "otros"
+    assert categorizar({"question": "Will ETH reach $5k?"}) == "cripto"
