@@ -162,3 +162,8 @@ def test_serie_mala_de_mercado_no_tenido_se_salta(rutas):
     f.bajar_serie = serie_falla
     est = en_vivo.paso_vivo(ahora=ts(2026, 12, 14), fuente=f)
     assert "x1" in est["libros"]["b1"]["posiciones"]
+
+
+def test_main_paso_sin_iniciar_sale_limpio(rutas, capsys):
+    assert en_vivo.main(["--paso"]) == 0
+    assert "todavía no" in capsys.readouterr().out.lower()

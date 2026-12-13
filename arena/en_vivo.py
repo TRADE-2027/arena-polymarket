@@ -254,6 +254,9 @@ def main(argv=None):
         est = iniciar()
         print(f"En vivo iniciado con {len(est['bots'])} bots.")
         return 0
+    if not RUTA_VIVO.exists():
+        print("La fase en vivo todavía no se ha iniciado (falta --iniciar). No hago nada.")
+        return 0
     try:
         est = paso_vivo()
     except api.ApiError as e:

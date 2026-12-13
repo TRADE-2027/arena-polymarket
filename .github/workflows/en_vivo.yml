@@ -34,8 +34,9 @@ jobs:
         run: |
           git config user.name "arena-bot"
           git config user.email "arena-bot@users.noreply.github.com"
-          git add data/estado_vivo.json panel/estado.json panel/bitacora.xlsx
+          git add data/estado_vivo.json panel/estado.json panel/bitacora.xlsx 2>/dev/null || true
           git diff --cached --quiet || git commit -m "arena: paso $(date -u +'%Y-%m-%d %H:%M')"
+          git pull --rebase --autostash
           git push
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
