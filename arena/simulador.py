@@ -91,7 +91,7 @@ def _cerrar(lib: Libro, mid: str, precio_cobro: float, t: int, motivo: str):
                          "t_abre": pos["t_abre"], "t_cierra": t})
 
 
-def paso(bot: Bot, lib: Libro, vistas: dict, t: int) -> list[Orden]:
+def paso(bot: Bot, lib: Libro, vistas: dict, t: int, costo: float = COSTO) -> list[Orden]:
     """Un paso de tiempo: primero ventas, luego compras, luego revisa la muerte."""
     if lib.muerto:
         return []
@@ -108,7 +108,7 @@ def paso(bot: Bot, lib: Libro, vistas: dict, t: int) -> list[Orden]:
         pos["ultimo"] = actual
         motivo = debe_vender(p, pos["entrada"], actual, (t - pos["t_abre"]) / H)
         if motivo:
-            _cerrar(lib, mid, _clip(actual - COSTO), t, motivo)
+            _cerrar(lib, mid, _clip(actual - costo), t, motivo)
             ordenes.append(Orden(mid, pos["event_id"], pos["lado"], "VENDER", pos["monto"], motivo))
     # 2) Entradas
     decide = FAMILIAS[bot.familia]
@@ -128,7 +128,7 @@ def paso(bot: Bot, lib: Libro, vistas: dict, t: int) -> list[Orden]:
         monto = min(valor(lib) * tam, lib.efectivo, TOPE_ACTIVIDAD * v.actividad())
         if monto < MINIMO:
             continue
-        compra = _clip(precio_lado(precio, lado) + COSTO)
+        compra = _clip(precio_lado(precio, lado) + costo)
         lib.efectivo -= monto
         lib.n_entradas += 1
         lib.operados.add(mid)
@@ -161,7 +161,7 @@ def liquidar(lib: Libro, mercado: Mercado, t: int):
 
 def correr(bots: list[Bot], mercados: list[Mercado], series: dict[str, list[Punto]],
            t_ini: int, t_fin: int, paso_seg: int = 10800, libros: dict | None = None,
-           al_paso=None) -> dict[str, Libro]:
+           al_paso=None, costo: float = COSTO) -> dict[str, Libro]:
     """Corre todos los bots del tiempo t_ini a t_fin. Liquida al pasar la fecha de cierre."""
     libros = libros if libros is not None else {}
     for b in bots:
@@ -188,7 +188,7 @@ def correr(bots: list[Bot], mercados: list[Mercado], series: dict[str, list[Punt
             if inicio <= t:
                 vistas[m.id] = VistaMercado(m, s, t, ts=ts, mov_total=mov)
         for b in bots:
-            paso(b, libros[b.id], vistas, t)
+            paso(b, libros[b.id], vistas, t, costo)
         if al_paso:
             al_paso(t, libros)
         t += paso_seg

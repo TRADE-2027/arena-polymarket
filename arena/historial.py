@@ -21,7 +21,27 @@ from .simulador import CAPITAL_INICIAL, Libro, correr, nivel_vida, valor
 from .suerte import evaluar
 
 D = 86400
-PASO = 10800
+PASO = 21600   # 6 h: igual que la fase en vivo (los datos viejos vienen cada 12 h)
+
+
+def periodos_ganados(curva, t_ini: int, t_fin: int, n: int = 3) -> int:
+    """En cuántos de n tramos iguales del examen subió el capital."""
+    if not curva:
+        return 0
+    def valor_en(t):
+        v = curva[0][1]
+        for tt, vv in curva:
+            if tt > t:
+                break
+            v = vv
+        return v
+    cortes = [t_ini + (t_fin - t_ini) * i // n for i in range(n + 1)]
+    return sum(1 for a, b in zip(cortes, cortes[1:]) if valor_en(b) > valor_en(a))
+
+
+def aprueba(s: dict, vivo: bool, pnl_doble: float, ganados: int) -> bool:
+    """Útil = gana, barra verde, sigue ganando con costos dobles y gana en ≥2 de 3 tramos."""
+    return vivo and s["pnl"] > 0 and s["color"] == "verde" and pnl_doble > 0 and ganados >= 2
 
 
 def _bot_dict(b):
@@ -59,12 +79,17 @@ def correr_historial(mercados, series, t_ini: int, t_fin: int, generacion_dias: 
     # --- Examen: reglas congeladas, todos con 500
     examen = {}
     correr(bots, mercados, series, t_corte, t_fin + PASO, PASO, examen)
+    doble = correr(bots, mercados, series, t_corte, t_fin + PASO, PASO, costo=0.04)
     filas = []
     salida_bots, aprobados = [], []
     for b in bots:
         lib = examen[b.id]
-        s = evaluar(b, lib, mercados, series, t_corte, t_fin + PASO, n_aleatorios=n_aleatorios)
-        aprobado = s["pnl"] > 0 and s["color"] == "verde" and not lib.muerto
+        s = evaluar(b, lib, mercados, series, t_corte, t_fin + PASO, n_aleatorios=n_aleatorios, paso_seg=PASO)
+        pnl_doble = round(valor(doble[b.id]) - CAPITAL_INICIAL, 2)
+        ganados = periodos_ganados(lib.curva, t_corte, t_fin)
+        s["pnl_costo_doble"] = pnl_doble
+        s["tramos_ganados"] = ganados
+        aprobado = aprueba(s, not lib.muerto, pnl_doble, ganados)
         if aprobado:
             aprobados.append(b.id)
         if lib.muerto:
@@ -80,7 +105,8 @@ def correr_historial(mercados, series, t_ini: int, t_fin: int, generacion_dias: 
             "suerte": s, "aprobado": aprobado, "n_entradas": lib.n_entradas,
             "abiertas": [], "ultimas_cerradas": salida.filas_de_libro(b.id, "examen", lib)[-10:],
         })
-        log(f"  examen {b.id}: valor {v:.2f}, le ganó a {s['le_gano_a']}/{s['de']} al azar, {s['color']}")
+        log(f"  examen {b.id} ({b.familia}): valor {v:.2f}, le ganó a {s['le_gano_a']}/{s['de']} al azar, "
+            f"{s['color']}, {s['n_cerradas']} cerradas, costo doble {pnl_doble:+.2f}, tramos {ganados}/3")
     salida_bots.sort(key=lambda x: -x["valor"])
     return {
         "actualizado": salida.ahora_iso(), "fase": "historial",
@@ -155,8 +181,8 @@ def main(argv=None):
     filas = est.pop("_filas_bitacora")
     Path("data").mkdir(exist_ok=True)
     salida.escribir_estado(est, "data/estado_historial.json")
-    salida.escribir_estado(est, "panel/estado.json")
-    salida.escribir_bitacora(filas, "panel/bitacora.xlsx")
+    salida.escribir_estado(est, "panel/historial.json")
+    salida.escribir_bitacora(filas, "panel/bitacora_historial.xlsx")
     print(f"Listo en {time.time()-t0:.0f}s. Aprobados: {est['aprobados'] or 'ninguno'}")
 
 

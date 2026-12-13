@@ -39,7 +39,8 @@ function barra(s) {
   return `<div class="barra ${gris ? "gris" : ""}" title="Percentil ${pos.toFixed(0)}"><div class="marca" style="left:${pos}%"></div></div>
   <div class="barra-ext"><span>← Suerte</span><span>Habilidad →</span></div>
   <div class="lectura"><span class="c-${s.color}">${COLOR_TXT[s.color]}</span> · le ganó a <b>${s.le_gano_a} de ${s.de}</b> bots al azar
-   · ${s.n_cerradas} apuestas cerradas · sin sus 3 mejores: ${s.sigue_ganando_sin_top3 ? "sigue ganando ✔" : "ya no gana ✘"} (${usd(s.pnl_sin_top3)})</div>`;
+   · ${s.n_cerradas} apuestas cerradas · sin sus 3 mejores: ${s.sigue_ganando_sin_top3 ? "sigue ganando ✔" : "ya no gana ✘"} (${usd(s.pnl_sin_top3)})
+   ${s.pnl_costo_doble != null ? ` · con costos dobles: ${usd(s.pnl_costo_doble)} ${s.pnl_costo_doble > 0 ? "✔" : "✘"} · ganó ${s.tramos_ganados} de 3 tramos del examen` : ""}</div>`;
 }
 
 function botHTML(b, i) {
@@ -130,7 +131,9 @@ function render(e) {
     </table></div>` : `<p class="sub">Nadie ha muerto todavía.</p>`}</section>`;
 
   html += `<section class="arbol"><h2>Árbol genealógico</h2>${arbolHTML(e.arbol)}</section>`;
-  html += `<section><h2>Bitácora</h2><p><a href="bitacora.xlsx" download>Descargar bitácora en Excel</a> — todas las apuestas cerradas.</p></section>`;
+  const hist = ARCHIVO === "historial.json";
+  html += `<section><h2>Bitácora</h2><p><a href="${hist ? "bitacora_historial.xlsx" : "bitacora.xlsx"}" download>Descargar bitácora en Excel</a> — todas las apuestas cerradas.</p>
+    <p>${hist ? '<a href="./">← Volver a la fase en vivo</a>' : '<a href="?f=historial">Ver el entrenamiento con historial →</a>'}</p></section>`;
   $("#app").innerHTML = html;
   activarTooltips(e);
 }
@@ -153,7 +156,8 @@ function activarTooltips(e) {
   });
 }
 
-fetch("estado.json", { cache: "no-store" })
+const ARCHIVO = new URLSearchParams(location.search).get("f") === "historial" ? "historial.json" : "estado.json";
+fetch(ARCHIVO, { cache: "no-store" })
   .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
   .then(render)
   .catch(() => {

@@ -45,9 +45,9 @@ def _pnls_aleatorios(bot: Bot, libro, mercados, series, t_ini, t_fin, n=100,
     return [valor(libros[b.id]) - CAPITAL_INICIAL for b in azar]
 
 
-def evaluar(bot: Bot, libro, mercados, series, t_ini, t_fin, n_aleatorios=100) -> dict:
+def evaluar(bot: Bot, libro, mercados, series, t_ini, t_fin, n_aleatorios=100, paso_seg=10800) -> dict:
     pnl = valor(libro) - CAPITAL_INICIAL
-    azar = _pnls_aleatorios(bot, libro, mercados, series, t_ini, t_fin, n=n_aleatorios)
+    azar = _pnls_aleatorios(bot, libro, mercados, series, t_ini, t_fin, n=n_aleatorios, paso_seg=paso_seg)
     percentil = sum(1 for x in azar if x < pnl) / len(azar) if azar else 0.0
     n = len(libro.cerradas)
     sin3, sigue = prueba_sin_top3(libro.cerradas)

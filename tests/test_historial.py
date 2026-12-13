@@ -57,3 +57,29 @@ def test_bitacora_xlsx(tmp_path):
     import openpyxl
     ws = openpyxl.load_workbook(ruta).active
     assert ws["A1"].value == "Bot" and ws["A2"].value == "x"
+
+
+def test_periodos_ganados_por_curva():
+    from arena.historial import periodos_ganados
+    curva = [(0, 500), (10, 520), (20, 510), (30, 530)]
+    assert periodos_ganados(curva, 0, 30) == 2       # +20, -10, +20
+
+
+def test_costo_doble_cuesta_mas():
+    from arena.simulador import Bot, correr, valor
+    ms, ss = lote(4)
+    b = Bot("f", "favorito", {"tam_pct": 0.1, "max_abiertas": 5, "tomar_ganancia": 0.1, "cortar_perdida": 0.1,
+                               "horas_max": 48, "p_min": 0.3, "p_max": 0.97}, [], 0, "")
+    t_fin = int(max(m.fin.timestamp() for m in ms))
+    normal = valor(correr([b], ms, ss, 0, t_fin)["f"])
+    doble = valor(correr([b], ms, ss, 0, t_fin, costo=0.04)["f"])
+    assert doble < normal
+
+
+def test_aprobar_exige_todo(monkeypatch):
+    from arena.historial import aprueba
+    ok = {"pnl": 30, "color": "verde"}
+    assert aprueba(ok, vivo=True, pnl_doble=5, ganados=2)
+    assert not aprueba(ok, vivo=True, pnl_doble=-1, ganados=3)
+    assert not aprueba(ok, vivo=True, pnl_doble=5, ganados=1)
+    assert not aprueba({"pnl": 30, "color": "amarillo"}, vivo=True, pnl_doble=5, ganados=3)
