@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T18:18:04.049538+00:00",
+ "actualizado": "2026-12-14T20:19:17.946865+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,34 +18,21 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 1109.71,
-   "abiertas": 2,
-   "cerradas": 66,
-   "ganadas": 66,
+   "valor": 1122.08,
+   "abiertas": 4,
+   "cerradas": 67,
+   "ganadas": 67,
    "perdidas": 0,
    "suerte": {
-    "pnl": 609.71,
+    "pnl": 622.08,
     "percentil": 1.0,
     "color": "verde",
-    "n_cerradas": 66,
+    "n_cerradas": 67,
     "le_gano_a": 50,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g0-1ca35c",
-     "fase": "en vivo",
-     "mercado": "W15 Antalya: Elysa Axinie vs Hana Shabanpour",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 132.2,
-     "pnl": 13.16,
-     "motivo": "resolucion",
-     "abre": "2026-12-14 10:52",
-     "cierra": "2026-12-14 12:41"
-    },
     {
      "bot": "caza-g0-1ca35c",
      "fase": "en vivo",
@@ -162,6 +149,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-14 16:37",
      "cierra": "2026-12-14 18:18"
+    },
+    {
+     "bot": "caza-g0-1ca35c",
+     "fase": "en vivo",
+     "mercado": "M15 Antalya: Amir Asylkozhaev vs Evan Galea",
+     "lado": "SI",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 156.48,
+     "pnl": 15.57,
+     "motivo": "resolucion",
+     "abre": "2026-12-14 18:18",
+     "cierra": "2026-12-14 20:19"
     }
    ]
   },
@@ -181,34 +181,21 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 669.33,
-   "abiertas": 2,
-   "cerradas": 65,
-   "ganadas": 56,
+   "valor": 676.27,
+   "abiertas": 4,
+   "cerradas": 66,
+   "ganadas": 57,
    "perdidas": 9,
    "suerte": {
-    "pnl": 169.33,
+    "pnl": 176.27,
     "percentil": 0.0,
     "color": "rojo",
-    "n_cerradas": 65,
+    "n_cerradas": 66,
     "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "W15 Antalya: Elysa Axinie vs Hana Shabanpour",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 74.45,
-     "pnl": 7.41,
-     "motivo": "resolucion",
-     "abre": "2026-12-14 10:52",
-     "cierra": "2026-12-14 12:41"
-    },
     {
      "bot": "caza-g1-0f844f",
      "fase": "en vivo",
@@ -325,6 +312,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-14 16:37",
      "cierra": "2026-12-14 18:18"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "M15 Antalya: Amir Asylkozhaev vs Evan Galea",
+     "lado": "SI",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 87.67,
+     "pnl": 8.72,
+     "motivo": "resolucion",
+     "abre": "2026-12-14 18:18",
+     "cierra": "2026-12-14 20:19"
     }
    ]
   },
@@ -402,6 +402,66 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-14 20:19",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7818976",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 88.46,
+   "pregunta": "Mario Pašalić: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-14 20:19",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7818973",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 88.69,
+   "pregunta": "Davide Zappacosta: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-14 20:19",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7794742",
+   "lado": "SI",
+   "precio": 0.905,
+   "monto": 88.81,
+   "pregunta": "W15 Antalya: Stefanie Auer vs Astrid Joha-Bilic"
+  },
+  {
+   "t": "2026-12-14 20:19",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7818976",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 157.99,
+   "pregunta": "Mario Pašalić: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-14 20:19",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7818973",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 158.44,
+   "pregunta": "Davide Zappacosta: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-14 20:19",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7794742",
+   "lado": "SI",
+   "precio": 0.905,
+   "monto": 158.67,
+   "pregunta": "W15 Antalya: Stefanie Auer vs Astrid Joha-Bilic"
+  },
   {
    "t": "2026-12-14 18:18",
    "bot": "caza-g1-0f844f",
@@ -911,58 +971,6 @@
    "tipo": "propuesto",
    "pregunta": "Kevin Durant: Assists O/U 5.5",
    "monto": 25.0
-  },
-  {
-   "t": "2026-12-14 01:33",
-   "bot": "radar",
-   "accion": "COMPRAR",
-   "tipo": "propuesto",
-   "pregunta": "Alperen Sengün: Rebounds O/U 7.5",
-   "monto": 25.0
-  },
-  {
-   "t": "2026-12-14 01:33",
-   "bot": "radar",
-   "accion": "COMPRAR",
-   "tipo": "propuesto",
-   "pregunta": "Kevin Durant: Points O/U 24.5",
-   "monto": 25.0
-  },
-  {
-   "t": "2026-12-14 01:33",
-   "bot": "radar",
-   "accion": "COMPRAR",
-   "tipo": "propuesto",
-   "pregunta": "Amen Thompson: Rebounds O/U 6.5",
-   "monto": 25.0
-  },
-  {
-   "t": "2026-12-14 01:33",
-   "bot": "radar",
-   "accion": "COMPRAR",
-   "tipo": "propuesto",
-   "pregunta": "Tari Eason: Points O/U 8.5",
-   "monto": 25.0
-  },
-  {
-   "t": "2026-12-14 01:33",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7795605",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 66.83,
-   "pregunta": "Exact Margin: Rockets by 6-10"
-  },
-  {
-   "t": "2026-12-14 01:33",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7795602",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 67.0,
-   "pregunta": "Exact Margin: Rockets by 1-5"
   }
  ],
  "radar": {
