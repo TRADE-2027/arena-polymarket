@@ -1,19 +1,67 @@
 {
- "creado": "2026-12-13T15:32:35.098733+00:00",
+ "creado": "2026-12-14T02:04:25.496741+00:00",
  "mercados": [
   {
    "mercado_id": "3215013",
    "evento": "770451",
    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
    "reglas": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's January 2027 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC’s statement after its meeting scheduled for January 26-27, 2027 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC’s statement for their January meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
-   "precio_si": 0.755,
-   "bid": 0.75,
-   "ask": 0.76,
-   "volumen24h": 1039881.7012819999,
+   "precio_si": 0.775,
+   "bid": 0.77,
+   "ask": 0.78,
+   "volumen24h": 751399.674621,
    "fin": "2027-01-28T04:59:00+00:00",
    "tasa": 0.01,
    "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
    "noticias": [
+    {
+     "titulo": "Japanese Yen holds steady following BoJ’s quarterly Tankan business survey",
+     "fuente": "www.tmgm.com",
+     "hora_iso": "2026-12-14T01:19:43+00:00",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONWJWZEl2VjYybFB3Wnk1N1ZOVV82dXJlYTN0SkhlOVpzOXFMY25QWHhWWjNEbHkyOU1lMlZWbFhyZnFGRm5zUnM5OE41dHp5Q216WGdjN2JXd3VoLWM5WnRCUjlqb3Q2REpCSTZ6aEZ2RHhSeE1BTlIzY044MlIwRmFMQWlWMzYzYlhtR3ltMkU5ckJoVkdoVXFmU2pwQ01vSFJGa0haZk5jY1Q4OUJiV2xlRVpTcHFSQm41WXJMZUhhT0p1Vml5c0tnV0pTUQ?oc=5"
+    },
+    {
+     "titulo": "Japanese Yen flatlines after BoJ’s quarterly Tankan business survey",
+     "fuente": "FXStreet",
+     "hora_iso": "2026-12-14T01:14:59+00:00",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEh0MXoybWVWRkFRcEpwdkhZTjNoR0VubTc2RmRzckxuTDBTcmFvd2FYbzUyVjZCMDduWXZKZlg1X0V2Ymp6NDEzeU9PeU1VN08tbm83eGhmcWR6Yll0UDRGQVNtY2std2xvQkpNY0FFSW9CN0RDVVpvaktxcDdaSEx6X0dLS25QdER3REgyUWxwQmIwa2lLRnkwMnZuMjJFUF8xdjBKX2g5U3lfSnc?oc=5"
+    },
+    {
+     "titulo": "Australian Dollar steadies below 0.6550 as Trump–Xi meeting looms | FXStreet",
+     "fuente": "شبكة تواصل الإخبارية",
+     "hora_iso": "2026-12-13T23:41:49+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LZEswX2twWHRHZ3owekhBZzJZLVBHSW5qR3BrdWc4VFBGZU1aWHRCRkYyemlSSlpXeHlMVC1LTG5ORml4d0kwREJZeEpqWDJLWWFN?oc=5"
+    },
+    {
+     "titulo": "Australian Dollar holds steady below 0.6550 ahead of Trump–Xi meeting",
+     "fuente": "www.tmgm.com",
+     "hora_iso": "2026-12-13T23:36:32+00:00",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONmZQZjRzV0IxRUpjR2VzVnpzTm0zWTlQMXN6OGxwNkNyQkFTRU5BVGhaZTZVUjRJS3ZCSExtQ1lQdlhOVjJOX1F2SGo2WjZFTTdLQU9UR0tfVTl0SWdpRkRleVdhODU0TF9VZkdhRm42NG9SZHR4bmdia1I1MVkxLVl5VUY3OHhZSW1wUDBLeXZ6Q2t3dWtpQlpHaXJJLWNLZzdtSEd3T2xIZWxzRDB3N05WeURodnE2b2NOSlVXVnJGbGRmNGdrd2F5UU82Zw?oc=5"
+    },
+    {
+     "titulo": "Australian Dollar steadies below 0.6550 as Trump–Xi meeting looms",
+     "fuente": "Mitrade",
+     "hora_iso": "2026-12-13T23:34:29+00:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdmVaVnd2aWtNSzNVNFh3TWU5OEpXQXVsQ2FHU3dCd2gxMl82NlV0LWRnVzBETHN5aWF1eGtjZjFvMkplaVZjM01acHlOaW8xeXlFNmhYbGRkSElxNXpRNS1jbWgybWNHTTI0dHJ2QWdKOFJ2c0o5U0EzZFZQUjhmekR5Zw?oc=5"
+    },
+    {
+     "titulo": "Below 0.6550: Australian Dollar holds steady ahead of Trump–Xi meeting",
+     "fuente": "www.tmgm.com",
+     "hora_iso": "2026-12-13T23:32:37+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDBKREY3VUF4TlFOdGpEN3FsTEh4UXREWXNUZHgyV204ZDRCalFJbWRZYm9UWXo2c3hXdW93QWwwb01ReHdlMkVuaWtSNTRCR25vMXV3aVlENXhPeFFiNEpDMTZ0Y2dGMDB4cEZzWmplWXM5bGZwUHBXY0Z4RzZ2T2V0UVdrYURqM2Jvc0NXNWx0ejdKdUNRQmNMQzJWcEx1eXVtUUg2ZDRSSnd1cXZWNkU0bXNjb1VCbm51cjdRNXJnd2J4WEpVLVNzQQ?oc=5"
+    },
+    {
+     "titulo": "Watch: Trump Confirms Bilateral Meeting With PM Modi, Says Trade Deal 'Going Fine'",
+     "fuente": "Livemint",
+     "hora_iso": "2026-12-13T20:59:52+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcmNQV0JRQUpDd2hoNFNSb3VvTGVkMUFkSlFxOVdJNXM5ZE96THpsMVdLd3YwNzM3OHdkYUFDMHpXRTN2alJfb19IWnVLUUZaNldEX2Z0Mkx2Rm1OOWF1RzJpSUZTVkZ2OGdyZlI1b21tSXdTaExBaktTZ0RiMWEtRHctSVpUXzI4NmVfc2pfcFNucE5XT3pNdHI5WWV1VzJQaE9NcEdPRHpEd1psRVJKSFF5REFjb2VvT1YwNU1JOW82b1luMGxUb3ln0gHPAUFVX3lxTE1obWVMalZMaUt5Z094S1IzOXZSRHB5TUhwaXRtREJfTGg1cHlCUS1jOWpPcmpJbEdqMlo1ZmRIbFF1bmt1MVRRcHY0Y2lNX1p0NVBDT1YydG1XOWc4NzFXU2paWW9xeEhLalYybWlDM2JHYmE4cDdJeUNfSHU2WUdqWDNIbGVIc3lUU3doMURxcWttQmpGUm9sN2Y4MXhlcjdvRkh2U1RxbUljRkZLWlNyUi0xMW5fOEhOUlJmN2xxU25pX0tKWUVGWThCYjcybw?oc=5"
+    },
+    {
+     "titulo": "Franklin Municipal Enhanced Income SMA Q3 2026 Commentary",
+     "fuente": "Seeking Alpha",
+     "hora_iso": "2026-12-13T20:07:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbThmQnAtOVhwenoySHJfUXlrSDJPdUtWOGtRVkltbWhoODlNdXBrUF9wbzFzbkxJdVdGMlNfdXhaNnEwSlE3ampZWG1xWmJhUGRYZE1rY1RsckV3bGlWNldtX0s2c2QtVXQwcXdjVERRM1RBeW9FY2V4OE5qZVJiYzlJN3lHWFJuV3ZlVzRQZEJWakdtRDN5NTZKTEpJRlFhaC1nU1RFVlh0SkE5N2FIRllZQ21malR0eGJGUDhJVE8?oc=5"
+    },
     {
      "titulo": "T-bill rates to move sideways as market waits for BSP move",
      "fuente": "BusinessWorld",
@@ -33,58 +81,10 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTFpbkhkNmF1NlAxTG5IS1VNSGVMVVpwamhTaWdpdVZ6LXNtbzg1cXg1WWw0WXFXWkRGZGFFd1ZBd1ROc0V1bWRhV2JUU0R6WlRfYXhFNXhORThfa01kUGFDaUNZMXpnTW1PbUl3elRfY09uQW1DYl8wZ0JrUlhLa0hRd3RnTGt0?oc=5"
     },
     {
-     "titulo": "BSP policy decision, signals to drive sentiment",
-     "fuente": "BusinessWorld",
-     "hora_iso": "2026-12-13T10:52:51+00:00",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMmVMSklxLThlSWUtR3YySk1YQTZYazhvai02cHhIQ2FpbWNMSDBocVBzcVVoTTl4bDI4TXdFd0xZYzRKUUp6cnZwUHNLR1lzTDBwRV9qRGwzUGxKR0xvLTREU3BKV0xWM2VPV3ZkRXdTemFRbTVGVGxQLTVlWEZPQTZWWllZLXE3Q250X0M4OVNBQzZSSHdLdzhCRXJQUDBMYlpXX1Rn?oc=5"
-    },
-    {
      "titulo": "Could a stock market fall help the Fed beat inflation? Wall Street divided",
      "fuente": "The Financial Express",
      "hora_iso": "2026-12-13T07:55:09+00:00",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSjNJQ2E4TlgwckhlMERjUTNQdGVqMVd2d1pjTjJObWVvQ1p5Sk0zWjNUcHZVbm1zMHRJQUJzcDN4eklqaDdOSTdPbjViVFFCQWtOSWxrczlyYUtvVGN1OWJFUzd6d2w1NTdabjFQWHJhUUNsT0d6di0tTUhVb01tRlFxRC1uMW5zWmt6VDdWaHlmYTJzSWFHdTZsY29mUWRLaVU2MWtzb0RidE1KRE0tWVluTjR6YlhCMzgyWmh5WkducWR6em02aDJMbkZVWk5uOWc00gHaAUFVX3lxTE1XdjZWZWtrZFFmRzZwaHoxNlRUb1MxNU1ZRXlSVGZseTNPTDQzTWk1QXY1MEQ2VHZ5aVRkd3l3R3dYOV9xMjJxaXZsYjFiQU5meGYySkNJeGJDa0tZaUtuYUpOQzJkLWpMdUxtWUdMaVFKNFJKY0JLVk5hNG0yOTRMV3Q2T2pRY1F2QUkxdE4wX1hDdlN3R1UtbXJzaVVlb0lYSy1iUnctd05FY3pvS3VUbGVYYkpEMERObUtUUUZCbFMyZnZIUUhueU9KU2tHc3BzQ1ctSWRUTXR3?oc=5"
-    },
-    {
-     "titulo": "Franklin Limited Maturity Municipal SMA Q3 2026 Commentary",
-     "fuente": "Seeking Alpha",
-     "hora_iso": "2026-12-13T05:18:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOVpacDRPRE1COFdCVENJZG9CbUNHZC1ueFl6TzFRcTFrNDUwTS1lcXJWQm1GZ29jcnNtcm9nSEpGUDlYRl95bE51VTJsSXFuQlJTdmptUi1iSXdJS2xBZFZWSmhwOHVBUUVxNHB2ZHFTR2d6aGFsdEJ2T1pXUEg1VTFGX085Vjc2T2JHQXhpZXZxdnNMZHI2MXpQVi0yREtaRDBSNkdrRWdsUU5SR25xczN4aTBTX1dSU3B0WGZUdEZoQQ?oc=5"
-    },
-    {
-     "titulo": "Wall St week ahead: Investors look to tech earnings after bruising week",
-     "fuente": "Business Standard",
-     "hora_iso": "2026-12-13T04:52:41+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTlJseDNuQkNtUUFvbndCTVp1WlRwVmk3cFNLTFRTZU9aY1FfWURLNFZOZ0JocGdWaUMyUHlGNUgwYzc5RHo5cVpGeWhYSExfSDBUNU90bjdZMldYUm96QUlYMEhFNDZXUE5aTXZKMExKTGNFNVZrd1dEVGZLWGJwd2s2YW9JdWxISHBKNFphVi10QUYyU19MVDF1TkNuZWZPQUJfWlFGM1lCdzh5ZnhRWXFMeTdNcWtENlZKYmsyYXFnSmNEWWdvOUN0elFYMVltRHRv0gHYAUFVX3lxTE9sUGxSRXRYeUdoLTJBaUZlS1Q2QTViWERjS09vcjU2V2JrUzBVcGRIVjZpbHMzcW9TbGNlcEN6Y2txWFlCeGZET1BIcEdCVlBYdmtDTmtnR2FjOGROM1lmLUJVbnBxMmFOaU5yVnpEOXJUNl9rd3BaRFJyaEkxbHRoeUdPMnJUdnRUVkxsRzdaV2tNRmlmR1YycmFYdVlkQWpsdVgxM29ObGZUU21TX25HdGVMMlZ2Sk5YdW9EbHpaRkxtd0RkVlZkZDBaUkdxQnEtc2s4VjgtNw?oc=5"
-    },
-    {
-     "titulo": "Making waves in markets: Fed and RBNZ lift rates, global equities retreat and cyber attacks hit Australia",
-     "fuente": "BusinessDesk",
-     "hora_iso": "2026-12-13T04:02:06+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZW51RG9SZ0FIU3d4cHh1aFpiaC1SNzZEYlowMkxvcjRTSlI3ZS11SEYzZDRONTJvdjVNdmFNTWVQNzdIeHcwRlFTTjdTTGRuV19WSU9XV0xGVnlrNjE4OEEtZ3NBUWQwaGZadmVkM3RxWkNvUVBXM2t5dnR0ZFVOblAyQUI0ZXBPRUlEVVJlU0x6RlZrc2pOcjJIT3VYcUJXcmtxVkJMT29zMllmWnVDc1NBcVkxTGlGd3FSdTdmWWF2dzh0UHFvUzR4M2UtaUhCdjM0YlRqbF9oMkhQUkZSaTV5OWItbjBwNlJzd1MxRlJQLW1jYURyUHd5QnhUUQ?oc=5"
-    },
-    {
-     "titulo": "Sunday Review: Fed rate hikes, mining slump and cautious shoppers cloud economic outlook",
-     "fuente": "thenational.co.za",
-     "hora_iso": "2026-12-13T02:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS2djOE9CZ1hxYlZGZ2NFUmFmM1Z4eWNIejlOSjFLd2VUa0J4ak1qcEpNMGJVM1JadXN1Q0U5Qm9XeVBpVEVZWEZwdzBZS25vc1AwcVI0eUZrVWFJZWNVQkNnaW1GdTNhZVpaY0dVMWRRMUQzSjdfYklxM2x2QjN2cEg2SDh3UExpOGlqUEdBc3ZMOVV0UmhDVmpWQlhQWjZDUG82RXlFYVh4bGJkSTBoeEZOVmZGblU4OEFocVVPci1NQU15b2R5dQ?oc=5"
-    },
-    {
-     "titulo": "Trump Says US Economy Needs ‘A Giant Rate Cut’ – But Markets See Another Fed Hike Coming This Week",
-     "fuente": "Stocktwits",
-     "hora_iso": "2026-12-12T20:26:17+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmtqQWRTd240azliRVNFUGoxMnFySnhqd0x1Yl9tM0E4V1R5bEYzNDVXcHJkcHlpUUJNdEc3OE8yRngzTFFoTTU0Nzg2RDN2QkFGOHlkWDJnOTdWU1B6UVEyTm1aZWR4MWV4NE5LVVF5cmk2TWtKV3JpN2oySmZETUUwcklQTHY5Qi1DcTRvZFgxTDJOTTlHZ21abmwzWVFPZW9ZcUpQcHc3ekFIaXpWdVotd2Q5VlJkaTNmNW1zLUlJeWV6cWM3MEJ4RUNwSFhhVGJpT3V0YWUwdHJFOElYcnV3dG8zdDB6U0p4aE9ndw?oc=5"
-    },
-    {
-     "titulo": "Dollar Index dips from 21-month high as hawkish Fed keeps weekly winning streak intact",
-     "fuente": "VT Markets",
-     "hora_iso": "2026-12-12T18:15:08+00:00",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVkdiTDhzOTVLT1R4Nk9YNWRGM1NmazhpUzZZTC1kRXZ4LUxZMFJkdHBGalRaeHVDN25DU2JtTkgzVm1GZFRoM3JnTDhaMHBMM0o1X0RXcHRPcjZGazk2R2lobVhsX1NSb05KVndhNlNlWDg2czgtOWV5NUdfd2VwNHB2V29oVUdzdmFEMUEzZzJlb2VRcDZQQmZGTTA1SnBMalk2dG9jVmZoVVpKR1o2LXdFdEo5UGJQMWsxSEZreVhLcXpZN2c2U2lsVzQ?oc=5"
-    },
-    {
-     "titulo": "🚨 Next week, the four biggest risks facing the global economy will arrive simultaneously.",
-     "fuente": "Longbridge",
-     "hora_iso": "2026-12-12T17:57:34+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lQXFmMkhrN3l6UHlrMFlXTXBvdmphMHhIdnlJY2s5Yk9HQVh6U1N0M09MaHdETENOdlctWlJmUnpYTTNRUlprNWR0R25XalkxYTJr?oc=5"
     }
    ]
   },
@@ -93,85 +93,85 @@
    "evento": "770451",
    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
    "reglas": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's January 2027 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC’s statement after its meeting scheduled for January 26-27, 2027 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC’s statement for their January meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
-   "precio_si": 0.225,
-   "bid": 0.22,
-   "ask": 0.23,
-   "volumen24h": 1039881.7012819999,
+   "precio_si": 0.205,
+   "bid": 0.2,
+   "ask": 0.21,
+   "volumen24h": 751399.674621,
    "fin": "2027-01-28T04:59:00+00:00",
    "tasa": 0.01,
    "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
    "noticias": [
     {
+     "titulo": "For the third time in 32 years, a Fed rate hike and falling prices coincided in the same week. What exactly is the mark…",
+     "fuente": "深潮TechFlow",
+     "hora_iso": "2026-12-14T01:35:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42RWd2NUs1WFE4UzZvWl9kVUtqWTlRaDZmMVMwNjVRM3ozT25pUWVzZ0ViZkpTeU5saFpqckFuVl96bTBUVHFmQjMxVmNxNjZZSWltaGdqMXRjVjFKcTllZktjWmdlcG56RjJGSmszYUIzV2tMYUJTcmtuWWFGZw?oc=5"
+    },
+    {
+     "titulo": "Asia stocks rebound, focus turns to central banks and Nvidia",
+     "fuente": "KLSE Screener",
+     "hora_iso": "2026-12-14T01:04:51+00:00",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMVJCMzVQZFY4XzZrVzYtRE80UXJDQ253eGZ4bDlLQmlTQWhiSWFNa0FrX3MtQ0EzdXQ3S3VWa3BENFFhNFY4bWxpNkFxWnVCcDA0TjdJRU9QaC1Wdlo3cFJNRUhnemtWOHFYRU1NeEhUbWtlazFtMVV4T2RWMXNiMEhtUHZzMnVIWVFSWVNvVjVVbkMtX01KYlgtWFhfUE1IVDc2WXNHMG1BTDF3VFE?oc=5"
+    },
+    {
+     "titulo": "Bank of England, ECB and Bank of Japan Set to Raise Interest Rates in Week of December 14",
+     "fuente": "Wisevoter",
+     "hora_iso": "2026-12-14T00:21:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUdrTGJRYmFpNTlTRlczNkxMSHhHQVNQZEFGLVp5YktmOGg2QUJQQ0UzeExtSURQOE1SdnBzR0hlZFo1dTNkdkpWYnhfaEx5ald3aHNHbldOYlVjYVZIWGRRQnZhR2IxYUw1U2Mtazh4TWJGc3Vad0ZTSHhHeEtlaw?oc=5"
+    },
+    {
+     "titulo": "Australian Dollar holds steady below 0.6550 ahead of Trump–Xi meeting",
+     "fuente": "www.tmgm.com",
+     "hora_iso": "2026-12-13T23:36:32+00:00",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONmZQZjRzV0IxRUpjR2VzVnpzTm0zWTlQMXN6OGxwNkNyQkFTRU5BVGhaZTZVUjRJS3ZCSExtQ1lQdlhOVjJOX1F2SGo2WjZFTTdLQU9UR0tfVTl0SWdpRkRleVdhODU0TF9VZkdhRm42NG9SZHR4bmdia1I1MVkxLVl5VUY3OHhZSW1wUDBLeXZ6Q2t3dWtpQlpHaXJJLWNLZzdtSEd3T2xIZWxzRDB3N05WeURodnE2b2NOSlVXVnJGbGRmNGdrd2F5UU82Zw?oc=5"
+    },
+    {
+     "titulo": "Below 0.6550: Australian Dollar holds steady ahead of Trump–Xi meeting",
+     "fuente": "www.tmgm.com",
+     "hora_iso": "2026-12-13T23:32:37+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDBKREY3VUF4TlFOdGpEN3FsTEh4UXREWXNUZHgyV204ZDRCalFJbWRZYm9UWXo2c3hXdW93QWwwb01ReHdlMkVuaWtSNTRCR25vMXV3aVlENXhPeFFiNEpDMTZ0Y2dGMDB4cEZzWmplWXM5bGZwUHBXY0Z4RzZ2T2V0UVdrYURqM2Jvc0NXNWx0ejdKdUNRQmNMQzJWcEx1eXVtUUg2ZDRSSnd1cXZWNkU0bXNjb1VCbm51cjdRNXJnd2J4WEpVLVNzQQ?oc=5"
+    },
+    {
+     "titulo": "Hormuz tensions mount as regional powers push for US-Iran de-escalation",
+     "fuente": "Iran International",
+     "hora_iso": "2026-12-13T22:44:42+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpQzh0bTFncGFIcTgwa1QwT3EyNjcyTjdtUVpqNk9WbUF5dmZpREM5dFYtQ3Jicjdzb2NlM1k1NTBzdGNJNW5sOVV5c1EzMkZTOUE?oc=5"
+    },
+    {
+     "titulo": "The Week Ahead – Can Micron, Oracle, PPI, and Triple Witching Unlock Seasonality?",
+     "fuente": "RealMoney Pro",
+     "hora_iso": "2026-12-13T22:08:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNclZYenJGTXZ0WE5fVE1LOWZtRDhPSDI0cnZCRVlYVzlWSXlyME8tV3VLYnlPY1Z2MTZzZkx3dGczYjNUaXllcEpFTko3Y0pmUHdUZXB3Wk1WR0Nkd0FWZm9SN1lvN1NiNzJUbVpyREtkQkVTeXVWV2dvdlVIYmFJRktqbWlMNjNROGwzMlBHcEJzWkl6TTRWS2dxVHRTSUpFbHUyODVjYWpSamlMeWZJZzdXZXBtWUk4SEk0?oc=5"
+    },
+    {
+     "titulo": "Wall Street Fears the Worst May Not Be Over as Farmers Reassess Their 2027 Budgets",
+     "fuente": "AgroLatam",
+     "hora_iso": "2026-12-13T20:46:55+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVE1lWW12TVAybGpralFaaFphYmxiT3U2MnNWbUN3a0dweS03aUJIYldmYmdKSHVPRDlwQXFjNFZWOUxwendTOG5iX19MQnpGWWRPbDJVdTdFMjc4Q1FuZG9JWVpWTHJHUjRkM3RSOTZaclJLVnhNWnR4dzFmWHFvSndMQk8zOWlqZTMyVGVDbGwwb19uVW91a1FtSVNGZXc1cEVaT0pMdlNSWlE4MmktME9PYzhiMjBjZ3c?oc=5"
+    },
+    {
      "titulo": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
-     "fuente": "Bloomberg",
-     "hora_iso": "2026-12-13T14:15:15+00:00",
+     "fuente": "Bloomberg.com",
+     "hora_iso": "2026-12-13T19:03:03+00:00",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5"
     },
     {
-     "titulo": "Crypto market week 50: Bitcoin winners and losers",
-     "fuente": "CryptoTicker.io",
-     "hora_iso": "2026-12-13T11:15:26+00:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVDdqSXRrZ1FXM1c3Yi15MGhWTVNLbllmWVp1NmVaTzdxZi1nUkZ3Z3ZBT1Z1TkUxdnVYUWJJUlBHRFlucl9KWUhPSDl5blNnM1h4dXBNcmxYTEJqZFZiV1BxZ2c2QXNBOU0tSVN1b09Kbmtt?oc=5"
+     "titulo": "US dollar rally extends as Fed bets rise, with key data and global rate meetings ahead",
+     "fuente": "Forex Factory",
+     "hora_iso": "2026-12-13T17:41:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSEdJSFUyU3ZMRjA3bXphZGRtWVdWRG5IT3dhZ2JTVVRqYzB6NFU4eXRBR2JDeUQ2enNBTWpKOXhpUV9GZTR6bjlpUnNxRkxGZzR1THhXX19HM0ZPV2N6UlNJT3ZycTc2bmtycENVYTdfX2NDTkpTempYOUNfWWpkalRaSE1sdHo4WnfSAY8BQVVfeXFMT0FvbGQ2cHN5ZFFBTnVBMHd2blBLdDJlcE9KUm5MY3d1dG45Y0V2RHp4TmZGd2lTVDdxUXhpMENhd3RhdXVmeDdWN2Q5Q1NRZG93bVVCbnFKLXVvaGRiektXMVB6bEQ0V0JiV2F5YXhneTF3WGQ3a0FQeVhYdXFGdnBEQ01MM1lPNGFJazlBUTA?oc=5"
     },
     {
-     "titulo": "Interest Rate Forecast: Fed Signals More Hikes Ahead of BOJ Decision",
-     "fuente": "FXEmpire",
-     "hora_iso": "2026-12-13T11:00:48+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN29ScGxpQTZJbVlfdHcwVzdrWjlzUlhJVk1IaHZkZjdvNlVEYm5CM1pKaEpucXZyQzM4Tk84dmh3VEtDUnIxbHN3amhzNTR5OUtUcVMxQUhwbmhtamRRdDFZX1pIOFIzb1I4enlhYVNWZmNUTU1zVm05ZVZ3ekZVZlo0Z05QSXM3TjVOSXZXc2N6UXdjUDZibkhLd09Fa0FKc1QxVmVzMWhadG12MjdxdTU1Yzl1R0g0b2c?oc=5"
+     "titulo": "Dow Enters Correction, Nasdaq 100 Down 16% as AI Fears and Fed Hike Test Markets",
+     "fuente": "BigGo Finance",
+     "hora_iso": "2026-12-13T17:25:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsR0YyTjZWMy1BWjd2YWx5RzhxM3pGa3N4SGRGazBIbnh4SkdHanoxRnlNLU8wVXRnUVBUY0NuV3JpNTVORnhOLWxHRFlFaXFfb3BFdEFRR0JaTFA2OTRxcGd1MHFEVF9OX1pqc0ZORDNmV0xZaGc?oc=5"
     },
     {
-     "titulo": "MUFG FX Weekly: Fed Update Backs Up a Stronger Dollar, but the Bond Market Is Smelling a Policy Mistake",
-     "fuente": "The Dark Side Of The Boom",
-     "hora_iso": "2026-12-13T11:00:39+00:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONlVJUmVrM0tWUnQ1QjRuSnhSWnNoRFRibktNNzhzbmFLNFE3YThjVWNocHVWZHRkaFdMTWVWSVJmV091cjRORTRWMlItancwSXhiMEhlOWpCOTdQcFhqZEFrdHdvZGM1bUNHLVVJSGhTaVlmemxvTmlWU3JESmpSUW5vZ0o?oc=5"
-    },
-    {
-     "titulo": "The ECB will raise the deposit rate to 2.75% this Thursday, according to analysts' consensus",
-     "fuente": "Demócrata",
-     "hora_iso": "2026-12-13T09:58:31+00:00",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcFZXdENMNkhnbWpKZDE4aV9FY19WUXdoOTMtR3dEQm5pZ0k0cFVCNThTd0Y3RXVPdVpUcUtWVmdsOXdVN0pyYlYxQXNxYWJCYzMtMFZiR01IUXpQdnkzVTYydWhKeTFoRnFTNXg2TzNzNFVHSkZXZm1QOXJDTGlqOFVaT29hSm1iaXo3WTIxMUtISjVlekJjSk5jTHg4UFhBUlFYOExyODZCc0pYMG92YTJCTURlYU9zZ2E2TDJFZ3NaaTRf0gHKAUFVX3lxTFB3dmE0WEZKTV9nMDBlaTlrbEVCTDRPZWgxV2F0NGx3X25kci01UmFqOXJtYWwweDB4LTFZSEpxV3p1Q1RNNkgzU3NzLVpLR3RQM2lsc3VsUXdGZHJEMm1rU2NQZGZKeFVJX2RnUklkVDhoZy0zNVJfelZ1d0YyU0tySF9BVHlKVmEwSlMyWkZ6eHNxeVEzTlpmZmVGTGtCNjBkdjNSRFVjLXJqMEpZbjJTWlRkQ0kzZVJ2QWUxSmlPM2s4UnNZRVRkU2c?oc=5"
-    },
-    {
-     "titulo": "FOMC Preview: Will Warsh be Hawkish Enough for Traders Expecting Consecutive Hikes?",
-     "fuente": "FOREX.com",
-     "hora_iso": "2026-12-13T09:04:46+00:00",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQnViTG1RVVFCb1dGOHlKZktxY3NMV2g3UkJaaFZOaTA2WUFVT1VLeWdnd1cxbUd4UXJHa2cwRlFYTWs5YUlhWTdnb18wVXpVYzFkMXJjbE1LMVBvOWJaeXVuODVvNEFRWTBOZGI4MVRUU0wxRXZQOHJSUUh4WHFELUR6V0VMNzhMMEFXNENXUDRfeGZSY211TkNSQjBsNEx2ak5wc2REM3d0bkhLaGNLbENLTzBLUlBGWmd5Ti1WemRwOUotaE1n?oc=5"
-    },
-    {
-     "titulo": "Could a stock market fall help the Fed beat inflation? Wall Street divided",
-     "fuente": "The Financial Express",
-     "hora_iso": "2026-12-13T07:55:09+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSjNJQ2E4TlgwckhlMERjUTNQdGVqMVd2d1pjTjJObWVvQ1p5Sk0zWjNUcHZVbm1zMHRJQUJzcDN4eklqaDdOSTdPbjViVFFCQWtOSWxrczlyYUtvVGN1OWJFUzd6d2w1NTdabjFQWHJhUUNsT0d6di0tTUhVb01tRlFxRC1uMW5zWmt6VDdWaHlmYTJzSWFHdTZsY29mUWRLaVU2MWtzb0RidE1KRE0tWVluTjR6YlhCMzgyWmh5WkducWR6em02aDJMbkZVWk5uOWc00gHaAUFVX3lxTE1XdjZWZWtrZFFmRzZwaHoxNlRUb1MxNU1ZRXlSVGZseTNPTDQzTWk1QXY1MEQ2VHZ5aVRkd3l3R3dYOV9xMjJxaXZsYjFiQU5meGYySkNJeGJDa0tZaUtuYUpOQzJkLWpMdUxtWUdMaVFKNFJKY0JLVk5hNG0yOTRMV3Q2T2pRY1F2QUkxdE4wX1hDdlN3R1UtbXJzaVVlb0lYSy1iUnctd05FY3pvS3VUbGVYYkpEMERObUtUUUZCbFMyZnZIUUhueU9KU2tHc3BzQ1ctSWRUTXR3?oc=5"
-    },
-    {
-     "titulo": "Fed Raises Rates to 4.25%, Signals Two More Hikes in 2027",
-     "fuente": "KuCoin",
-     "hora_iso": "2026-12-13T03:28:39+00:00",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTZ2picW5vcUs4LU8ydXRWQVFIWDh4U24yUU9tdkhzNGhhQVRveHlyUi1GcWhMclFGdnc2cjNiQVBNU3NyUnZuTzRUdm5WOGZ5elh1YmJRMmlZRWFvZFN6NVg4aTJ2TzNsN0xCMkVPTHcyOVpaVXZmVQ?oc=5"
-    },
-    {
-     "titulo": "ECB set to close tumultuous year with third rate hike",
-     "fuente": "KLSE Screener",
-     "hora_iso": "2026-12-13T03:20:30+00:00",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSExEYjJiMGIwTVdONXdGTHNIai0wc0ZFWll5WXIxV3NRNGpsNVZJd25sbXdIN1FiRHk1emJaQUhteDVtcVQ0Wk9kV3hwWWdmQWZDYzlUMWFxWG44a284NXNwY21XUWRJa1pjbGVwajF6anNuUjFvaGVJeFQ3S3k0OEdWWEJSNmM2anlMQXN3b2JsUlBuSUtROHBma3BWMVpWbkVURWlR?oc=5"
-    },
-    {
-     "titulo": "Major central banks face the prospect of tightening monetary policy in 2027.",
-     "fuente": "Vietnam.vn",
-     "hora_iso": "2026-12-13T02:53:35+00:00",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODl3bUc2QkdrT0Q4Zzg2TnJPcmZpWUNfWlQ2Q3c4bGtKWXU4T2U2eFNjdG9WRmxPSHVvU0NWeVgwT2laWkU2WFYwZEVzY3JhRGoyTE4xWEpUZmp5NU9abVdjYTl0Tnd1ZGhuZ1d1eWgyeXczbU1QSkkxUEdPaWRndUZGdFhpZE1iNkkwcmctVk93Tnh6N1BHUjhZenJWSDQ?oc=5"
-    },
-    {
-     "titulo": "Eisenkot appoints Iran regime change advocate as Israel’s US envoy",
-     "fuente": "Iran International",
-     "hora_iso": "2026-12-12T22:59:48+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KSlp5a3c3dmRNZC1HT2dVWlNXcGQ0N1BJSnVQQ096TU5HTkxLUGFEdG54cWljMjgwNE9QcWhSMFN1ZEZNTVM0Z09CcEd2OE10T1E?oc=5"
-    },
-    {
-     "titulo": "Hiking Into the Rear-View Mirror: Is the Fed Making a Policy Mistake?",
-     "fuente": "The Dark Side Of The Boom",
-     "hora_iso": "2026-12-12T19:30:42+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQVllX2lYLTdnTl9jT0x4VDB5R1pQeFZXSjMyOGVhQlNpOWNNdENaaUFEQXJSWG9fUGVQVnIxVC1nTjFhTzNZWTNsdHctV2VWRjRXUGpOMUV1S0FNZGFJc3pkZnJyUnFPRUFUSTMxMnpwMWgyRmNwY3pnWFlaTEhQZGdB?oc=5"
+     "titulo": "Fed raises rates, projects two additional hikes in 2027",
+     "fuente": "Fairbanks Daily News-Miner",
+     "hora_iso": "2026-12-13T15:00:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM1VZQzVfa3VpVHNWTmFJUC10eHV1Nm9QVGJ5MkVFZDJtbmlOQ3ZCbjlMN21BRUcxU0tBRk9meUlWSVhIYkU3U0dxWkJUcndWai1Fb1d3ay1fUExHbmlBbmlCRjVSQXV0S1hpazZxb2ZrcFF6OElINjNFTlVUWHQ0d1UzUVhnLVZWYXRfYVFTR1pwVjNxbXJxODlTX0hBM3hRZzJEa2M2a3hJTnp1M1pzX1FmVVRzRmtTa2ZkcWVsakhHa3p1SnBaSHpB?oc=5"
     }
    ]
   },
@@ -183,11 +183,59 @@
    "precio_si": 0.0115,
    "bid": 0.011,
    "ask": 0.012,
-   "volumen24h": 1039881.7012819999,
+   "volumen24h": 751399.674621,
    "fin": "2027-01-28T04:59:00+00:00",
    "tasa": 0.01,
    "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
    "noticias": [
+    {
+     "titulo": "Japanese Yen holds steady following BoJ’s quarterly Tankan business survey",
+     "fuente": "www.tmgm.com",
+     "hora_iso": "2026-12-14T01:19:43+00:00",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONWJWZEl2VjYybFB3Wnk1N1ZOVV82dXJlYTN0SkhlOVpzOXFMY25QWHhWWjNEbHkyOU1lMlZWbFhyZnFGRm5zUnM5OE41dHp5Q216WGdjN2JXd3VoLWM5WnRCUjlqb3Q2REpCSTZ6aEZ2RHhSeE1BTlIzY044MlIwRmFMQWlWMzYzYlhtR3ltMkU5ckJoVkdoVXFmU2pwQ01vSFJGa0haZk5jY1Q4OUJiV2xlRVpTcHFSQm41WXJMZUhhT0p1Vml5c0tnV0pTUQ?oc=5"
+    },
+    {
+     "titulo": "Japanese Yen flatlines after BoJ’s quarterly Tankan business survey",
+     "fuente": "FXStreet",
+     "hora_iso": "2026-12-14T01:14:59+00:00",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEh0MXoybWVWRkFRcEpwdkhZTjNoR0VubTc2RmRzckxuTDBTcmFvd2FYbzUyVjZCMDduWXZKZlg1X0V2Ymp6NDEzeU9PeU1VN08tbm83eGhmcWR6Yll0UDRGQVNtY2std2xvQkpNY0FFSW9CN0RDVVpvaktxcDdaSEx6X0dLS25QdER3REgyUWxwQmIwa2lLRnkwMnZuMjJFUF8xdjBKX2g5U3lfSnc?oc=5"
+    },
+    {
+     "titulo": "Australian Dollar steadies below 0.6550 as Trump–Xi meeting looms | FXStreet",
+     "fuente": "شبكة تواصل الإخبارية",
+     "hora_iso": "2026-12-13T23:41:49+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LZEswX2twWHRHZ3owekhBZzJZLVBHSW5qR3BrdWc4VFBGZU1aWHRCRkYyemlSSlpXeHlMVC1LTG5ORml4d0kwREJZeEpqWDJLWWFN?oc=5"
+    },
+    {
+     "titulo": "Australian Dollar holds steady below 0.6550 ahead of Trump–Xi meeting",
+     "fuente": "www.tmgm.com",
+     "hora_iso": "2026-12-13T23:36:32+00:00",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONmZQZjRzV0IxRUpjR2VzVnpzTm0zWTlQMXN6OGxwNkNyQkFTRU5BVGhaZTZVUjRJS3ZCSExtQ1lQdlhOVjJOX1F2SGo2WjZFTTdLQU9UR0tfVTl0SWdpRkRleVdhODU0TF9VZkdhRm42NG9SZHR4bmdia1I1MVkxLVl5VUY3OHhZSW1wUDBLeXZ6Q2t3dWtpQlpHaXJJLWNLZzdtSEd3T2xIZWxzRDB3N05WeURodnE2b2NOSlVXVnJGbGRmNGdrd2F5UU82Zw?oc=5"
+    },
+    {
+     "titulo": "Australian Dollar steadies below 0.6550 as Trump–Xi meeting looms",
+     "fuente": "Mitrade",
+     "hora_iso": "2026-12-13T23:34:29+00:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdmVaVnd2aWtNSzNVNFh3TWU5OEpXQXVsQ2FHU3dCd2gxMl82NlV0LWRnVzBETHN5aWF1eGtjZjFvMkplaVZjM01acHlOaW8xeXlFNmhYbGRkSElxNXpRNS1jbWgybWNHTTI0dHJ2QWdKOFJ2c0o5U0EzZFZQUjhmekR5Zw?oc=5"
+    },
+    {
+     "titulo": "Below 0.6550: Australian Dollar holds steady ahead of Trump–Xi meeting",
+     "fuente": "www.tmgm.com",
+     "hora_iso": "2026-12-13T23:32:37+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDBKREY3VUF4TlFOdGpEN3FsTEh4UXREWXNUZHgyV204ZDRCalFJbWRZYm9UWXo2c3hXdW93QWwwb01ReHdlMkVuaWtSNTRCR25vMXV3aVlENXhPeFFiNEpDMTZ0Y2dGMDB4cEZzWmplWXM5bGZwUHBXY0Z4RzZ2T2V0UVdrYURqM2Jvc0NXNWx0ejdKdUNRQmNMQzJWcEx1eXVtUUg2ZDRSSnd1cXZWNkU0bXNjb1VCbm51cjdRNXJnd2J4WEpVLVNzQQ?oc=5"
+    },
+    {
+     "titulo": "Watch: Trump Confirms Bilateral Meeting With PM Modi, Says Trade Deal 'Going Fine'",
+     "fuente": "Livemint",
+     "hora_iso": "2026-12-13T20:59:52+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcmNQV0JRQUpDd2hoNFNSb3VvTGVkMUFkSlFxOVdJNXM5ZE96THpsMVdLd3YwNzM3OHdkYUFDMHpXRTN2alJfb19IWnVLUUZaNldEX2Z0Mkx2Rm1OOWF1RzJpSUZTVkZ2OGdyZlI1b21tSXdTaExBaktTZ0RiMWEtRHctSVpUXzI4NmVfc2pfcFNucE5XT3pNdHI5WWV1VzJQaE9NcEdPRHpEd1psRVJKSFF5REFjb2VvT1YwNU1JOW82b1luMGxUb3ln0gHPAUFVX3lxTE1obWVMalZMaUt5Z094S1IzOXZSRHB5TUhwaXRtREJfTGg1cHlCUS1jOWpPcmpJbEdqMlo1ZmRIbFF1bmt1MVRRcHY0Y2lNX1p0NVBDT1YydG1XOWc4NzFXU2paWW9xeEhLalYybWlDM2JHYmE4cDdJeUNfSHU2WUdqWDNIbGVIc3lUU3doMURxcWttQmpGUm9sN2Y4MXhlcjdvRkh2U1RxbUljRkZLWlNyUi0xMW5fOEhOUlJmN2xxU25pX0tKWUVGWThCYjcybw?oc=5"
+    },
+    {
+     "titulo": "Franklin Municipal Enhanced Income SMA Q3 2026 Commentary",
+     "fuente": "Seeking Alpha",
+     "hora_iso": "2026-12-13T20:07:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbThmQnAtOVhwenoySHJfUXlrSDJPdUtWOGtRVkltbWhoODlNdXBrUF9wbzFzbkxJdVdGMlNfdXhaNnEwSlE3ampZWG1xWmJhUGRYZE1rY1RsckV3bGlWNldtX0s2c2QtVXQwcXdjVERRM1RBeW9FY2V4OE5qZVJiYzlJN3lHWFJuV3ZlVzRQZEJWakdtRDN5NTZKTEpJRlFhaC1nU1RFVlh0SkE5N2FIRllZQ21malR0eGJGUDhJVE8?oc=5"
+    },
     {
      "titulo": "T-bill rates to move sideways as market waits for BSP move",
      "fuente": "BusinessWorld",
@@ -207,58 +255,10 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTFpbkhkNmF1NlAxTG5IS1VNSGVMVVpwamhTaWdpdVZ6LXNtbzg1cXg1WWw0WXFXWkRGZGFFd1ZBd1ROc0V1bWRhV2JUU0R6WlRfYXhFNXhORThfa01kUGFDaUNZMXpnTW1PbUl3elRfY09uQW1DYl8wZ0JrUlhLa0hRd3RnTGt0?oc=5"
     },
     {
-     "titulo": "BSP policy decision, signals to drive sentiment",
-     "fuente": "BusinessWorld",
-     "hora_iso": "2026-12-13T10:52:51+00:00",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMmVMSklxLThlSWUtR3YySk1YQTZYazhvai02cHhIQ2FpbWNMSDBocVBzcVVoTTl4bDI4TXdFd0xZYzRKUUp6cnZwUHNLR1lzTDBwRV9qRGwzUGxKR0xvLTREU3BKV0xWM2VPV3ZkRXdTemFRbTVGVGxQLTVlWEZPQTZWWllZLXE3Q250X0M4OVNBQzZSSHdLdzhCRXJQUDBMYlpXX1Rn?oc=5"
-    },
-    {
      "titulo": "Could a stock market fall help the Fed beat inflation? Wall Street divided",
      "fuente": "The Financial Express",
      "hora_iso": "2026-12-13T07:55:09+00:00",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSjNJQ2E4TlgwckhlMERjUTNQdGVqMVd2d1pjTjJObWVvQ1p5Sk0zWjNUcHZVbm1zMHRJQUJzcDN4eklqaDdOSTdPbjViVFFCQWtOSWxrczlyYUtvVGN1OWJFUzd6d2w1NTdabjFQWHJhUUNsT0d6di0tTUhVb01tRlFxRC1uMW5zWmt6VDdWaHlmYTJzSWFHdTZsY29mUWRLaVU2MWtzb0RidE1KRE0tWVluTjR6YlhCMzgyWmh5WkducWR6em02aDJMbkZVWk5uOWc00gHaAUFVX3lxTE1XdjZWZWtrZFFmRzZwaHoxNlRUb1MxNU1ZRXlSVGZseTNPTDQzTWk1QXY1MEQ2VHZ5aVRkd3l3R3dYOV9xMjJxaXZsYjFiQU5meGYySkNJeGJDa0tZaUtuYUpOQzJkLWpMdUxtWUdMaVFKNFJKY0JLVk5hNG0yOTRMV3Q2T2pRY1F2QUkxdE4wX1hDdlN3R1UtbXJzaVVlb0lYSy1iUnctd05FY3pvS3VUbGVYYkpEMERObUtUUUZCbFMyZnZIUUhueU9KU2tHc3BzQ1ctSWRUTXR3?oc=5"
-    },
-    {
-     "titulo": "Franklin Limited Maturity Municipal SMA Q3 2026 Commentary",
-     "fuente": "Seeking Alpha",
-     "hora_iso": "2026-12-13T05:18:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOVpacDRPRE1COFdCVENJZG9CbUNHZC1ueFl6TzFRcTFrNDUwTS1lcXJWQm1GZ29jcnNtcm9nSEpGUDlYRl95bE51VTJsSXFuQlJTdmptUi1iSXdJS2xBZFZWSmhwOHVBUUVxNHB2ZHFTR2d6aGFsdEJ2T1pXUEg1VTFGX085Vjc2T2JHQXhpZXZxdnNMZHI2MXpQVi0yREtaRDBSNkdrRWdsUU5SR25xczN4aTBTX1dSU3B0WGZUdEZoQQ?oc=5"
-    },
-    {
-     "titulo": "Wall St week ahead: Investors look to tech earnings after bruising week",
-     "fuente": "Business Standard",
-     "hora_iso": "2026-12-13T04:52:41+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTlJseDNuQkNtUUFvbndCTVp1WlRwVmk3cFNLTFRTZU9aY1FfWURLNFZOZ0JocGdWaUMyUHlGNUgwYzc5RHo5cVpGeWhYSExfSDBUNU90bjdZMldYUm96QUlYMEhFNDZXUE5aTXZKMExKTGNFNVZrd1dEVGZLWGJwd2s2YW9JdWxISHBKNFphVi10QUYyU19MVDF1TkNuZWZPQUJfWlFGM1lCdzh5ZnhRWXFMeTdNcWtENlZKYmsyYXFnSmNEWWdvOUN0elFYMVltRHRv0gHYAUFVX3lxTE9sUGxSRXRYeUdoLTJBaUZlS1Q2QTViWERjS09vcjU2V2JrUzBVcGRIVjZpbHMzcW9TbGNlcEN6Y2txWFlCeGZET1BIcEdCVlBYdmtDTmtnR2FjOGROM1lmLUJVbnBxMmFOaU5yVnpEOXJUNl9rd3BaRFJyaEkxbHRoeUdPMnJUdnRUVkxsRzdaV2tNRmlmR1YycmFYdVlkQWpsdVgxM29ObGZUU21TX25HdGVMMlZ2Sk5YdW9EbHpaRkxtd0RkVlZkZDBaUkdxQnEtc2s4VjgtNw?oc=5"
-    },
-    {
-     "titulo": "Making waves in markets: Fed and RBNZ lift rates, global equities retreat and cyber attacks hit Australia",
-     "fuente": "BusinessDesk",
-     "hora_iso": "2026-12-13T04:02:06+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZW51RG9SZ0FIU3d4cHh1aFpiaC1SNzZEYlowMkxvcjRTSlI3ZS11SEYzZDRONTJvdjVNdmFNTWVQNzdIeHcwRlFTTjdTTGRuV19WSU9XV0xGVnlrNjE4OEEtZ3NBUWQwaGZadmVkM3RxWkNvUVBXM2t5dnR0ZFVOblAyQUI0ZXBPRUlEVVJlU0x6RlZrc2pOcjJIT3VYcUJXcmtxVkJMT29zMllmWnVDc1NBcVkxTGlGd3FSdTdmWWF2dzh0UHFvUzR4M2UtaUhCdjM0YlRqbF9oMkhQUkZSaTV5OWItbjBwNlJzd1MxRlJQLW1jYURyUHd5QnhUUQ?oc=5"
-    },
-    {
-     "titulo": "Sunday Review: Fed rate hikes, mining slump and cautious shoppers cloud economic outlook",
-     "fuente": "thenational.co.za",
-     "hora_iso": "2026-12-13T02:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS2djOE9CZ1hxYlZGZ2NFUmFmM1Z4eWNIejlOSjFLd2VUa0J4ak1qcEpNMGJVM1JadXN1Q0U5Qm9XeVBpVEVZWEZwdzBZS25vc1AwcVI0eUZrVWFJZWNVQkNnaW1GdTNhZVpaY0dVMWRRMUQzSjdfYklxM2x2QjN2cEg2SDh3UExpOGlqUEdBc3ZMOVV0UmhDVmpWQlhQWjZDUG82RXlFYVh4bGJkSTBoeEZOVmZGblU4OEFocVVPci1NQU15b2R5dQ?oc=5"
-    },
-    {
-     "titulo": "Trump Says US Economy Needs ‘A Giant Rate Cut’ – But Markets See Another Fed Hike Coming This Week",
-     "fuente": "Stocktwits",
-     "hora_iso": "2026-12-12T20:26:17+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmtqQWRTd240azliRVNFUGoxMnFySnhqd0x1Yl9tM0E4V1R5bEYzNDVXcHJkcHlpUUJNdEc3OE8yRngzTFFoTTU0Nzg2RDN2QkFGOHlkWDJnOTdWU1B6UVEyTm1aZWR4MWV4NE5LVVF5cmk2TWtKV3JpN2oySmZETUUwcklQTHY5Qi1DcTRvZFgxTDJOTTlHZ21abmwzWVFPZW9ZcUpQcHc3ekFIaXpWdVotd2Q5VlJkaTNmNW1zLUlJeWV6cWM3MEJ4RUNwSFhhVGJpT3V0YWUwdHJFOElYcnV3dG8zdDB6U0p4aE9ndw?oc=5"
-    },
-    {
-     "titulo": "Dollar Index dips from 21-month high as hawkish Fed keeps weekly winning streak intact",
-     "fuente": "VT Markets",
-     "hora_iso": "2026-12-12T18:15:08+00:00",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVkdiTDhzOTVLT1R4Nk9YNWRGM1NmazhpUzZZTC1kRXZ4LUxZMFJkdHBGalRaeHVDN25DU2JtTkgzVm1GZFRoM3JnTDhaMHBMM0o1X0RXcHRPcjZGazk2R2lobVhsX1NSb05KVndhNlNlWDg2czgtOWV5NUdfd2VwNHB2V29oVUdzdmFEMUEzZzJlb2VRcDZQQmZGTTA1SnBMalk2dG9jVmZoVVpKR1o2LXdFdEo5UGJQMWsxSEZreVhLcXpZN2c2U2lsVzQ?oc=5"
-    },
-    {
-     "titulo": "🚨 Next week, the four biggest risks facing the global economy will arrive simultaneously.",
-     "fuente": "Longbridge",
-     "hora_iso": "2026-12-12T17:57:34+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lQXFmMkhrN3l6UHlrMFlXTXBvdmphMHhIdnlJY2s5Yk9HQVh6U1N0M09MaHdETENOdlctWlJmUnpYTTNRUlprNWR0R25XalkxYTJr?oc=5"
     }
    ]
   },
@@ -267,85 +267,85 @@
    "evento": "79987",
    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
    "reglas": "The next French presidential election is currently expected to be held around April 2027.  This market pertains to the outcome of the next French presidential election, regardless of whether it follows the scheduled end of the current term or is held earlier. \n\nThe President of France is elected via a two-round system; a candidate must secure over 50% of the vote to win outright in the first round. If no candidate achieves this, the top two contenders advance to a runoff.\n\nThis market will resolve according to the candidate who wins this election.\n\nThis market includes any potential second round. If, for any reason, the results of the election are not known by December 31, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nThis market will resolve based on the result of the election as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the French Government, specifically the Ministry of the Interior (https://www.interieur.gouv.fr/).",
-   "precio_si": 0.4315,
-   "bid": 0.431,
-   "ask": 0.432,
-   "volumen24h": 896255.856859,
+   "precio_si": 0.4245,
+   "bid": 0.424,
+   "ask": 0.425,
+   "volumen24h": 733689.5426759999,
    "fin": "2027-04-19T03:59:00+00:00",
    "tasa": 0.05,
    "url": "https://polymarket.com/event/next-french-presidential-election",
    "noticias": [
     {
-     "titulo": "Can Jean-Luc Mélenchon Turn a Revolt Into a Majority?",
-     "fuente": "Jacobin",
-     "hora_iso": "2026-12-13T13:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlX2hlMUtyQWdzVURKZmdKNnNHd05wWE8yb2liUl9HVG9TcXNLUzRCTG01cXM5bmlleVN5c0R4WTlDLUNJZHRPQzlfTkV1SlpibFUwbjBPeFhNaEJiZmFXWHBBMk1FcHNaYVdjaEN4OXFuc2ZGNERqT3JtekM?oc=5"
+     "titulo": "Le Pen Says She Will Challenge EU Budget If Macron Signs Before Election: 8 outlets compared",
+     "fuente": "NewsCord",
+     "hora_iso": "2026-12-13T23:22:54+00:00",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUmQzbmRvNGpMZUpscUo1SkY2cVpQMERWbmVSU1RscFZlbS1NN29QOG50RGk3YlBCblBoR1lzR2NnRE4tdDFxTDNoM0pMQjZRaGptRmI5UUxlZ0dQTmR6cjhnWmhfaWR0bXRuUU9SRG5FMHpmeGhkeUF5cTZMZURVU0ZTY0N1NUo3VHRRUmVQVXoyYmd1RkZId2tCTldBV0x1bkNZWldHOEwzc3hkdDNiM0w3aTVUdmJWZ1lUZG9feUhfV29p?oc=5"
     },
     {
-     "titulo": "Can Jean-Luc Mélenchon Turn a Revolt Into a Majority?",
-     "fuente": "Yahoo",
-     "hora_iso": "2026-12-13T13:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRU1YZUJZN2Y4YU1YaERUX3hrazBDTi01ZHFQTlRkdVo1bzFBSE54SDFrREk5MFhkZlItQjAwRnZkYVRkaTU1SXctckk3WTRTWVhBdGV6eXBuZGtKQ0FIYVRHVWFQTENDcXpDMkNRNlJnZ09wbHBOUG1Mell1bzBrWFJLeUdOX2R6YnFB?oc=5"
+     "titulo": "Mélenchon Wins Green Party Backing for Presidential Run, Reshaping France's Left",
+     "fuente": "Around Prague",
+     "hora_iso": "2026-12-13T22:53:06+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1hLUWJWRUhvRzl2UHFKQmc1TXZEX1pPc0ZpVHAyV3NlU21GU1lTMFpuWFZCbDFPaFZnakhGN25Fd2kySGdSR2NXcmYtUTNNTTRxS2lvc1JlMktNd0pvLUN5eGZRanltSjc0bThZcGRIVUd1TDJKQjFQa0lhU2RHbC16WVRNV0RZQVVILV9KWDBmVVFmdjl1VFBMNEpCbDl5bmdfc2N0eVV4X2xJdF9ZdWFjVmpsaE0x?oc=5"
     },
     {
-     "titulo": "Who is David Lisnard, the “French Milei” who shoots himself up in the polls and can already defeat Le Pen",
-     "fuente": "Demócrata",
-     "hora_iso": "2026-12-13T12:51:07+00:00",
-     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNMzFRRzQ0VWoxOGtLYTdCbFFfaGc2VF9SNldocS1yT25zd1J4eVhGYlZscFpRRXdJWGowUzU1elpsTzBjazA4Q1NwWU00ZUhHbjVLRzRhR2JTZ01ZNThTdkZ6QXBNaEkzbjkzdWlzX1llUm1ZdU9MZVlCSmtwRjBNYklyMXpTN2phT3puTGlHWUJJS0ZqZFV0ajc4VGl1VFBONVY0TmpKaW5DRnM2UGpNNW5rd1N4VmhzQTM3eDh5clVRSHNGS09yejZzckFBaTBDZGpfa1lYY2VSajRPdUVaa28xUzBJQTRDSzlEempiMmtrdDljOE9HOEpMLV9ycjhVaUVhdXNISGtMZklBZktEUlp6NGPSAZoCQVVfeXFMUFlVelk3QTY5Zmk0cXZkdE15V1A3RTY5a3NxWUxnRE1hUC1TcUpkclFsOXJnUkVzTk9yd2V6N0Q2OGEyV1lpN1RXVVJmTUdYZG9fSnpGMVY3MDVrbGxUOHVIQXZQZHFhS3RxYmhxb1lNLVlYX0l5M1dKckJ1NXRnaWpSMmt1LXFmMEJteEhkS29hR3J3blFkWkZDUmxyMTUyVkdKd0JIUmgxdzN3ekFIQnFJb1FnUDJsYUM3UkQ1aFNjeXJlNU03dmNEWVk0c0tObGo1NUh3UVFZZ0N3T0dNdWpqUGQ3WXdxT2Z6dUVycEdxZXZmVW9jX1pWUTdjNG9zWnJwaHJTSmFOVUFLbEozenJTcDZ3aEJHenBB?oc=5"
+     "titulo": "Mayor of Cannes emerges as wild card in polarized French presidential race",
+     "fuente": "The Spokesman-Review",
+     "hora_iso": "2026-12-13T22:17:56+00:00",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYy15Q2JXMlFJNmRBTmZxRGJHdk52dHNKSGk1N3hlZ1JkNlA3XzJtRFFiSmNlUDNwRl9vT1R6ZlpZWUJreElkOU5xUi11LWd6cVJNVkJ0UFZXNXZIamZtaVpwZDctMWN0NmpVNHZSVVNnYnlKSTJEME9ndFloaG9TWTc0dV9zbHNKa0NaMEpVZTVFdGNxd0x2R3owYW1BQQ?oc=5"
     },
     {
-     "titulo": "France's hard left hails Greens' backing of Melenchon for president",
-     "fuente": "DW.com",
-     "hora_iso": "2026-12-13T12:13:58+00:00",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHEwLVRpZ2g1eWp0MkF6M0NyMnc4UkpMa0ZCWTRZdktMSHVTUHdZOEZCSDhVMGVvQTRiRDJGOXNCQzJDNGtaX19fQ0RLTWpYeWtyS2lHUGVBd1R4Q3dVbk91Vlg0bXJjdXZuenNqSThiLVh6WDRQMnplb1M4RWMzUGs5M2dKV2RtZjhkOVNRbVQxZkVrdmNiUkN3Zlg2NE3SAZ8BQVVfeXFMUDk4MkJqTXRuc1dRZWZsRzdUTEh6MnRIZVM1SjJaX2lFam1Jb0xCNG10eDZtZENCN0VEVF82c0xpV3NoQ1YtUVlwb0NEMTlieVVYa05DbDNBVVEyTHFlVHlBbHdoRjRCUVRFS2RuNW51dDN0UnM0bFNIUmk5U25KUkVWbElkdmlSb3BmTjlqbEtZbVpYd1Nua0JBZnFMU3lB?oc=5"
+     "titulo": "David Lisnard’s surge is upending France’s presidential race",
+     "fuente": "The Economist",
+     "hora_iso": "2026-12-13T21:28:34+00:00",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1JwNmNNRFI0UFdFTlFWXzFGOHFEOVJVQi1nZ0Q1N1pZeFZGdTI2TGMyRGpXUnBjbF9YMml2ZWlNY2Y1VDNXZXBTRDl3bUMyLV9ORXU4ZDlPSjVTNnFnYy1uSkJ6bzJyWTVLYzJXeVdycHNWOURqSlBBaHFTbGI5UlJaT1piaUl3ME1Pb0NNTHg4VDAtLTllaEZPZ09VN1lPblVvbw?oc=5"
     },
     {
-     "titulo": "France’s Greens Back Far-Left Melenchon for Presidential Race",
-     "fuente": "Bloomberg",
-     "hora_iso": "2026-12-13T11:54:44+00:00",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbm11VW5na1B1OV94MjFLcHBRNXhMa3dpbE11X0pHLWRFZms2MnltdDlrdWkzNzhKLUJDUzQzdkVyUGc2YnpOdmtkWnp2MmMzdHZHUTJhZDdlN2p5MTJTRlpDQkJBSm85WUhsQ3V1ZnZLOEtuSkotLUZGU01ObzJTeGJrSjZMb04xbDloZDRGWnV0LTZJWjhOdnBoS3BRcFYxbE5WUTNRMk5WZHF6RXBuM213?oc=5"
+     "titulo": "Atreju: European right seeks common ground but Meloni, Le Pen and Abascal remain divided",
+     "fuente": "AOL.co.uk",
+     "hora_iso": "2026-12-13T21:02:18+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM1dWSU4xT0NkZDVWRWxmOS1JSDJZTlpaOWRNcS1SdlRhRXAzcGtGUGViMUVlMkpNaVExNkNvdUdFY19hU0hoTWoyUVlscEhQUnZReWNTOUxKT0pQWGtrZWRodmdITEVEZVZ1b2FMWmZRWkdvcEFoNzRXSlhxSGJzaDUwOUNWZ3Fa?oc=5"
     },
     {
-     "titulo": "French Green party backs hard-left Melenchon's presidential candidacy",
-     "fuente": "The Straits Times",
-     "hora_iso": "2026-12-13T10:58:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUIwNmJoLUNCN2oyR2lWb01fbWdRZ1M3Q1JvSThzME9HNWtIZktyUzJTSmI0U1ozaXdnU09rZXZZOFlvSzlSZ3lDOFFxMU1KOWlSZTZOYkpnZjJFNDVVWGFGSW1nbXZYWV9ZS2Vic2M2SGFsQmQ4YnhjQ0Z6U3NWZWlfNFBzemlUeVZkMW1helVkdkRrQkdJTkpDZmF2OE9RdTl6aldDNUxiamFCNkRj?oc=5"
+     "titulo": "Emerging dimensions from the Spanish election",
+     "fuente": "The Financial Express",
+     "hora_iso": "2026-12-13T18:27:18+00:00",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNckQ1NXRBYjgwV3F0RUZxMVNaenhGUWpTMS1zRnJNWVh6TWlfTUVfcGQzOTJCNWkyVzZ6b3NDekNQMi1USWl2MXFadGVuM3Y4Rzg2ZDRHVmtCWHpEQ1Y0NkpJM0k5MVlPVG9XMEJvQ2tTSVBMdklPa3RkcVB3WWdGRTlGSFBKeWxtajZ6QWZhbw?oc=5"
     },
     {
-     "titulo": "Cannes Mayor David Lisnard – a new dark horse in the race for the Élysée Palace.",
-     "fuente": "Vietnam.vn",
-     "hora_iso": "2026-12-13T00:36:41+00:00",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd2Ewa3BDWjg1U0dNbXgxeXRBVkZWUktFUzRvQXlOeUxoenpNUmRtZm14VTAwRDlTeFRpSUdZTFd5MjRyTTdkOTIzYUpZLUczYWJfZHFoNEE3eUVDYkR6YjQ5NWhIR2xqUEdpMWJiLTBOQkpUYXNOMkpfLWdZS0lOa3JqQ3dGaWFtbU1TbzljTHc4XzZEY2gyd0h0eTJWWnc?oc=5"
+     "titulo": "This Is How Le Pen Is Maneuvering To Win Over Muslim Voters In The 2027 French Presidential Election!",
+     "fuente": "الشروق أونلاين",
+     "hora_iso": "2026-12-13T18:23:56+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSHBkUFgzcTl2ajZtNk5wUVR6djEycFhvako5Z254YTF1Z2d1RHlTNC16RlpGR3ZQVWZGZS1tOHFCeFBDZnl6MmV4Y3JJMnFXZWRuSFZnYUFqWHZ6Z3NWaS1ZMVZ6emd5NEx4Q0V3NHJ1V1daT2xwRmQzUlpyVElwbkV1c3NUSzBKNm9FTmhvNzBPeVpUWGNWTFZnOUZ2M2UweFVGMWZ5UVZER01BdUI3OXY0TG04NmRhMjlOaDFoN3lsUndWYVQ3THF4WQ?oc=5"
     },
     {
-     "titulo": "French poll shows Lisnard second in presidential race",
-     "fuente": "European Interest",
-     "hora_iso": "2026-12-12T15:29:40+00:00",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVXliVHhLd1FJMFAyR19JVGQyZ3dFUlh3aUxpSVdDNXZxM0FhRnBHRG9yRVBBdUhiOWItUm1SUnJjQTJvLXczMlhyV0gweFE1ai1rUEtwYV9BajhiVF83OUM3SmJYNkZHSDF0VS02TE5OQjZ6NHZiRjhMMGZfdFhLaUZFTGt0MEVUdFJ1elVoQQ?oc=5"
+     "titulo": "David Lisnard, the mayor of Cannes and a conservative candidate, criticizes the European Commission and calls for the institution to return to serving the member states",
+     "fuente": "Informat.ro",
+     "hora_iso": "2026-12-13T17:53:22+00:00",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkpyVTB5MVdGbzdLZ2JRck44WC1VOGJHQUpWWnVuMERrbHR0cHhSVjJKNU0xa1pqcU0zX1JGeUM3SUR6b01OcjJGWWhEWko0Q2xrelhTdkdFYzVKWnpFUUVIc3FFWFFnWGhfVVpXWFRaYUc4cjRtWDlHbXRsT1M1S29xaWZ0SDFLWmEtRE9oamNtNVU2dk1sTHVLOGdWVVVuS2s3ZWgxbw?oc=5"
     },
     {
-     "titulo": "Macron's farewell tour and Mélenchon's campaign trail collide in Martinique",
-     "fuente": "inkl",
-     "hora_iso": "2026-12-12T14:22:17+00:00",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORjNqbHJoOHNLbmV2NDJLWXA5cXpnUU5VOURIVnozSEpjSEVXSEkwYVlwSE12Qy1wU0NnNDlRemxieElNck4xU2hSai1wR09MdEdtTC1tam5CME53dmQ2OVBNSFp6aEo5bC1BdHdQdFRHdDRDSlRRQ0xIOVV3aXYyajg2YVMzMHR6eWpnRDZua3FkdkpLVThaWjlteGNGMVhh?oc=5"
+     "titulo": "France’s Greens vote to back Melenchon for president",
+     "fuente": "Al Jazeera",
+     "hora_iso": "2026-12-13T16:52:36+00:00",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXZKWGM0b1ZjQkdJLTJRcW1OT1hpWjhLSWI2X1dCbnd2WkcxM0NCSXFzX2V5R0pwQXJ3ejd5WWlKZ1o4VzRDWThTRENYcldRRlZDT0xBQ1Z0VDV1UTFnUnZFakhNN3FROHM5eUdhVlVTeXJrQVhMVjFXZmZSc000QmFHTEdqeHIzMWlCOFBwVnh1V2UxNWI1T9IBngFBVV95cUxOYVVDQ1ZjRWs1RXowUGZ4UjVNcVN3OHhaTnVTd015Z2Zwa1hfUzZCdVp1VXlDbFZwWDdRdTVNSlB4SXdwNWlJV2FISzRGUVNCd0lCZTlkVWV6N2lJTGc3ckdicVNJYno3UkZOcVBaX2Z3cjRrSkVUcVFFQkc5LXlKcVFIRTJkSzF5a2oyN3Z5WTREd2ZoYk1SdC1KcF9BQQ?oc=5"
     },
     {
-     "titulo": "French presidential election: In Berlin, center-right candidate Philippe aims to tout his statesmanship",
-     "fuente": "Le Monde.fr",
-     "hora_iso": "2026-12-12T12:49:23+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQanl5Y2NiLVc2d0xsV0kxOHVpTUU5Rnc5T3FHZmtDNkZiSWZSV1B3d3VLMGNrX01iUXpLRUNhMUY4Z2xMUG91SHNoWkFfWU5RT2lrWENCN1A2MDlieTdmYTFSQ1ozRXZuSGljeVBMYlB4WGxPVnc4OURpdk9TeXhtRmxXblFSaTJfR2Q2TFlQdkR1QjVwcDdsdEk4Qm03TDlUdE4xRVVOclhkUGNVdTF2S1EtUUJNMV95a043cDVvVHpMbEltZi1vQUtRemRxamhJMmZPTG02Y0lueDFPNklLMkZPWHNnempfQjJtelVBRGR0N3VGQXM4Z2pvNDZUNFk?oc=5"
+     "titulo": "Le Pen promised to challenge the EU's multiannual budget if Macron signs it",
+     "fuente": "UA.NEWS",
+     "hora_iso": "2026-12-13T16:01:29+00:00",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc2pMak5odVFzbXV4NURGbUp0TmJaYnRBNlRnc2d0WjNDOE0xaWlqQkJXYkh6T2tWMnBuejQyeUFwSlJrQ19NblhHUXNsbGpnUkgyQmttZU9sMjB4Ri0wN3ljczdzN0syZlAyWmwzS180WkVlb254ZkZiZE5ESUNjUlRGMzkyazlvbnlUVDV5NEZEbXVNVUdCZTI5ZjU3RmRtZDE3eEI1UklhdGhT?oc=5"
     },
     {
-     "titulo": "Why a President Marine Le Pen could cripple the EU",
-     "fuente": "Irish Independent",
-     "hora_iso": "2026-12-12T11:59:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX0VleVhfVWRBQXVUQnJEd2JQTGpDSi1GQjBKUzNPXy1Pc01pcy1kRFpiblNrTFNBTVBOeWlmNWtGQUVtcHdBRk0zRWpKc2lNV1cxSGVvVTF3dDhQSlA1V0FlTnFMM2lLYzYyQm1sNS1iN0pQRko2MXJYeEdDYUdwSGMybXZwcUUwSnQySVBFVExBRzZqSnBNSFB2Zll0N041SzJqN2xaQy0?oc=5"
+     "titulo": "French Greens back hard-left Mélenchon in presidential race",
+     "fuente": "Euronews",
+     "hora_iso": "2026-12-13T15:10:08+00:00",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZlo5cWVVY2JzdjBVQmhrRVI1a1YyVEZ3c2ttSE10cksxYlZ5MWltTVltRVVkaVdHdXN0c1dfM3d0Q2syWXBpalc5d1lqcVlyWlQ0dHl0TGlBQ3I0TWJWZF96ci15a0g4enRXZ2loVmRmZFJzc2lxaExkOE9RZ1JMSVRMZjNqbncydmcxS1Y1TFN5UjhVMUJYS3RJUQ?oc=5"
     },
     {
-     "titulo": "France’s Thatcher disciple is shaking up the presidential race",
-     "fuente": "The Telegraph",
-     "hora_iso": "2026-12-12T11:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcWRCajh5SHBfY3d5em5uQUVwSEx1WTd3YThrT1lqTkYyWjhNekFKRzhSekVOV292VUoya2RfTGhFajM0MHlUdEctQkNGaUNONU5mWlVvOGRsd0h5SmxsVDZUYXpnNFh1S2NQdzhyeUxDOTRqcS10bE9wd3NFWEVSTS1LOF9wclBfOXdIY2JSbkhqREVkVTRLS2pjZXRfeUtYMTBkSkxtRzZqdw?oc=5"
+     "titulo": "France’s Lisnard Could Beat Le Pen in Second Round, Poll Shows",
+     "fuente": "Bloomberg.com",
+     "hora_iso": "2026-12-13T14:55:58+00:00",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRnhHOFVXX2I5RlJrbGlOWXAwS0NGOFE0RUwweEFwaXMwcG1ucjk4OGIwaUdNdkxsX1JtT1BLX2N4U21ZZHptOXREMlZOYXJTY0RWLW5KQVdUTDgyTFZqc2pZMnpxakVRUnBaM0FSSjBGZWJkT3FIekdiRGpGM0pfS2FkOHJWRVplR2FWZ1JGSVBRbVBaeEV4d0gxMjQ3a2VYSHl6ZGpkd1JlZ0c0bHNUb3hn?oc=5"
     }
    ]
   },
@@ -354,14 +354,56 @@
    "evento": "79987",
    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
    "reglas": "The next French presidential election is currently expected to be held around April 2027.  This market pertains to the outcome of the next French presidential election, regardless of whether it follows the scheduled end of the current term or is held earlier. \n\nThe President of France is elected via a two-round system; a candidate must secure over 50% of the vote to win outright in the first round. If no candidate achieves this, the top two contenders advance to a runoff.\n\nThis market will resolve according to the candidate who wins this election.\n\nThis market includes any potential second round. If, for any reason, the results of the election are not known by December 31, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nThis market will resolve based on the result of the election as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the French Government, specifically the Ministry of the Interior (https://www.interieur.gouv.fr/).",
-   "precio_si": 0.3485,
-   "bid": 0.348,
-   "ask": 0.349,
-   "volumen24h": 896255.856859,
+   "precio_si": 0.3635,
+   "bid": 0.363,
+   "ask": 0.364,
+   "volumen24h": 733689.5426759999,
    "fin": "2027-04-19T03:59:00+00:00",
    "tasa": 0.05,
    "url": "https://polymarket.com/event/next-french-presidential-election",
    "noticias": [
+    {
+     "titulo": "Mayor of Cannes emerges as wild card in polarized French presidential race",
+     "fuente": "The Washington Post",
+     "hora_iso": "2026-12-14T01:38:05+00:00",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUtpTjRlWmw2RzhKRGZrX2RDSW9hcW5fdFhOai1vVFFsRnEzTmRlUFlPblluaGNvekY4LXF5RENMQ1pjY0h4YXpQYjByWFhINnlzNV81WFRZZHJaTC16SHJsYk5QWWl5all4MFl3dTJLT0dxTFFVSUcyaWJiejJrX1Nwc0h5aWNVWXB1Z0VjRjgwRTh5NGxWemZvLXA4SkpvUi1pcjAwZ1duZ0Fhb0cxUU84SjA?oc=5"
+    },
+    {
+     "titulo": "David Lisnard’s surge is upending France’s presidential race",
+     "fuente": "The Economist",
+     "hora_iso": "2026-12-13T21:28:34+00:00",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1JwNmNNRFI0UFdFTlFWXzFGOHFEOVJVQi1nZ0Q1N1pZeFZGdTI2TGMyRGpXUnBjbF9YMml2ZWlNY2Y1VDNXZXBTRDl3bUMyLV9ORXU4ZDlPSjVTNnFnYy1uSkJ6bzJyWTVLYzJXeVdycHNWOURqSlBBaHFTbGI5UlJaT1piaUl3ME1Pb0NNTHg4VDAtLTllaEZPZ09VN1lPblVvbw?oc=5"
+    },
+    {
+     "titulo": "Breakthrough star of French elections cites Churchill in debut rally",
+     "fuente": "The Telegraph",
+     "hora_iso": "2026-12-13T19:39:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdWZ0c3Zqcm9IbkZ0OWFOMTVENGdoNjdwY1hMN1AxNTQ1WWRQcjBXWVM1ZzJ6LUdDN1owLTR3LUtudE4xS0FnaXFFem8wV2taSHp3X1JNMlZpSGZLUzM0Q3U0WU1IeGdYWjlkWjRuTUdQSmw5QWVIN0FRSTdINTRsWXgyQ19kSFpFY3VjVWFFbTNyQldZR1ZSWVlJYm9MVUhtb21SNHlwdDI4X0k?oc=5"
+    },
+    {
+     "titulo": "France’s Lisnard takes aim at Macron’s heirs — and the EU — in first major campaign rally",
+     "fuente": "POLITICO.eu",
+     "hora_iso": "2026-12-13T18:43:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbjRfNXpCTFAzRi1YaW1YcmRSbklyS1hBTGh5MmJSdno3TG94Ql9UY04wVThHSV9mT0NRZzFQRnJoT0ZuaXlkUldkdEIwV0VET0hCc21BUS1UV1ZqYmtSTUJ2QUJXbDNLeFY3MWVSN3NSOExSOVZ0WnJaQ2NZcXJnXzhBTFJwYXVxQnhPX3BjTGN1VGdud1gwSjNkMzhldVlNaFRZeXo2XzlVNlRWQkJFRHhpRQ?oc=5"
+    },
+    {
+     "titulo": "David Lisnard holds first campaign rally for French 2027 election",
+     "fuente": "Euronews",
+     "hora_iso": "2026-12-13T18:35:46+00:00",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRk43bjd6VFhKN0xJLUFJa2F1N1g0VkhGZUhSNHhsOWlNUmxTUUxiUWZ3SjZ4SGYtRXFkSFE0Q1FWWkY0LUZZRXlFak5wZTlwcjJ1QkNkMFpsbXdpRUpjNFNWU19pam1DR3BsSllXdHFwYWswTjZSTmFYREZfVkFWd0tMSUx1eXI0azlieXBJM0JqWVVJN25tTFZ5cF9fTjVsRmFwMlhLMVBQbHRfYUpRX1o5NWNKSHo0NWdQRWV1QXlxSl80?oc=5"
+    },
+    {
+     "titulo": "David Lisnard, the mayor of Cannes and a conservative candidate, criticizes the European Commission and calls for the institution to return to serving the member states",
+     "fuente": "Informat.ro",
+     "hora_iso": "2026-12-13T17:53:22+00:00",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkpyVTB5MVdGbzdLZ2JRck44WC1VOGJHQUpWWnVuMERrbHR0cHhSVjJKNU0xa1pqcU0zX1JGeUM3SUR6b01OcjJGWWhEWko0Q2xrelhTdkdFYzVKWnpFUUVIc3FFWFFnWGhfVVpXWFRaYUc4cjRtWDlHbXRsT1M1S29xaWZ0SDFLWmEtRE9oamNtNVU2dk1sTHVLOGdWVVVuS2s3ZWgxbw?oc=5"
+    },
+    {
+     "titulo": "France’s Lisnard Could Beat Le Pen in Second Round, Poll Shows",
+     "fuente": "Bloomberg.com",
+     "hora_iso": "2026-12-13T14:55:58+00:00",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRnhHOFVXX2I5RlJrbGlOWXAwS0NGOFE0RUwweEFwaXMwcG1ucjk4OGIwaUdNdkxsX1JtT1BLX2N4U21ZZHptOXREMlZOYXJTY0RWLW5KQVdUTDgyTFZqc2pZMnpxakVRUnBaM0FSSjBGZWJkT3FIekdiRGpGM0pfS2FkOHJWRVplR2FWZ1JGSVBRbVBaeEV4d0gxMjQ3a2VYSHl6ZGpkd1JlZ0c0bHNUb3hn?oc=5"
+    },
     {
      "titulo": "Who is David Lisnard, the “French Milei” who shoots himself up in the polls and can already defeat Le Pen",
      "fuente": "Demócrata",
@@ -375,10 +417,10 @@
      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQZl85VkhDMDBYU0VtaExfeEpDOWtfY3AxTGtnYXZfX2xTdDVlaUZnSWxhN2ttTUFuZmo3OENtV0FORXZDbDR3SXp1WFVwcG5FdzUya3FTbHVDVmdESndULWxMblZiX3NYTzhVMGRRUzdDYWhyTE5UbU1nUnd1UUN2Umg5THpkWTdBbGxiVHlmejNkYnRzeTZnRVRKTVp5dHFjcWFqUmFhcUtVMVBJNXZ2RW83UHdldmxXZngwZ3NOZzExa00tVG9MelFkRzREQVZEeFdpOVcyQTZtQUstU3JwTzFVT2xnNWd3RDF1eUhlVkh2czBSenBsVmNjdC1aME1RbWFvVGZqTlozaWtMMzh4c3hUUWdIc0ozczFrV19OUEZNWnE4MFBBb3FCeHprTUFZQ2ln?oc=5"
     },
     {
-     "titulo": "Commission must be ‘put back in its place,’ says France’s Lisnard",
-     "fuente": "POLITICO.eu",
-     "hora_iso": "2026-12-13T10:42:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0V2MHZaeTUxNWw3ZmFlcWhUdXJ4dVNBVnRSakdRRzN0QTNjZldEVTV6VGtYNWxmTTBCRndFNFd6WkFjbTdESU1KbU1lUTE3aGpUTUNpSWxqRmY1N2dxMzBSXzk2NUd5QmJiaU9KblN5dDQxMWR2T0NXcTFfNzVwdDdyRmJuMEphS2J1NlI2REFxQ19yaUlR?oc=5"
+     "titulo": "Who is David Lisnard, the mayor of Cannes with eyes on the Élysée?",
+     "fuente": "Euronews.com",
+     "hora_iso": "2026-12-13T07:41:13+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSHh4blRpdVprSk5Nc0RsUm9EdWNmLXJHYnktVWlraURPdXZHLTFlWUJ3TzN3Ym10ZmVVMHhkQzBqTnJjOXpVT21tRXkwU2QxOW90R3AweTBkcDZLdHNQTzVwTXRSTDRfNDJENnBoNkQwUG9RR1FhQnpGREhzckowQ3YyQnRFLVRRZFBxZEhtSTdMVnBkYzFiM2ZCbm80SENKaGc?oc=5"
     },
     {
      "titulo": "David Lisnard to Hold First Major Presidential Campaign Rally as He Challenges Marine Le Pen: how 6 outlets framed it",
@@ -387,52 +429,10 @@
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbUlGendDNDJta3VmU3J2U0VOb3RHR2ZfdWk0am1GbDdzZ1l2ZWItUVkxdDBUT1NURWNpVUF3T3dBQXhjWEtTS1AyMU4zMVhHYlpmMy1KRENtWnM0UWRTNFZMOVVHZWlKNmhMaFJLazJlNHZySlJIOGZCMzZCYmZYN0lLOVhkZUtwOGZuQkNyRjN3Y0N1N2h6OWlpeU02WUxOVEZnWHF1UEhhZTJTQWRialZnY041UmlzbVZLZzUyUDZfVzh5VEU5ak5sY01ySlFDaHpKNnZsUTNsZmY2ckVsUVJ2MGw4Tl9Nanc?oc=5"
     },
     {
-     "titulo": "Israeli-linked networks reportedly backing French presidential hopeful Lisnard",
-     "fuente": "Türkiye Today",
-     "hora_iso": "2026-12-13T04:04:31+00:00",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdkNqeE02dVFWNFdlbXFieGZmd0ZKVVpuN3NwRE84RVN3V2dFb1dUNlJhc3JmanNqU3Q0bS15VzNEUll1UDZqZXNEYl9qNzlfOFMxTEtwMnJtQ0p3OUt6Rjl4X0NfZC1aZlExcV95NEJFS2xnbzc1djM0M2J1X2hkamtWTGVxR3NQSEppLUVUNzlUc2RJZUI0VXA5bDZMNy1BamwxOU5xdWFkS3F0UUNBazFuOFFCcjhSbWNBV0ZRbw?oc=5"
-    },
-    {
      "titulo": "Cannes Mayor David Lisnard – a new dark horse in the race for the Élysée Palace.",
      "fuente": "Vietnam.vn",
      "hora_iso": "2026-12-13T00:36:41+00:00",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd2Ewa3BDWjg1U0dNbXgxeXRBVkZWUktFUzRvQXlOeUxoenpNUmRtZm14VTAwRDlTeFRpSUdZTFd5MjRyTTdkOTIzYUpZLUczYWJfZHFoNEE3eUVDYkR6YjQ5NWhIR2xqUEdpMWJiLTBOQkpUYXNOMkpfLWdZS0lOa3JqQ3dGaWFtbU1TbzljTHc4XzZEY2gyd0h0eTJWWnc?oc=5"
-    },
-    {
-     "titulo": "“Who Can Be Afraid of a Debate?”: Édouard Philippe Challenges David Lisnard Before Lyon Rally",
-     "fuente": "Entrevue.fr",
-     "hora_iso": "2026-12-12T19:13:38+00:00",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaDRiWmdMa3YxODVFV25iUjQzX1BnZ2VJZl9VTG9kczNKdXlIZGlNWXhROUhEc1NtY3ZGSWZZV0hRWWxKT0xvVmN0T3djMkktUmdYVVdGbjl1RHNkdjBNRG56R2s5c0c0U1VsOWNjcWR2VnVYREgyY1BaQ052NUNRVVE5WjdBY29YaFdGQ0RVUlF0cHV4U2k2Y3Nrb2l5SzNMQ0FWWXlkeTBodjZlYkJZ?oc=5"
-    },
-    {
-     "titulo": "French poll shows Lisnard second in presidential race",
-     "fuente": "European Interest",
-     "hora_iso": "2026-12-12T15:29:40+00:00",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVXliVHhLd1FJMFAyR19JVGQyZ3dFUlh3aUxpSVdDNXZxM0FhRnBHRG9yRVBBdUhiOWItUm1SUnJjQTJvLXczMlhyV0gweFE1ai1rUEtwYV9BajhiVF83OUM3SmJYNkZHSDF0VS02TE5OQjZ6NHZiRjhMMGZfdFhLaUZFTGt0MEVUdFJ1elVoQQ?oc=5"
-    },
-    {
-     "titulo": "British Historian Identifies Cannes Mayor David Lisnard as a Potential Game-Changer in France's 2026 Presidential Race",
-     "fuente": "Inkorr",
-     "hora_iso": "2026-12-12T13:48:54+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWW56X2NxOWt1c1lmQXlQbl9iLVREczJMVEczQU4wN3duZm1ObU9wbWhJUENDNDE1clF4bzNUalpKNHJTSU42WVZsSjdYZWdFVGN1WE9oYlMwUklFcV9IOTR5cWVZUWpfVjdadkdJNzRxYUxWQ0l6Y0JhNTN2UDg5Rld1Z2c0NWg2MTJoak1JV2Z4TmZ5VDg0czZRT0N6dmw5T1J0Y09Gc0k3bGpBNXdXWTlYUnBQTU5GOVdoMm4zQVZ5SzNWTmZMQ2hFX3lLWlhKYTZtUU9zbVF2T3ow0gHiAUFVX3lxTFB3Qk5fRHFabm1xcUFCWExxbFVzdVlyZnNkUVVpR3dRckVReWQtTUhtYkJrXzRYeXBuYldFQzB3eTVfX2NTMVdMaG1vV1NLb25tWTEyX3llRk5rMHpMOGphMU5WRzVIeklSVFJrOHgwZTZyenNkcUt6M0FCQ09LS0N3bE1vSHc1dmk3bVdUcl9TbDhIRVc1WDRXUDdpZTJPYWN2Smg1WTlRVzNlRlMxM1ZWaWRwU2J2bHBYSXlTcGp5QUEtc1VkbnAtQlpmZVhPSERzdFdobi1yYldYZE1wWlJJOEE?oc=5"
-    },
-    {
-     "titulo": "France’s Thatcher disciple is shaking up the presidential race",
-     "fuente": "The Telegraph",
-     "hora_iso": "2026-12-12T11:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcWRCajh5SHBfY3d5em5uQUVwSEx1WTd3YThrT1lqTkYyWjhNekFKRzhSekVOV292VUoya2RfTGhFajM0MHlUdEctQkNGaUNONU5mWlVvOGRsd0h5SmxsVDZUYXpnNFh1S2NQdzhyeUxDOTRqcS10bE9wd3NFWEVSTS1LOF9wclBfOXdIY2JSbkhqREVkVTRLS2pjZXRfeUtYMTBkSkxtRzZqdw?oc=5"
-    },
-    {
-     "titulo": "Lisnard Gains Ground in France Presidential Race",
-     "fuente": "BeritaJejaring.co.id",
-     "hora_iso": "2026-12-12T10:54:41+00:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TRDBQNTBnNldySVR6ZXE5SW8yNXMxZDAyY183YnpxS2lmTVBCMnFFbXM4YnBlaEJNSWlKZFNEZ0pETDE0ZndPZV9iUm5FcGlRalAxdXpTbGRkazZYVmFSNWs2b2hST3lhRGt6UldsLUFWUQ?oc=5"
-    },
-    {
-     "titulo": "As Le Pen appears set to replace Macron, Zelenskyy ‘afraid’ of French election result — here’s why",
-     "fuente": "Firstpost",
-     "hora_iso": "2026-12-12T09:58:02+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNd0F5dHpYOWQ3WXBibmltQTFXX0Vfc1V0dTNOQlhTTU1Ob0hnU25MTUgyT2VpbTROZWNuQzZ3WFpkaHNEYVdXWjRoOE9La28xaFFEcjJIWUZUMGdjLWQxVnltTG5pLWpUVWI5QlNlX1R0dWl3ZHVXcnI0ZUZSSkdfbHZjWTlyQ29iMDFNdjBjU0pQQ3p4bWNmamVTeTFlZG1fN1B6VElXaVRJaER3QmhSdEVuOWRxQkMyTzRjSDRMWjVILXdFb2p5ZlNKdmpIRnBsTmhBVy1QZnF4R2dIX3IycVhZaDRRdkd0NG5rTHNSekplVWcwUXMxQ2g2c05odkHSAYQCQVVfeXFMTUNpRkdkTFludG5PRlJreF8zZXpndmdNZWgzMHowNzZFajJYazdRYkJ4Y3doLTVSU1dXd0thZmk4U3gxUE8xNFVPQTZiVVR4TzJUQ1NJTVRoNHpzcHdCYjZXY213ZzBBaDR4WnFKVDZJcUdLWkpkVVV3dHlYS1pyTmd4Qm1PVWtIbzdPRUpoWUtvQ0NSY2lKZGtDd3AtRXE1QWppOUtnVk5uWm1Ya0xhTG5qSlNRQU8yWTNLUXQxa3AwR3g5Rm4yX1ZGQkx0NjFqTTJTZkdvLXZPa1RKektDQ2RuV1JyNlpBX3o3bnpqZVhrSnE2NXZvNTZWUzlDTWRLdzJVd3k?oc=5"
     }
    ]
   },
@@ -444,11 +444,65 @@
    "precio_si": 0.105,
    "bid": 0.1,
    "ask": 0.11,
-   "volumen24h": 896255.856859,
+   "volumen24h": 733689.5426759999,
    "fin": "2027-04-19T03:59:00+00:00",
    "tasa": 0.05,
    "url": "https://polymarket.com/event/next-french-presidential-election",
    "noticias": [
+    {
+     "titulo": "Le Pen Says She Will Challenge EU Budget If Macron Signs Before Election: 8 outlets compared",
+     "fuente": "NewsCord",
+     "hora_iso": "2026-12-13T23:22:54+00:00",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUmQzbmRvNGpMZUpscUo1SkY2cVpQMERWbmVSU1RscFZlbS1NN29QOG50RGk3YlBCblBoR1lzR2NnRE4tdDFxTDNoM0pMQjZRaGptRmI5UUxlZ0dQTmR6cjhnWmhfaWR0bXRuUU9SRG5FMHpmeGhkeUF5cTZMZURVU0ZTY0N1NUo3VHRRUmVQVXoyYmd1RkZId2tCTldBV0x1bkNZWldHOEwzc3hkdDNiM0w3aTVUdmJWZ1lUZG9feUhfV29p?oc=5"
+    },
+    {
+     "titulo": "Mélenchon Wins Green Party Backing for Presidential Run, Reshaping France's Left",
+     "fuente": "Around Prague",
+     "hora_iso": "2026-12-13T22:53:06+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1hLUWJWRUhvRzl2UHFKQmc1TXZEX1pPc0ZpVHAyV3NlU21GU1lTMFpuWFZCbDFPaFZnakhGN25Fd2kySGdSR2NXcmYtUTNNTTRxS2lvc1JlMktNd0pvLUN5eGZRanltSjc0bThZcGRIVUd1TDJKQjFQa0lhU2RHbC16WVRNV0RZQVVILV9KWDBmVVFmdjl1VFBMNEpCbDl5bmdfc2N0eVV4X2xJdF9ZdWFjVmpsaE0x?oc=5"
+    },
+    {
+     "titulo": "Mayor of Cannes emerges as wild card in polarized French presidential race",
+     "fuente": "The Spokesman-Review",
+     "hora_iso": "2026-12-13T22:17:56+00:00",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYy15Q2JXMlFJNmRBTmZxRGJHdk52dHNKSGk1N3hlZ1JkNlA3XzJtRFFiSmNlUDNwRl9vT1R6ZlpZWUJreElkOU5xUi11LWd6cVJNVkJ0UFZXNXZIamZtaVpwZDctMWN0NmpVNHZSVVNnYnlKSTJEME9ndFloaG9TWTc0dV9zbHNKa0NaMEpVZTVFdGNxd0x2R3owYW1BQQ?oc=5"
+    },
+    {
+     "titulo": "Why France's Greens Backing Mélenchon Changes Everything For 2027",
+     "fuente": "ИФЗ РАН",
+     "hora_iso": "2026-12-13T18:02:40+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbUFMbjduaXYzS1VucHhOa2NtakNLX2p2UjRZMkY1elYzazk2cnF1a0xjalZXbldqXzQ3dVFWR3VhVTlhT0EtbnNpV21oVzNUQ1ZVN2J4Vy11MEpTX1lZUUZwdVpsb3ZiU3VYYndvbjZKaU1VclU4S3BPV1hLbXRTdDhRSW9LWGFo?oc=5"
+    },
+    {
+     "titulo": "French Greens Approve Coalition Backing Mélenchon’s 2027 Presidential Bid: 16 outlets compared",
+     "fuente": "NewsCord",
+     "hora_iso": "2026-12-13T17:29:30+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMGRBQnE0MXY1cEo2aDd2S2VPak5aT1htR21XQmczNzJZU2JaRGhvT1Q5WFBPbzMzVGxDZVNrTGVMclB2VzJhVGpKUmRCb25STFl4eDlhZUxHdE9RWS03cFJxV2E1M0ZjX0xGYlhKMTV0d1hkZ0lxWGpIOW4xdmJGT2VLSUJCQnl3a3RTV2hjNmUwTlFpUGZMQ1R3bFVkQnBZS2pyRGhrZXY1MlZIQkd6VVhTTmRzdGk3blR4b05xZGVxLXRGbUFOcWpaUzNhUURDeGdSTFlKQzFESGxzbnc?oc=5"
+    },
+    {
+     "titulo": "France’s Greens vote to back Melenchon for president",
+     "fuente": "Al Jazeera",
+     "hora_iso": "2026-12-13T16:52:36+00:00",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXZKWGM0b1ZjQkdJLTJRcW1OT1hpWjhLSWI2X1dCbnd2WkcxM0NCSXFzX2V5R0pwQXJ3ejd5WWlKZ1o4VzRDWThTRENYcldRRlZDT0xBQ1Z0VDV1UTFnUnZFakhNN3FROHM5eUdhVlVTeXJrQVhMVjFXZmZSc000QmFHTEdqeHIzMWlCOFBwVnh1V2UxNWI1T9IBngFBVV95cUxOYVVDQ1ZjRWs1RXowUGZ4UjVNcVN3OHhaTnVTd015Z2Zwa1hfUzZCdVp1VXlDbFZwWDdRdTVNSlB4SXdwNWlJV2FISzRGUVNCd0lCZTlkVWV6N2lJTGc3ckdicVNJYno3UkZOcVBaX2Z3cjRrSkVUcVFFQkc5LXlKcVFIRTJkSzF5a2oyN3Z5WTREd2ZoYk1SdC1KcF9BQQ?oc=5"
+    },
+    {
+     "titulo": "French Greens leader withdraws to back leftist Mélenchon for president",
+     "fuente": "NewsBreak: Local News & Alerts",
+     "hora_iso": "2026-12-13T16:14:22+00:00",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOTdiVmxWamY3MS1raWNwU2VaMDRHdVpnaTlmNU5wcXBXc2ZpUjZmdFlpV2psMjd4SFgzZUVIS3lnXzV3V29wdkpXV0g5bUlpWll5cmM5YkVwNmdGU0JQV0F3OVlGaEk0M0ZGUzVwenZHZThBM01UQ2RGakxOUlA5b0Rac1RGQ0I1ZDZIdEdQZi1nRUc2b3k3M3BobTFieVM0TVpiODBzYkg0NE1XMTF3TnRzX1NUZjBtS1VkbkJ6aw?oc=5"
+    },
+    {
+     "titulo": "France’s Lisnard Could Beat Le Pen in Second Round, Poll Shows",
+     "fuente": "Bloomberg.com",
+     "hora_iso": "2026-12-13T14:55:58+00:00",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRnhHOFVXX2I5RlJrbGlOWXAwS0NGOFE0RUwweEFwaXMwcG1ucjk4OGIwaUdNdkxsX1JtT1BLX2N4U21ZZHptOXREMlZOYXJTY0RWLW5KQVdUTDgyTFZqc2pZMnpxakVRUnBaM0FSSjBGZWJkT3FIekdiRGpGM0pfS2FkOHJWRVplR2FWZ1JGSVBRbVBaeEV4d0gxMjQ3a2VYSHl6ZGpkd1JlZ0c0bHNUb3hn?oc=5"
+    },
+    {
+     "titulo": "French Greens back Melenchon candidacy",
+     "fuente": "Nessma TV",
+     "hora_iso": "2026-12-13T14:14:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQclRkY08tckh0d0tpbTVtWnl3REpHeFl3S0V1bXh1ZjgwckNMSm5JNlk5UGJ1VHZNT2F2cFk4SU91NTFRTExkUHNaZUVBWXh2bFBHWUVBU3A2eE9VeE4zdS1waTlWbDd6NXRhendhZ2JIQldSc2tEMV92d2l1MVdUYWNUcjFVODVQ0gGOAUFVX3lxTE5EUzRXQzBrX0NRTzdlLVZFMmY4ejVkSkEyMEVoNU5iY01IRkI0UkFfTkVncWtTVExhSy03RVItZTEtaS1CRmNyRmZmbXRnRlNtQlBsRFFVQkNuWFVQM0RXWGRub29uendJMHBoMF9sN1FUSm9BdVBxVEI3cTc4T2pTQWtlN1lTUk9fS0VoRmc?oc=5"
+    },
     {
      "titulo": "Can Jean-Luc Mélenchon Turn a Revolt Into a Majority?",
      "fuente": "Jacobin",
@@ -464,200 +518,8 @@
     {
      "titulo": "France's hard left hails Greens' backing of Melenchon for president",
      "fuente": "DW.com",
-     "hora_iso": "2026-12-13T12:13:58+00:00",
+     "hora_iso": "2026-12-13T12:17:05+00:00",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHEwLVRpZ2g1eWp0MkF6M0NyMnc4UkpMa0ZCWTRZdktMSHVTUHdZOEZCSDhVMGVvQTRiRDJGOXNCQzJDNGtaX19fQ0RLTWpYeWtyS2lHUGVBd1R4Q3dVbk91Vlg0bXJjdXZuenNqSThiLVh6WDRQMnplb1M4RWMzUGs5M2dKV2RtZjhkOVNRbVQxZkVrdmNiUkN3Zlg2NE3SAZ8BQVVfeXFMUDk4MkJqTXRuc1dRZWZsRzdUTEh6MnRIZVM1SjJaX2lFam1Jb0xCNG10eDZtZENCN0VEVF82c0xpV3NoQ1YtUVlwb0NEMTlieVVYa05DbDNBVVEyTHFlVHlBbHdoRjRCUVRFS2RuNW51dDN0UnM0bFNIUmk5U25KUkVWbElkdmlSb3BmTjlqbEtZbVpYd1Nua0JBZnFMU3lB?oc=5"
-    },
-    {
-     "titulo": "France’s Greens Back Far-Left Melenchon for Presidential Race",
-     "fuente": "Bloomberg",
-     "hora_iso": "2026-12-13T11:54:44+00:00",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbm11VW5na1B1OV94MjFLcHBRNXhMa3dpbE11X0pHLWRFZms2MnltdDlrdWkzNzhKLUJDUzQzdkVyUGc2YnpOdmtkWnp2MmMzdHZHUTJhZDdlN2p5MTJTRlpDQkJBSm85WUhsQ3V1ZnZLOEtuSkotLUZGU01ObzJTeGJrSjZMb04xbDloZDRGWnV0LTZJWjhOdnBoS3BRcFYxbE5WUTNRMk5WZHF6RXBuM213?oc=5"
-    },
-    {
-     "titulo": "Melenchon wins Greens' support ahead of 2027 French election",
-     "fuente": "Türkiye Today",
-     "hora_iso": "2026-12-13T11:39:29+00:00",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV2pIUWtBejZ6TGhST1dPUkpXZU11d0xmMnEzYjQyajEtcGNLZFBwYjRJVmxzcHJSWC1JcUdIT2pET0g0d3p6LXZpajF4SkxZWEVGZWpaM3VrTmJKVllkX1dWQ1NNenA2MkZWVUZWYXpjbE5WYWtHVTVuTmowYmxlbDE2U2NzT0VpZVBMaGt0SjhYMGlzb2J2dFV5WFRfbF95NjczZmtB?oc=5"
-    },
-    {
-     "titulo": "French Green party backs hard-left Melenchon's presidential candidacy",
-     "fuente": "Rock Hill Herald",
-     "hora_iso": "2026-12-13T11:36:06+00:00",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xR24xWXNNZGpSUmNQTUNfck9IeU0tOVRtX2dWck8tRGdhT3hPTEhFN3M4cWdVMkgzbEhiaDRQQXo1bnlJRGdxTktKWVpaYy1BMkNKMlVNS2tVOUdhb2JHUTRMb3NMTE5weU9yVmxGQ0o0WHRwNERrX2FlUl9rbm8?oc=5"
-    },
-    {
-     "titulo": "French Greens back Jean-Luc Mélenchon for president in 2027",
-     "fuente": "Antigua News",
-     "hora_iso": "2026-12-13T11:16:36+00:00",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObXhUd1dIX3hZYXZQQmozZ0NBUXoyX2xqWmpuQTRuOFZZRV93RmdDSEdrX3M3MlhHSjQyUm5UcFlsOHphYjNLZ1JlalpZX18xbFJUcnZtQTJnQXhZeE1ZZVZoQjBYSy10WnQwZVEyaV8xenhIUVo0cko2RGxhSVgyY0lpQk9aZ2NfRTkwcmItSjE4bG5EM1VaUmJnLXA?oc=5"
-    },
-    {
-     "titulo": "French Greens back hard-left Jean-Luc Melenchon for president",
-     "fuente": "The Straits Times",
-     "hora_iso": "2026-12-13T10:52:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUGhjcmRyLUVkY3c1Rm9tbVNFRUw4RWpJSU5NOHpHeVBxTC05dnZrcFROZUt0NGhHenRuYnllVjAtczUwLXZnZnlaWGcwSkpaQ00tZ3VCZUlCWWp1XzlORTBWREp3RmFQR3V1bDRfSnVZTkhSc2ZIeUlFVElvc2VlQ3FzdkpLVHVyTVh3cXBza2xwUGNPd1JNWm9PdjE0TXZDX2hQMkRDQ1VaeUUxZHhKWDlnYTI4Y2pXaGpaZGlUeHc0QQ?oc=5"
-    },
-    {
-     "titulo": "France's Greens back Mélenchon in coalition deal for next presidential election",
-     "fuente": "Audacy",
-     "hora_iso": "2026-12-13T10:15:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS2xsLVR2ZUxUVDdhMFVyaThQWU5TUEU3VnpnN3g2RkVOenktQVVkQjhoN2daV0lfaWNlYVRDTVA4c19zWjhKNnE5X2Jac3FBVmhNUExqR1dER0xBZVlNdlBfejhpMkNHVHktT0lxZms0QnZQd2E5Q3k2NEFOdXB5Qmgyb1RCbTF4T01PYnZKWjZLMlI0MmVmZnV6bFNZY2FWa245ajBEVnU3ZjMzTHRzRHp6Z1A?oc=5"
-    },
-    {
-     "titulo": "Called the “RN’s gunman,” the Hauts-de-Seine prefect files complaint against Thomas Portes",
-     "fuente": "Entrevue.fr",
-     "hora_iso": "2026-12-12T19:28:09+00:00",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeE1qT1drWkl2S3lXam9GUnlvRGlSY09mRXpHR1VQMkZVZUlULUNZV3piWVN6clBGejhpWm1WREFaNFJHSWsyU25YLUhpSUNGbGJqZzdiR0dmbU83RnZJNGUzTUR0ZUZmNU9IdkZoSmxpdFpFeWxQOVFoTENldlB0WXpuRXdTbTJGeXFHRzBzdkhORV9OaWtBTXptMkxHTWVNaWYyVk1pSHBjOU9G?oc=5"
-    },
-    {
-     "titulo": "French poll shows Lisnard second in presidential race",
-     "fuente": "European Interest",
-     "hora_iso": "2026-12-12T15:29:40+00:00",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVXliVHhLd1FJMFAyR19JVGQyZ3dFUlh3aUxpSVdDNXZxM0FhRnBHRG9yRVBBdUhiOWItUm1SUnJjQTJvLXczMlhyV0gweFE1ai1rUEtwYV9BajhiVF83OUM3SmJYNkZHSDF0VS02TE5OQjZ6NHZiRjhMMGZfdFhLaUZFTGt0MEVUdFJ1elVoQQ?oc=5"
-    },
-    {
-     "titulo": "Macron's farewell tour and Mélenchon's campaign trail collide in Martinique",
-     "fuente": "inkl",
-     "hora_iso": "2026-12-12T14:22:17+00:00",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORjNqbHJoOHNLbmV2NDJLWXA5cXpnUU5VOURIVnozSEpjSEVXSEkwYVlwSE12Qy1wU0NnNDlRemxieElNck4xU2hSai1wR09MdEdtTC1tam5CME53dmQ2OVBNSFp6aEo5bC1BdHdQdFRHdDRDSlRRQ0xIOVV3aXYyajg2YVMzMHR6eWpnRDZua3FkdkpLVThaWjlteGNGMVhh?oc=5"
-    }
-   ]
-  },
-  {
-   "mercado_id": "3128768",
-   "evento": "634802",
-   "pregunta": "Iran full airspace closure by December 31?",
-   "reglas": "This market will resolve to “Yes” if Iran initiates a general closure of its airspace, that is not solely due to weather conditions, between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nA “general closure” refers to a cancellation or suspension of aviation which is generally applicable to all commercial flights transiting Iranian airspace (“Tehran FIR”). A qualifying closure must apply generally to all of Iran or the Tehran FIR; limited cancellations, delays, or partial closures will not qualify. A closure which applies generally to commercial aviation across Iranian airspace, with limited exceptions for certain categories of flights, however, will qualify (e.g. exceptions for certain flights pre-approved by the Iranian Civil Aviation Authority may be permitted).\n\nQualifying previous examples include the February 28, 2026 total closure of Iranian airspace (https://www.iranintl.com/en/202602289115) and the January 2026 total closure of Iranian airspace except to international flights with express governmental permission (https://www.reuters.com/world/middle-east/iran-shuts-airspace-most-flights-flightradar24-says-2026-01-14/). Non-qualifying examples include the January 27, 2026 partial closure of Iranian airspace around the Strait of Hormuz (https://www.aa.com.tr/en/middle-east/iran-issues-airspace-notice-for-military-drills-near-strait-of-hormuz/3812508), the April 2024 closure of Iran’s western airspace (https://www.reut",
-   "precio_si": 0.255,
-   "bid": 0.24,
-   "ask": 0.27,
-   "volumen24h": 520477.23439399997,
-   "fin": "2027-01-01T04:59:00+00:00",
-   "tasa": 0.0,
-   "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
-   "noticias": [
-    {
-     "titulo": "Middle East latest: Scott Bessent says Iran using national holidays to mask 'economic malpractice'",
-     "fuente": "The National",
-     "hora_iso": "2026-12-13T15:15:20+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTllGQy1ydTI2LTB2aFlLSGRFZnJiMVkzelJnVHQxajhYdURfTHpVTmU4UXNuam5RZUU2SXlCTUJVWWJuWWRTM09BSDdmalRQYlRJdGo2eDRsaW5UbEJiQlRBcnlVdVNwM3dDWS1mTXhjbjFVelo0cmZ6aEJDRGdRaG0zMVZ1akxqcFE?oc=5"
-    },
-    {
-     "titulo": "Gas supply cut to Iran's largest shopping mall amid shortages",
-     "fuente": "Khaleej Times",
-     "hora_iso": "2026-12-13T09:58:49+00:00",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQazc1X3ZXVUFfbDlGcWZ1SU1KejZTQmZGdlc2dlRfTmoxdU1rOVdxV2JMZGNFdkNnZUYzT3ViWE90NF85OW4yZjR5czhmRjloNG5DTU51eVhGYmpUX0hnclZoU1ZkdHlsWW9vUmFkeVJmRE1QTEVFVUhPN1lwQnpFZmZwcUlyak5WTWN0ZEhWVEQzLWxOTUHSAZ4BQVVfeXFMTVI5ZElDcktMckoxU1JFR1lHOXFjZTdYOENZOVF2ZEVaME00WUhLbllNbE9jaWNuVV9CMWpMbHNqRkM1WlJJRVBUVUxRUjJNWDV3aWdPRDhmdUhHTEpKSWM4NkpCbm8yYmZkWHNWVzhKT2FGR0RIU0hRUG1NYXlrclZpdHVleFlmc2ZFUDNIME1kOE1PaVh2SVNsNHJTc2c?oc=5"
-    },
-    {
-     "titulo": "Iran's Revolutionary Guards claim downing of US military drone south of Bushehr",
-     "fuente": "The Express Tribune",
-     "hora_iso": "2026-12-13T07:12:46+00:00",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOXptald3UDVwSGJ4c1lNY3lOeFVvTjJCM0ZHRk9UWFBUbEwzaGRMXzZRNkRBeTJTLWRUTWY0ZExhUHVvZzlDYlZxV1BNZDlBVGRpd3JlWWhudHNXR0JFOXhucE5QX0VGNV93Rl90aFI1QXZWTWs1Y0pFNGhqMGI3YVpZRG9BRnVER1dqbDRCdi11VEZCNWQ5bEJIdTRMTUhXZnphekp0eFlCSDBQX1BjbFIwR1Bjdjg?oc=5"
-    },
-    {
-     "titulo": "Iran’s Energy Crisis: School Closures And Disruptions To Power And Industry",
-     "fuente": "i24NEWS",
-     "hora_iso": "2026-12-13T05:43:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYmlxSFphcjB5clhIMDNPbE10cUZXNDhCX2tSdG05VWF0Z1gzRERWaXY0RjZPMnhrNVRnT0dpQUxOWkJRWGIzTE5TQWQ3RFhNeU5GcEpwRlVpVXg5WjgtT3hBQ21zZEpiT1pocG00cjZUN1NaaUprSTJJQ2NJWHNuUUdGdEhYOGc5MmZzSXlSaVJ6ZWIxSWo1V3NoRzlvNy1TT3N1MDRhVkUtWE0tMXVZbEkxT1pUWkFDSEdYb3hyUGVpYWxncWVVay10TmMxWG5jU29qMVJEdUhxUQ?oc=5"
-    },
-    {
-     "titulo": "IRGC warns against violations of Iran airspace as it downs another US MQ-9 drone",
-     "fuente": "PressTV",
-     "hora_iso": "2026-12-12T17:33:39+00:00",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWWdMbEF3Z3A2QVJMakZmVFVocG9PQUFFWGowNF9uT3Z1TUtGb0Y1bEdNOTU0UDBNUFVnWkJuUjBBZjRmeExOVlQxX1g3VllBRVdpX0JGSmI3S2JBVFpNS3h3cHFSNk90NjdsSlRMdTkwZDRxajVnV1gxOHFPRHFlMDQ4U3MzOUxiN29Tc3hsWW5nakY4S295Sl9pMFpEcTVBWGtFQ3hBUmVTMW9mSUt1Xy1MRE54cHRFc1U3MzFFOHZ6b0xGTmdZWF9NMFQ?oc=5"
-    },
-    {
-     "titulo": "International companies are still avoiding Iranian and Iraqi airspace",
-     "fuente": "Bota Sot",
-     "hora_iso": "2026-12-12T13:55:47+00:00",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWFNfaU9XN0JOOXEtWjNQa0hvY1NCaXo4SDJCUkFVMlF1VnhWaGNYNXN0ZHVZclZqcVRTYVlHNmlzZHRUZDVSSDhIN01xYlJGWWlVanFEQVFVSFBOTXlmRS1xVGF5dl8yeFhzSjZVdWU3X2ZLbWkzb0JBdmQybXJ5NUhYdmc4bXFPUHE0a193bDRkZFVUOHpmLTlDYnFEaXl2VDRqN1RBTWhlc3YtRlEzLVlPQ0I5dEdSTS1Ycg?oc=5"
-    },
-    {
-     "titulo": "Security Alert: U.S. Mission Iraq – December 11, 2026",
-     "fuente": "U.S. Embassy & Consulate in Iraq (.gov)",
-     "hora_iso": "2026-12-11T19:36:57+00:00",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sZXBIYXpCb0JWX21PU0VlQjhkWVJIMGxMbmQ1bWFkcXJsVkIwZkFhTlVibHdUbHZOMmlXbFowRXlMdXk2SnkwYVZHbUp1TVU2ck16NTlJOGU5RjNqS0dzMnNUUFJwcW0zc21nUXhwZUtsanpfZWNfeE52Y3dNVG8?oc=5"
-    },
-    {
-     "titulo": "Security Alert: Iran – December 11, 2026",
-     "fuente": "U.S. Virtual Embassy Iran (.gov)",
-     "hora_iso": "2026-12-11T19:02:06+00:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xb0NIT3ZNZ1hoZG02T2wyLXRjYTlpaGVlMG9QNGJCT3FiVlllRWFiMFhWNlpEaGdxcTd2TEFXaGVyOXQyOHQ2NHhXQWhtX3JWX3NibmpqTi13X2Myeldla0g5eWY1WGFHcXpWenBIRQ?oc=5"
-    },
-    {
-     "titulo": "Security Alert: U.S. Mission Saudi Arabia – December 11, 2026",
-     "fuente": "U.S. Embassy & Consulates in Saudi Arabia (.gov)",
-     "hora_iso": "2026-12-11T18:47:01+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLXRtMi03emFEQ2pvNTNSTkFhaC05R1pVM1FudWFHRXBGTFhJeGdleXdYaVJUbVBrbFU1M3BjUzRpVXRUbmxfOWdlblZFMFdfQnJCcE9JZjdGZVBMemU2S1RpSko3eUNKc19aU19rTE1xUzNNQ3luakplSWFsbG1ZdjExTUoyck5jREE?oc=5"
-    }
-   ]
-  },
-  {
-   "mercado_id": "7393476",
-   "evento": "634802",
-   "pregunta": "Iran full airspace closure by December 15, 2026?",
-   "reglas": "This market will resolve to “Yes” if Iran initiates a general closure of its airspace, that is not solely due to weather conditions, between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nA “general closure” refers to a cancellation or suspension of aviation which is generally applicable to all commercial flights transiting Iranian airspace (“Tehran FIR”). A qualifying closure must apply generally to all of Iran or the Tehran FIR; limited cancellations, delays, or partial closures will not qualify. A closure which applies generally to commercial aviation across Iranian airspace, with limited exceptions for certain categories of flights, however, will qualify (e.g. exceptions for certain flights pre-approved by the Iranian Civil Aviation Authority may be permitted).\n\nQualifying previous examples include the February 28, 2026 total closure of Iranian airspace (https://www.iranintl.com/en/202602289115) and the January 2026 total closure of Iranian airspace except to international flights with express governmental permission (https://www.reuters.com/world/middle-east/iran-shuts-airspace-most-flights-flightradar24-says-2026-01-14/). Non-qualifying examples include the January 27, 2026 partial closure of Iranian airspace around the Strait of Hormuz (https://www.aa.com.tr/en/middle-east/iran-issues-airspace-notice-for-military-drills-near-strait-of-hormuz/3812508), the April 2024 closure of Iran’s western airspace (https://www.reut",
-   "precio_si": 0.2425,
-   "bid": 0.231,
-   "ask": 0.254,
-   "volumen24h": 520477.23439399997,
-   "fin": "2027-01-01T04:59:00+00:00",
-   "tasa": 0.0,
-   "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
-   "noticias": [
-    {
-     "titulo": "Middle East latest: Scott Bessent says Iran using national holidays to mask 'economic malpractice'",
-     "fuente": "The National",
-     "hora_iso": "2026-12-13T15:15:20+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTllGQy1ydTI2LTB2aFlLSGRFZnJiMVkzelJnVHQxajhYdURfTHpVTmU4UXNuam5RZUU2SXlCTUJVWWJuWWRTM09BSDdmalRQYlRJdGo2eDRsaW5UbEJiQlRBcnlVdVNwM3dDWS1mTXhjbjFVelo0cmZ6aEJDRGdRaG0zMVZ1akxqcFE?oc=5"
-    },
-    {
-     "titulo": "Gas supply cut to Iran's largest shopping mall amid shortages",
-     "fuente": "Khaleej Times",
-     "hora_iso": "2026-12-13T09:58:49+00:00",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQazc1X3ZXVUFfbDlGcWZ1SU1KejZTQmZGdlc2dlRfTmoxdU1rOVdxV2JMZGNFdkNnZUYzT3ViWE90NF85OW4yZjR5czhmRjloNG5DTU51eVhGYmpUX0hnclZoU1ZkdHlsWW9vUmFkeVJmRE1QTEVFVUhPN1lwQnpFZmZwcUlyak5WTWN0ZEhWVEQzLWxOTUHSAZ4BQVVfeXFMTVI5ZElDcktMckoxU1JFR1lHOXFjZTdYOENZOVF2ZEVaME00WUhLbllNbE9jaWNuVV9CMWpMbHNqRkM1WlJJRVBUVUxRUjJNWDV3aWdPRDhmdUhHTEpKSWM4NkpCbm8yYmZkWHNWVzhKT2FGR0RIU0hRUG1NYXlrclZpdHVleFlmc2ZFUDNIME1kOE1PaVh2SVNsNHJTc2c?oc=5"
-    },
-    {
-     "titulo": "Iran's Revolutionary Guards claim downing of US military drone south of Bushehr",
-     "fuente": "The Express Tribune",
-     "hora_iso": "2026-12-13T07:12:46+00:00",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOXptald3UDVwSGJ4c1lNY3lOeFVvTjJCM0ZHRk9UWFBUbEwzaGRMXzZRNkRBeTJTLWRUTWY0ZExhUHVvZzlDYlZxV1BNZDlBVGRpd3JlWWhudHNXR0JFOXhucE5QX0VGNV93Rl90aFI1QXZWTWs1Y0pFNGhqMGI3YVpZRG9BRnVER1dqbDRCdi11VEZCNWQ5bEJIdTRMTUhXZnphekp0eFlCSDBQX1BjbFIwR1Bjdjg?oc=5"
-    },
-    {
-     "titulo": "Iran’s Energy Crisis: School Closures And Disruptions To Power And Industry",
-     "fuente": "i24NEWS",
-     "hora_iso": "2026-12-13T05:43:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYmlxSFphcjB5clhIMDNPbE10cUZXNDhCX2tSdG05VWF0Z1gzRERWaXY0RjZPMnhrNVRnT0dpQUxOWkJRWGIzTE5TQWQ3RFhNeU5GcEpwRlVpVXg5WjgtT3hBQ21zZEpiT1pocG00cjZUN1NaaUprSTJJQ2NJWHNuUUdGdEhYOGc5MmZzSXlSaVJ6ZWIxSWo1V3NoRzlvNy1TT3N1MDRhVkUtWE0tMXVZbEkxT1pUWkFDSEdYb3hyUGVpYWxncWVVay10TmMxWG5jU29qMVJEdUhxUQ?oc=5"
-    },
-    {
-     "titulo": "IRGC warns against violations of Iran airspace as it downs another US MQ-9 drone",
-     "fuente": "PressTV",
-     "hora_iso": "2026-12-12T17:33:39+00:00",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWWdMbEF3Z3A2QVJMakZmVFVocG9PQUFFWGowNF9uT3Z1TUtGb0Y1bEdNOTU0UDBNUFVnWkJuUjBBZjRmeExOVlQxX1g3VllBRVdpX0JGSmI3S2JBVFpNS3h3cHFSNk90NjdsSlRMdTkwZDRxajVnV1gxOHFPRHFlMDQ4U3MzOUxiN29Tc3hsWW5nakY4S295Sl9pMFpEcTVBWGtFQ3hBUmVTMW9mSUt1Xy1MRE54cHRFc1U3MzFFOHZ6b0xGTmdZWF9NMFQ?oc=5"
-    },
-    {
-     "titulo": "International companies are still avoiding Iranian and Iraqi airspace",
-     "fuente": "Bota Sot",
-     "hora_iso": "2026-12-12T13:55:47+00:00",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWFNfaU9XN0JOOXEtWjNQa0hvY1NCaXo4SDJCUkFVMlF1VnhWaGNYNXN0ZHVZclZqcVRTYVlHNmlzZHRUZDVSSDhIN01xYlJGWWlVanFEQVFVSFBOTXlmRS1xVGF5dl8yeFhzSjZVdWU3X2ZLbWkzb0JBdmQybXJ5NUhYdmc4bXFPUHE0a193bDRkZFVUOHpmLTlDYnFEaXl2VDRqN1RBTWhlc3YtRlEzLVlPQ0I5dEdSTS1Ycg?oc=5"
-    },
-    {
-     "titulo": "Security Alert: U.S. Mission Iraq – December 11, 2026",
-     "fuente": "U.S. Embassy & Consulate in Iraq (.gov)",
-     "hora_iso": "2026-12-11T19:36:57+00:00",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sZXBIYXpCb0JWX21PU0VlQjhkWVJIMGxMbmQ1bWFkcXJsVkIwZkFhTlVibHdUbHZOMmlXbFowRXlMdXk2SnkwYVZHbUp1TVU2ck16NTlJOGU5RjNqS0dzMnNUUFJwcW0zc21nUXhwZUtsanpfZWNfeE52Y3dNVG8?oc=5"
-    },
-    {
-     "titulo": "Security Alert: Iran – December 11, 2026",
-     "fuente": "U.S. Virtual Embassy Iran (.gov)",
-     "hora_iso": "2026-12-11T19:02:06+00:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xb0NIT3ZNZ1hoZG02T2wyLXRjYTlpaGVlMG9QNGJCT3FiVlllRWFiMFhWNlpEaGdxcTd2TEFXaGVyOXQyOHQ2NHhXQWhtX3JWX3NibmpqTi13X2Myeldla0g5eWY1WGFHcXpWenBIRQ?oc=5"
-    },
-    {
-     "titulo": "Security Alert: U.S. Mission Saudi Arabia – December 11, 2026",
-     "fuente": "U.S. Embassy & Consulates in Saudi Arabia (.gov)",
-     "hora_iso": "2026-12-11T18:47:01+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLXRtMi03emFEQ2pvNTNSTkFhaC05R1pVM1FudWFHRXBGTFhJeGdleXdYaVJUbVBrbFU1M3BjUzRpVXRUbmxfOWdlblZFMFdfQnJCcE9JZjdGZVBMemU2S1RpSko3eUNKc19aU19rTE1xUzNNQ3luakplSWFsbG1ZdjExTUoyck5jREE?oc=5"
     }
    ]
   },
@@ -666,25 +528,49 @@
    "evento": "143443",
    "pregunta": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
    "reglas": "This market will resolve to the individual who officially holds the position of the head of state of Venezuela on Dec 31, 2026 at 12 PM ET.\n\nFor the purposes of this market, \"officially holds\" refers to the individual that was formally appointed, confirmed (if confirmation is required), and sworn in as the head of state of Venezuela or otherwise confirmed by official government information as being the head of state of Venezuela. \n\nIf the Venezuelan government does not clearly state who is the head of state, the market will resolve to the individual who is listed as the Head of State by the UN (see: https://www.un.org/dgacm/en/content/protocol/hshgnfa).  \n\nIn the event that more than one official head of state is listed by the Venezuelan  government, this market will resolve to the individual who is listed as having primary status. If no distinction is made, the market will resolve to the individual who first assumed the position. \n\nIf no individual holds the position this market will resolve to “No Head of State”. \n\nThe following do NOT constitute \"officially holding\" the role: nominated, announced, or designated as the head of state of Venezuela but appointment not yet effective; appointed with an effective date after Dec 31, 2026; previously served as the head of state of Venezuela but term has expired, resigned, or been terminated before Dec 31, 2026; serving as the head of state of Venezuela in a consultant, contractor, or unofficial capacity; named as successor or heir ",
-   "precio_si": 0.9545,
-   "bid": 0.954,
-   "ask": 0.955,
-   "volumen24h": 417011.58278699993,
+   "precio_si": 0.9355,
+   "bid": 0.934,
+   "ask": 0.937,
+   "volumen24h": 495331.52908300003,
    "fin": "2027-01-01T04:59:00+00:00",
    "tasa": 0.01,
    "url": "https://polymarket.com/event/venezuela-leader-end-of-2026",
    "noticias": [
     {
+     "titulo": "Trump Could Launch War With Cuba Before New Congress Is Sworn In: Report",
+     "fuente": "Antiwar.com",
+     "hora_iso": "2026-12-14T01:14:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkQySDdwY180Z3V1WEZ4WGZqTUU5OU1EN1BEM0JOQmx6SzJMY0FBWWtEWllGd25SMzRrODBUZDJLOXBPTU40YjFMa0JSNk5nbElaWDJzdUtsSWxBWjhUYUZVMUZ3V1BjQVp3VjdoenQzajRsdkpUWkJIcmh1WnRxWElEbWNuX25QejBTd3Y5ZUEycDVOcVBKdTduWFFoaEp6aWF1TnlQTTF3bVJs?oc=5"
+    },
+    {
+     "titulo": "From Caracas to Tehran and Havana: Is Washington Looking for Its Next Target?",
+     "fuente": "اسلام تايمز",
+     "hora_iso": "2026-12-13T21:35:41+00:00",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNWZWZUVlUC00UUlhaFJ3MVRYUnoxeS05d0FnS2xJRlBjWUR4N1ZSYUZqZjNIOWdsZkNKNGxqRXBKeXRxWUl2d1BvX3I4Ui1vbU1SRzFYUnFJY3N1SFpIWE82a0N4WHF5Y0UtVWpzTGVKekh3R0hHVk9oVzhaZ09hMWluOE9xaHBJYTVyX2VXR2UwOGxaVXFJZVUxVXZDVkk4Qks0SHBNUk9HcjNzaDRGVHJhQ2NwczM0eW5GN2VR?oc=5"
+    },
+    {
+     "titulo": "Trump heads to Miami for G20 as Cuba chatter provides summit backdrop",
+     "fuente": "St. Augustine Record",
+     "hora_iso": "2026-12-13T20:58:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOODFQd0ZoQzlyUVRqSmhrS3ZxT3VuMlQ3bGtld1JpTkFVUHdrd2VKLXU4LWxRdS1QSllEZENUVHpTOGpJUmt5NVZfR25TVW5WcVVfd1BocHU4cEFoNG9HTXItYW5GeUtERG9NZGVBX3NiRU43YTU2SjVTUDRNN0dyOVNRZGxCVF9FbERjbFNlUkpucTFvS25uS013OHBSS1dDZm9jVWFzT0QyM1BlWEdZaG95NmJpWGdkWjZ5ZGxmZkNITDJmYmRETXhzV3ZBSlZad1FF?oc=5"
+    },
+    {
+     "titulo": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+     "fuente": "The New York Times",
+     "hora_iso": "2026-12-13T20:16:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2k1dDJFZ0h5WHhRNlFhdGpKaE9yWTJWc1VDVU5SVm4tWFBZdkptTmJZMFNIVk1yOVpOUGhuMU11TVpNQTJPd0tPdV96NVhKQm9xQURNVW5EMGdPbUpWbzBkLUVIZU9GaVZkNHRWUTBtLU51RzZURlZKMUdRaTQ4RlcxMmFNa0cxOTcxU3lTTlRWcVVtdTg2bmFtYw?oc=5"
+    },
+    {
+     "titulo": "Cuba Diversion Can’t Hide Iran War Defeat",
+     "fuente": "Tehran Times",
+     "hora_iso": "2026-12-13T17:33:26+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTjgtbms1bm1uRlZSMGwxQWU5R3Fvc2FEV3pBUjJiekxDMHJ3b3RZQVhXSDVnT1RSQTVsbWNhS2Q3UXNFalE0cHJHcDN6dUlJdmFSNlZYSXBNRFJ1YzFXdGxHV0J4dWpyVlQtaU9Vai1oX0lnd1k4YzdZUTdrdWR5c1RkbnZEVFhp?oc=5"
+    },
+    {
      "titulo": "Donald Trump Might Shock the World and 'Maduro' Cuba if the Castro Family and Leadership Won't Go Into Exile in Turkey",
      "fuente": "National Security Journal",
      "hora_iso": "2026-12-13T15:13:02+00:00",
      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOVhXZnZVcTJMSFFJU055X0xaRG45ZFREUXdnaElXLTlNODZnaW9UQXdEWlQ1NV9GQlZkamthS005djVDcnNZUXpXVjBmWnhmX1I0SGZoY2xwMFNabHpKNm5iNElxR1R0UWloWEcyTWswTUZaUkNhRThta3RlUFc2dktMRl9HeS1ITzV2aTNvT2steGpvMkZndzljSEloZ3NMTU00Um8ycHJTaGJZSWxPbzQ1WFAtM3c2WlctamlsQlF3VmNGUGp0YmdmOEZod0dJT3JxVC1rVnBzVWp5UEc4TUJSeTVLNGM?oc=5"
-    },
-    {
-     "titulo": "From Caracas to Tehran and Havana: Is Washington Looking for Its Next Target?",
-     "fuente": "نورنیوز",
-     "hora_iso": "2026-12-13T11:23:09+00:00",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmFEXzJQV25pOENBbHpNUkFES3ZuOXB6TUtRNGw0VTdNODBPeG83YnJyWHk5NjVfTEVsVC13Y2NCajRwWm5VVmtPWlRnZnJKTDlwcnNvNTg1RTF6QUtRaGcxWXFQZE9ldUZEdTZNRWVxRVFBVW9XUFlXOXgwc0Y4alNMeFZweFphMzVZZFpnMTRIeGFxalI0aEE5SGpaaU5RUERKVEJEV0Z0UUN3d0Nn?oc=5"
     },
     {
      "titulo": "‘Trump badly needs a win.’ US could approve military operation in Cuba by year-end — The Atlantic",
@@ -697,12 +583,6 @@
      "fuente": "Facebook",
      "hora_iso": "2026-12-13T07:10:02+00:00",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdWUwc0czRFFsaXlYdFJhVklGbUZJY2FKaDZvdFRsWEs0ejkxOHRKQ2NOQTVXLXNDZ1phTW04YjNscHQtVllVSGJJeDVnbGNfd2dTaUNKc05kWHFLOGFCVHNHQWxsc1pMdUoxSlpFbHpMcDc2c0EyMHNKcFVSRnlrdER5UzhlbkFFUTNscHVzVHpRRzctcFJzOENKbGhTNG9ZQi1rRTRwVWVlTnhDRC1VMVVESkp5UERhaUdzZG1EMzI1OGRlZEI2c016MU9pQlQ2YjRxWA?oc=5"
-    },
-    {
-     "titulo": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
-     "fuente": "The New York Times",
-     "hora_iso": "2026-12-12T22:40:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2k1dDJFZ0h5WHhRNlFhdGpKaE9yWTJWc1VDVU5SVm4tWFBZdkptTmJZMFNIVk1yOVpOUGhuMU11TVpNQTJPd0tPdV96NVhKQm9xQURNVW5EMGdPbUpWbzBkLUVIZU9GaVZkNHRWUTBtLU51RzZURlZKMUdRaTQ4RlcxMmFNa0cxOTcxU3lTTlRWcVVtdTg2bmFtYw?oc=5"
     },
     {
      "titulo": "Donald Trump issues ‘flee or face invasion’ ultimatum to major island",
@@ -727,24 +607,6 @@
      "fuente": "Bradenton Herald",
      "hora_iso": "2026-12-12T19:36:00+00:00",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxdk44STV0LXQ4VFZoa0pLaU5IajMtYjNlc3RPOF9yMjk3RDY0Ri1XUVplcE03RnVRcW5mdU9KSXV3RHM5ZEk0VndRRkJlV3JxcElxbGpWRndsbWhWb3d3SjI0Z2JZemJvQlJQTXN2U0x1RkNl?oc=5"
-    },
-    {
-     "titulo": "Trump's historic Christmas, New Year's stay at Mar-a-Lago in 2025",
-     "fuente": "The Palm Beach Post",
-     "hora_iso": "2026-12-12T19:36:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaUJoRnBqLWdWeVExTENuckdHSGRZTkM3YnVGZS1SWXhkN0VhbXEwWHJHcFlROTAtYVVacnBJTUtZcDd5blBWRWtrYXB0YzhLNzNxeFNYd2wtZXJWNEQ0N3V2aEc1WW5tWW1yQnQ5aHhKX2JDZHZKODlnaG12V09zaFUwV2dVdmwxUzlIOVk5bldPUmZkS0hTS0tSSlRiNGJYY09DT01FNDJTVENPbmtxYnJBckZFNzBCZUEwYXlIeXBsR2xDZm1pX3dZNUtJUQ?oc=5"
-    },
-    {
-     "titulo": "Venezuelan opposition leader backs Trump admin's 2027 'transition to democracy' timeline",
-     "fuente": "AOL.com",
-     "hora_iso": "2026-12-12T19:30:48+00:00",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOE5HWDMzQW1yS19zNE5iZDJzQ0NtdXdiZWFaUW5CYWVIME1FZk0xZ3BwMVVPNi1lLXZKV1ItSXBSTXJZRW00em5ZU0xjZ2twWDNzNGRiNjRUTkVzN0ViZmZCa0FJU0RXejkzZ3ZtdE8yeW1reXFzampPM2lqV0E4NG1ldGxZVzJBNjdNYg?oc=5"
-    },
-    {
-     "titulo": "Trump mulls toppling Cuban leadership before New Year",
-     "fuente": "Kursiv Media Узбекистан",
-     "hora_iso": "2026-12-12T12:08:19+00:00",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NSTEyS0RHeFpXcGFOYnd3bWhHU3U3dnNsX3VpakxuRzJLOUVwOVJzLUNEeWMydm9wUjZzUXlUTjNvNzBjVDZYa19DTVhRWXB2c0lQZHhyS0FCc2xVYkt6UzkzVTlQek5Pc3lLcWV0TUpYOUltdGtidkZ0RTQ?oc=5"
     }
    ]
   },
@@ -753,19 +615,67 @@
    "evento": "143443",
    "pregunta": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
    "reglas": "This market will resolve to the individual who officially holds the position of the head of state of Venezuela on Dec 31, 2026 at 12 PM ET.\n\nFor the purposes of this market, \"officially holds\" refers to the individual that was formally appointed, confirmed (if confirmation is required), and sworn in as the head of state of Venezuela or otherwise confirmed by official government information as being the head of state of Venezuela. \n\nIf the Venezuelan government does not clearly state who is the head of state, the market will resolve to the individual who is listed as the Head of State by the UN (see: https://www.un.org/dgacm/en/content/protocol/hshgnfa).  \n\nIn the event that more than one official head of state is listed by the Venezuelan  government, this market will resolve to the individual who is listed as having primary status. If no distinction is made, the market will resolve to the individual who first assumed the position. \n\nIf no individual holds the position this market will resolve to “No Head of State”. \n\nThe following do NOT constitute \"officially holding\" the role: nominated, announced, or designated as the head of state of Venezuela but appointment not yet effective; appointed with an effective date after Dec 31, 2026; previously served as the head of state of Venezuela but term has expired, resigned, or been terminated before Dec 31, 2026; serving as the head of state of Venezuela in a consultant, contractor, or unofficial capacity; named as successor or heir ",
-   "precio_si": 0.0415,
-   "bid": 0.041,
-   "ask": 0.042,
-   "volumen24h": 417011.58278699993,
+   "precio_si": 0.055,
+   "bid": 0.054,
+   "ask": 0.056,
+   "volumen24h": 495331.52908300003,
    "fin": "2027-01-01T04:59:00+00:00",
    "tasa": 0.01,
    "url": "https://polymarket.com/event/venezuela-leader-end-of-2026",
    "noticias": [
     {
-     "titulo": "Spain seeks delay to EU vote on Delcy Rodríguez sanctions",
-     "fuente": "www.razonysaber.com",
-     "hora_iso": "2026-12-12T19:39:28+00:00",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkwyRXVpRGpsdTYzMVRsMmJfRDg3QVR4cmxFa1VGV3V6Q00taXVuUTVsY0tjSldBeGgtMUxidWJ5YXYzb1JRVU8yUGk3c0hjUF94NjNVcmtyMmNvZ3YxVUp4R09TNEdBSlZKMUJ3OERLMFhKdDFycFhEbGlLQ08wNmRuR1RhUzBEQVZVY25peGFIN01WX05LZm1xdWpJSmVxRVZFTQ?oc=5"
+     "titulo": "Trump Could Launch War With Cuba Before New Congress Is Sworn In: Report",
+     "fuente": "Antiwar.com",
+     "hora_iso": "2026-12-14T01:14:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkQySDdwY180Z3V1WEZ4WGZqTUU5OU1EN1BEM0JOQmx6SzJMY0FBWWtEWllGd25SMzRrODBUZDJLOXBPTU40YjFMa0JSNk5nbElaWDJzdUtsSWxBWjhUYUZVMUZ3V1BjQVp3VjdoenQzajRsdkpUWkJIcmh1WnRxWElEbWNuX25QejBTd3Y5ZUEycDVOcVBKdTduWFFoaEp6aWF1TnlQTTF3bVJs?oc=5"
+    },
+    {
+     "titulo": "Álvarez de Toledo promises families of political prisoners in Caracas the support of the PP",
+     "fuente": "Demócrata",
+     "hora_iso": "2026-12-13T23:56:28+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV1IwX3ZGMUdPQjdubUtOeFUyRmE2QVNEU1RrSXRHd2drSk5TODlVeEJ5VU1wVnV4UEZmQmF6Wm4wdzhibkJKUWR1RzRVeFNnUHNyckFTWEIxMHVtSDlndDcxRXlaRWk1a0JGQjJsd3haLUZWYjV1S0lIWm5FZUl6VXNZTWxzejBOV1lKSnNJSk04M0k1aDgwYXR5cVQ0NGNQNUZ6Y3FFSU9acUxjd3VicFFIcGpzdFp6cnlldFktV1BqbTE1QUNrdHd6Rk91MUVVczVkcdIB1AFBVV95cUxOV1IwX3ZGMUdPQjdubUtOeFUyRmE2QVNEU1RrSXRHd2drSk5TODlVeEJ5VU1wVnV4UEZmQmF6Wm4wdzhibkJKUWR1RzRVeFNnUHNyckFTWEIxMHVtSDlndDcxRXlaRWk1a0JGQjJsd3haLUZWYjV1S0lIWm5FZUl6VXNZTWxzejBOV1lKSnNJSk04M0k1aDgwYXR5cVQ0NGNQNUZ6Y3FFSU9acUxjd3VicFFIcGpzdFp6cnlldFktV1BqbTE1QUNrdHd6Rk91MUVVczVkcQ?oc=5"
+    },
+    {
+     "titulo": "Spanish Lawmaker Visits Caracas, Calls for 2027 Venezuelan Elections",
+     "fuente": "Wisevoter",
+     "hora_iso": "2026-12-13T20:31:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMjd4QVdpN21FYm9PX0RZaTVDeWo3ek9GOEhMQWwzYkRpclc0WVduT3plbWRPenFZRm1fMTNFMnlFSzI1UkJpUEotelozQk1CTThpeTRlWHZIZjR5OXRyTDl6MkxoMGM4WjctdHFTMWhwdWZ1Q3BHb3ZmUFA0Zmc3TUNNZkFZM3ZyaC1pN0JfRFNQUmRy?oc=5"
+    },
+    {
+     "titulo": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+     "fuente": "The New York Times",
+     "hora_iso": "2026-12-13T20:16:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2k1dDJFZ0h5WHhRNlFhdGpKaE9yWTJWc1VDVU5SVm4tWFBZdkptTmJZMFNIVk1yOVpOUGhuMU11TVpNQTJPd0tPdV96NVhKQm9xQURNVW5EMGdPbUpWbzBkLUVIZU9GaVZkNHRWUTBtLU51RzZURlZKMUdRaTQ4RlcxMmFNa0cxOTcxU3lTTlRWcVVtdTg2bmFtYw?oc=5"
+    },
+    {
+     "titulo": "Spain’s Incoming Government Vows to Bring Down Venezuela’s Chavista Regime",
+     "fuente": "Hungarian Conservative",
+     "hora_iso": "2026-12-13T17:30:28+00:00",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc3ZLb2hsYUwzaGNzNnBiSEZCcnQydVBmZl9nN1dVZ215TW5fd19ESDNYQmc3VE5ZWFV2SFhXdE9uNDBNaUVkVjRvUU1CWkJLSmxMUkFvYkNjWmY2a0dxalBlWXVFMURjWUEyUTZCb3VibzhobTlUdllvMmxUcERxbG9GM2RKbFQzNlJNMXB1ZDdpS0lsYVUzenZvRFpYaVVIY05wOThn?oc=5"
+    },
+    {
+     "titulo": "Trump won’t name a possible successor to Díaz-Canel. Who would choose Cuba’s next president?",
+     "fuente": "Antigua News",
+     "hora_iso": "2026-12-13T09:31:47+00:00",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3RoVmdEel9MOXMtQWprVk1zSXZoSVhsanJ5SDhhcGthWFU2dG83dGprMTh4a2VnbDZOZEp6M2Y0aWpjcks3akZSUGJrZVpfaS01YXdtZDhoYnVBMHpEejZBdVhCa0xsNTlpT3VNY1ZJNUtyZ1lwaWliM3dXbjN5MTZZM0hnODljbTY4ZW9ZUm9vRHdXSHdDWlMwSQ?oc=5"
+    },
+    {
+     "titulo": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches. https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html?utm_source=facebook&utm_medium=social&utm_campaign=dhfacebook&utm_content=app.dashsocial.com%2Fnytimes%2Flibrary%2Fmedia%2F760230702&smid=fb-nytimes",
+     "fuente": "Facebook",
+     "hora_iso": "2026-12-13T07:10:02+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdWUwc0czRFFsaXlYdFJhVklGbUZJY2FKaDZvdFRsWEs0ejkxOHRKQ2NOQTVXLXNDZ1phTW04YjNscHQtVllVSGJJeDVnbGNfd2dTaUNKc05kWHFLOGFCVHNHQWxsc1pMdUoxSlpFbHpMcDc2c0EyMHNKcFVSRnlrdER5UzhlbkFFUTNscHVzVHpRRzctcFJzOENKbGhTNG9ZQi1rRTRwVWVlTnhDRC1VMVVESkp5UERhaUdzZG1EMzI1OGRlZEI2c016MU9pQlQ2YjRxWA?oc=5"
+    },
+    {
+     "titulo": "Donald Trump issues ‘flee or face invasion’ ultimatum to major island",
+     "fuente": "Daily Express",
+     "hora_iso": "2026-12-12T22:03:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOczRvRFJCVzVFR0dzNVFIaFhjN3dYNllTZDM1eVRoZ3FDa1RJSkgxNUEtR3QtdEJ3RUJmb1ZqSUNyTGFkaXRJcmxHTmdzeFcwaVBkTG1RRWlvaGJiY1h0Um1mdkhvb3RCYlZOQnkxUFBGTFdxWlU5UmJzbWZvUnp4NXg2SjRqaVB5TTNzWEpvc0lGRVnSAZgBQVVfeXFMT05LY0d1anpORFRsZ2ZQYmxQZkdvSWl0TUV1UlZic2d6X0x1RG81cFJ1bUY4eHhEZjB3NTVkbkcxa3U0a2pOSDJtWnJreldaYUVFWDlCTk9tUktmVHdSZGVTaTZ3bndQSE80QUt3c29ETjhUaHI5MG1sSlgtWVlpQkpoU1dRanNiRWJTcWZ3WTR4ZzVoSjN2My0?oc=5"
+    },
+    {
+     "titulo": "OPPOSITION RETURNS: After Return of Opposition Leader, Venezuela’s Acting President Says Hopes Dialogue Will Offer Space for All Voices",
+     "fuente": "EnergyNow",
+     "hora_iso": "2026-12-12T19:09:25+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYkRnclVBWE4zYk10WnFLa29YcnF1enJFQU1CeEQ1NElIemg1MTM4a3R1cXh5N0dtUmthakVGTENKMjYxSFdMVEMxc2NhaE5ZMG1mLVZYRjNVeVB4aUxzdHllZEl6SE5PSzEyM0RHb3pCX2o1OEFJeWZoaGV4OGRvNkNUa3JqYjdycElmcDVSRS1uZHV4S3FYem1JNlVyZWJSNkpQbFZPdFFNaUlySFd5cERNel9NQWxabXo2OW55T3I1RGpndXY5b1l0TDFCT1RiNTItUmxJZ1J2dzQ?oc=5"
     },
     {
      "titulo": "Álvarez de Toledo asks in Caracas for an electoral date for Venezuela and to maintain the sanctions",
@@ -780,58 +690,10 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ0VyMkhMYzJFc3VIN2hObXRYaWZRblJod3I0SkYtUVdCdndqYXVwdmtNbHhORzJsMzhWcnA5ZFVlLWl0MDcwTmYyVmdHejIxeGszUWE3NUZfYXdHZWE5ZHViaFhCa1JaS3ZxUHVjZU9YYU9aRDZ3TWUzcjJuVkNMb2hWMWgtWldNdzVPbkFzZlY?oc=5"
     },
     {
-     "titulo": "EU prepares to lift sanctions on Venezuelan interim president Rodriguez",
-     "fuente": "scanx.trade",
-     "hora_iso": "2026-12-12T03:41:59+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd0NPX05iWk9RWU1XOUZtYXJENlRzZWRTNXBrbkFGdXlLZU1YVUNpRFVFa1JlS3VySnhmVnltOFZXMnNqUl9XOXRPYVNWOW5yVXk5TEFCa1NWcGRDeEtCQ2JQeDRLcjVYRzNfLU5qbFBhZlUydmhXdnotaVlaVlh3YUUtOTI0bHJvQzJIdzNJaXlTU0VYZGEyb0dsc0hNdEtaUE1PSE5sbU5qNUVIaGU3UDNyMHRQV0RXTUFJ?oc=5"
-    },
-    {
-     "titulo": "Spanish Standoff Threatens EU Plan To Lift Delcy Rodríguez Sanctions",
-     "fuente": "Eurasia Review",
-     "hora_iso": "2026-12-12T02:16:02+00:00",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbEFDSVdxQVN1ZzBnLWw4b0EwaHZCZW9UQUZuNVJIdXVkcVFEUVowWmc5RVZQQ1hpSHdSTUtwdjUxSlh4Y0RKS2ppdnVSbGlHSlpVdVd6blFwc3Q3UHRqcFNwbmpydGVFN0lXSUVjakRGZ01NYUp5SzRlOWgzVmlzVWpBcy1kb04weTE3Z3ZsYjFkQjZKUmxJRTV3Nkpwa0pmbUNmRUZacGVfWjIt?oc=5"
-    },
-    {
-     "titulo": "Venezuela Enters New Phase of Reconstruction and Dialogue",
-     "fuente": "teleSUR English",
-     "hora_iso": "2026-12-12T01:25:01+00:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3ZXBqNmVHQ0hTUHNWN3BBT2RnMmJwZ3lPY2gyVTZqczJtdHFDeVplanF4NHJUMGF3ZHhDUU5kcVJxMXhMN3dtV1g4cWRVX19JR3JZZ1BqRGFvZjUweDlhWWVMWHNWRHZJdTZ0UXBMX1dQTm1XenNJTEYtaw?oc=5"
-    },
-    {
-     "titulo": "U.S. Controls Venezuela's Oil Revenue Since Maduro Raid, Analysis Finds",
-     "fuente": "Wisevoter",
-     "hora_iso": "2026-12-12T00:36:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmNLc2pCd0E2UXMzaS1NOGkwM0VuejFNZWkzQnJQV2dqdUZPOUVNNmN3aFJOd0F1M0daY0xOMHMtMnJZNGV5ejNBbnQ1QmRuWWNLT0YwdnQ4b01pX25GcWdCMWJsRUQ4ZnBreThRYUNKYjA1cEF0OXNEeUZNc2ktYS04Vnc?oc=5"
-    },
-    {
-     "titulo": "Here’s How the United States Is Ruling Venezuela",
-     "fuente": "The New York Times",
-     "hora_iso": "2026-12-11T23:54:12+00:00",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcnF3M3g0UHNuTGpONXNsWW1VTHhVeWluVFhrS3dXTHhIeG01X0ZNQUMteHNmSi0zRmk2WmdUcHRLSl9qQllzVFR0Y1JDZTR4S2ROdEdDUmhTZ0RfdkRtYkdfaml1Q0hMZEZDVTgxbTY2cHBtaHBxdVpodTF0anJnQUNHdGk5Vjd1ZmtBb2h1em5TRlVCallDUTRUbVhydkNPejVyWg?oc=5"
-    },
-    {
-     "titulo": "OPPOSITION RETURNS: After Return of Opposition Leader, Venezuela’s Acting President Says Hopes Dialogue Will Offer Space for All Voices",
-     "fuente": "EnergyNow.com",
-     "hora_iso": "2026-12-11T23:10:52+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVUI5czZLMzgtRUkzYkhGYjNsRUNVM18zb1FiaFBERlplbVRNSHlDZldibnRzend2cGVoUk83RkhkcG9HOXFCNnJnVVE5V1UyRk1xS3pSdndZN29mUHJWY3U5T3hUR2NVaEtHQXBPQkVTU0k5UGZMdURHdmw2YXFGMmpHZEZXY1BXSmpHcTdYZ0h3ZzNrVWlaNFltWGNkLXhvcXhsODFPUHRYTkN5LWQydDdiSWJ2UjdQNkxFMUthM0hORkt2QXVmQzQtQnVQeDZ5SnlGZzFyMW9RV0Ro?oc=5"
-    },
-    {
-     "titulo": "Spain calls on EU to postpone decision to lift sanctions on Venezuela's Rodriguez",
-     "fuente": "Reuters",
-     "hora_iso": "2026-12-11T22:00:48+00:00",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5zODU4M0N2T3NxMmgzYjhJV0dzVzFiYnNubGx5N1FnUUZIN0JwZE4zbVpHSHpXODdVMFBXcDFuOVFUMThzbUl3eThUY29KbzBvUUFyM3JqczFpeWZFb3BIWUhpWjRwcEJQLTJkalFWd1lrZ0VkaVJZNlk1ZnZId05Ga3dFNmNJTENuUjJEcHEtUmdlWWw5Q3FZZE5SQnVYUkhtMXRDSmZBS0NLVl9Z?oc=5"
-    },
-    {
-     "titulo": "Spain asks EU to postpone vote on lifting sanctions against Delcy Rodríguez — Anadolu",
-     "fuente": "UA.NEWS",
-     "hora_iso": "2026-12-11T20:53:20+00:00",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZVdwbVQyc2JDbzgwSkFaRWZobm9INGFHZnRsTU9EbFd5cDgta1NnWG5qQjEwY2ZkZ0FCTnQ0UEl5c1dha1hQRF9GdmZzaUhiem9nakNEdWtKTTB1Q3VlUURfX1BXUmVEQXdla19YQmtEQmZ1Y0hQa2JYM2xuQktDanhoT203LXgxMk5GQXRuZ2xIX2FKWjF3cTNza0YtMlc2NGNMMnM5THNNRHJBNVZyZzI0TTZyVE1zalVpRjFR?oc=5"
-    },
-    {
-     "titulo": "Spain asks EU to delay vote on lifting sanctions against Venezuela’s acting president",
-     "fuente": "Anadolu Ajansı",
-     "hora_iso": "2026-12-11T19:56:18+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcWpPbk1fdUczUi1OVkVKcHYzTmZhNUR0R0Z5dzRHZk9iMTNHNmx3VnFsWDlqUnJXaWxtUnpjbEh1aXZla3dwQV95QWZaTEp2cFhxTmNNZWYyeFM1NUFDZ1NELVYwLUx6dWVyVHZqSzFLMTB0MHhrNkU1c0dvN2hMdmNVWnRQMDF4SjBzOG1aampjMFJuR01kZjFIbEFMSDYwQ1F3RnBpdUF2enRCbFNWQ0RWWDZ6VTU5UnZ0SE92cENkemc?oc=5"
+     "titulo": "ENERGY & POLITICS: Only Democratic Government Can Provide Stability for Oil Investors, Venezuelan Opposition Leader Machado Says",
+     "fuente": "EnergyNow",
+     "hora_iso": "2026-12-12T06:52:33+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVGxyaHB6bzFZSFBTcGlYT0N4ajdYMjhTVkFlMkZiNUF5WWJ0SjN6dmxxdV9hRTcwS1luWTQ3TzRQa0ZyTTBQOVBldmdBU01iRDNxenJPZWZpVXJhcTVFMGdqZTJ2UjZTZXctR0tmSGJ3ZURoT0FadGZiclowZU9ERF9idXczRWJTRDJ4aV9OSXRfWndVaUc5WldvTmxnUWFDV1lFdlRvaDdRem9kdTk5YUx2UFNJQmRIT2RJRXFBb2wwa09wbjI5T3hDSFNNZHhrMXc3aw?oc=5"
     }
    ]
   },
@@ -840,10 +702,10 @@
    "evento": "143443",
    "pregunta": "Will there be no head of state of Venezuela end of 2026?",
    "reglas": "This market will resolve to the individual who officially holds the position of the head of state of Venezuela on Dec 31, 2026 at 12 PM ET.\n\nFor the purposes of this market, \"officially holds\" refers to the individual that was formally appointed, confirmed (if confirmation is required), and sworn in as the head of state of Venezuela or otherwise confirmed by official government information as being the head of state of Venezuela. \n\nIf the Venezuelan government does not clearly state who is the head of state, the market will resolve to the individual who is listed as the Head of State by the UN (see: https://www.un.org/dgacm/en/content/protocol/hshgnfa).  \n\nIn the event that more than one official head of state is listed by the Venezuelan  government, this market will resolve to the individual who is listed as having primary status. If no distinction is made, the market will resolve to the individual who first assumed the position. \n\nIf no individual holds the position this market will resolve to “No Head of State”. \n\nThe following do NOT constitute \"officially holding\" the role: nominated, announced, or designated as the head of state of Venezuela but appointment not yet effective; appointed with an effective date after Dec 31, 2026; previously served as the head of state of Venezuela but term has expired, resigned, or been terminated before Dec 31, 2026; serving as the head of state of Venezuela in a consultant, contractor, or unofficial capacity; named as successor or heir ",
-   "precio_si": 0.0045,
-   "bid": 0.004,
-   "ask": 0.005,
-   "volumen24h": 417011.58278699993,
+   "precio_si": 0.006,
+   "bid": 0.005,
+   "ask": 0.007,
+   "volumen24h": 495331.52908300003,
    "fin": "2027-01-01T04:59:00+00:00",
    "tasa": 0.01,
    "url": "https://polymarket.com/event/venezuela-leader-end-of-2026",
@@ -853,75 +715,6 @@
      "fuente": "CubaHeadlines",
      "hora_iso": "2026-12-12T05:02:03+00:00",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BQlNyd29GM3JEZ1hxRFlESEpNT2gxZ1FrZnkyU2pXX3Q1dnYzamtoOFpEeXYtekd6MFVfeWNkMHcyc3A3M3loaV9Sd0VfdDZNY1lMQTN2bE0?oc=5"
-    },
-    {
-     "titulo": "A Cuban Coup for the Holidays",
-     "fuente": "The Atlantic",
-     "hora_iso": "2026-12-11T21:49:25+00:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORElWVllNWEVrQlBlYldTSldMOHdoMGZSZUtXd1duajlQcjNJSllac3dxal9RNWZla0JUcEw2Zkl5Z0s0YU8xWm1NdGxpbHVSdEdIN3VaRHNnQ2Q0SFV1c1QtZ0JCN2lJLV9jSkNmaDNFbThIc1FWVldQejVmYlZldHUydWRLcHZJLWlSVHlLcDUtU28?oc=5"
-    },
-    {
-     "titulo": "The United States advances $2.782 billion to formally settle Venezuela’s debt with the BID",
-     "fuente": "Demócrata",
-     "hora_iso": "2026-12-11T19:52:32+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWDVmRFVJZndkYWZCU0JUT3FrNXJvV2hhQUE0SzZSLXVMTTl4MHBNczFOWk94bkZXeWJISl9jS0sySTNjRE9FMHF2UlJ4ekUzbHFUN2VXRnZZVjZaSDlXeHZsdnQzcl9sOEFqNm1TY0dhSkR3amM3YVdFa2gyS1dJNzhvNThjS2oyeW9BTnNaZzlOQTNlMElmTkhZd0pGZ2J2QV9PR2xfOG9hSEsxSXF1eFdhWEttYnY0RXA3ajVSU1lMTFRZSjRIdnFDc3ZMNDVFeXfSAdIBQVVfeXFMUFg1ZkRVSWZ3ZGFmQlNCVE9xazVyb1doYUFBNEs2Ui11TE05eDBwTXMxTlpPeG5GV3liSEpfY0tLMkkzY0RPRTBxdlJSeHpFM2xxVDdlV0Z2WVY2Wkg5V3h2bHZ0M3JfbDhBajZtU2NHYUpEd2pjN2FXRWtoMktXSTc4bzU4Y0tqMnlvQU5zWmc5TkEzZTBJZk5IWXdKRmdidkFfT0dsXzhvYUhLMUlxdXhXYVhLbWJ2NEVwN2o1UlNZTExUWUo0SHZxQ3N2TDQ1RXl3?oc=5"
-    },
-    {
-     "titulo": "The United States advances $2.782 billion to settle on paper the Venezuelan debt with the BID",
-     "fuente": "Demócrata",
-     "hora_iso": "2026-12-11T19:50:31+00:00",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaE9YMDgxZC1nNGdsLXN5d3RsTTc4bUVpTEdBTGxhQzROMUtpdFBHbElqZ1FPM1pkSHZNWjR6VFZFNXdxOXNENTVwV0pXZGtuaTJQcWFaR3V5X1ZsS1lXMFEwdDFRTUY3Y0l3cTd0MUZnSnNMUDF4T1N6dXRIa1RDSGk0Wi1DVXZNaTVNdHNFNWRZRGRYOWFlVFdDbC0xcEthSG1raEFjNU5nZ2pMdDk0NVlWVlB6WUlfV3c3SFk2MXpqR1E4RzNZS0xhaEVkQdIBzgFBVV95cUxOaE9YMDgxZC1nNGdsLXN5d3RsTTc4bUVpTEdBTGxhQzROMUtpdFBHbElqZ1FPM1pkSHZNWjR6VFZFNXdxOXNENTVwV0pXZGtuaTJQcWFaR3V5X1ZsS1lXMFEwdDFRTUY3Y0l3cTd0MUZnSnNMUDF4T1N6dXRIa1RDSGk0Wi1DVXZNaTVNdHNFNWRZRGRYOWFlVFdDbC0xcEthSG1raEFjNU5nZ2pMdDk0NVlWVlB6WUlfV3c3SFk2MXpqR1E4RzNZS0xhaEVkQQ?oc=5"
-    }
-   ]
-  },
-  {
-   "mercado_id": "7687067",
-   "evento": "711714",
-   "pregunta": "Israel x Iran ceasefire continues through December 13?",
-   "reglas": "This market will resolve to \"Yes\" if a state of ceasefire remains in effect between Israel and Iran through the listed date, 11:59 PM Iran Standard Time (IRST). Otherwise this market will resolve to “No”.\n\nA state of ceasefire will be considered to no longer be in effect between Israel and Iran if either Israel or Iran takes a qualifying military action against the other country between market creation and the listed date, 11:59 PM IRST.\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by Israel or Iran, that directly impacts the other country. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted muniti",
-   "precio_si": 0.9965,
-   "bid": 0.996,
-   "ask": 0.997,
-   "volumen24h": 186326.379609,
-   "fin": "2027-01-01T04:59:00+00:00",
-   "tasa": 0.0,
-   "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
-   "noticias": [
-    {
-     "titulo": "Eisenkot announces Israeli inquiry into Oct. 7 security failures, and other Mideast news",
-     "fuente": "WHEC.com",
-     "hora_iso": "2026-12-13T15:04:03+00:00",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeC1WTHVsLUxMdDR4ZEdPTXItYUM1WnQtOVU3cE9Kamt3M3JsZG5xRzZhMXRramlsNUlpTGxiUW5veXVWd2dmYmhOSkYxRmlnSURLaUZVOUtHS2FvdWczSHA3bnI4eGstaUdPamdINWFFckp0R2l4dDd1bzB5dTFNaV9UMU5jb1IwcVEtc2YtRzZsMmx3TW5fVWgwQlA2THljdVJfOVFPSnhSSEYwRFVLWE55c2sxTmhIWFdfcA?oc=5"
-    },
-    {
-     "titulo": "Eisenkot orders continuation of Netanyahu’s ‘assassination policy’ in Gaza: Report",
-     "fuente": "Middle East Monitor",
-     "hora_iso": "2026-12-12T18:21:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMHlPRzBfd2lLWUJaWms5dEx5NkFkYnFiLUk2VWRodWpzdko1ZERpazdFbWdUM1dtQ2RKZGtzX0tFSkswZ0VYc05kdENHV1l2QTg5dHBFR0V5V1NIMHNlS0Z0RHlJYkdqeVQybVRaVHF3YjFOS0dPNFBvcVlTTFVZb183UnZVTDlMUHlFaFFUemswOUNHRlRwNjNZQU5qSVd3aFN3Z1R6cXpaUm1nakJ0QjhzdldKZWc2QVc3NEVDSdIBxAFBVV95cUxQU2pnSzRvcG0yY2RaM0pUaGpTcXNtV0RnaDRLYTI0Nl9JXzRCNVJXZVBrTXhmdm9iU2RheGNJR1lMMTl6TWtxR3hmZFZCenpVWUlOaUZkbVBRVmZQYWRmUk5LSkNCOGJMYUFtTVlRb2xPQ0NDV2JqYlBxREs1TUE2ZVhRQ21COGp1bm1IWWhTcjd6RXNBWWctc1V0NU5TRFRHZFRNRjA0Q0xLdnY1dENuNTh6UkNRQmVUeFFwVTZNR3ZMMFVf?oc=5"
-    },
-    {
-     "titulo": "69 of the most stupid things Donald Trump has ever said",
-     "fuente": "Indy100",
-     "hora_iso": "2026-12-12T08:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOakc5RXdJdERhbGVIZ0R5OVkxQk1kV1NCWHlnME9ZTjQxVndfNHN1Sk1NOU9kQkNaZmVoWWtBa1hoVHBmOWg5WWIzeWNhRndwT1JQUXBKTnhHdTVQRFJSUTU3ZkpPZjM5aXd5bDlmb3RSRnJqd3oxYl9naGJXZERMd1QwbkNJRlpLNlBkbGhiR0E?oc=5"
-    },
-    {
-     "titulo": "Trump Says Putin Agrees to Holiday Ceasefire in Ukraine Amid Iran US Tensions |11AM HEADLINES 12 Dec",
-     "fuente": "Aaj English TV",
-     "hora_iso": "2026-12-12T07:37:02+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUmw5RHNxY2pSZlQ1N0tZd2NUbXZQS3V1UmxBeUs2N3d5OGxxakVLdEtnVFh6VWUzcm9rRkk5N29xNUxseTBUZ0pqSVNGNFB5YVNqRHVwWlpkdDRVdGVsTXBTSnRMSE43V0tobGZIYlEyamNubWlFVWFJRjNXRHFHcWUyZUhCVmNudUUyR2NibGdXdkdGeU5hMHhTUlRMYm52amQ1aWNwdTdXLXc4eUtBN25PS2p2c1ZaUVJvWXdqSWwySFJVaVd0NFhfY1R0aFBMdnU40gFTQVVfeXFMTzFENFdNanRTdFI3a2VDVWpZeEtObWpLYlNOdS1ZUUtrUzFYS014aWxiVnFuREJxVmpWbzFRZks4Y0dDeS1OQ3FyQUJIZ1VrT2tiRDg?oc=5"
-    },
-    {
-     "titulo": "Netanyahu on Iran: ईरानी लोगों तक पहुंचे नेतन्याहू, पाकिस्तान को भी घेरा, भारत हैरान! Part 4",
-     "fuente": "Facebook",
-     "hora_iso": "2026-12-11T18:30:45+00:00",
-     "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxNdlNxRU1DT0dtUFJpcnh6RUFMRTVyUGNKQTY3VkNJRzUzSUFGMnhYX1ZVMURHQ2t6STh3VmU0MUZDTWw2enV5RDVTZ0NkSGJJem9TS0toUVdQZnZYa0ZVRUw0YTMyS2VlTWFRSElFSml6N195LUhORGplUW1xRlR1UF9lY2ozYm1kdFVSM2hEQXhaSFlpMmh0VF9MNTYwaDE4dEE4NDl0ajVQUnJ1V21JcExIdDFLLVozWkRMZUNmM2JQWEY3RlFWZ1lLWGV0eHZsSTJWN2tKakFTSEN0VU11dDgtUzhCMWhaWnVKN3JBY1hVclhnc0RxUjFNaWtRTlFfTnkyLS1FTWdYOXc0NjBETmJNaGpOVEpfUENkWThJV1pHNVFnTDIxdzdWZmJ5djJPTjhPUndsWUl2UUdTcm1EcExHXzY3ZVZtWDVYTzNZTXVWNEp3MTJhUHRVbVRnc0VobzlaYTBIVFFBa21kUVpBVFJ4U1owVk05NVJEMnl3dXotakxOalpFQ0JmelQzcjdpQmpRcldFR1ZLcXk1YW9jOUo1Y3VlOXRtYW1zbzI3LVBueGljQk9LR1BPVUJkU2IxY1p0WjFYai1ZUF9SSGhTN2xVTXpFUlo2aWlLSXM5Q0Nmbi1PR0VGVlltc2doR0xfUGt2NlVaaklXSUlfMlVqalo2VEh5ZUFRRE4xNG5TNjdvbUYtU0dDbWg3cVJScHNuQmJ4bE53VGdlaHJrOVpKRFdmdFpPT0dOdDV6dVdLc2FvQVRvOHprZUZXODlycjlhUDBrVTY1MlppTVNqR2JwakU5VVJoMUpZNmhsUG9EQnBoTU8tSmE3em1XU0Qwb0lCSFpzeGx2dDZ2MzJEd0tDVlBzM01mbFRKVWZJZzhzTENyNzY0c1JlWlVlTHdwV3VsbTAzNUs1SXpVTXJZMjREWUJlZUNvTkRFZVdVOUdaaUJFZXdfRUNmSjExOFBVdDN4QVRaZUEyU2lqNHJMblVfbGREOTg1SWVVa3VIQ2xSNFhlVTZmR3pn?oc=5"
-    },
-    {
-     "titulo": "Europe Tonight: Trump’s Miami G20 gamble as Israel’s new PM eyes an EU reset",
-     "fuente": "Newswav",
-     "hora_iso": "2026-12-11T17:01:46+00:00",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcmRRbmo2ZnhUb05SUVFFOFVxNlFDMmtHYjI5OXVkNXNKZ0ZzS2VYYkxaN21IRTdpbmdZN0hMNGRfWVU0MThmRmxOZWNLYUZncy1sNE9ObENZZzFoaXR1TmZJS0RpbjlQWjZ1QnY1eURXQTExemV0VzIyRUt1MGhlSk1xREZqalNxd2JCRlZRVzEycV9jZTFodlJaU3FLNk5VU3JsWmdYbmVCWEhsOUVVM3J6QTA?oc=5"
     }
    ]
   },
@@ -930,18 +723,24 @@
    "evento": "711714",
    "pregunta": "Israel x Iran ceasefire continues through December 15?",
    "reglas": "This market will resolve to \"Yes\" if a state of ceasefire remains in effect between Israel and Iran through the listed date, 11:59 PM Iran Standard Time (IRST). Otherwise this market will resolve to “No”. \n\nA state of ceasefire will be considered to no longer be in effect between Israel and Iran if either Israel or Iran takes a qualifying military action against the other country between market creation and the listed date, 11:59 PM IRST.\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by Israel or Iran, that directly impacts the other country. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted munit",
-   "precio_si": 0.9925,
-   "bid": 0.992,
+   "precio_si": 0.992,
+   "bid": 0.991,
    "ask": 0.993,
-   "volumen24h": 186326.379609,
+   "volumen24h": 376242.31148000003,
    "fin": "2027-01-01T04:59:00+00:00",
    "tasa": 0.0,
    "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "noticias": [
     {
+     "titulo": "Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes",
+     "fuente": "AOL.com",
+     "hora_iso": "2026-12-13T15:44:34+00:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQU1IQ0ZPME1JX3lxQTBIUGVxZmRhai1PQmVkQ0xhVjh3Vl9Xdzl5eHN0Rkt2NzBEMWZTdlQ0d3pCbDQ1WXVuWkFxRjdrUVIxQ2RRclFWZjNPNjR0OTZiWjJBRFhwX3RMZEdpOHJCSEZYYWZuOExCM3ByWWRkWGlsVHk1YjU?oc=5"
+    },
+    {
      "titulo": "Eisenkot announces Israeli inquiry into Oct. 7 security failures, and other Mideast news",
      "fuente": "WHEC.com",
-     "hora_iso": "2026-12-13T15:04:03+00:00",
+     "hora_iso": "2026-12-13T00:04:03+00:00",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeC1WTHVsLUxMdDR4ZEdPTXItYUM1WnQtOVU3cE9Kamt3M3JsZG5xRzZhMXRramlsNUlpTGxiUW5veXVWd2dmYmhOSkYxRmlnSURLaUZVOUtHS2FvdWczSHA3bnI4eGstaUdPamdINWFFckp0R2l4dDd1bzB5dTFNaV9UMU5jb1IwcVEtc2YtRzZsMmx3TW5fVWgwQlA2THljdVJfOVFPSnhSSEYwRFVLWE55c2sxTmhIWFdfcA?oc=5"
     },
     {
@@ -955,44 +754,32 @@
      "fuente": "Indy100",
      "hora_iso": "2026-12-12T08:00:00+00:00",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOakc5RXdJdERhbGVIZ0R5OVkxQk1kV1NCWHlnME9ZTjQxVndfNHN1Sk1NOU9kQkNaZmVoWWtBa1hoVHBmOWg5WWIzeWNhRndwT1JQUXBKTnhHdTVQRFJSUTU3ZkpPZjM5aXd5bDlmb3RSRnJqd3oxYl9naGJXZERMd1QwbkNJRlpLNlBkbGhiR0E?oc=5"
-    },
-    {
-     "titulo": "Trump Says Putin Agrees to Holiday Ceasefire in Ukraine Amid Iran US Tensions |11AM HEADLINES 12 Dec",
-     "fuente": "Aaj English TV",
-     "hora_iso": "2026-12-12T07:37:02+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUmw5RHNxY2pSZlQ1N0tZd2NUbXZQS3V1UmxBeUs2N3d5OGxxakVLdEtnVFh6VWUzcm9rRkk5N29xNUxseTBUZ0pqSVNGNFB5YVNqRHVwWlpkdDRVdGVsTXBTSnRMSE43V0tobGZIYlEyamNubWlFVWFJRjNXRHFHcWUyZUhCVmNudUUyR2NibGdXdkdGeU5hMHhTUlRMYm52amQ1aWNwdTdXLXc4eUtBN25PS2p2c1ZaUVJvWXdqSWwySFJVaVd0NFhfY1R0aFBMdnU40gFTQVVfeXFMTzFENFdNanRTdFI3a2VDVWpZeEtObWpLYlNOdS1ZUUtrUzFYS014aWxiVnFuREJxVmpWbzFRZks4Y0dDeS1OQ3FyQUJIZ1VrT2tiRDg?oc=5"
-    },
-    {
-     "titulo": "Netanyahu on Iran: ईरानी लोगों तक पहुंचे नेतन्याहू, पाकिस्तान को भी घेरा, भारत हैरान! Part 4",
-     "fuente": "Facebook",
-     "hora_iso": "2026-12-11T18:30:45+00:00",
-     "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxNdlNxRU1DT0dtUFJpcnh6RUFMRTVyUGNKQTY3VkNJRzUzSUFGMnhYX1ZVMURHQ2t6STh3VmU0MUZDTWw2enV5RDVTZ0NkSGJJem9TS0toUVdQZnZYa0ZVRUw0YTMyS2VlTWFRSElFSml6N195LUhORGplUW1xRlR1UF9lY2ozYm1kdFVSM2hEQXhaSFlpMmh0VF9MNTYwaDE4dEE4NDl0ajVQUnJ1V21JcExIdDFLLVozWkRMZUNmM2JQWEY3RlFWZ1lLWGV0eHZsSTJWN2tKakFTSEN0VU11dDgtUzhCMWhaWnVKN3JBY1hVclhnc0RxUjFNaWtRTlFfTnkyLS1FTWdYOXc0NjBETmJNaGpOVEpfUENkWThJV1pHNVFnTDIxdzdWZmJ5djJPTjhPUndsWUl2UUdTcm1EcExHXzY3ZVZtWDVYTzNZTXVWNEp3MTJhUHRVbVRnc0VobzlaYTBIVFFBa21kUVpBVFJ4U1owVk05NVJEMnl3dXotakxOalpFQ0JmelQzcjdpQmpRcldFR1ZLcXk1YW9jOUo1Y3VlOXRtYW1zbzI3LVBueGljQk9LR1BPVUJkU2IxY1p0WjFYai1ZUF9SSGhTN2xVTXpFUlo2aWlLSXM5Q0Nmbi1PR0VGVlltc2doR0xfUGt2NlVaaklXSUlfMlVqalo2VEh5ZUFRRE4xNG5TNjdvbUYtU0dDbWg3cVJScHNuQmJ4bE53VGdlaHJrOVpKRFdmdFpPT0dOdDV6dVdLc2FvQVRvOHprZUZXODlycjlhUDBrVTY1MlppTVNqR2JwakU5VVJoMUpZNmhsUG9EQnBoTU8tSmE3em1XU0Qwb0lCSFpzeGx2dDZ2MzJEd0tDVlBzM01mbFRKVWZJZzhzTENyNzY0c1JlWlVlTHdwV3VsbTAzNUs1SXpVTXJZMjREWUJlZUNvTkRFZVdVOUdaaUJFZXdfRUNmSjExOFBVdDN4QVRaZUEyU2lqNHJMblVfbGREOTg1SWVVa3VIQ2xSNFhlVTZmR3pn?oc=5"
-    },
-    {
-     "titulo": "Europe Tonight: Trump’s Miami G20 gamble as Israel’s new PM eyes an EU reset",
-     "fuente": "Newswav",
-     "hora_iso": "2026-12-11T17:01:46+00:00",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcmRRbmo2ZnhUb05SUVFFOFVxNlFDMmtHYjI5OXVkNXNKZ0ZzS2VYYkxaN21IRTdpbmdZN0hMNGRfWVU0MThmRmxOZWNLYUZncy1sNE9ObENZZzFoaXR1TmZJS0RpbjlQWjZ1QnY1eURXQTExemV0VzIyRUt1MGhlSk1xREZqalNxd2JCRlZRVzEycV9jZTFodlJaU3FLNk5VU3JsWmdYbmVCWEhsOUVVM3J6QTA?oc=5"
     }
    ]
   },
   {
-   "mercado_id": "7796170",
+   "mercado_id": "7796173",
    "evento": "711714",
-   "pregunta": "Israel x Iran ceasefire continues through December 17?",
+   "pregunta": "Israel x Iran ceasefire continues through December 16?",
    "reglas": "This market will resolve to \"Yes\" if a state of ceasefire remains in effect between Israel and Iran through the listed date, 11:59 PM Iran Standard Time (IRST). Otherwise this market will resolve to “No”.\n\nA state of ceasefire will be considered to no longer be in effect between Israel and Iran if either Israel or Iran takes a qualifying military action against the other country between market creation and the listed date, 11:59 PM IRST.\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by Israel or Iran, that directly impacts the other country. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted muniti",
-   "precio_si": 0.9825,
-   "bid": 0.975,
-   "ask": 0.99,
-   "volumen24h": 186326.379609,
+   "precio_si": 0.987,
+   "bid": 0.981,
+   "ask": 0.993,
+   "volumen24h": 376242.31148000003,
    "fin": "2027-01-01T04:59:00+00:00",
    "tasa": 0.0,
    "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "noticias": [
     {
+     "titulo": "Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes",
+     "fuente": "AOL.com",
+     "hora_iso": "2026-12-13T15:44:34+00:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQU1IQ0ZPME1JX3lxQTBIUGVxZmRhai1PQmVkQ0xhVjh3Vl9Xdzl5eHN0Rkt2NzBEMWZTdlQ0d3pCbDQ1WXVuWkFxRjdrUVIxQ2RRclFWZjNPNjR0OTZiWjJBRFhwX3RMZEdpOHJCSEZYYWZuOExCM3ByWWRkWGlsVHk1YjU?oc=5"
+    },
+    {
      "titulo": "Eisenkot announces Israeli inquiry into Oct. 7 security failures, and other Mideast news",
      "fuente": "WHEC.com",
-     "hora_iso": "2026-12-13T15:04:03+00:00",
+     "hora_iso": "2026-12-13T00:04:03+00:00",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeC1WTHVsLUxMdDR4ZEdPTXItYUM1WnQtOVU3cE9Kamt3M3JsZG5xRzZhMXRramlsNUlpTGxiUW5veXVWd2dmYmhOSkYxRmlnSURLaUZVOUtHS2FvdWczSHA3bnI4eGstaUdPamdINWFFckp0R2l4dDd1bzB5dTFNaV9UMU5jb1IwcVEtc2YtRzZsMmx3TW5fVWgwQlA2THljdVJfOVFPSnhSSEYwRFVLWE55c2sxTmhIWFdfcA?oc=5"
     },
     {
@@ -1006,45 +793,198 @@
      "fuente": "Indy100",
      "hora_iso": "2026-12-12T08:00:00+00:00",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOakc5RXdJdERhbGVIZ0R5OVkxQk1kV1NCWHlnME9ZTjQxVndfNHN1Sk1NOU9kQkNaZmVoWWtBa1hoVHBmOWg5WWIzeWNhRndwT1JQUXBKTnhHdTVQRFJSUTU3ZkpPZjM5aXd5bDlmb3RSRnJqd3oxYl9naGJXZERMd1QwbkNJRlpLNlBkbGhiR0E?oc=5"
-    },
-    {
-     "titulo": "Trump Says Putin Agrees to Holiday Ceasefire in Ukraine Amid Iran US Tensions |11AM HEADLINES 12 Dec",
-     "fuente": "Aaj English TV",
-     "hora_iso": "2026-12-12T07:37:02+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUmw5RHNxY2pSZlQ1N0tZd2NUbXZQS3V1UmxBeUs2N3d5OGxxakVLdEtnVFh6VWUzcm9rRkk5N29xNUxseTBUZ0pqSVNGNFB5YVNqRHVwWlpkdDRVdGVsTXBTSnRMSE43V0tobGZIYlEyamNubWlFVWFJRjNXRHFHcWUyZUhCVmNudUUyR2NibGdXdkdGeU5hMHhTUlRMYm52amQ1aWNwdTdXLXc4eUtBN25PS2p2c1ZaUVJvWXdqSWwySFJVaVd0NFhfY1R0aFBMdnU40gFTQVVfeXFMTzFENFdNanRTdFI3a2VDVWpZeEtObWpLYlNOdS1ZUUtrUzFYS014aWxiVnFuREJxVmpWbzFRZks4Y0dDeS1OQ3FyQUJIZ1VrT2tiRDg?oc=5"
-    },
-    {
-     "titulo": "Netanyahu on Iran: ईरानी लोगों तक पहुंचे नेतन्याहू, पाकिस्तान को भी घेरा, भारत हैरान! Part 4",
-     "fuente": "Facebook",
-     "hora_iso": "2026-12-11T18:30:45+00:00",
-     "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxNdlNxRU1DT0dtUFJpcnh6RUFMRTVyUGNKQTY3VkNJRzUzSUFGMnhYX1ZVMURHQ2t6STh3VmU0MUZDTWw2enV5RDVTZ0NkSGJJem9TS0toUVdQZnZYa0ZVRUw0YTMyS2VlTWFRSElFSml6N195LUhORGplUW1xRlR1UF9lY2ozYm1kdFVSM2hEQXhaSFlpMmh0VF9MNTYwaDE4dEE4NDl0ajVQUnJ1V21JcExIdDFLLVozWkRMZUNmM2JQWEY3RlFWZ1lLWGV0eHZsSTJWN2tKakFTSEN0VU11dDgtUzhCMWhaWnVKN3JBY1hVclhnc0RxUjFNaWtRTlFfTnkyLS1FTWdYOXc0NjBETmJNaGpOVEpfUENkWThJV1pHNVFnTDIxdzdWZmJ5djJPTjhPUndsWUl2UUdTcm1EcExHXzY3ZVZtWDVYTzNZTXVWNEp3MTJhUHRVbVRnc0VobzlaYTBIVFFBa21kUVpBVFJ4U1owVk05NVJEMnl3dXotakxOalpFQ0JmelQzcjdpQmpRcldFR1ZLcXk1YW9jOUo1Y3VlOXRtYW1zbzI3LVBueGljQk9LR1BPVUJkU2IxY1p0WjFYai1ZUF9SSGhTN2xVTXpFUlo2aWlLSXM5Q0Nmbi1PR0VGVlltc2doR0xfUGt2NlVaaklXSUlfMlVqalo2VEh5ZUFRRE4xNG5TNjdvbUYtU0dDbWg3cVJScHNuQmJ4bE53VGdlaHJrOVpKRFdmdFpPT0dOdDV6dVdLc2FvQVRvOHprZUZXODlycjlhUDBrVTY1MlppTVNqR2JwakU5VVJoMUpZNmhsUG9EQnBoTU8tSmE3em1XU0Qwb0lCSFpzeGx2dDZ2MzJEd0tDVlBzM01mbFRKVWZJZzhzTENyNzY0c1JlWlVlTHdwV3VsbTAzNUs1SXpVTXJZMjREWUJlZUNvTkRFZVdVOUdaaUJFZXdfRUNmSjExOFBVdDN4QVRaZUEyU2lqNHJMblVfbGREOTg1SWVVa3VIQ2xSNFhlVTZmR3pn?oc=5"
-    },
-    {
-     "titulo": "Europe Tonight: Trump’s Miami G20 gamble as Israel’s new PM eyes an EU reset",
-     "fuente": "Newswav",
-     "hora_iso": "2026-12-11T17:01:46+00:00",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcmRRbmo2ZnhUb05SUVFFOFVxNlFDMmtHYjI5OXVkNXNKZ0ZzS2VYYkxaN21IRTdpbmdZN0hMNGRfWVU0MThmRmxOZWNLYUZncy1sNE9ObENZZzFoaXR1TmZJS0RpbjlQWjZ1QnY1eURXQTExemV0VzIyRUt1MGhlSk1xREZqalNxd2JCRlZRVzEycV9jZTFodlJaU3FLNk5VU3JsWmdYbmVCWEhsOUVVM3J6QTA?oc=5"
     }
    ]
   },
   {
-   "mercado_id": "2853074",
-   "evento": "276527",
-   "pregunta": "Bab el-Mandeb Strait effectively closed by December 31?",
-   "reglas": "This market will resolve to “Yes” if IMF PortWatch publishes a 7-day moving average of transit calls (“Arrivals of Ships”) for the Bab el-Mandeb Strait less than or equal to 10 for any date between market creation and the listed date. Otherwise, this market will resolve to “No”.\n\nThis market will resolve as soon as IMF PortWatch publishes a 7-day moving average of transit calls for the Bab el-Mandeb Strait equal to or below 10, or once data has been published for the listed date and no such value has been published.\n\nIf no data has been published for the listed date within 14 calendar days (ET) after that date, this market will resolve based on the data published up to that point.\n\nRevisions to previously published data points made before data has been published for the listed date will be considered; however, they will not disqualify a previously published data point from qualifying. Revisions made after data has been published for the listed date will not be considered.\n\nThe resolution source for this market will be IMF PortWatch, specifically the “Arrivals of Ships” data published for the Bab el-Mandeb Strait at https://portwatch.imf.org/pages/6b1814d64903461b98144a6cc25eb79c.",
-   "precio_si": 0.0035,
-   "bid": 0.003,
-   "ask": 0.004,
-   "volumen24h": 151073.961905,
+   "mercado_id": "7485804",
+   "evento": "711714",
+   "pregunta": "Israel x Iran ceasefire continues through December 18?",
+   "reglas": "This market will resolve to \"Yes\" if a state of ceasefire remains in effect between Israel and Iran through the listed date, 11:59 PM Iran Standard Time (IRST). Otherwise this market will resolve to “No”.\n\nA state of ceasefire will be considered to no longer be in effect between Israel and Iran if either Israel or Iran takes a qualifying military action against the other country between market creation and the listed date, 11:59 PM IRST.\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by Israel or Iran, that directly impacts the other country. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted muniti",
+   "precio_si": 0.9855,
+   "bid": 0.983,
+   "ask": 0.988,
+   "volumen24h": 376242.31148000003,
    "fin": "2027-01-01T04:59:00+00:00",
    "tasa": 0.0,
-   "url": "https://polymarket.com/event/bab-el-mandeb-strait-effectively-closed-by",
+   "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "noticias": [
     {
-     "titulo": "India-Canada trade pact to gauge effectiveness of strategic realignment",
-     "fuente": "FlipItMoney",
-     "hora_iso": "2026-12-13T11:31:29+00:00",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOczdZX0RkOG02SlZKOURxNEJkWkZvc3hUMF94TUdmak5BY2R0bk1UU0ZUTy1IeDFJY2FWWjBZSHJaSmtTUFRHUVU3cS14OFc0YzF6UnRhaHlqZ0FkU2FmeG1PcnZRbFRHdFBKa2FadzU4X0JWN1ZpVFZaNTlEdkw4TE12SWRCSnBTOUFqYThKSE9oUm9tS3R0VG9fOTZwNU0?oc=5"
+     "titulo": "Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes",
+     "fuente": "AOL.com",
+     "hora_iso": "2026-12-13T15:44:34+00:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQU1IQ0ZPME1JX3lxQTBIUGVxZmRhai1PQmVkQ0xhVjh3Vl9Xdzl5eHN0Rkt2NzBEMWZTdlQ0d3pCbDQ1WXVuWkFxRjdrUVIxQ2RRclFWZjNPNjR0OTZiWjJBRFhwX3RMZEdpOHJCSEZYYWZuOExCM3ByWWRkWGlsVHk1YjU?oc=5"
+    },
+    {
+     "titulo": "Eisenkot announces Israeli inquiry into Oct. 7 security failures, and other Mideast news",
+     "fuente": "WHEC.com",
+     "hora_iso": "2026-12-13T00:04:03+00:00",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeC1WTHVsLUxMdDR4ZEdPTXItYUM1WnQtOVU3cE9Kamt3M3JsZG5xRzZhMXRramlsNUlpTGxiUW5veXVWd2dmYmhOSkYxRmlnSURLaUZVOUtHS2FvdWczSHA3bnI4eGstaUdPamdINWFFckp0R2l4dDd1bzB5dTFNaV9UMU5jb1IwcVEtc2YtRzZsMmx3TW5fVWgwQlA2THljdVJfOVFPSnhSSEYwRFVLWE55c2sxTmhIWFdfcA?oc=5"
+    },
+    {
+     "titulo": "Eisenkot orders continuation of Netanyahu’s ‘assassination policy’ in Gaza: Report",
+     "fuente": "Middle East Monitor",
+     "hora_iso": "2026-12-12T18:21:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMHlPRzBfd2lLWUJaWms5dEx5NkFkYnFiLUk2VWRodWpzdko1ZERpazdFbWdUM1dtQ2RKZGtzX0tFSkswZ0VYc05kdENHV1l2QTg5dHBFR0V5V1NIMHNlS0Z0RHlJYkdqeVQybVRaVHF3YjFOS0dPNFBvcVlTTFVZb183UnZVTDlMUHlFaFFUemswOUNHRlRwNjNZQU5qSVd3aFN3Z1R6cXpaUm1nakJ0QjhzdldKZWc2QVc3NEVDSdIBxAFBVV95cUxQU2pnSzRvcG0yY2RaM0pUaGpTcXNtV0RnaDRLYTI0Nl9JXzRCNVJXZVBrTXhmdm9iU2RheGNJR1lMMTl6TWtxR3hmZFZCenpVWUlOaUZkbVBRVmZQYWRmUk5LSkNCOGJMYUFtTVlRb2xPQ0NDV2JqYlBxREs1TUE2ZVhRQ21COGp1bm1IWWhTcjd6RXNBWWctc1V0NU5TRFRHZFRNRjA0Q0xLdnY1dENuNTh6UkNRQmVUeFFwVTZNR3ZMMFVf?oc=5"
+    },
+    {
+     "titulo": "69 of the most stupid things Donald Trump has ever said",
+     "fuente": "Indy100",
+     "hora_iso": "2026-12-12T08:00:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOakc5RXdJdERhbGVIZ0R5OVkxQk1kV1NCWHlnME9ZTjQxVndfNHN1Sk1NOU9kQkNaZmVoWWtBa1hoVHBmOWg5WWIzeWNhRndwT1JQUXBKTnhHdTVQRFJSUTU3ZkpPZjM5aXd5bDlmb3RSRnJqd3oxYl9naGJXZERMd1QwbkNJRlpLNlBkbGhiR0E?oc=5"
+    }
+   ]
+  },
+  {
+   "mercado_id": "3128768",
+   "evento": "634802",
+   "pregunta": "Iran full airspace closure by December 31?",
+   "reglas": "This market will resolve to “Yes” if Iran initiates a general closure of its airspace, that is not solely due to weather conditions, between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nA “general closure” refers to a cancellation or suspension of aviation which is generally applicable to all commercial flights transiting Iranian airspace (“Tehran FIR”). A qualifying closure must apply generally to all of Iran or the Tehran FIR; limited cancellations, delays, or partial closures will not qualify. A closure which applies generally to commercial aviation across Iranian airspace, with limited exceptions for certain categories of flights, however, will qualify (e.g. exceptions for certain flights pre-approved by the Iranian Civil Aviation Authority may be permitted).\n\nQualifying previous examples include the February 28, 2026 total closure of Iranian airspace (https://www.iranintl.com/en/202602289115) and the January 2026 total closure of Iranian airspace except to international flights with express governmental permission (https://www.reuters.com/world/middle-east/iran-shuts-airspace-most-flights-flightradar24-says-2026-01-14/). Non-qualifying examples include the January 27, 2026 partial closure of Iranian airspace around the Strait of Hormuz (https://www.aa.com.tr/en/middle-east/iran-issues-airspace-notice-for-military-drills-near-strait-of-hormuz/3812508), the April 2024 closure of Iran’s western airspace (https://www.reut",
+   "precio_si": 0.24,
+   "bid": 0.23,
+   "ask": 0.25,
+   "volumen24h": 250759.977817,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "tasa": 0.0,
+   "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
+   "noticias": [
+    {
+     "titulo": "Middle East latest: Iran's IRGC claims five tankers hit by naval mines in Strait of Hormuz",
+     "fuente": "The National",
+     "hora_iso": "2026-12-13T18:26:10+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTllGQy1ydTI2LTB2aFlLSGRFZnJiMVkzelJnVHQxajhYdURfTHpVTmU4UXNuam5RZUU2SXlCTUJVWWJuWWRTM09BSDdmalRQYlRJdGo2eDRsaW5UbEJiQlRBcnlVdVNwM3dDWS1mTXhjbjFVelo0cmZ6aEJDRGdRaG0zMVZ1akxqcFE?oc=5"
+    },
+    {
+     "titulo": "Bypassing the Middle East: aircraft flew an extra 73.3 million kilometres to avoid closed airspace",
+     "fuente": "Air Journal",
+     "hora_iso": "2026-12-13T14:00:42+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVV9tZ3RYVnFwc2RTVUFtU2xKSWcya2xCZjhLSlVmWWxpaXpZb3BGdTItYW9lVm9qR2VpTEFFSm9xZXpKbkZ3cGJuVXZ4TXRPTk5lRk1XZEh6MkowQkNjS1hteGhWaXpOcEplUG5iaXRmeDNwcTVDZjNKR2RHYkVPbTl5MjdJcVU3MDBmbGxZYXBvN1E1OXFhVU93MkVWVzZBXzgwaVpZMi1SaXllMEowQnBWRlBpV2ZVZEVaZThhVUZTMWYxRjdsRUtwSTB2MVUyMl9iTWpZSTY4MFpEZDVuazByeGlydw?oc=5"
+    },
+    {
+     "titulo": "Gas supply cut to Iran's largest shopping mall amid shortages",
+     "fuente": "Khaleej Times",
+     "hora_iso": "2026-12-13T09:58:49+00:00",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQazc1X3ZXVUFfbDlGcWZ1SU1KejZTQmZGdlc2dlRfTmoxdU1rOVdxV2JMZGNFdkNnZUYzT3ViWE90NF85OW4yZjR5czhmRjloNG5DTU51eVhGYmpUX0hnclZoU1ZkdHlsWW9vUmFkeVJmRE1QTEVFVUhPN1lwQnpFZmZwcUlyak5WTWN0ZEhWVEQzLWxOTUHSAZ4BQVVfeXFMTVI5ZElDcktMckoxU1JFR1lHOXFjZTdYOENZOVF2ZEVaME00WUhLbllNbE9jaWNuVV9CMWpMbHNqRkM1WlJJRVBUVUxRUjJNWDV3aWdPRDhmdUhHTEpKSWM4NkpCbm8yYmZkWHNWVzhKT2FGR0RIU0hRUG1NYXlrclZpdHVleFlmc2ZFUDNIME1kOE1PaVh2SVNsNHJTc2c?oc=5"
+    },
+    {
+     "titulo": "Iran's Revolutionary Guards claim downing of US military drone south of Bushehr",
+     "fuente": "The Express Tribune",
+     "hora_iso": "2026-12-13T07:12:46+00:00",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOXptald3UDVwSGJ4c1lNY3lOeFVvTjJCM0ZHRk9UWFBUbEwzaGRMXzZRNkRBeTJTLWRUTWY0ZExhUHVvZzlDYlZxV1BNZDlBVGRpd3JlWWhudHNXR0JFOXhucE5QX0VGNV93Rl90aFI1QXZWTWs1Y0pFNGhqMGI3YVpZRG9BRnVER1dqbDRCdi11VEZCNWQ5bEJIdTRMTUhXZnphekp0eFlCSDBQX1BjbFIwR1Bjdjg?oc=5"
+    },
+    {
+     "titulo": "Iran’s Energy Crisis: School Closures And Disruptions To Power And Industry",
+     "fuente": "i24NEWS",
+     "hora_iso": "2026-12-13T05:43:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYmlxSFphcjB5clhIMDNPbE10cUZXNDhCX2tSdG05VWF0Z1gzRERWaXY0RjZPMnhrNVRnT0dpQUxOWkJRWGIzTE5TQWQ3RFhNeU5GcEpwRlVpVXg5WjgtT3hBQ21zZEpiT1pocG00cjZUN1NaaUprSTJJQ2NJWHNuUUdGdEhYOGc5MmZzSXlSaVJ6ZWIxSWo1V3NoRzlvNy1TT3N1MDRhVkUtWE0tMXVZbEkxT1pUWkFDSEdYb3hyUGVpYWxncWVVay10TmMxWG5jU29qMVJEdUhxUQ?oc=5"
+    },
+    {
+     "titulo": "IRGC warns against violations of Iran airspace as it downs another US MQ-9 drone",
+     "fuente": "PressTV",
+     "hora_iso": "2026-12-12T17:33:39+00:00",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWWdMbEF3Z3A2QVJMakZmVFVocG9PQUFFWGowNF9uT3Z1TUtGb0Y1bEdNOTU0UDBNUFVnWkJuUjBBZjRmeExOVlQxX1g3VllBRVdpX0JGSmI3S2JBVFpNS3h3cHFSNk90NjdsSlRMdTkwZDRxajVnV1gxOHFPRHFlMDQ4U3MzOUxiN29Tc3hsWW5nakY4S295Sl9pMFpEcTVBWGtFQ3hBUmVTMW9mSUt1Xy1MRE54cHRFc1U3MzFFOHZ6b0xGTmdZWF9NMFQ?oc=5"
+    },
+    {
+     "titulo": "International companies are still avoiding Iranian and Iraqi airspace",
+     "fuente": "Bota Sot",
+     "hora_iso": "2026-12-12T13:55:47+00:00",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWFNfaU9XN0JOOXEtWjNQa0hvY1NCaXo4SDJCUkFVMlF1VnhWaGNYNXN0ZHVZclZqcVRTYVlHNmlzZHRUZDVSSDhIN01xYlJGWWlVanFEQVFVSFBOTXlmRS1xVGF5dl8yeFhzSjZVdWU3X2ZLbWkzb0JBdmQybXJ5NUhYdmc4bXFPUHE0a193bDRkZFVUOHpmLTlDYnFEaXl2VDRqN1RBTWhlc3YtRlEzLVlPQ0I5dEdSTS1Ycg?oc=5"
+    }
+   ]
+  },
+  {
+   "mercado_id": "7393476",
+   "evento": "634802",
+   "pregunta": "Iran full airspace closure by December 15, 2026?",
+   "reglas": "This market will resolve to “Yes” if Iran initiates a general closure of its airspace, that is not solely due to weather conditions, between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nA “general closure” refers to a cancellation or suspension of aviation which is generally applicable to all commercial flights transiting Iranian airspace (“Tehran FIR”). A qualifying closure must apply generally to all of Iran or the Tehran FIR; limited cancellations, delays, or partial closures will not qualify. A closure which applies generally to commercial aviation across Iranian airspace, with limited exceptions for certain categories of flights, however, will qualify (e.g. exceptions for certain flights pre-approved by the Iranian Civil Aviation Authority may be permitted).\n\nQualifying previous examples include the February 28, 2026 total closure of Iranian airspace (https://www.iranintl.com/en/202602289115) and the January 2026 total closure of Iranian airspace except to international flights with express governmental permission (https://www.reuters.com/world/middle-east/iran-shuts-airspace-most-flights-flightradar24-says-2026-01-14/). Non-qualifying examples include the January 27, 2026 partial closure of Iranian airspace around the Strait of Hormuz (https://www.aa.com.tr/en/middle-east/iran-issues-airspace-notice-for-military-drills-near-strait-of-hormuz/3812508), the April 2024 closure of Iran’s western airspace (https://www.reut",
+   "precio_si": 0.2285,
+   "bid": 0.216,
+   "ask": 0.241,
+   "volumen24h": 250759.977817,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "tasa": 0.0,
+   "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
+   "noticias": [
+    {
+     "titulo": "Middle East latest: Iran's IRGC claims five tankers hit by naval mines in Strait of Hormuz",
+     "fuente": "The National",
+     "hora_iso": "2026-12-13T18:26:10+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTllGQy1ydTI2LTB2aFlLSGRFZnJiMVkzelJnVHQxajhYdURfTHpVTmU4UXNuam5RZUU2SXlCTUJVWWJuWWRTM09BSDdmalRQYlRJdGo2eDRsaW5UbEJiQlRBcnlVdVNwM3dDWS1mTXhjbjFVelo0cmZ6aEJDRGdRaG0zMVZ1akxqcFE?oc=5"
+    },
+    {
+     "titulo": "Bypassing the Middle East: aircraft flew an extra 73.3 million kilometres to avoid closed airspace",
+     "fuente": "Air Journal",
+     "hora_iso": "2026-12-13T14:00:42+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVV9tZ3RYVnFwc2RTVUFtU2xKSWcya2xCZjhLSlVmWWxpaXpZb3BGdTItYW9lVm9qR2VpTEFFSm9xZXpKbkZ3cGJuVXZ4TXRPTk5lRk1XZEh6MkowQkNjS1hteGhWaXpOcEplUG5iaXRmeDNwcTVDZjNKR2RHYkVPbTl5MjdJcVU3MDBmbGxZYXBvN1E1OXFhVU93MkVWVzZBXzgwaVpZMi1SaXllMEowQnBWRlBpV2ZVZEVaZThhVUZTMWYxRjdsRUtwSTB2MVUyMl9iTWpZSTY4MFpEZDVuazByeGlydw?oc=5"
+    },
+    {
+     "titulo": "Gas supply cut to Iran's largest shopping mall amid shortages",
+     "fuente": "Khaleej Times",
+     "hora_iso": "2026-12-13T09:58:49+00:00",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQazc1X3ZXVUFfbDlGcWZ1SU1KejZTQmZGdlc2dlRfTmoxdU1rOVdxV2JMZGNFdkNnZUYzT3ViWE90NF85OW4yZjR5czhmRjloNG5DTU51eVhGYmpUX0hnclZoU1ZkdHlsWW9vUmFkeVJmRE1QTEVFVUhPN1lwQnpFZmZwcUlyak5WTWN0ZEhWVEQzLWxOTUHSAZ4BQVVfeXFMTVI5ZElDcktMckoxU1JFR1lHOXFjZTdYOENZOVF2ZEVaME00WUhLbllNbE9jaWNuVV9CMWpMbHNqRkM1WlJJRVBUVUxRUjJNWDV3aWdPRDhmdUhHTEpKSWM4NkpCbm8yYmZkWHNWVzhKT2FGR0RIU0hRUG1NYXlrclZpdHVleFlmc2ZFUDNIME1kOE1PaVh2SVNsNHJTc2c?oc=5"
+    },
+    {
+     "titulo": "Iran's Revolutionary Guards claim downing of US military drone south of Bushehr",
+     "fuente": "The Express Tribune",
+     "hora_iso": "2026-12-13T07:12:46+00:00",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOXptald3UDVwSGJ4c1lNY3lOeFVvTjJCM0ZHRk9UWFBUbEwzaGRMXzZRNkRBeTJTLWRUTWY0ZExhUHVvZzlDYlZxV1BNZDlBVGRpd3JlWWhudHNXR0JFOXhucE5QX0VGNV93Rl90aFI1QXZWTWs1Y0pFNGhqMGI3YVpZRG9BRnVER1dqbDRCdi11VEZCNWQ5bEJIdTRMTUhXZnphekp0eFlCSDBQX1BjbFIwR1Bjdjg?oc=5"
+    },
+    {
+     "titulo": "Iran’s Energy Crisis: School Closures And Disruptions To Power And Industry",
+     "fuente": "i24NEWS",
+     "hora_iso": "2026-12-13T05:43:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYmlxSFphcjB5clhIMDNPbE10cUZXNDhCX2tSdG05VWF0Z1gzRERWaXY0RjZPMnhrNVRnT0dpQUxOWkJRWGIzTE5TQWQ3RFhNeU5GcEpwRlVpVXg5WjgtT3hBQ21zZEpiT1pocG00cjZUN1NaaUprSTJJQ2NJWHNuUUdGdEhYOGc5MmZzSXlSaVJ6ZWIxSWo1V3NoRzlvNy1TT3N1MDRhVkUtWE0tMXVZbEkxT1pUWkFDSEdYb3hyUGVpYWxncWVVay10TmMxWG5jU29qMVJEdUhxUQ?oc=5"
+    },
+    {
+     "titulo": "IRGC warns against violations of Iran airspace as it downs another US MQ-9 drone",
+     "fuente": "PressTV",
+     "hora_iso": "2026-12-12T17:33:39+00:00",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWWdMbEF3Z3A2QVJMakZmVFVocG9PQUFFWGowNF9uT3Z1TUtGb0Y1bEdNOTU0UDBNUFVnWkJuUjBBZjRmeExOVlQxX1g3VllBRVdpX0JGSmI3S2JBVFpNS3h3cHFSNk90NjdsSlRMdTkwZDRxajVnV1gxOHFPRHFlMDQ4U3MzOUxiN29Tc3hsWW5nakY4S295Sl9pMFpEcTVBWGtFQ3hBUmVTMW9mSUt1Xy1MRE54cHRFc1U3MzFFOHZ6b0xGTmdZWF9NMFQ?oc=5"
+    },
+    {
+     "titulo": "International companies are still avoiding Iranian and Iraqi airspace",
+     "fuente": "Bota Sot",
+     "hora_iso": "2026-12-12T13:55:47+00:00",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWFNfaU9XN0JOOXEtWjNQa0hvY1NCaXo4SDJCUkFVMlF1VnhWaGNYNXN0ZHVZclZqcVRTYVlHNmlzZHRUZDVSSDhIN01xYlJGWWlVanFEQVFVSFBOTXlmRS1xVGF5dl8yeFhzSjZVdWU3X2ZLbWkzb0JBdmQybXJ5NUhYdmc4bXFPUHE0a193bDRkZFVUOHpmLTlDYnFEaXl2VDRqN1RBTWhlc3YtRlEzLVlPQ0I5dEdSTS1Ycg?oc=5"
+    }
+   ]
+  },
+  {
+   "mercado_id": "567621",
+   "evento": "34044",
+   "pregunta": "Will China invade Taiwan by end of 2026?",
+   "reglas": "This market will resolve to \"Yes\" if China commences a military offensive intended to establish control over any portion of the Republic of China (Taiwan) by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nTerritory under the administration of the Republic of China including any inhabited islands will qualify, however uninhabited islands will not qualify. \n\nThe resolution source for this market will be will be official confirmation by China, Taiwan, the United Nations, or any permanent member of the UN Security Council, however a consensus of credible reporting will also be used.",
+   "precio_si": 0.003,
+   "bid": 0.002,
+   "ask": 0.004,
+   "volumen24h": 201807.545331,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "tasa": 0.0,
+   "url": "https://polymarket.com/event/will-china-invade-taiwan-before-2027",
+   "noticias": [
+    {
+     "titulo": "Notes from Central Taiwan: Taiwan, Sakhalin and the threat to Japan on two fronts",
+     "fuente": "Taipei Times",
+     "hora_iso": "2026-12-13T16:00:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rQzdGTUxXakZBaW5NRUFKRU5SZ2l3QVpRMVVOQ1dyM2d3c0txZ2VDMWIxWmE3SE1SQnRSZ3lZNVVJVDVMeS1EcHJXeUMzMEhzQ2VOWFgxbllIOUQ2UHl0Wm91S252WG5IYVJITktXbkVHRVlja2Z3?oc=5"
+    },
+    {
+     "titulo": "DW News. . What if ordinary cargo ships could become part of an invasion fleet overnight? China's military is testing floating bridges that could help move troops, vehicles and equipment ashore with very little warning. \n\n#DWGeopolitics",
+     "fuente": "Facebook",
+     "hora_iso": "2026-12-13T15:02:03+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZTJrNGtER0tZSjBYTV9fTFFsa3ZkMHRlUnZCNzd0bGJfS1JET3RXdzM1cU5SbXNCb29vdm05VXpZVXYzZkdoNUYycHFzeWQ3RXJBdGxLNXZxWVYyVmlYQWg0WVdWV21zOGVDX3oycFlwYTBGM1E0UWxmS2NpMl8xQUc4MVV4QV80YklFWDgweUo2d21KSXVLMEtydmJ4djRZbVkxOXAwT3dlbEg2Y2JTUDBmU1VIU3B1SjNkQ3JPcmdmMHo2ZEgxSjJZZWM4X2tzUVhZdjBzNWRuWDloaS01RzZR?oc=5"
+    },
+    {
+     "titulo": "Is the world heading towards a Third World War? The two conflicts that have alarmed the great powers and the scenario that could change everything",
+     "fuente": "Balkanweb.com",
+     "hora_iso": "2026-12-12T07:47:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVkE4aWpoa1pUMi1ETFVhR3M1TkRWd0FWaENuNnRqOUtfVXQyYTNmYUQyYm4tQ2UzZE93SlNuZTdGMnFsXzB2SEY1TzZzVDNSbC1DTVNQQ1Bsamc0aHp0YWhWb1pWU29yT1dfRTN3em5BNldMLTlBQnNTeWo0bWlLcXBOVWt2OFBORFhsdVdXZnVLWjhuZGg4ay1aTFd3OXNPZXFTWDY2ODJuWlMtSUN6a2syRUtJZHpWaXozZWt0WlJVV1hHejJnLTRNVF94ZlV4OTNLVDc2R3VKMnNjRkIxc2RYand1Y1NFdzZYNmx2ZGMzamNOZFRfYzNiX3AtbkJFOWJlLVEzVQ?oc=5"
+    },
+    {
+     "titulo": "Documents show Russia is helping China prepare to invade Taiwan",
+     "fuente": "Bota Sot",
+     "hora_iso": "2026-12-12T02:58:11+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNelIwQ0Y5S0wwOGNCRTRnd3VTQ0NxdW5hLUE3SUZZcnZ3b3RGWDA4UFV0bmFNVFp6eGhOYWRfd0lCSVpVNkhiUkdrX1QyUTRkZWNSc3o4WXRrX0FDM0NNQUJRbDZHdUlZa1hYWmFsVzFVWEF3VjdRVE9JWEk2S0t3bElfRHBUbkc5dVZTRlRoT2VKNWdZTHppdUZJU0ZiRFljRE1Qa0xMUF96alU2ZDYxc3FOeFVRZUthQmJnbXV3UXhsa1BkOU5OeGhidw?oc=5"
     }
    ]
   },
@@ -1056,16 +996,22 @@
    "precio_si": 0.9965,
    "bid": 0.996,
    "ask": 0.997,
-   "volumen24h": 129000.347555,
+   "volumen24h": 130231.960884,
    "fin": "2026-12-18T00:00:00+00:00",
    "tasa": 0.01,
    "url": "https://polymarket.com/event/bank-of-japan-decision-in-december-20260918",
    "noticias": [
     {
-     "titulo": "Charting the global economy: Fed signals more rate hikes in 2027",
-     "fuente": "The Economic Times",
-     "hora_iso": "2026-12-13T05:14:27+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaDJqaENSN2RXQkRjbnJzYTRoNUJSSlBZRm10QU9oMEstR2ZCZ09vSU5QMlFmZy1NdFhEVFo1eVJpR29Fb2VCUmhxZGxZYTZDYUZna3RZb0o2WHg2WXVXMUZ0UWJqaTN6ZnJRT0xac1ZwdEd6OFR4ZlhrdVBVZDhiSWdhOTRnNlhnVXNMRE5pTkp2SkFHLUpFd3NLLWZVWU82aXEwbHdjekNjUlhMNklYVjJVREdBemdXei1IcTktNW9XMkFudWRLT2h5dktNT2xFQTRVNTN4WHB0YWFrSGVJakRsY0PSAeoBQVVfeXFMT1pDQkVlcGg3cmhUbldIRlFrV3NNRUNlcVdUMV9JUFc2MDNkb3R1Yl9nNWR3MWZvLTE1ZGJJMFpSRGhFeGZXUVNQTUJhVVdSMGFLX05SWVJCRHdGQUpiSmRtNlA2aDVzcWhQZGhfa3JWNm1zVzBNYnNZUXBzclpEZjU0TGd2a3hWdzlid0VYakE1TkJRdVktTGs1WHRvMkRMZjQzeVNNWmtFREF6cnlWV0prVVB1cy1pYjJZLUZnV1Y4QTktT3Jzck5TdzF1ZjZGNTI0MUdlM2Q2dXRYa2pwUHV6amgtR0d3ek9n?oc=5"
+     "titulo": "Japanese Yen holds steady following BoJ’s quarterly Tankan business survey",
+     "fuente": "www.tmgm.com",
+     "hora_iso": "2026-12-14T01:19:43+00:00",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONWJWZEl2VjYybFB3Wnk1N1ZOVV82dXJlYTN0SkhlOVpzOXFMY25QWHhWWjNEbHkyOU1lMlZWbFhyZnFGRm5zUnM5OE41dHp5Q216WGdjN2JXd3VoLWM5WnRCUjlqb3Q2REpCSTZ6aEZ2RHhSeE1BTlIzY044MlIwRmFMQWlWMzYzYlhtR3ltMkU5ckJoVkdoVXFmU2pwQ01vSFJGa0haZk5jY1Q4OUJiV2xlRVpTcHFSQm41WXJMZUhhT0p1Vml5c0tnV0pTUQ?oc=5"
+    },
+    {
+     "titulo": "Japanese Yen flatlines after BoJ’s quarterly Tankan business survey",
+     "fuente": "FXStreet",
+     "hora_iso": "2026-12-14T01:14:59+00:00",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEh0MXoybWVWRkFRcEpwdkhZTjNoR0VubTc2RmRzckxuTDBTcmFvd2FYbzUyVjZCMDduWXZKZlg1X0V2Ymp6NDEzeU9PeU1VN08tbm83eGhmcWR6Yll0UDRGQVNtY2std2xvQkpNY0FFSW9CN0RDVVpvaktxcDdaSEx6X0dLS25QdER3REgyUWxwQmIwa2lLRnkwMnZuMjJFUF8xdjBKX2g5U3lfSnc?oc=5"
     },
     {
      "titulo": "ECB set to close tumultuous year with third rate hike",
@@ -1078,18 +1024,6 @@
      "fuente": "CME Group",
      "hora_iso": "2026-12-12T08:31:30+00:00",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUFJSTJILTZWRU5FMmx3OFVlbjZrZDd4V1h1Z2xRYmIzVzh2MzBvWmM3NlA4U3FOQm02MVRnUmZmSTNTb2I5OWVCOWFzSHhha29VN1I1VjJxVHg1bk1CTUh6NTAtY042dlpFM0ppUnRORVBNeWxHZnVsZGNNTW5VSHpNZzFkMVE4NFpGODhzVWRKbVFzQ0ZpV3prRzFfNjZKRVo1N25fOUlMaklhR1JCUA?oc=5"
-    },
-    {
-     "titulo": "Three central bank rate decisions meet November retail sales.",
-     "fuente": "CME Group",
-     "hora_iso": "2026-12-12T08:26:15+00:00",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0k4eEgtSV9TelExM0VsVFJ3WDZxRnZ4bk1nV0VRYldTbTdZS0tyalJGOS1IM1lxY2YzXy1ZdHlWYzlHeDVtZm5yYWtoTFN1WG5MSkNXcEc3c3BCMXpSb28zakUteXVwR3hROURkRzZuLW9xSVByOEVMeWs4OE5nNk1TSHM2XzhzQW4tQ3hPR3pfOEtPNkpYYWhueWVXQnlYaGtVcXRXMm1YV2FYajZtNg?oc=5"
-    },
-    {
-     "titulo": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know",
-     "fuente": "Dailyhunt",
-     "hora_iso": "2026-12-12T06:10:15+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZzJTNmZ5bGZnakd2MXVabUxLSVVuTUVXanYtVVFRc1VrdWswLVI2b2t2Q0VnWTl6N3V6UXFTUUg4bF95c2pUeWdpX2JjNW44NWJxODhxcnhjdEVZbTFGZW15eU9uMkdLSTNsOTlTY2lNSHhBaUktcDhoT1lzd2phLUtJQ3VGU05iM19WM0dsbGdmbmxDTXZ5VmRqazFMSmlXXzNXcFNTR016QjhIa1l2UGZhRTdOanV2M0g3NUJmSVNWcktsZUtMM1ZoRUhtcm56SjBkRjRZUGJYYW9pdU1fRnNwa3VGdENJLTZHRFh3?oc=5"
     }
    ]
   },
@@ -1101,64 +1035,82 @@
    "precio_si": 0.0035,
    "bid": 0.003,
    "ask": 0.004,
-   "volumen24h": 129000.347555,
+   "volumen24h": 130231.960884,
    "fin": "2026-12-18T00:00:00+00:00",
    "tasa": 0.01,
    "url": "https://polymarket.com/event/bank-of-japan-decision-in-december-20260918",
    "noticias": [
     {
+     "titulo": "Japanese Yen flatlines after BoJ’s quarterly Tankan business survey",
+     "fuente": "www.tmgm.com",
+     "hora_iso": "2026-12-14T01:19:46+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWEk0UFJtTWJOU0NvdzdCRWNpcVVtYTFDWGR6MlgzLWR0anc0ZWZha21yUzR6enVlcHJpUXF6X0hZa3JmcnNQY1BrNTQyS21MZjhabmpPdy1DbzdidDktbUNsc3RqWmowUzBIRWJvTjU1UDdYNXp3WkM2Y1VQeEdOSEJQSjM2V1hCclVoOHM3ODZZNVIxck80UGFaekNOMU5CSGVLZkxyNDZqN0pMWnFiNW1PTm1FdGVZVEJZZ1ZldWU3SGFwYjlFUUgxVm1YRU8w?oc=5"
+    },
+    {
+     "titulo": "Japanese Yen holds steady following BoJ’s quarterly Tankan business survey",
+     "fuente": "www.tmgm.com",
+     "hora_iso": "2026-12-14T01:19:43+00:00",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONWJWZEl2VjYybFB3Wnk1N1ZOVV82dXJlYTN0SkhlOVpzOXFMY25QWHhWWjNEbHkyOU1lMlZWbFhyZnFGRm5zUnM5OE41dHp5Q216WGdjN2JXd3VoLWM5WnRCUjlqb3Q2REpCSTZ6aEZ2RHhSeE1BTlIzY044MlIwRmFMQWlWMzYzYlhtR3ltMkU5ckJoVkdoVXFmU2pwQ01vSFJGa0haZk5jY1Q4OUJiV2xlRVpTcHFSQm41WXJMZUhhT0p1Vml5c0tnV0pTUQ?oc=5"
+    },
+    {
+     "titulo": "Asia stocks rebound, focus turns to central banks and Nvidia",
+     "fuente": "KLSE Screener",
+     "hora_iso": "2026-12-14T01:04:51+00:00",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQai1WbkRhdHVJbDVTWmk2Q0pkd0NFdGlWaFp6NFp3dEpuZ2pSLXRKbk5vREVNV0ZzRWVhYm9kTERaQzhva3gwbVNsSEdEWVdSTzd6eWx0TlVldGdXUGF6VjJFNFdud0YydHRZckE4Nk1nMFRUR1h5amV0Q193NWtnOHFYZFg1c1ozSFU5SzQxaVJNUjU4VHRsWmxJRUtnZjdxNmhNMkRwVDBkY1A0T0E?oc=5"
+    },
+    {
+     "titulo": "Bank of England, ECB and Bank of Japan Set to Raise Interest Rates in Week of December 14",
+     "fuente": "Wisevoter",
+     "hora_iso": "2026-12-14T00:21:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUdrTGJRYmFpNTlTRlczNkxMSHhHQVNQZEFGLVp5YktmOGg2QUJQQ0UzeExtSURQOE1SdnBzR0hlZFo1dTNkdkpWYnhfaEx5ald3aHNHbldOYlVjYVZIWGRRQnZhR2IxYUw1U2Mtazh4TWJGc3Vad0ZTSHhHeEtlaw?oc=5"
+    },
+    {
+     "titulo": "The Week Ahead: Central Banks, US Retail Sales, Oracle Earnings",
+     "fuente": "CMC Markets",
+     "hora_iso": "2026-12-13T23:21:34+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlNnNno0ZGJYNHJqV0xzYXB3akRjQjhOdmZ6aXJzUWd4MEw4NHdnQjZ0YUdPc3FQLVJIR1JEVUJOM0J0aTFmX1A2OHZOc2plelk4TzlVSE9MVk1wc1NWYVU0a0pkVWNHNmM1S19nM004MFNZZlIyRkJLYnp3eDNnZ3FlQlNKN2RNLXJIVkk2U1Z4RGU0MGlMaHFLQnJLMDcwZm16WllIWUQ?oc=5"
+    },
+    {
+     "titulo": "Where Could XRP, Solana, Cardano and Stellar End 2026?",
+     "fuente": "24/7 Wall St.",
+     "hora_iso": "2026-12-13T22:39:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQjd1M1Izbk11dkxTY0lnQXVzTHNIYkg5YUNXdXc3RXBkTksxbUhZU2FzbUkwdURvUlFLcHpLV0F3bnFyaWs3dDJTaE5PS2NmM19oOGo5N0owemY3MV81a1VjV0pBMkJ5UmNHSU5uMUZaMHdCbUJzRUZkLTB0R2JoX1hvVXNtT0dzVDhmdUM0S1d6T2RnbWFYT1VCTTN2Wk5SdFJpU2FZWWpydjM1WEE0?oc=5"
+    },
+    {
+     "titulo": "Bank of Japan Scheduled to Raise Rates to 1.5% at Dec. 18 Policy Meeting",
+     "fuente": "Wisevoter",
+     "hora_iso": "2026-12-13T22:20:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdzZpdmRGdzhiRjNMSTBtNEgwcjZvOW5VUTlTVXVwVDB3UHBaYTh2SmgwZy0yYVdmcjBkTXg2c2VnaFlyZ3Zoa3ZJLUJuckRZejBrUUdZeDdTWjRDM3VvRUE5V0x3UmRlWThPS3c1SlpJWUMwZmJ4eVN6LTJzTmJOUkxiZDh5Z2swQnZj?oc=5"
+    },
+    {
+     "titulo": "Bitcoin Price Near $47,600 Ahead of ECB, BoJ Rate Decisions",
+     "fuente": "FinanceFeeds",
+     "hora_iso": "2026-12-13T19:16:20+00:00",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODE3aC1BOW9VemgtbTZGc0ZKVGxJejlwZmhuaDV0MU1hUWxvYnVBZU42Q0ZsNTBPMkpOWnAzSXhKRl9ORnpnZjVDblJFYU5PSXZ0dDZmNElQeVVhOEJvQmRVM3Fod2pheXl5M0hjbDhwcGF1c1o5VDQ0dXFHckZ2QlBxZUZvRk0?oc=5"
+    },
+    {
+     "titulo": "Banks Lobby Against Credit Card Rate Cap Backed by Trump and Democrats",
+     "fuente": "Wisevoter",
+     "hora_iso": "2026-12-13T19:12:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV2FrTEU0MlEzVzA3U21qSl9wWnVxMEoyNGNDVlNhQlBkM1lwaGxWVTFnb3JlV0dNZUhzdU1yZUlybHZtUGthS29LS0VfQVY1YzJOVXUydnhnQW9VcTJoRkdIS212dkxROFJKMmZNdDhuZE9IV1hEdlRhaU9IaWhIRW1ZY0xqRVdJTWc?oc=5"
+    },
+    {
      "titulo": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
-     "fuente": "Bloomberg",
-     "hora_iso": "2026-12-13T14:15:15+00:00",
+     "fuente": "Bloomberg.com",
+     "hora_iso": "2026-12-13T19:03:03+00:00",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5"
+    },
+    {
+     "titulo": "Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery?",
+     "fuente": "24/7 Wall St.",
+     "hora_iso": "2026-12-13T18:57:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVXoxN2V4a0JKc2VDakJxZ3h3Q0lHNkZJNnpnS3hSVjJyX0FoaE1xVGdpZ1hFMFpzMGtqMHVzTnVUU3dPUXZYOXU0T1FNZld3aS1uUFBDb0Z1Y2VPczVtdk8ybG1yQVRJdGRhQUlYUV8waWN6VmNtR2VTN0M2TjFwOGRCeV9PSmUwYzBuS25UNkdRVEdQY3M5eVd1dlphLThGMEEyNWp3TGtnN3VfTmYtUnFrOFZVRGtXZ2ZESw?oc=5"
     },
     {
      "titulo": "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns",
      "fuente": "Ratopati",
-     "hora_iso": "2026-12-13T14:01:44+00:00",
+     "hora_iso": "2026-12-13T14:02:31+00:00",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPajdZcEJtbVlDZ1JJZWVLVlJKSERoYmVXSEJXc3ZRcnVZLVdZZm85RXBockRPX21uQjFfT0tuSU5GczBuYUFoSlN5Ni14aUlnMjZ5Qmh0UEt4WlZreXdaMmRZcTZQcUl2cWdZM0o0VngzUkhzekR6QXBLdmFJSGhjRzgtUTh3M3RyUW4zakRoQ3pBWHgyMUZUR0ZlU19sQQ?oc=5"
-    },
-    {
-     "titulo": "Week Ahead: ECB, BOE, And BOJ To Hike, While G20 May Give Trump And Xi Opportunity To Extend Tariff Truce",
-     "fuente": "Seeking Alpha",
-     "hora_iso": "2026-12-13T13:50:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObENGTjZTUmMyWUJJSGx2SmVMQXNsWGZyM1NDWm12cXp3ek1SWW5LX2RjT0ltM1RFUE9naTRKNzRwc3dsM0plakNsRmlKZDY1RmRVWDVaemFVdXFKeFlVcGJzbDV1eFpKV3M3eXgtQm1ranRURnVoYjliRndlWVU0OEVUd21qdk1YUmEzWDRRamNzNXhOQ090NEJRY3BHbHZYUkVjY2RkVTNQWWIxSF92QUROWGM0VjQ?oc=5"
-    },
-    {
-     "titulo": "Interest Rate Forecast: Fed Signals More Hikes Ahead of BOJ Decision",
-     "fuente": "FXEmpire",
-     "hora_iso": "2026-12-13T11:00:48+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN29ScGxpQTZJbVlfdHcwVzdrWjlzUlhJVk1IaHZkZjdvNlVEYm5CM1pKaEpucXZyQzM4Tk84dmh3VEtDUnIxbHN3amhzNTR5OUtUcVMxQUhwbmhtamRRdDFZX1pIOFIzb1I4enlhYVNWZmNUTU1zVm05ZVZ3ekZVZlo0Z05QSXM3TjVOSXZXc2N6UXdjUDZibkhLd09Fa0FKc1QxVmVzMWhadG12MjdxdTU1Yzl1R0g0b2c?oc=5"
-    },
-    {
-     "titulo": "MUFG FX Weekly: Fed Update Backs Up a Stronger Dollar, but the Bond Market Is Smelling a Policy Mistake",
-     "fuente": "The Dark Side Of The Boom",
-     "hora_iso": "2026-12-13T11:00:39+00:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONlVJUmVrM0tWUnQ1QjRuSnhSWnNoRFRibktNNzhzbmFLNFE3YThjVWNocHVWZHRkaFdMTWVWSVJmV091cjRORTRWMlItancwSXhiMEhlOWpCOTdQcFhqZEFrdHdvZGM1bUNHLVVJSGhTaVlmemxvTmlWU3JESmpSUW5vZ0o?oc=5"
-    },
-    {
-     "titulo": "ECB set to close year with another rate hike amid higher inflation",
-     "fuente": "Daily Sabah",
-     "hora_iso": "2026-12-13T08:29:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHd0VkRUbWluVFJBbVEwcE10aGZyNWRseU9rdzdzZUdUVDZ0c1owR0RVUVhUWF83VnpqRWxfQkNKNHV6MXkteTgwN3d3Vjc5Y2dRVmZmQ29INmk0VHVCdHFZRjJFUXhaWjR4WlVzOWhRcm5ZOTB6OTFRNEF2Q25ua05NYy1Sbm10UFpXMWV5OUF6VkxNUmpIMHZxLXpyeUtDclZ3UkNoMHB6V3Mtc2dv?oc=5"
-    },
-    {
-     "titulo": "Major central banks face the prospect of tightening monetary policy in 2027.",
-     "fuente": "Vietnam.vn",
-     "hora_iso": "2026-12-13T02:53:35+00:00",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODl3bUc2QkdrT0Q4Zzg2TnJPcmZpWUNfWlQ2Q3c4bGtKWXU4T2U2eFNjdG9WRmxPSHVvU0NWeVgwT2laWkU2WFYwZEVzY3JhRGoyTE4xWEpUZmp5NU9abVdjYTl0Tnd1ZGhuZ1d1eWgyeXczbU1QSkkxUEdPaWRndUZGdFhpZE1iNkkwcmctVk93Tnh6N1BHUjhZenJWSDQ?oc=5"
-    },
-    {
-     "titulo": "BOE, ECB and BOJ Poised to Raise Rates This Week, Deepening G-7 Tightening",
-     "fuente": "bloomingbit",
-     "hora_iso": "2026-12-13T00:43:08+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JSjNEY1dJY1FIVC1jSUxBSV9GUG9KaElDak5JUVo5UzR4UTJLY1FrWmJtQ0FiMFpmZDNOM2VZX3VPaDFicVRFSTA5MVhrdzRkYWFKWg?oc=5"
-    },
-    {
-     "titulo": "Bank of Japan Plans Third Rate Hike of 2026, Set to Raise Interest Rate to 1.5%",
-     "fuente": "KuCoin",
-     "hora_iso": "2026-12-11T16:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTW9VLWx3RlVxbkdFaVRBSUZpRUpETDhxMEh3bi04VTB2eWRqNUxBekRwVFJNQkpCNk9uSVBVMjEwSGlMT0JZaU0tVjhBamFTZThzTjFGTFpQckZESHg2Q09KZnh6UGJZWnJUU1dXY0JnMm5oTnl5U182d2s0OWZXVDRTRW9BWXlrZDlFVlNOeF94Zw?oc=5"
     }
    ]
   },
@@ -1170,16 +1122,22 @@
    "precio_si": 0.0015,
    "bid": 0.001,
    "ask": 0.002,
-   "volumen24h": 129000.347555,
+   "volumen24h": 130231.960884,
    "fin": "2026-12-18T00:00:00+00:00",
    "tasa": 0.01,
    "url": "https://polymarket.com/event/bank-of-japan-decision-in-december-20260918",
    "noticias": [
     {
-     "titulo": "Charting the global economy: Fed signals more rate hikes in 2027",
-     "fuente": "The Economic Times",
-     "hora_iso": "2026-12-13T05:14:27+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaDJqaENSN2RXQkRjbnJzYTRoNUJSSlBZRm10QU9oMEstR2ZCZ09vSU5QMlFmZy1NdFhEVFo1eVJpR29Fb2VCUmhxZGxZYTZDYUZna3RZb0o2WHg2WXVXMUZ0UWJqaTN6ZnJRT0xac1ZwdEd6OFR4ZlhrdVBVZDhiSWdhOTRnNlhnVXNMRE5pTkp2SkFHLUpFd3NLLWZVWU82aXEwbHdjekNjUlhMNklYVjJVREdBemdXei1IcTktNW9XMkFudWRLT2h5dktNT2xFQTRVNTN4WHB0YWFrSGVJakRsY0PSAeoBQVVfeXFMT1pDQkVlcGg3cmhUbldIRlFrV3NNRUNlcVdUMV9JUFc2MDNkb3R1Yl9nNWR3MWZvLTE1ZGJJMFpSRGhFeGZXUVNQTUJhVVdSMGFLX05SWVJCRHdGQUpiSmRtNlA2aDVzcWhQZGhfa3JWNm1zVzBNYnNZUXBzclpEZjU0TGd2a3hWdzlid0VYakE1TkJRdVktTGs1WHRvMkRMZjQzeVNNWmtFREF6cnlWV0prVVB1cy1pYjJZLUZnV1Y4QTktT3Jzck5TdzF1ZjZGNTI0MUdlM2Q2dXRYa2pwUHV6amgtR0d3ek9n?oc=5"
+     "titulo": "Japanese Yen holds steady following BoJ’s quarterly Tankan business survey",
+     "fuente": "www.tmgm.com",
+     "hora_iso": "2026-12-14T01:19:43+00:00",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONWJWZEl2VjYybFB3Wnk1N1ZOVV82dXJlYTN0SkhlOVpzOXFMY25QWHhWWjNEbHkyOU1lMlZWbFhyZnFGRm5zUnM5OE41dHp5Q216WGdjN2JXd3VoLWM5WnRCUjlqb3Q2REpCSTZ6aEZ2RHhSeE1BTlIzY044MlIwRmFMQWlWMzYzYlhtR3ltMkU5ckJoVkdoVXFmU2pwQ01vSFJGa0haZk5jY1Q4OUJiV2xlRVpTcHFSQm41WXJMZUhhT0p1Vml5c0tnV0pTUQ?oc=5"
+    },
+    {
+     "titulo": "Japanese Yen flatlines after BoJ’s quarterly Tankan business survey",
+     "fuente": "FXStreet",
+     "hora_iso": "2026-12-14T01:14:59+00:00",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEh0MXoybWVWRkFRcEpwdkhZTjNoR0VubTc2RmRzckxuTDBTcmFvd2FYbzUyVjZCMDduWXZKZlg1X0V2Ymp6NDEzeU9PeU1VN08tbm83eGhmcWR6Yll0UDRGQVNtY2std2xvQkpNY0FFSW9CN0RDVVpvaktxcDdaSEx6X0dLS25QdER3REgyUWxwQmIwa2lLRnkwMnZuMjJFUF8xdjBKX2g5U3lfSnc?oc=5"
     },
     {
      "titulo": "ECB set to close tumultuous year with third rate hike",
@@ -1192,96 +1150,39 @@
      "fuente": "CME Group",
      "hora_iso": "2026-12-12T08:31:30+00:00",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUFJSTJILTZWRU5FMmx3OFVlbjZrZDd4V1h1Z2xRYmIzVzh2MzBvWmM3NlA4U3FOQm02MVRnUmZmSTNTb2I5OWVCOWFzSHhha29VN1I1VjJxVHg1bk1CTUh6NTAtY042dlpFM0ppUnRORVBNeWxHZnVsZGNNTW5VSHpNZzFkMVE4NFpGODhzVWRKbVFzQ0ZpV3prRzFfNjZKRVo1N25fOUlMaklhR1JCUA?oc=5"
-    },
-    {
-     "titulo": "Three central bank rate decisions meet November retail sales.",
-     "fuente": "CME Group",
-     "hora_iso": "2026-12-12T08:26:15+00:00",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0k4eEgtSV9TelExM0VsVFJ3WDZxRnZ4bk1nV0VRYldTbTdZS0tyalJGOS1IM1lxY2YzXy1ZdHlWYzlHeDVtZm5yYWtoTFN1WG5MSkNXcEc3c3BCMXpSb28zakUteXVwR3hROURkRzZuLW9xSVByOEVMeWs4OE5nNk1TSHM2XzhzQW4tQ3hPR3pfOEtPNkpYYWhueWVXQnlYaGtVcXRXMm1YV2FYajZtNg?oc=5"
-    },
-    {
-     "titulo": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know",
-     "fuente": "Dailyhunt",
-     "hora_iso": "2026-12-12T06:10:15+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZzJTNmZ5bGZnakd2MXVabUxLSVVuTUVXanYtVVFRc1VrdWswLVI2b2t2Q0VnWTl6N3V6UXFTUUg4bF95c2pUeWdpX2JjNW44NWJxODhxcnhjdEVZbTFGZW15eU9uMkdLSTNsOTlTY2lNSHhBaUktcDhoT1lzd2phLUtJQ3VGU05iM19WM0dsbGdmbmxDTXZ5VmRqazFMSmlXXzNXcFNTR016QjhIa1l2UGZhRTdOanV2M0g3NUJmSVNWcktsZUtMM1ZoRUhtcm56SjBkRjRZUGJYYW9pdU1fRnNwa3VGdENJLTZHRFh3?oc=5"
     }
    ]
   },
   {
-   "mercado_id": "6831497",
-   "evento": "1337182",
-   "pregunta": "US x Iran Effective Ceasefire by December 31?",
-   "reglas": "This market will resolve to “Yes” if a continuous 14-day period during which the United States does not take a qualifying military action against Iran is completed, where the first day of that period is between market creation and the specified date (Iran Standard Time). Otherwise, this market will resolve to “No.”\n\nThe first day of the 14-day period will be the calendar date (Iran Standard Time) after the most recent qualifying military action. Military actions occurring before market creation are not qualifying military actions. Where no qualifying military action has occurred after market creation, the first day of the 14-day period will be the date of market creation (Iran Standard Time). The period runs through 11:59 PM Iran Standard Time on the 14th calendar day.\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by the United States, that directly impacts Iran. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface str",
-   "precio_si": 0.9505,
-   "bid": 0.937,
-   "ask": 0.964,
-   "volumen24h": 116759.98201200001,
-   "fin": "2026-12-31T20:29:00+00:00",
+   "mercado_id": "2853074",
+   "evento": "276527",
+   "pregunta": "Bab el-Mandeb Strait effectively closed by December 31?",
+   "reglas": "This market will resolve to “Yes” if IMF PortWatch publishes a 7-day moving average of transit calls (“Arrivals of Ships”) for the Bab el-Mandeb Strait less than or equal to 10 for any date between market creation and the listed date. Otherwise, this market will resolve to “No”.\n\nThis market will resolve as soon as IMF PortWatch publishes a 7-day moving average of transit calls for the Bab el-Mandeb Strait equal to or below 10, or once data has been published for the listed date and no such value has been published.\n\nIf no data has been published for the listed date within 14 calendar days (ET) after that date, this market will resolve based on the data published up to that point.\n\nRevisions to previously published data points made before data has been published for the listed date will be considered; however, they will not disqualify a previously published data point from qualifying. Revisions made after data has been published for the listed date will not be considered.\n\nThe resolution source for this market will be IMF PortWatch, specifically the “Arrivals of Ships” data published for the Bab el-Mandeb Strait at https://portwatch.imf.org/pages/6b1814d64903461b98144a6cc25eb79c.",
+   "precio_si": 0.005,
+   "bid": 0.004,
+   "ask": 0.006,
+   "volumen24h": 80999.708334,
+   "fin": "2027-01-01T04:59:00+00:00",
    "tasa": 0.0,
-   "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+   "url": "https://polymarket.com/event/bab-el-mandeb-strait-effectively-closed-by",
    "noticias": [
     {
-     "titulo": "Trump and XI Prepare to Meet Again as Nvidia Fallout Leaves a Rockier Path for US-China Relations",
-     "fuente": "Republic World",
-     "hora_iso": "2026-12-13T06:57:28+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSEtzQ1hGSnVHSlB6OGlNRzEwaDdsRVBGYmRQZUc5TU52Z3BSQWlYajk1TDhVbmc2VllQZm96UndPMUVZS3ZJcjQwRVd0djdYM0xTaEw3SzFmZXgxQUZmWk50MG14ckZxZ0Rrbk1ydUY4SzlXX1E4Xy04MnVoTjBnTW91dUEzMGFxZi1rbXVUSFJmZnM1ZzhHY3dtRUw5Z1IybXNzSUsyWGxkeFk2ZElkbWszcldnMjJ3dWJiTVJ1NThYdjBpb3J6dEhzcy1kRjdtczdxem5qTktVRHBZcXpoXzU3RDRQV25HM2tmetIB8gFBVV95cUxQSnVZS01Ic2JvdjhqTy0wUHVNZmxHWFAwX1dxX0F6T2RXT3ZEU0QyVlROSXRhQ2FFNjJyY1AxR2h0bzN4VktCVDF1bWhTbnNvUXFEVThtRDBMTXlpZnA3NzFlWndKQmVhallDYUlaWVpMYTc2QmU4UHl2RWZDUGlScGVCMlJFS2d1aGxRZTFyazhOTmtyNVpoXzRtczQ2VnNmMW5QUXl0cG42ejNyU3pjVW9wLVBnQ3p4T25xeFBBbXJEY1V0bWszWWMxSFg4Q0E3V0M0N3ZMLVhqakIyRFBXbTVsckdyRTNrdE9rYXRrbnlqQQ?oc=5"
+     "titulo": "Pakistan joins Berlin talks on regional crises",
+     "fuente": "The Express Tribune",
+     "hora_iso": "2026-12-14T00:09:54+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQkxTYm12clJoa2x5RlNFMVhfWnhWbWU5ajJkTVBQS2d0Znh6SlVkX3FXaEJqRkw3V1V5enVWTmpWOFE4YW5VbWNhWlBXOGd2UV9KNzFfcFNfZWVWQU9hSmJDYmJhZ0VqaVRlbHkyNU9RN01qTnJ0b1N4MktpU2lKaV9EZlJCOGk5Ql9z0gGTAUFVX3lxTFBzcjVuZXdtVzRhX2Q3M3ZQYlBuSWRNbG1OMUVHeVdqRGhrT1dsd3lONXFOUWVyejQzZkhtb0V2cko1a0VKbVhrRkYteUhiVDR6WmhxeEVSWEZDSGtHeTNFWEFhQ3Q2eGFXMU4xY0NfdFF5YlJLV0VCMjVGeXU4TlJBbEtMLWNwR2QxeldrcHR6UGNNdw?oc=5"
     },
     {
-     "titulo": "Trump urges Zelenskyy to meet Putin as Ukraine war talks stall",
-     "fuente": "scanx.trade",
-     "hora_iso": "2026-12-13T06:01:23+00:00",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSnJ0SFdpZ3Q1NkxveU9oSC1HZVNKcWVwRWhNUVpkc1ByYTlILXVzcl9Vd1VnWnAxZzJ3OTNOd3dRdGF1akRua29TT2hJd21kaTlxU2t1bW4yS2NhT3FSbl9FQUk5dVNfbnMwVWxvbXNicHB6am5BZE92X3BSZkw2Nm02Vk5GOEE3X1l4U29reEpsdm8xRUktZS1iYlBFWEkwR2FBVFpZS0cyaXJWa0VN?oc=5"
+     "titulo": "7 Middle Eastern Countries Reshaping the New Regional Power Balance",
+     "fuente": "Modern Diplomacy",
+     "hora_iso": "2026-12-13T16:20:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM1M4SDdsMjV1SE83ZkJRWjVCWTNURnA5RXBUVnJEbFV2eVUzS0JjeDItaDB4TGJhUmg2UmE5clZGREZRT3doZTRBbTM3MUEyOERFRWgxdVRUeGRyRTZuNmhhOWhOMlQyek9sQXlYbktDNkhDZG5vaWFxei1QZXktOTVteGVrSUpzVXZ1cU5TTQ?oc=5"
     },
     {
-     "titulo": "Trump Says Putin Agrees to Holiday Ceasefire in Ukraine Amid Iran US Tensions |11AM HEADLINES 12 Dec",
-     "fuente": "Aaj English TV",
-     "hora_iso": "2026-12-12T07:37:02+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUmw5RHNxY2pSZlQ1N0tZd2NUbXZQS3V1UmxBeUs2N3d5OGxxakVLdEtnVFh6VWUzcm9rRkk5N29xNUxseTBUZ0pqSVNGNFB5YVNqRHVwWlpkdDRVdGVsTXBTSnRMSE43V0tobGZIYlEyamNubWlFVWFJRjNXRHFHcWUyZUhCVmNudUUyR2NibGdXdkdGeU5hMHhTUlRMYm52amQ1aWNwdTdXLXc4eUtBN25PS2p2c1ZaUVJvWXdqSWwySFJVaVd0NFhfY1R0aFBMdnU40gFTQVVfeXFMTzFENFdNanRTdFI3a2VDVWpZeEtObWpLYlNOdS1ZUUtrUzFYS014aWxiVnFuREJxVmpWbzFRZks4Y0dDeS1OQ3FyQUJIZ1VrT2tiRDg?oc=5"
-    },
-    {
-     "titulo": "Pentagon presses Lockheed, RTX to rebuild depleted missile stockpiles",
-     "fuente": "scanx.trade",
-     "hora_iso": "2026-12-12T06:22:07+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWHMxTlp6N1AxcmlNSUpqd2RsYTVHZmVKY3p5YlQ2MWsyaDRGWm5NUmtJN21PdHlPMXV4NmlPaURIN2QtY0wyYklaNFhKb3lFSGFPSHA0MTNIVXhvSTQtRUdwckVFeHptOWRSc0dyak9MdXM1Z2s3SFpoU0FsS2J3NjB1dVhlTU5tbUkzMXFtWmU4Znl5UjRJTUd2Z3NQM0lBQ3hualQ1QXVIa285ZUNNaFdKXy1sQTMtemJ6d1FGaGdfSXM?oc=5"
-    }
-   ]
-  },
-  {
-   "mercado_id": "6831496",
-   "evento": "1337182",
-   "pregunta": "US x Iran Effective Ceasefire by November 30?",
-   "reglas": "This market will resolve to “Yes” if a continuous 14-day period during which the United States does not take a qualifying military action against Iran is completed, where the first day of that period is between market creation and the specified date (Iran Standard Time). Otherwise, this market will resolve to “No.”\n\nThe first day of the 14-day period will be the calendar date (Iran Standard Time) after the most recent qualifying military action. Military actions occurring before market creation are not qualifying military actions. Where no qualifying military action has occurred after market creation, the first day of the 14-day period will be the date of market creation (Iran Standard Time). The period runs through 11:59 PM Iran Standard Time on the 14th calendar day.\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by the United States, that directly impacts Iran. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface str",
-   "precio_si": 0.9145,
-   "bid": 0.889,
-   "ask": 0.94,
-   "volumen24h": 116759.98201200001,
-   "fin": "2026-12-31T20:29:00+00:00",
-   "tasa": 0.0,
-   "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
-   "noticias": [
-    {
-     "titulo": "Trump and XI Prepare to Meet Again as Nvidia Fallout Leaves a Rockier Path for US-China Relations",
-     "fuente": "Republic World",
-     "hora_iso": "2026-12-13T06:57:28+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSEtzQ1hGSnVHSlB6OGlNRzEwaDdsRVBGYmRQZUc5TU52Z3BSQWlYajk1TDhVbmc2VllQZm96UndPMUVZS3ZJcjQwRVd0djdYM0xTaEw3SzFmZXgxQUZmWk50MG14ckZxZ0Rrbk1ydUY4SzlXX1E4Xy04MnVoTjBnTW91dUEzMGFxZi1rbXVUSFJmZnM1ZzhHY3dtRUw5Z1IybXNzSUsyWGxkeFk2ZElkbWszcldnMjJ3dWJiTVJ1NThYdjBpb3J6dEhzcy1kRjdtczdxem5qTktVRHBZcXpoXzU3RDRQV25HM2tmetIB8gFBVV95cUxQSnVZS01Ic2JvdjhqTy0wUHVNZmxHWFAwX1dxX0F6T2RXT3ZEU0QyVlROSXRhQ2FFNjJyY1AxR2h0bzN4VktCVDF1bWhTbnNvUXFEVThtRDBMTXlpZnA3NzFlWndKQmVhallDYUlaWVpMYTc2QmU4UHl2RWZDUGlScGVCMlJFS2d1aGxRZTFyazhOTmtyNVpoXzRtczQ2VnNmMW5QUXl0cG42ejNyU3pjVW9wLVBnQ3p4T25xeFBBbXJEY1V0bWszWWMxSFg4Q0E3V0M0N3ZMLVhqakIyRFBXbTVsckdyRTNrdE9rYXRrbnlqQQ?oc=5"
-    },
-    {
-     "titulo": "Trump urges Zelenskyy to meet Putin as Ukraine war talks stall",
-     "fuente": "scanx.trade",
-     "hora_iso": "2026-12-13T06:01:23+00:00",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSnJ0SFdpZ3Q1NkxveU9oSC1HZVNKcWVwRWhNUVpkc1ByYTlILXVzcl9Vd1VnWnAxZzJ3OTNOd3dRdGF1akRua29TT2hJd21kaTlxU2t1bW4yS2NhT3FSbl9FQUk5dVNfbnMwVWxvbXNicHB6am5BZE92X3BSZkw2Nm02Vk5GOEE3X1l4U29reEpsdm8xRUktZS1iYlBFWEkwR2FBVFpZS0cyaXJWa0VN?oc=5"
-    },
-    {
-     "titulo": "Trump Says Putin Agrees to Holiday Ceasefire in Ukraine Amid Iran US Tensions |11AM HEADLINES 12 Dec",
-     "fuente": "Aaj English TV",
-     "hora_iso": "2026-12-12T07:37:02+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUmw5RHNxY2pSZlQ1N0tZd2NUbXZQS3V1UmxBeUs2N3d5OGxxakVLdEtnVFh6VWUzcm9rRkk5N29xNUxseTBUZ0pqSVNGNFB5YVNqRHVwWlpkdDRVdGVsTXBTSnRMSE43V0tobGZIYlEyamNubWlFVWFJRjNXRHFHcWUyZUhCVmNudUUyR2NibGdXdkdGeU5hMHhTUlRMYm52amQ1aWNwdTdXLXc4eUtBN25PS2p2c1ZaUVJvWXdqSWwySFJVaVd0NFhfY1R0aFBMdnU40gFTQVVfeXFMTzFENFdNanRTdFI3a2VDVWpZeEtObWpLYlNOdS1ZUUtrUzFYS014aWxiVnFuREJxVmpWbzFRZks4Y0dDeS1OQ3FyQUJIZ1VrT2tiRDg?oc=5"
-    },
-    {
-     "titulo": "Pentagon presses Lockheed, RTX to rebuild depleted missile stockpiles",
-     "fuente": "scanx.trade",
-     "hora_iso": "2026-12-12T06:22:07+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWHMxTlp6N1AxcmlNSUpqd2RsYTVHZmVKY3p5YlQ2MWsyaDRGWm5NUmtJN21PdHlPMXV4NmlPaURIN2QtY0wyYklaNFhKb3lFSGFPSHA0MTNIVXhvSTQtRUdwckVFeHptOWRSc0dyak9MdXM1Z2s3SFpoU0FsS2J3NjB1dVhlTU5tbUkzMXFtWmU4Znl5UjRJTUd2Z3NQM0lBQ3hualQ1QXVIa285ZUNNaFdKXy1sQTMtemJ6d1FGaGdfSXM?oc=5"
+     "titulo": "India-Canada trade pact to gauge effectiveness of strategic realignment",
+     "fuente": "FlipItMoney",
+     "hora_iso": "2026-12-13T11:31:29+00:00",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOczdZX0RkOG02SlZKOURxNEJkWkZvc3hUMF94TUdmak5BY2R0bk1UU0ZUTy1IeDFJY2FWWjBZSHJaSmtTUFRHUVU3cS14OFc0YzF6UnRhaHlqZ0FkU2FmeG1PcnZRbFRHdFBKa2FadzU4X0JWN1ZpVFZaNTlEdkw4TE12SWRCSnBTOUFqYThKSE9oUm9tS3R0VG9fOTZwNU0?oc=5"
     }
    ]
   },
@@ -1290,10 +1191,10 @@
    "evento": "1486517",
    "pregunta": "US x Iran effective ceasefire continues through December 13, 2026?",
    "reglas": "This market will resolve to “No” if the United States takes a qualifying military action against Iran between market creation and the specified date, 11:59 PM Iran Standard Time. Otherwise this market will resolve to “Yes.”\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by the United States, that directly impacts Iran. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted munitions that land on Iran do not constitute a military action regardless of any damage incurred.\n\n“Iran” refers to the terrestrial territory of Iran, including its internal waters. Iran’s maritime territory and airspace are not enco",
-   "precio_si": 0.9695,
-   "bid": 0.964,
-   "ask": 0.975,
-   "volumen24h": 102555.11250999999,
+   "precio_si": 0.9895,
+   "bid": 0.982,
+   "ask": 0.997,
+   "volumen24h": 72487.29565700001,
    "fin": "2027-02-01T04:59:00+00:00",
    "tasa": 0.0,
    "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
@@ -1311,10 +1212,10 @@
    "evento": "1486517",
    "pregunta": "US x Iran effective ceasefire continues through December 15, 2026?",
    "reglas": "This market will resolve to “No” if the United States takes a qualifying military action against Iran between market creation and the specified date, 11:59 PM Iran Standard Time. Otherwise this market will resolve to “Yes.”\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by the United States, that directly impacts Iran. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted munitions that land on Iran do not constitute a military action regardless of any damage incurred.\n\n“Iran” refers to the terrestrial territory of Iran, including its internal waters. Iran’s maritime territory and airspace are not enco",
-   "precio_si": 0.88,
-   "bid": 0.87,
-   "ask": 0.89,
-   "volumen24h": 102555.11250999999,
+   "precio_si": 0.91,
+   "bid": 0.9,
+   "ask": 0.92,
+   "volumen24h": 72487.29565700001,
    "fin": "2027-02-01T04:59:00+00:00",
    "tasa": 0.0,
    "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
@@ -1332,10 +1233,10 @@
    "evento": "1486517",
    "pregunta": "US x Iran effective ceasefire continues through December 18, 2026?",
    "reglas": "This market will resolve to “No” if the United States takes a qualifying military action against Iran between market creation and the specified date, 11:59 PM Iran Standard Time. Otherwise this market will resolve to “Yes.”\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by the United States, that directly impacts Iran. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted munitions that land on Iran do not constitute a military action regardless of any damage incurred.\n\n“Iran” refers to the terrestrial territory of Iran, including its internal waters. Iran’s maritime territory and airspace are not enco",
-   "precio_si": 0.795,
-   "bid": 0.79,
+   "precio_si": 0.785,
+   "bid": 0.77,
    "ask": 0.8,
-   "volumen24h": 102555.11250999999,
+   "volumen24h": 72487.29565700001,
    "fin": "2027-02-01T04:59:00+00:00",
    "tasa": 0.0,
    "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
@@ -1345,174 +1246,6 @@
      "fuente": "Indy100",
      "hora_iso": "2026-12-12T08:00:00+00:00",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOakc5RXdJdERhbGVIZ0R5OVkxQk1kV1NCWHlnME9ZTjQxVndfNHN1Sk1NOU9kQkNaZmVoWWtBa1hoVHBmOWg5WWIzeWNhRndwT1JQUXBKTnhHdTVQRFJSUTU3ZkpPZjM5aXd5bDlmb3RSRnJqd3oxYl9naGJXZERMd1QwbkNJRlpLNlBkbGhiR0E?oc=5"
-    }
-   ]
-  },
-  {
-   "mercado_id": "2176270",
-   "evento": "455875",
-   "pregunta": "Strait of Hormuz traffic returns to normal by December 31?",
-   "reglas": "This market will resolve to “Yes” if IMF Portwatch publishes a 7-day moving average of transit calls (“Arrivals of Ships”) for the Strait of Hormuz equal to or above 60 for any date between market creation and December 31, 2026. Otherwise, this market will resolve to “No”.\n\nDaily transit calls include container, dry bulk, roll-on/roll-off, general cargo, and tanker ships. Ships not reported by IMF Portwatch will not be considered.\n\nThis market will resolve as soon as IMF Portwatch publishes a 7-day moving average of transit calls equal to or above the specified level, or once data has been published for the final date in the specified period and no such value has been published. If no data has been published for the final date of the specified period within 14 calendar days (ET) after the end of that period, this market will resolve based on data published up to that point.\n\nRevisions to previously published data points made within this market’s timeframe will be considered. However, they will not disqualify a previously published data point from qualifying. Revisions to previously published data points after data is published for December 31, 2026, however, will not be considered.\n\nIn case of obvious data integrity issues (i.e., erroneous data), the market may remain open until the end of the third calendar day (ET) after the date on which such data is first released to allow for corrections. Data integrity issues refer only to clerical or other similar errors in the underly",
-   "precio_si": 0.0045,
-   "bid": 0.004,
-   "ask": 0.005,
-   "volumen24h": 80043.236475,
-   "fin": "2027-01-01T04:59:00+00:00",
-   "tasa": 0.0,
-   "url": "https://polymarket.com/event/strait-of-hormuz-traffic-returns-to-normal-by-december-31",
-   "noticias": [
-    {
-     "titulo": "Apollo Economist Warns: U.S. Economy in 2027 Faces Double Blow From High Rates and Uncertain AI Returns",
-     "fuente": "BigGo Finance",
-     "hora_iso": "2026-12-13T02:35:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Rnh2NWZsWDdZcXAySWxqX1hmNDJlM0FCQjBrbjZkVkczcXoyUm81WUJWMG00T0JwU1RteHhWTUROdGNfOWFhRUVsemJEbm5CWldmaExfZVowMlF6WWdDY0d6WmtkdmE2RXl0VWxQZnpXZTlKZmc?oc=5"
-    },
-    {
-     "titulo": "Strait Of Hormuz Crisis: US Urges Shipowners To Send More Tankers As Attacks Rise And Traffic Stays Depressed",
-     "fuente": "International Business Times Australia",
-     "hora_iso": "2026-12-12T15:06:06+00:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZmdJeXdXek5EckZtdDlSemlhRUl1SjRuMGM0Z3o1MlJWNFR3WWlKdExMSDJXRGlvUTlxSWZqNU41U0lXSGhGYU1iT1VsUUxya2xlbkZVTFgyNXgtRzZTdXEydFJHYVR3ZTVWZFk0dXJhUHdjbDRQQ2txWE44QUNPd0I3Zw?oc=5"
-    },
-    {
-     "titulo": "Strait of Hormuz traffic plunges 80% as Iran bans Israel-linked ships",
-     "fuente": "Türkiye Today",
-     "hora_iso": "2026-12-12T08:39:24+00:00",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQandEbXVtVk12SUI5ZEdZUHpZUUpHaE5UZmVJTFpxZW9fNUNieUQ4dzc3bXFoWTlUSTl1VTNOODRxOHg3Qm56bWlQMlplaC1rSjVmcjRfSGFHMWJhd1pET05NQ0JadUdJSDg1Smw3OEE1Vk9saEpQTmpqdk51dEFDTXQyNG9CdU1fbEg5ZzUyc3VFSjFfdlh5MzNiNmxJangtTEFWeEtZSjd0LWNQQ3pXZF9B?oc=5"
-    },
-    {
-     "titulo": "Japan and South Korea face petrol rationing threat as Iran war disrupts oil routes",
-     "fuente": "Herald.Wales",
-     "hora_iso": "2026-12-12T03:17:39+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUVhEUWFNeW4yTXpsdFd4MnJpV3RsU2lUczVXcEF0QWlkNWc2R1E2MVc4R1hNTUtfaFhWM0RTM3l5MTJkemtQTHFQUUs2NGZuTzZSbWxieDJnblo2RFhmNHcyMUxRdlBRT2w2V2RBdUFYSnpka3lDOHdKdnhNZXR4WWd3MjkxQ2VleDZrbXRpcmQ0S2lIUHJPT0tiVVVtV0x0c3djUzJxOEJXUkJucTJ3Q1hrV2NmQ2xCb1E?oc=5"
-    },
-    {
-     "titulo": "Trump's approval rating on Dec 18, 2026?",
-     "fuente": "Coinbase",
-     "hora_iso": "2026-12-12T03:12:23+00:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fWkZud2o3SFBzUHRLN2RnSElISXZzbTVUbTJ3SlNJVXZUWGRKczk0djlPcW5QOHI2ZVZUeVp0WGpOTV90UElTVkJVM3VCTFB2c0s1WXVzR01zb3hwTGdnMUhLZWV2UER0b3NDVVRB?oc=5"
-    },
-    {
-     "titulo": "Citi Sees Oil Prices Trending Lower to $60 to $65 Per Barrel by First Quarter of 2027",
-     "fuente": "EnergyNow.com",
-     "hora_iso": "2026-12-12T02:30:04+00:00",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaGtvY0JRYTFTNGx6WWRPNlktZHl1TXNLUWpGdnhBZlJXMlFxalRjNWZqN2d0SFFzX25vWmRiVUlOeERfRUVkUXU1c0tzSkhUaW55SnJLTmowN0RoMm9qMmtleHM4eUhrQlpzU1N2QnpmY25Lb0NfRExSZ285bmY3bkVsMUExX3dMS1BxcHltYUFkSjY4bXRodHI0Y3d4aWlWel9SaUtmZFkwclM5djdDSHlJd0Y?oc=5"
-    },
-    {
-     "titulo": "Hormuz Escape Route Suggests Ships Navigate on Iran’s Terms",
-     "fuente": "EnergyNow.com",
-     "hora_iso": "2026-12-11T23:03:01+00:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcHVkVnBoNG90NW9mNExtbzNvNHZ1Z1NTdkNsN1FzMllEVmFRTlB2N05TbFQya3Zwc0dxd2NPXzd5WWNWcEpQLXJOR2hDbTJZOUQxWkh0aVdlcVFTN2I4OFNpelhfUkVoby14cDRGcnZnUWNpV09vVFc0eGhiUDZVTWZva0tIRE5iWUE4YVFTTElWZ0E?oc=5"
-    },
-    {
-     "titulo": "Oil Prices Settle More Than 1% Higher, Log Strongest Month Since March",
-     "fuente": "EnergyNow.com",
-     "hora_iso": "2026-12-11T22:31:54+00:00",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa1hxYUNYOVNkdlVySWM0cDd2VnBIOFY5MU56eWRhTzZvSjNBNDFjYzhzSnB2TS03V01tTUtRMU9pZURsaVdUR3BGa0VIS3VwMTA3QVR6ZWdEOGtyT1BNRUxqUXNyRnBsU2J1Mk10bjZtazlFelZCek8zSy1obXN5VzBGQlU3bnhzWHU2QU1xdGM?oc=5"
-    },
-    {
-     "titulo": "No Full Hormuz Flows Until First Half of 2027, UAE’s Oil Giant Says",
-     "fuente": "EnergyNow.com",
-     "hora_iso": "2026-12-11T22:27:56+00:00",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUx4My1Uam1oY19IejNpWlNKb0toQ0I4Y3RGeHhHcEptLXZLcGVKTVY0bDV6cTJ4ZXRuUi05MHZXc3o0SjU4aExEeWJpVDlFNjJEWnEzazNJenV3ZGZBWUdlc29wN3JSZ2NtTWp2SlJBWEhDLXNCUnNOeENua1B5dUdONXUwQlgtdTN6SFRRZHEwSWNNaFIxZUZwWjU?oc=5"
-    },
-    {
-     "titulo": "Who will leave first: Patel or Blanche?",
-     "fuente": "Coinbase",
-     "hora_iso": "2026-12-11T22:04:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vNWhuVm8zeXFOREhLRGpWRTBlb19Id29sdDFOSWt6VUNIa29ObWpEQXpVaXJUQ3VfMmhqSVNRaUNBS3VMeENZa1hRLXRKQmdwUDE1WmtNV2VVaTRjemhoS2tUd3NwdWhLMXRCOUVpbDdLcXc?oc=5"
-    },
-    {
-     "titulo": "Iran says it seized US underwater drone in Strait of Hormuz",
-     "fuente": "A News",
-     "hora_iso": "2026-12-11T17:14:44+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNy1xa29ZcXA4aGlKQ1ZsYWFaSS1ZNVFwbVpWVGNXY3NhSEVNOHdtZUh6WDVxSTJ5alp4cFZ2QUhSMDJzcmt0LXBXMEg2NkI0S0RqMW5kUGk3US0yNElwTm5XY0JYVjYxVDF5YU04Ym4zaC1EdWZ5U19GMkxvZGM2U2NCTmdNdzk5OE5zZTBoU09KcVRlQlpEVU1WeTdLNnR6SXVN?oc=5"
-    }
-   ]
-  },
-  {
-   "mercado_id": "667086",
-   "evento": "74056",
-   "pregunta": "Will Zelenskyy and Putin not meet before 2027?",
-   "reglas": "This market will resolve according to the location of the next meeting between Volodymyr Zelenskyy and Vladimir Putin by December 31, 2026, 11:59 PM ET. If no meeting takes place by December 31 ET, this market will resolve to \"No meeting before 2027\".\n\nA meeting is defined as any encounter where Zelenskyy and Putin are both present and interact with each other in person.\n\nFor the purpose of this market, a meeting held on Ukrainian territory under the de facto control of Russia (e.g., Crimea) will be considered part of Russia.\n\nThe primary resolution source for this market will be a consensus of credible reporting.",
-   "precio_si": 0.989,
-   "bid": 0.988,
-   "ask": 0.99,
-   "volumen24h": 74146.80976500001,
-   "fin": "2027-01-01T04:59:00+00:00",
-   "tasa": 0.0,
-   "url": "https://polymarket.com/event/where-will-zelenskyy-and-putin-meet-next",
-   "noticias": [
-    {
-     "titulo": "Trump announces Putin will join G20 via Zoom as Zelenskyy remains off guest list",
-     "fuente": "The New Voice of Ukraine",
-     "hora_iso": "2026-12-13T15:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRlRIQV80endyMUdhVllWdlNBYjI2Vjdoc1o2WkdPaXpiVVN2RjZLMmNtRFNLSlFMQnBOSDVBWWU0RzIwZzFFY0N4a0ZyQlRIZUYtNEdxMXB3bzl0UnJON2RXaUR2R1M4U2M4U3hZU3c3bXpnNXlqRTdJa1BOOExYS3JYRE9PVGQzTEozUV9EdElfcmdscG1GMno1aXpwaUUwY3Y3SUh4aWtmQUIxSFVldzhJYkxWWmJIcGNCV2pfd9IBuwFBVV95cUxQX1kxWWFPTDJXaEh4VWxfMUh4SER4NjI4UTdWUzJsempETk14ckw2b2RBOVYxbi1WQzUzWTVveDFBOGgzOWZnb0Z0elVidVFrV3czalBoVlh1eW00ZjlJc0RqVUdScjQ1UGI0MTZTSWpYNTFia09EQl9xeHZ5enVreklQQzZsREQxVjlrTURqc0RXLVVCVnhLVXptMGt0SFZUc0RCeHhjSXBYSlUxUXNIWXZ4a3lRaDRDZ3lz?oc=5"
-    },
-    {
-     "titulo": "Is Putin going to the G20 in Miami? No, he will join by video, and the Kremlin has confirmed it",
-     "fuente": "Nacionale",
-     "hora_iso": "2026-12-13T14:56:46+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcXZWR285YVMzZUhBQTJuNGtXcjNxYTFhZHZwTjJZeGsxc21USnVSS25pTzcxX090cWpSNkNDb2tUb0p6YzBzQjgxSTFVVjRNNzV5RkF3SlcxWnZqME9iamNobTJuSTM2OV9tYXE5aEdsQll2MUFWenktVDdaOXNpdlIyWHR6c1ZNeFJsTWczSlBGdmxiR0wtZklGVzg4OG8tT1dvem1Ra3NKVzlRRkUzQ2YzTzNjX2gz?oc=5"
-    },
-    {
-     "titulo": "Trump Invites Putin, Not Zelenskyy, to G20; Russia Says Putin Will Attend Virtually",
-     "fuente": "news.sbs.co.kr",
-     "hora_iso": "2026-12-13T13:10:56+00:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNLWhHLTVMOENOQWx1Y283eVNPMEhqbGZzZWJjTHFCLTd4R1dPVXpjMHhLV0UwaFFFRGhVS0lYTml2anhLUENlS0RnTWw4Yl82QTI3TUFweC0zemhSQjhnQ1RNcXJYNzdoQ2p4TUh3?oc=5"
-    },
-    {
-     "titulo": "Putin's G20 no-show signals he's not ready to negotiate, German foreign minister says",
-     "fuente": "RBC-Ukraine",
-     "hora_iso": "2026-12-13T13:10:11+00:00",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNFZtbmJZa1d2QS1rcWNDSUZjVC1ETTRLWUF0d3B1dWhmMWlET21fbXNNWkJEVlBDNzZveDA1NWU3eW5RUXRWTnhIMGExSC1UT0VRZzFGZXMwclVwdXRxNndpanloQk5fMXY0MmtlNzlVcUg2R2tVUGhWaTlKMXpIeGNzNnl6dWF0SkxySzY3S2R6S1ZI?oc=5"
-    },
-    {
-     "titulo": "\"Russia's a Member, Zelenskyy Isn't\": Trump Lets Putin Zoom Into Miami G20 as Ukraine Is Shut Out",
-     "fuente": "Gujarat Samachar",
-     "hora_iso": "2026-12-13T11:56:08+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTTl0d2oyUGhESFI3bF95eldqMmRRQzVGSkJyUl8xRmtacTRKNEozNXVvRndxVFRGX2hCOFVxZ2wtcHFGTW5MZ05ibEtGQXhSdmVZTlp1dllDSmNEZERkTWZTVVJfNG9CN3Z2MHdWZDNuMWVBdGU3Q1NJcVRoTjNwNmxmZDFJcDdXbTNkajh6eXR6UDF1YUFzeGpzMzdmbHhpWHJjdGk3bTRCdXV2YmJRSGQ0Tk9hRHRJNWM0QUVNal9qTWFGVllzRHVka2QwOTdHaVoyRGJYZnd3ZDNnQUtDZUlHLVU3NGpsYTE2dG1fMA?oc=5"
-    },
-    {
-     "titulo": "'Russia is a G20 member, Zelenskyy isn't': Trump takes dig at Zelenskyy, says Putin to join...",
-     "fuente": "Moneycontrol.com",
-     "hora_iso": "2026-12-13T11:44:27+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPeVVUaEZJSjZiOS1vVFljcFp6VUJRTEhyajdMNDRVWlFheWpwdHZPWFlSNlNqMTF2OUxwMm5laHFKRnpvYlZjUE13TE0wSWxfWkIyNWF6WWZkZm9lcXZzVW9UeTlQLW1aTXpiMDltZ3YzNmZFLUdSelZxTDl3c0Y4SF80QnpLMUFrWTB3WWVpajc2T3A2QVNKMDdHT2Y1eGxpVmxhalNzalNfRmt2eGwwY2FyZUxUN1VnQ3NSdzZfQkRKcWpIU29Pdlh5blBfNzV3dklBU0ktZEhsbEhkTm4tWnJFRjhpVUVERGQxVDFYcHNFeFlQUXpEWjg0bzJnQdIBgwJBVV95cUxQeFRWV3Z3RUI3ZDRoeElaQUFWVFNnd2hVWk5SVnBTX0NIV0NTeTJZdUMya3NPVGlKZ3hEeWlYR0lPWDdCanpTdWhKaVBiamNaaEhZOVR2MXFQclJDU1hBcmJGWTVsM09SbUJTUk9fM1JEZTFxSGRxTkZJV2NPUDV5UUJ1N3JCdkp6T3RBYlB0YVRUalFsUk9oelFNclBFV29LZ2R0dVVVZ2FNQ05PYUN1bldjS296VHdrcVFuWkF6VlI5VEdzTWdVN1FHSHI5ZmdkQVhLbGstTUgxOGJzbVlpTnFuZ3ZnTy1hMVQ2ZzJzS1pzWnI3R1o3Sm5DQ0NOYjBUMUE4?oc=5"
-    },
-    {
-     "titulo": "Trump Says Putin Will Attend G20 by Zoom as Ukraine Remains Excluded",
-     "fuente": "UNITED24 Media",
-     "hora_iso": "2026-12-13T10:39:17+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ1pjdFJyd3NJYWpoRU1TaFFPUTR4NXhqcUVOcHlpeXdaQ0o0ajFHN2RBbTJ2ZUFyT1oyQ0g3b0hPNGRDN0lBTWVnM1hYMjhzRlNWWUlWWGNpZk15enV1Uk9PdnliQlA5aDJVY01CcXYtWWZZdU1BRFRiMFdpTWlfb2Q2VEozcmV6b2UwVFJVRjIwSVphS1hZVFZBVklhbFI5bFpJcDIzOG91dw?oc=5"
-    },
-    {
-     "titulo": "Kremlin confirms Putin will join G20 summit remotely",
-     "fuente": "RBC-Ukraine",
-     "hora_iso": "2026-12-13T10:20:26+00:00",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZnZTVUo0UVRZdnpQalhfLUVHbXpDb0JuUDV3aEhLLUZNUXpKNC1JWW1vbHhqZnRUOXpmWXY2RVBVVEpZcXc5OUx2WjJYM0JReWlIS09GMk5zdmFsbUxUUk1KalM5ZVRXX1F6NFVUOWJBd3ZQUWRWS09teVBCUGQybXliUm5tU2hoSDFkbUg1QjdrMFZWMEE?oc=5"
-    },
-    {
-     "titulo": "Putin to attend Trump-hosted summit 'through Zoom' as Zelenskyy is left off the invite list",
-     "fuente": "The Journal",
-     "hora_iso": "2026-12-13T10:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY3NvcVRzWHRkMkNnVFZ2VXo2UTU1MXlKM0tQbzNqb2lsclg4dG4yVy02alN2OGx6N0hxOHBiLV9hRFI0bTZ0OHZpOTZHQ0FFSHdaclhzYWdFb2F6dWNjWE5rZUktdUJ4TTdNMkhZRXU1TTRENUl3Ui1tM3ZSMl9EcTNsdXcza3c?oc=5"
-    },
-    {
-     "titulo": "Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal",
-     "fuente": "CNBC",
-     "hora_iso": "2026-12-13T09:35:09+00:00",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOci1LVy0teTJSNVJOOTFYOURGSF83eHRIZHBxUXRNcGRkYnlka1l4eHE2R01KblZhYTN4MkdYVlNzMWRyMnNJcVRTLXhoSDdaZnY2LTNIbUJYaHczbGQ1Q09mdHVlbGdZc0tZb2Q5dXk0cDdiY1dVTDRxWWFKNWU1XzJuR1BvWXlXZ0E2Y2NEaGVrUVhfelUzaGNsQU1iNnd4UmFjMNIBqgFBVV95cUxOU281QWt4bWNfS2JxRnJIYXppbWNYQ3hidzFMM21wVHVfV1U0MFNUZ0RxalMtR1d5TTFOT0w1U0ZWUlVBNFpWbDFnSTBQUjhGLXF4a2k3NlBSQlZqTDg2c2dDYXlvQVlra3YwOHpRQl8wSjllOTFvNElOTEZJUUUzS0ZRR1lLSUpfMkR2Y0lJWmNnS3pVYWdpV29uR0s3Y3I3NTVrRUVSbWsydw?oc=5"
-    },
-    {
-     "titulo": "European leaders to urge Trump at G20 summit not to end Ukraine support",
-     "fuente": "The New Voice of Ukraine",
-     "hora_iso": "2026-12-13T09:26:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdUk4MFJoTm0yM3FxeHJqc29NWFRfdW9OX0gtYTVlOTZvQnZQQzFnYkxKQi1lM0paeVdTb0RJTHBtMWs0RmM4bk1SNEpqU2tGbzRBVDBIVGFZdVhUXzJyZ3d2aFBST3BDTXFpRFJPQlVEMXlSVG9WbDB5VlV2U3lvRHZ0a0JNSUU3ZDBvblZ1QjEwVGdKbEF2TVZ6SUk4VF9YSF9OUzNmOFdpc2MwX0RuOGxVUi1NSE9zZHFhSHM0N0tIQdIBvgFBVV95cUxNVkQzZVExZllZWHA4OTQzOThfNlAyVGFETU5GNGpMcEppRERDaVJlYWRuSFVLM3ItR2ZURUhlRUdqa1VYT3dJWjZxR2FieGpZLXlvTWpaN2VVWUxKNGdNZHZFdjM3LVluOGpGcFBFa1hrbUI4N3JkNTRsM0dNMjl5WnB5dlBlZ242d2x6NHZjREdSMWUwQ0JiWG9ZbEhrODhEVFVFYnZqMXIwZFRRVVQ2a0UyNmxOTzZyallpLXNn?oc=5"
-    },
-    {
-     "titulo": "Trump agrees to neutral ground for Putin talks after pressing Zelenskyy to visit Moscow",
-     "fuente": "The New Voice of Ukraine",
-     "hora_iso": "2026-12-13T08:40:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWxCUllHdnN2Ujg1M0RmZTJlNjdNZ0lRYnozaEc2X0pyeDFqTGtUTGM2cUg5WTZ2QTVsYll1QndkMmRfem1lMXhYZ3ZtTndKN0o0WmVkOGthY3BmTmRlWmIxSG1vcmxRQVVtYzVpNHQ5WWpMZTcyRFBha1ZWQzREREpCQ3JSWV8wc091Vk8tNjJwQU9RMWgwTEpDOXhKNGthLVZFeTdpX01CYTJnMDI1alk2dEM2S3dHMlhIdWNB0gG6AUFVX3lxTE43NHE0Vk5FTW9DNVJqbzVXTnRCZlZRUTUxWWxXaTZPVHZrNEYwaFgxVUZwMHItdmJ4a0JNUjVEeFRrN0JvbFJkcTh0RV9EOWdQMWI3T1R2NWFKMkUxd0Niclo4MGt3RkZZMjQ4T0pNajlJZzFfVWV5cUp5UUVmS1o5Vk8zTXpGaUthZGtZcVlLd09nellyUC1mZTZ3eTk1Tm1rZXJDbVEzaVJ3Z1NCWVpGQjZFNFZsSkF4dw?oc=5"
     }
    ]
   }
