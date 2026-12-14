@@ -70,7 +70,7 @@
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 769.3192791112782,
+   "efectivo": 266.7969984601492,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -81,6 +81,50 @@
      "event_id": "1543523",
      "ultimo": 0.9695,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
+     "categoria": "deportes"
+    },
+    "7758737": {
+     "lado": "SI",
+     "acciones": 138.48610734612146,
+     "entrada": 0.9095,
+     "monto": 125.95311463129745,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Roberto Alvarado: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7758738": {
+     "lado": "NO",
+     "acciones": 138.07876481245205,
+     "entrada": 0.9095,
+     "monto": 125.58263659692513,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Nicolás Ibáñez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7799678": {
+     "lado": "NO",
+     "acciones": 137.35464634322003,
+     "entrada": 0.91429875,
+     "monto": 125.58318145829816,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7799679": {
+     "lado": "SI",
+     "acciones": 137.15795626386696,
+     "entrada": 0.91429875,
+     "monto": 125.40334796460823,
+     "t_abre": 1797227276,
+     "event_id": "1555750",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda",
      "categoria": "deportes"
     }
    },
@@ -779,10 +823,14 @@
     [
      1797219439,
      894.55
+    ],
+    [
+     1797227276,
+     889.37
     ]
    ],
    "muerto": null,
-   "n_entradas": 50,
+   "n_entradas": 54,
    "operados": [
     "7707364",
     "7707371",
@@ -802,6 +850,8 @@
     "7750919",
     "7750921",
     "7750926",
+    "7758737",
+    "7758738",
     "7776626",
     "7781679",
     "7782353",
@@ -831,25 +881,16 @@
     "7798466",
     "7798488",
     "7798915",
+    "7799678",
+    "7799679",
     "7799718",
     "7801881",
     "7801882"
    ]
   },
   "caza-g0-cac5b6": {
-   "efectivo": 393.3886160920363,
+   "efectivo": 448.1457354638182,
    "posiciones": {
-    "7746806": {
-     "lado": "NO",
-     "acciones": 54.75711937178192,
-     "entrada": 0.99073875,
-     "monto": 54.25,
-     "t_abre": 1797188818,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7740424": {
      "lado": "SI",
      "acciones": 55.781567360809206,
@@ -888,6 +929,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 54.25,
+     "pnl": 0.5071193717819185,
+     "motivo": "resolucion",
+     "t_abre": 1797188818,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -946,6 +1000,10 @@
     [
      1797219439,
      501.4
+    ],
+    [
+     1797227276,
+     502.23
     ]
    ],
    "muerto": null,
@@ -958,7 +1016,7 @@
    ]
   },
   "caza-g1-0f844f": {
-   "efectivo": 473.32343441157246,
+   "efectivo": 189.33915534773178,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -969,6 +1027,50 @@
      "event_id": "1543523",
      "ultimo": 0.9695,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
+     "categoria": "deportes"
+    },
+    "7758737": {
+     "lado": "SI",
+     "acciones": 78.24671129438245,
+     "entrada": 0.9095,
+     "monto": 71.16538392224084,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Roberto Alvarado: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7758738": {
+     "lado": "NO",
+     "acciones": 78.03290290855645,
+     "entrada": 0.9095,
+     "monto": 70.97092519533209,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Nicolás Ibáñez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7799678": {
+     "lado": "NO",
+     "acciones": 77.6236332748265,
+     "entrada": 0.91429875,
+     "monto": 70.97119087363228,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7799679": {
+     "lado": "SI",
+     "acciones": 77.52037183976846,
+     "entrada": 0.91429875,
+     "monto": 70.8767790726355,
+     "t_abre": 1797227276,
+     "event_id": "1555750",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda",
      "categoria": "deportes"
     }
    },
@@ -1654,10 +1756,14 @@
     [
      1797219439,
      544.08
+    ],
+    [
+     1797227276,
+     541.15
     ]
    ],
    "muerto": null,
-   "n_entradas": 49,
+   "n_entradas": 53,
    "operados": [
     "7707364",
     "7707371",
@@ -1667,6 +1773,8 @@
     "7750919",
     "7750921",
     "7750926",
+    "7758737",
+    "7758738",
     "7776626",
     "7781679",
     "7782353",
@@ -1702,6 +1810,8 @@
     "7798487",
     "7798488",
     "7798915",
+    "7799678",
+    "7799679",
     "7799718",
     "7799719",
     "7799721",
@@ -2865,7 +2975,7 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 464.1903773626022,
+   "efectivo": 140.50539290897578,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -2889,17 +2999,6 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 75.71909033826705,
-     "entrada": 0.99073875,
-     "monto": 75.01783691287177,
-     "t_abre": 1797188818,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7742832": {
      "lado": "NO",
      "acciones": 86.16791997915848,
@@ -2909,6 +3008,50 @@
      "event_id": "1544553",
      "ultimo": 0.9875,
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7758737": {
+     "lado": "SI",
+     "acciones": 110.11993329935908,
+     "entrada": 0.9095,
+     "monto": 100.15407933576708,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Roberto Alvarado: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7799678": {
+     "lado": "NO",
+     "acciones": 109.39230126547727,
+     "entrada": 0.91429875,
+     "monto": 100.01724430664929,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7799679": {
+     "lado": "SI",
+     "acciones": 109.24677849700568,
+     "entrada": 0.91429875,
+     "monto": 99.88419302133917,
+     "t_abre": 1797227276,
+     "event_id": "1555750",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda",
+     "categoria": "deportes"
+    },
+    "7806033": {
+     "lado": "NO",
+     "acciones": 109.23425852461575,
+     "entrada": 0.9095,
+     "monto": 99.34855812813802,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -3497,6 +3640,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 75.01783691287177,
+     "pnl": 0.7012534253952794,
+     "motivo": "resolucion",
+     "t_abre": 1797188818,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -3555,10 +3711,14 @@
     [
      1797219439,
      764.57
+    ],
+    [
+     1797227276,
+     761.59
     ]
    ],
    "muerto": null,
-   "n_entradas": 49,
+   "n_entradas": 53,
    "operados": [
     "7611715",
     "7707364",
@@ -3579,6 +3739,7 @@
     "7747485",
     "7750921",
     "7750931",
+    "7758737",
     "7781679",
     "7782346",
     "7782353",
@@ -3607,12 +3768,15 @@
     "7798488",
     "7798490",
     "7798915",
+    "7799678",
+    "7799679",
     "7801331",
-    "7801717"
+    "7801717",
+    "7806033"
    ]
   },
   "azar1": {
-   "efectivo": 462.62509329733194,
+   "efectivo": 363.96063073765436,
    "posiciones": {
     "7742838": {
      "lado": "NO",
@@ -3647,15 +3811,26 @@
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7806035": {
      "lado": "NO",
-     "acciones": 100.55594514384394,
-     "entrada": 0.99073875,
-     "monto": 99.62467139688052,
-     "t_abre": 1797219439,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 109.67177790322523,
+     "entrada": 0.9095,
+     "monto": 99.74648200298334,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Ángel Sepúlveda: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806036": {
+     "lado": "NO",
+     "acciones": 109.37210082522071,
+     "entrada": 0.9095,
+     "monto": 99.47392570053823,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Ricardo Marín: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -4179,6 +4354,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 99.62467139688052,
+     "pnl": 0.9312737469634271,
+     "motivo": "resolucion",
+     "t_abre": 1797219439,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -4237,10 +4425,14 @@
     [
      1797219439,
      761.08
+    ],
+    [
+     1797227276,
+     760.51
     ]
    ],
    "muerto": null,
-   "n_entradas": 44,
+   "n_entradas": 46,
    "operados": [
     "7733544",
     "7740424",
@@ -4285,11 +4477,13 @@
     "7801717",
     "7801735",
     "7801888",
-    "7801900"
+    "7801900",
+    "7806035",
+    "7806036"
    ]
   },
   "azar2": {
-   "efectivo": 423.53553154392625,
+   "efectivo": 322.49051071496757,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -4324,15 +4518,26 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7806033": {
      "lado": "NO",
-     "acciones": 82.28987911506687,
-     "entrada": 0.99073875,
-     "monto": 81.52777197211246,
-     "t_abre": 1797199334,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 100.92673065147919,
+     "entrada": 0.9095,
+     "monto": 91.79286152752032,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806034": {
+     "lado": "NO",
+     "acciones": 100.65094933095686,
+     "entrada": 0.9095,
+     "monto": 91.54203841650526,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Efraín Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -4778,6 +4983,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 81.52777197211246,
+     "pnl": 0.762107142954406,
+     "motivo": "resolucion",
+     "t_abre": 1797199334,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -4836,10 +5054,14 @@
     [
      1797219439,
      700.55
+    ],
+    [
+     1797227276,
+     699.87
     ]
    ],
    "muerto": null,
-   "n_entradas": 38,
+   "n_entradas": 40,
    "operados": [
     "7611715",
     "7707364",
@@ -4878,11 +5100,13 @@
     "7798488",
     "7799719",
     "7801349",
-    "7801735"
+    "7801735",
+    "7806033",
+    "7806034"
    ]
   },
   "azar3": {
-   "efectivo": 472.1254761281137,
+   "efectivo": 347.4487178179127,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -4906,17 +5130,6 @@
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 78.15854754945892,
-     "entrada": 0.99073875,
-     "monto": 77.43470170096649,
-     "t_abre": 1797193385,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7493018": {
      "lado": "SI",
      "acciones": 94.18561544353788,
@@ -4924,8 +5137,30 @@
      "monto": 84.44031340332873,
      "t_abre": 1797206322,
      "event_id": "1487634",
-     "ultimo": 0.966,
+     "ultimo": 0.989,
      "pregunta": "O/U 0.5 Rounds",
+     "categoria": "deportes"
+    },
+    "7806033": {
+     "lado": "NO",
+     "acciones": 111.66179645751293,
+     "entrada": 0.9095,
+     "monto": 101.55640387810801,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806034": {
+     "lado": "NO",
+     "acciones": 111.35668167295417,
+     "entrada": 0.9095,
+     "monto": 101.27890198155181,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Efraín Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -5488,6 +5723,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 77.43470170096649,
+     "pnl": 0.7238458484924308,
+     "motivo": "resolucion",
+     "t_abre": 1797193385,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -5546,10 +5794,14 @@
     [
      1797219439,
      773.09
+    ],
+    [
+     1797227276,
+     774.31
     ]
    ],
    "muerto": null,
-   "n_entradas": 47,
+   "n_entradas": 49,
    "operados": [
     "7493018",
     "7707364",
@@ -5597,11 +5849,13 @@
     "7798490",
     "7798493",
     "7799725",
-    "7801888"
+    "7801888",
+    "7806033",
+    "7806034"
    ]
   },
   "azar4": {
-   "efectivo": 345.9539720473822,
+   "efectivo": 331.28327451838584,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -5636,26 +5890,26 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7758738": {
      "lado": "NO",
-     "acciones": 76.92857121037696,
-     "entrada": 0.99073875,
-     "monto": 76.21611648025485,
-     "t_abre": 1797188818,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 105.03251802230722,
+     "entrada": 0.9095,
+     "monto": 95.5270751412884,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Nicolás Ibáñez: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7795626": {
-     "lado": "SI",
-     "acciones": 99.19385472941443,
-     "entrada": 0.91429875,
-     "monto": 90.69281738678521,
-     "t_abre": 1797212022,
-     "event_id": "1554806",
-     "ultimo": 0.655,
-     "pregunta": "Exact Margin: Bulls by 6-10",
+    "7806035": {
+     "lado": "NO",
+     "acciones": 104.74551767729452,
+     "entrada": 0.9095,
+     "monto": 95.26604832749936,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Ángel Sepúlveda: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -6127,6 +6381,32 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 76.21611648025485,
+     "pnl": 0.7124547301221043,
+     "motivo": "resolucion",
+     "t_abre": 1797188818,
+     "t_cierra": 1797227276
+    },
+    {
+     "mercado_id": "7795626",
+     "pregunta": "Exact Margin: Bulls by 6-10",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 90.69281738678521,
+     "pnl": 8.501037342629218,
+     "motivo": "resolucion",
+     "t_abre": 1797212022,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -6185,10 +6465,14 @@
     [
      1797219439,
      694.95
+    ],
+    [
+     1797227276,
+     728.34
     ]
    ],
    "muerto": null,
-   "n_entradas": 41,
+   "n_entradas": 43,
    "operados": [
     "7707364",
     "7707371",
@@ -6209,6 +6493,7 @@
     "7750921",
     "7750931",
     "7751180",
+    "7758738",
     "7783673",
     "7783677",
     "7784787",
@@ -6230,11 +6515,12 @@
     "7798123",
     "7798488",
     "7798851",
-    "7801891"
+    "7801891",
+    "7806035"
    ]
   },
   "azar5": {
-   "efectivo": 466.68826910953203,
+   "efectivo": 258.9504203950325,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -6269,15 +6555,37 @@
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7758737": {
+     "lado": "SI",
+     "acciones": 109.50390186711854,
+     "entrada": 0.9095,
+     "monto": 99.59379874814431,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Roberto Alvarado: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7799678": {
      "lado": "NO",
-     "acciones": 90.3707249413121,
-     "entrada": 0.99073875,
-     "monto": 89.53377906494937,
-     "t_abre": 1797202961,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 108.78034034245835,
+     "entrada": 0.91429875,
+     "monto": 99.45772919968424,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7806033": {
+     "lado": "NO",
+     "acciones": 108.91373909618812,
+     "entrada": 0.9095,
+     "monto": 99.0570457079831,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -6827,6 +7135,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 89.53377906494937,
+     "pnl": 0.8369458763627335,
+     "motivo": "resolucion",
+     "t_abre": 1797202961,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -6885,10 +7206,14 @@
     [
      1797219439,
      760.06
+    ],
+    [
+     1797227276,
+     758.33
     ]
    ],
    "muerto": null,
-   "n_entradas": 46,
+   "n_entradas": 49,
    "operados": [
     "7707364",
     "7707424",
@@ -6909,6 +7234,7 @@
     "7750919",
     "7751185",
     "7751190",
+    "7758737",
     "7781679",
     "7782346",
     "7782367",
@@ -6935,11 +7261,13 @@
     "7798462",
     "7798487",
     "7799677",
-    "7801331"
+    "7799678",
+    "7801331",
+    "7806033"
    ]
   },
   "azar6": {
-   "efectivo": 449.90351372927796,
+   "efectivo": 234.15423939855282,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -6963,17 +7291,6 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 75.0689182756138,
-     "entrada": 0.99073875,
-     "monto": 74.37368625623377,
-     "t_abre": 1797193385,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7742832": {
      "lado": "NO",
      "acciones": 80.62076872544601,
@@ -6983,6 +7300,39 @@
      "event_id": "1544553",
      "ultimo": 0.9875,
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7758737": {
+     "lado": "SI",
+     "acciones": 106.82593403403942,
+     "entrada": 0.9095,
+     "monto": 97.15818700395884,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Roberto Alvarado: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7799678": {
+     "lado": "NO",
+     "acciones": 106.120067536271,
+     "entrada": 0.91429875,
+     "monto": 97.02544509832815,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7806034": {
+     "lado": "NO",
+     "acciones": 106.25020396267391,
+     "entrada": 0.9095,
+     "monto": 96.63456050405192,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Efraín Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -7519,6 +7869,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 74.37368625623377,
+     "pnl": 0.695232019380029,
+     "motivo": "resolucion",
+     "t_abre": 1797193385,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -7577,10 +7940,14 @@
     [
      1797219439,
      741.67
+    ],
+    [
+     1797227276,
+     739.79
     ]
    ],
    "muerto": null,
-   "n_entradas": 45,
+   "n_entradas": 48,
    "operados": [
     "7707364",
     "7733544",
@@ -7603,6 +7970,7 @@
     "7750940",
     "7751179",
     "7751185",
+    "7758737",
     "7781679",
     "7782797",
     "7782804",
@@ -7625,12 +7993,14 @@
     "7798119",
     "7798462",
     "7798487",
+    "7799678",
     "7801331",
-    "7801717"
+    "7801717",
+    "7806034"
    ]
   },
   "azar7": {
-   "efectivo": 339.35553925485465,
+   "efectivo": 235.9342134439098,
    "posiciones": {
     "7742832": {
      "lado": "NO",
@@ -7665,17 +8035,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 84.67760218276487,
-     "entrada": 0.99073875,
-     "monto": 83.89338173954974,
-     "t_abre": 1797199334,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7493018": {
      "lado": "SI",
      "acciones": 90.46972446480657,
@@ -7683,8 +8042,30 @@
      "monto": 81.10890236631352,
      "t_abre": 1797206322,
      "event_id": "1487634",
-     "ultimo": 0.966,
+     "ultimo": 0.989,
      "pregunta": "O/U 0.5 Rounds",
+     "categoria": "deportes"
+    },
+    "7806033": {
+     "lado": "NO",
+     "acciones": 103.54935065418114,
+     "entrada": 0.9095,
+     "monto": 94.17813441997774,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806037": {
+     "lado": "NO",
+     "acciones": 103.26640304973282,
+     "entrada": 0.9095,
+     "monto": 93.920793573732,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Bryan González: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -8156,6 +8537,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 83.89338173954974,
+     "pnl": 0.7842204432151334,
+     "motivo": "resolucion",
+     "t_abre": 1797199334,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -8214,10 +8608,14 @@
     [
      1797219439,
      716.67
+    ],
+    [
+     1797227276,
+     718.05
     ]
    ],
    "muerto": null,
-   "n_entradas": 41,
+   "n_entradas": 43,
    "operados": [
     "7493018",
     "7707364",
@@ -8259,11 +8657,13 @@
     "7798126",
     "7798466",
     "7798851",
-    "7798915"
+    "7798915",
+    "7806033",
+    "7806037"
    ]
   },
   "azar8": {
-   "efectivo": 376.92169133414336,
+   "efectivo": 159.66997591035008,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -8287,17 +8687,6 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 79.11783207496097,
-     "entrada": 0.99073875,
-     "monto": 78.38510205265673,
-     "t_abre": 1797188818,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7742832": {
      "lado": "NO",
      "acciones": 78.65680019271569,
@@ -8316,8 +8705,41 @@
      "monto": 82.59766340762066,
      "t_abre": 1797206322,
      "event_id": "1487634",
-     "ultimo": 0.966,
+     "ultimo": 0.989,
      "pregunta": "O/U 0.5 Rounds",
+     "categoria": "deportes"
+    },
+    "7799679": {
+     "lado": "SI",
+     "acciones": 108.24431507958808,
+     "entrada": 0.91429875,
+     "monto": 98.96764197187353,
+     "t_abre": 1797227276,
+     "event_id": "1555750",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda",
+     "categoria": "deportes"
+    },
+    "7806033": {
+     "lado": "NO",
+     "acciones": 108.67068384297268,
+     "entrada": 0.9095,
+     "monto": 98.83598695518364,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806034": {
+     "lado": "NO",
+     "acciones": 108.37374224485656,
+     "entrada": 0.9095,
+     "monto": 98.56591857169704,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Efraín Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -8815,6 +9237,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 78.38510205265673,
+     "pnl": 0.7327300223042386,
+     "motivo": "resolucion",
+     "t_abre": 1797188818,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -8873,10 +9308,14 @@
     [
      1797219439,
      753.33
+    ],
+    [
+     1797227276,
+     753.56
     ]
    ],
    "muerto": null,
-   "n_entradas": 43,
+   "n_entradas": 46,
    "operados": [
     "7493018",
     "7733544",
@@ -8919,12 +9358,15 @@
     "7798120",
     "7798493",
     "7798852",
+    "7799679",
     "7801331",
-    "7801717"
+    "7801717",
+    "7806033",
+    "7806034"
    ]
   },
   "azar9": {
-   "efectivo": 401.74119332834346,
+   "efectivo": 211.69035290492621,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -8948,17 +9390,6 @@
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 75.78914358672841,
-     "entrada": 0.99073875,
-     "monto": 75.08724138068582,
-     "t_abre": 1797188818,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7742838": {
      "lado": "NO",
      "acciones": 73.41929811746596,
@@ -8968,6 +9399,39 @@
      "event_id": "1544553",
      "ultimo": 0.99,
      "pregunta": "Julián Álvarez: 2+ goals",
+     "categoria": "deportes"
+    },
+    "7799678": {
+     "lado": "NO",
+     "acciones": 97.09387227129946,
+     "entrada": 0.91429875,
+     "monto": 88.77280605030876,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7806041": {
+     "lado": "NO",
+     "acciones": 97.47632001668079,
+     "entrada": 0.9095,
+     "monto": 88.65471305517117,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Fernando González: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806045": {
+     "lado": "SI",
+     "acciones": 97.20996691002283,
+     "entrada": 0.9095,
+     "monto": 88.41246490466575,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "José Paradela: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -9426,6 +9890,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 75.08724138068582,
+     "pnl": 0.7019022060425897,
+     "motivo": "resolucion",
+     "t_abre": 1797188818,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -9484,10 +9961,14 @@
     [
      1797219439,
      677.55
+    ],
+    [
+     1797227276,
+     675.94
     ]
    ],
    "muerto": null,
-   "n_entradas": 39,
+   "n_entradas": 42,
    "operados": [
     "7611715",
     "7707364",
@@ -9527,11 +10008,14 @@
     "7798118",
     "7798121",
     "7798462",
-    "7798466"
+    "7798466",
+    "7799678",
+    "7806041",
+    "7806045"
    ]
   },
   "azar10": {
-   "efectivo": 472.8417343231801,
+   "efectivo": 164.5567838410155,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -9573,8 +10057,41 @@
      "monto": 87.59554016240816,
      "t_abre": 1797206322,
      "event_id": "1487634",
-     "ultimo": 0.966,
+     "ultimo": 0.989,
      "pregunta": "O/U 0.5 Rounds",
+     "categoria": "deportes"
+    },
+    "7799678": {
+     "lado": "NO",
+     "acciones": 112.59622857988435,
+     "entrada": 0.91429875,
+     "monto": 102.94659104530254,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7806039": {
+     "lado": "SI",
+     "acciones": 113.03973930565387,
+     "entrada": 0.9095,
+     "monto": 102.80964289849219,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "José Castillo Pérez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806050": {
+     "lado": "NO",
+     "acciones": 112.73085930551933,
+     "entrada": 0.9095,
+     "monto": 102.52871653836984,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Alan Mozo: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -10208,10 +10725,14 @@
     [
      1797219439,
      784.81
+    ],
+    [
+     1797227276,
+     783.86
     ]
    ],
    "muerto": null,
-   "n_entradas": 48,
+   "n_entradas": 51,
    "operados": [
     "7493018",
     "7707364",
@@ -10260,11 +10781,14 @@
     "7798488",
     "7798852",
     "7799677",
-    "7799722"
+    "7799678",
+    "7799722",
+    "7806039",
+    "7806050"
    ]
   },
   "azar11": {
-   "efectivo": 447.4402403110676,
+   "efectivo": 341.89577452424976,
    "posiciones": {
     "7742838": {
      "lado": "NO",
@@ -10299,15 +10823,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7758738": {
      "lado": "NO",
-     "acciones": 87.578630754865,
-     "entrada": 0.99073875,
-     "monto": 86.76754316078652,
-     "t_abre": 1797202961,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 106.31517923315731,
+     "entrada": 0.9095,
+     "monto": 96.69365551255657,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Nicolás Ibáñez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806033": {
+     "lado": "NO",
+     "acciones": 106.02467402872601,
+     "entrada": 0.9095,
+     "monto": 96.42944102912631,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -10831,6 +11366,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 86.76754316078652,
+     "pnl": 0.8110875940784865,
+     "motivo": "resolucion",
+     "t_abre": 1797202961,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -10889,10 +11437,14 @@
     [
      1797219439,
      737.93
+    ],
+    [
+     1797227276,
+     737.23
     ]
    ],
    "muerto": null,
-   "n_entradas": 44,
+   "n_entradas": 46,
    "operados": [
     "7707371",
     "7707424",
@@ -10911,6 +11463,7 @@
     "7747486",
     "7750913",
     "7751182",
+    "7758738",
     "7776626",
     "7781679",
     "7782369",
@@ -10937,11 +11490,12 @@
     "7798852",
     "7798915",
     "7799677",
-    "7801882"
+    "7801882",
+    "7806033"
    ]
   },
   "azar12": {
-   "efectivo": 571.1630377315328,
+   "efectivo": 254.85534732567234,
    "posiciones": {
     "7742832": {
      "lado": "NO",
@@ -10974,6 +11528,39 @@
      "event_id": "1543523",
      "ultimo": 0.9695,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
+     "categoria": "deportes"
+    },
+    "7799679": {
+     "lado": "SI",
+     "acciones": 115.52640813251122,
+     "entrada": 0.91429875,
+     "monto": 105.62565054754485,
+     "t_abre": 1797227276,
+     "event_id": "1555750",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda",
+     "categoria": "deportes"
+    },
+    "7806033": {
+     "lado": "NO",
+     "acciones": 115.98146068411639,
+     "entrada": 0.9095,
+     "monto": 105.48513849220384,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806035": {
+     "lado": "NO",
+     "acciones": 115.66454245861648,
+     "entrada": 0.9095,
+     "monto": 105.19690136611169,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Ángel Sepúlveda: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -11646,10 +12233,14 @@
     [
      1797219439,
      807.54
+    ],
+    [
+     1797227276,
+     804.26
     ]
    ],
    "muerto": null,
-   "n_entradas": 50,
+   "n_entradas": 53,
    "operados": [
     "7707371",
     "7707424",
@@ -11697,14 +12288,17 @@
     "7798852",
     "7798915",
     "7799677",
+    "7799679",
     "7799718",
     "7801337",
     "7801717",
-    "7801882"
+    "7801882",
+    "7806033",
+    "7806035"
    ]
   },
   "azar13": {
-   "efectivo": 397.85475168295545,
+   "efectivo": 237.79075651416628,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -11739,26 +12333,37 @@
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 79.86895253738516,
-     "entrada": 0.99073875,
-     "monto": 79.1292662006983,
-     "t_abre": 1797193385,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+    "7758737": {
+     "lado": "SI",
+     "acciones": 105.72523776208638,
+     "entrada": 0.9095,
+     "monto": 96.15710374461756,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Roberto Alvarado: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7795626": {
+    "7799679": {
      "lado": "SI",
-     "acciones": 47.88875810777269,
+     "acciones": 105.02664426061438,
      "entrada": 0.91429875,
-     "monto": 43.78463167698894,
-     "t_abre": 1797212022,
-     "event_id": "1554806",
-     "ultimo": 0.655,
-     "pregunta": "Exact Margin: Bulls by 6-10",
+     "monto": 96.0257295641744,
+     "t_abre": 1797227276,
+     "event_id": "1555750",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda",
+     "categoria": "deportes"
+    },
+    "7806033": {
+     "lado": "NO",
+     "acciones": 105.15543980775715,
+     "entrada": 0.9095,
+     "monto": 95.63887250515512,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -12269,6 +12874,32 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 79.1292662006983,
+     "pnl": 0.7396863366868587,
+     "motivo": "resolucion",
+     "t_abre": 1797193385,
+     "t_cierra": 1797227276
+    },
+    {
+     "mercado_id": "7795626",
+     "pregunta": "Exact Margin: Bulls by 6-10",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 43.78463167698894,
+     "pnl": 4.104126430783751,
+     "motivo": "resolucion",
+     "t_abre": 1797212022,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -12327,10 +12958,14 @@
     [
      1797219439,
      717.43
+    ],
+    [
+     1797227276,
+     732.17
     ]
    ],
    "muerto": null,
-   "n_entradas": 44,
+   "n_entradas": 47,
    "operados": [
     "7733542",
     "7733544",
@@ -12354,6 +12989,7 @@
     "7750926",
     "7750940",
     "7751179",
+    "7758737",
     "7776626",
     "7781679",
     "7783673",
@@ -12374,12 +13010,14 @@
     "7798121",
     "7798123",
     "7798466",
+    "7799679",
     "7801735",
-    "7801900"
+    "7801900",
+    "7806033"
    ]
   },
   "azar14": {
-   "efectivo": 549.9961127026163,
+   "efectivo": 352.8508869448155,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -12412,6 +13050,28 @@
      "event_id": "1544553",
      "ultimo": 0.99,
      "pregunta": "Julián Álvarez: 2+ goals",
+     "categoria": "deportes"
+    },
+    "7806034": {
+     "lado": "NO",
+     "acciones": 108.52938041451729,
+     "entrada": 0.9095,
+     "monto": 98.70747148700347,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Efraín Álvarez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806037": {
+     "lado": "NO",
+     "acciones": 108.23282492666003,
+     "entrada": 0.9095,
+     "monto": 98.4377542707973,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Bryan González: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -13045,10 +13705,14 @@
     [
      1797219439,
      754.64
+    ],
+    [
+     1797227276,
+     752.59
     ]
    ],
    "muerto": null,
-   "n_entradas": 47,
+   "n_entradas": 49,
    "operados": [
     "7707364",
     "7707371",
@@ -13096,11 +13760,13 @@
     "7798487",
     "7798488",
     "7799677",
-    "7799719"
+    "7799719",
+    "7806034",
+    "7806037"
    ]
   },
   "azar15": {
-   "efectivo": 350.9236797354124,
+   "efectivo": 235.0530336396493,
    "posiciones": {
     "7742838": {
      "lado": "NO",
@@ -13111,17 +13777,6 @@
      "event_id": "1544553",
      "ultimo": 0.99,
      "pregunta": "Julián Álvarez: 2+ goals",
-     "categoria": "deportes"
-    },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 74.76354604748818,
-     "entrada": 0.99073875,
-     "monto": 74.07114215665588,
-     "t_abre": 1797188818,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
      "categoria": "deportes"
     },
     "7740424": {
@@ -13153,8 +13808,30 @@
      "monto": 78.24968188429469,
      "t_abre": 1797206322,
      "event_id": "1487634",
-     "ultimo": 0.966,
+     "ultimo": 0.989,
      "pregunta": "O/U 0.5 Rounds",
+     "categoria": "deportes"
+    },
+    "7806045": {
+     "lado": "SI",
+     "acciones": 104.94502557493684,
+     "entrada": 0.9095,
+     "monto": 95.44750076040505,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "José Paradela: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806047": {
+     "lado": "NO",
+     "acciones": 104.65826430219488,
+     "entrada": 0.9095,
+     "monto": 95.18669138284623,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Agustín Palavecino: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -13639,6 +14316,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 74.07114215665588,
+     "pnl": 0.6924038908322956,
+     "motivo": "resolucion",
+     "t_abre": 1797188818,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -13697,10 +14387,14 @@
     [
      1797219439,
      726.59
+    ],
+    [
+     1797227276,
+     727.73
     ]
    ],
    "muerto": null,
-   "n_entradas": 42,
+   "n_entradas": 44,
    "operados": [
     "7493018",
     "7707364",
@@ -13743,11 +14437,13 @@
     "7798118",
     "7798124",
     "7798487",
-    "7799719"
+    "7799719",
+    "7806045",
+    "7806047"
    ]
   },
   "azar16": {
-   "efectivo": 549.2544646652241,
+   "efectivo": 158.94344722884279,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -13780,6 +14476,50 @@
      "event_id": "1544553",
      "ultimo": 0.99,
      "pregunta": "Julián Álvarez: 2+ goals",
+     "categoria": "deportes"
+    },
+    "7799678": {
+     "lado": "NO",
+     "acciones": 106.97481868141983,
+     "entrada": 0.91429875,
+     "monto": 97.8069430018988,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7799679": {
+     "lado": "SI",
+     "acciones": 106.8325118500324,
+     "entrada": 0.91429875,
+     "monto": 97.67683204384483,
+     "t_abre": 1797227276,
+     "event_id": "1555750",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda",
+     "categoria": "deportes"
+    },
+    "7806033": {
+     "lado": "NO",
+     "acciones": 107.25331959345317,
+     "entrada": 0.9095,
+     "monto": 97.54689417024565,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806048": {
+     "lado": "NO",
+     "acciones": 106.96025092951292,
+     "entrada": 0.9095,
+     "monto": 97.280348220392,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Carlos Rotondi: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -14361,10 +15101,14 @@
     [
      1797219439,
      747.76
+    ],
+    [
+     1797227276,
+     743.74
     ]
    ],
    "muerto": null,
-   "n_entradas": 43,
+   "n_entradas": 47,
    "operados": [
     "7611715",
     "7707371",
@@ -14405,14 +15149,18 @@
     "7798119",
     "7798121",
     "7798466",
+    "7799678",
+    "7799679",
     "7799719",
     "7799730",
     "7801334",
-    "7801337"
+    "7801337",
+    "7806033",
+    "7806048"
    ]
   },
   "azar17": {
-   "efectivo": 468.2267141454742,
+   "efectivo": 254.59398168448487,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -14447,15 +15195,37 @@
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7758738": {
      "lado": "NO",
-     "acciones": 86.42679577258232,
-     "entrada": 0.99073875,
-     "monto": 85.6263756102335,
-     "t_abre": 1797199334,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 110.22054391471326,
+     "entrada": 0.9095,
+     "monto": 100.24558469043171,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Nicolás Ibáñez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7799678": {
+     "lado": "NO",
+     "acciones": 109.49224708287447,
+     "entrada": 0.91429875,
+     "monto": 100.10862464256329,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7806036": {
+     "lado": "NO",
+     "acciones": 109.62651885714867,
+     "entrada": 0.9095,
+     "monto": 99.70531890057671,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Ricardo Marín: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -15005,6 +15775,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 85.6263756102335,
+     "pnl": 0.8004201623488285,
+     "motivo": "resolucion",
+     "t_abre": 1797199334,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -15063,10 +15846,14 @@
     [
      1797219439,
      765.11
+    ],
+    [
+     1797227276,
+     763.3
     ]
    ],
    "muerto": null,
-   "n_entradas": 46,
+   "n_entradas": 49,
    "operados": [
     "7611715",
     "7733542",
@@ -15090,6 +15877,7 @@
     "7750919",
     "7751180",
     "7751183",
+    "7758738",
     "7776626",
     "7781679",
     "7782367",
@@ -15110,14 +15898,16 @@
     "7798130",
     "7798466",
     "7798488",
+    "7799678",
     "7799718",
     "7801331",
     "7801717",
-    "7801900"
+    "7801900",
+    "7806036"
    ]
   },
   "azar18": {
-   "efectivo": 474.10915060985246,
+   "efectivo": 355.02399370561756,
    "posiciones": {
     "7742832": {
      "lado": "NO",
@@ -15152,15 +15942,26 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7806039": {
+     "lado": "SI",
+     "acciones": 109.18614911246755,
+     "entrada": 0.9095,
+     "monto": 99.30480261778924,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "José Castillo Pérez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806043": {
      "lado": "NO",
-     "acciones": 79.25309891356923,
-     "entrada": 0.99073875,
-     "monto": 78.51911615125594,
-     "t_abre": 1797193385,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 108.88779901046172,
+     "entrada": 0.9095,
+     "monto": 99.03345320001493,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Andres Montaño: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -15710,6 +16511,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 78.51911615125594,
+     "pnl": 0.7339827623132891,
+     "motivo": "resolucion",
+     "t_abre": 1797193385,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -15768,10 +16582,14 @@
     [
      1797219439,
      758.02
+    ],
+    [
+     1797227276,
+     757.14
     ]
    ],
    "muerto": null,
-   "n_entradas": 46,
+   "n_entradas": 48,
    "operados": [
     "7707371",
     "7733542",
@@ -15818,11 +16636,13 @@
     "7799719",
     "7801331",
     "7801337",
-    "7801349"
+    "7801349",
+    "7806039",
+    "7806043"
    ]
   },
   "azar19": {
-   "efectivo": 372.43933454212777,
+   "efectivo": 142.64093480380433,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -15846,17 +16666,6 @@
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 76.68288244501407,
-     "entrada": 0.99073875,
-     "monto": 75.97270309997019,
-     "t_abre": 1797188818,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7493018": {
      "lado": "SI",
      "acciones": 100.80668703839919,
@@ -15864,19 +16673,52 @@
      "monto": 90.37630859647078,
      "t_abre": 1797206322,
      "event_id": "1487634",
-     "ultimo": 0.966,
+     "ultimo": 0.989,
      "pregunta": "O/U 0.5 Rounds",
      "categoria": "deportes"
     },
-    "7795626": {
-     "lado": "SI",
-     "acciones": 105.92516580870985,
+    "7742838": {
+     "lado": "NO",
+     "acciones": 103.7995763239977,
+     "entrada": 0.995495,
+     "monto": 103.3319592326581,
+     "t_abre": 1797227276,
+     "event_id": "1544553",
+     "ultimo": 0.99,
+     "pregunta": "Julián Álvarez: 2+ goals",
+     "categoria": "deportes"
+    },
+    "7758738": {
+     "lado": "NO",
+     "acciones": 113.53199967275813,
+     "entrada": 0.9095,
+     "monto": 103.25735370237352,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Nicolás Ibáñez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7799678": {
+     "lado": "NO",
+     "acciones": 112.7818219587199,
      "entrada": 0.91429875,
-     "monto": 96.84724669244616,
-     "t_abre": 1797212022,
-     "event_id": "1554806",
-     "ultimo": 0.655,
-     "pregunta": "Exact Margin: Bulls by 6-10",
+     "monto": 103.11627883958016,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7806035": {
+     "lado": "NO",
+     "acciones": 112.92012778167744,
+     "entrada": 0.9095,
+     "monto": 102.70085621743563,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Ángel Sepúlveda: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -16400,6 +17242,32 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 75.97270309997019,
+     "pnl": 0.7101793450438834,
+     "motivo": "resolucion",
+     "t_abre": 1797188818,
+     "t_cierra": 1797227276
+    },
+    {
+     "mercado_id": "7795626",
+     "pregunta": "Exact Margin: Bulls by 6-10",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 96.84724669244616,
+     "pnl": 9.077919116263686,
+     "motivo": "resolucion",
+     "t_abre": 1797212022,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -16458,10 +17326,14 @@
     [
      1797219439,
      749.99
+    ],
+    [
+     1797227276,
+     786.23
     ]
    ],
    "muerto": null,
-   "n_entradas": 45,
+   "n_entradas": 49,
    "operados": [
     "7493018",
     "7611715",
@@ -16473,6 +17345,7 @@
     "7742831",
     "7742832",
     "7742836",
+    "7742838",
     "7744027",
     "7744089",
     "7744090",
@@ -16482,6 +17355,7 @@
     "7750931",
     "7751179",
     "7751182",
+    "7758738",
     "7776626",
     "7781679",
     "7782347",
@@ -16506,12 +17380,14 @@
     "7798121",
     "7798127",
     "7798851",
+    "7799678",
     "7799719",
-    "7799721"
+    "7799721",
+    "7806035"
    ]
   },
   "azar20": {
-   "efectivo": 432.69973873039953,
+   "efectivo": 234.69356469439617,
    "posiciones": {
     "7742832": {
      "lado": "NO",
@@ -16546,15 +17422,37 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7758737": {
+     "lado": "SI",
+     "acciones": 102.39100826981793,
+     "entrada": 0.9095,
+     "monto": 93.1246220213994,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Roberto Alvarado: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7799679": {
+     "lado": "SI",
+     "acciones": 101.7144461310084,
+     "entrada": 0.91429875,
+     "monto": 92.99739095452333,
+     "t_abre": 1797227276,
+     "event_id": "1555750",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda",
+     "categoria": "deportes"
+    },
+    "7806035": {
      "lado": "NO",
-     "acciones": 80.73857304648733,
-     "entrada": 0.99073875,
-     "monto": 79.99083293686056,
-     "t_abre": 1797206322,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 101.83917988627589,
+     "entrada": 0.9095,
+     "monto": 92.62273410656792,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Ángel Sepúlveda: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -17026,6 +17924,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 79.99083293686056,
+     "pnl": 0.7477401096267755,
+     "motivo": "resolucion",
+     "t_abre": 1797206322,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -17084,10 +17995,14 @@
     [
      1797219439,
      710.75
+    ],
+    [
+     1797227276,
+     709.08
     ]
    ],
    "muerto": null,
-   "n_entradas": 40,
+   "n_entradas": 43,
    "operados": [
     "7611715",
     "7707364",
@@ -17111,6 +18026,7 @@
     "7750919",
     "7750921",
     "7751179",
+    "7758737",
     "7781679",
     "7782367",
     "7782797",
@@ -17127,12 +18043,14 @@
     "7798124",
     "7798462",
     "7798488",
+    "7799679",
     "7801331",
-    "7801882"
+    "7801882",
+    "7806035"
    ]
   },
   "azar21": {
-   "efectivo": 468.29103838942484,
+   "efectivo": 345.6402661363559,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -17167,15 +18085,26 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7758737": {
+     "lado": "SI",
+     "acciones": 106.8049613819282,
+     "entrada": 0.9095,
+     "monto": 97.1391123768637,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Roberto Alvarado: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7758738": {
      "lado": "NO",
-     "acciones": 71.36202081063199,
-     "entrada": 0.99073875,
-     "monto": 70.70111929539952,
-     "t_abre": 1797188818,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 106.51311785248741,
+     "entrada": 0.9095,
+     "monto": 96.8736806868373,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Nicolás Ibáñez: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -17699,6 +18628,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 70.70111929539952,
+     "pnl": 0.6609015152324673,
+     "motivo": "resolucion",
+     "t_abre": 1797188818,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -17757,10 +18699,14 @@
     [
      1797219439,
      741.58
+    ],
+    [
+     1797227276,
+     740.63
     ]
    ],
    "muerto": null,
-   "n_entradas": 44,
+   "n_entradas": 46,
    "operados": [
     "7733542",
     "7733544",
@@ -17779,6 +18725,8 @@
     "7750926",
     "7750940",
     "7751179",
+    "7758737",
+    "7758738",
     "7776626",
     "7781679",
     "7782357",
@@ -17809,7 +18757,7 @@
    ]
   },
   "azar22": {
-   "efectivo": 434.2970471711549,
+   "efectivo": 233.5470956518625,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -17844,15 +18792,37 @@
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7799679": {
+     "lado": "SI",
+     "acciones": 100.86444419655857,
+     "entrada": 0.91429875,
+     "monto": 92.22023524835825,
+     "t_abre": 1797227276,
+     "event_id": "1555750",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda",
+     "categoria": "deportes"
+    },
+    "7806034": {
      "lado": "NO",
-     "acciones": 75.41374043319557,
-     "entrada": 0.99073875,
-     "monto": 74.71531492960864,
-     "t_abre": 1797188818,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 101.2617440299026,
+     "entrada": 0.9095,
+     "monto": 92.09755619519642,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Efraín Álvarez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806036": {
+     "lado": "NO",
+     "acciones": 100.98504728854678,
+     "entrada": 0.9095,
+     "monto": 91.8459005089333,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Ricardo Marín: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -18311,6 +19281,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 74.71531492960864,
+     "pnl": 0.6984255035869325,
+     "motivo": "resolucion",
+     "t_abre": 1797188818,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -18369,10 +19352,14 @@
     [
      1797219439,
      703.92
+    ],
+    [
+     1797227276,
+     702.19
     ]
    ],
    "muerto": null,
-   "n_entradas": 39,
+   "n_entradas": 42,
    "operados": [
     "7707364",
     "7707371",
@@ -18412,11 +19399,14 @@
     "7798120",
     "7798466",
     "7798490",
-    "7798915"
+    "7798915",
+    "7799679",
+    "7806034",
+    "7806036"
    ]
   },
   "azar23": {
-   "efectivo": 541.6923397607221,
+   "efectivo": 337.7220068835152,
    "posiciones": {
     "7742832": {
      "lado": "NO",
@@ -18449,6 +19439,28 @@
      "event_id": "1544553",
      "ultimo": 0.99,
      "pregunta": "Julián Álvarez: 2+ goals",
+     "categoria": "deportes"
+    },
+    "7806036": {
+     "lado": "NO",
+     "acciones": 112.28663420590186,
+     "entrada": 0.9095,
+     "monto": 102.12469381026774,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Ricardo Marín: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806037": {
+     "lado": "NO",
+     "acciones": 111.97981205820696,
+     "entrada": 0.9095,
+     "monto": 101.84563906693923,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Bryan González: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -19108,10 +20120,14 @@
     [
      1797219439,
      780.77
+    ],
+    [
+     1797227276,
+     778.64
     ]
    ],
    "muerto": null,
-   "n_entradas": 49,
+   "n_entradas": 51,
    "operados": [
     "7707364",
     "7707424",
@@ -19161,11 +20177,13 @@
     "7799677",
     "7799736",
     "7799748",
-    "7801349"
+    "7801349",
+    "7806036",
+    "7806037"
    ]
   },
   "azar24": {
-   "efectivo": 436.75643924945047,
+   "efectivo": 322.88639068685546,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -19189,17 +20207,6 @@
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 77.58608479311096,
-     "entrada": 0.99073875,
-     "monto": 76.86754066532076,
-     "t_abre": 1797188818,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7742838": {
      "lado": "NO",
      "acciones": 87.59152772890383,
@@ -19209,6 +20216,28 @@
      "event_id": "1544553",
      "ultimo": 0.99,
      "pregunta": "Julián Álvarez: 2+ goals",
+     "categoria": "deportes"
+    },
+    "7806037": {
+     "lado": "NO",
+     "acciones": 105.39750810491937,
+     "entrada": 0.9095,
+     "monto": 95.85903362142416,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Bryan González: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806039": {
+     "lado": "SI",
+     "acciones": 105.1095104280174,
+     "entrada": 0.9095,
+     "monto": 95.59709973428183,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "José Castillo Pérez: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -19732,6 +20761,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 76.86754066532076,
+     "pnl": 0.7185441277901958,
+     "motivo": "resolucion",
+     "t_abre": 1797188818,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -19790,10 +20832,14 @@
     [
      1797219439,
      731.7
+    ],
+    [
+     1797227276,
+     730.87
     ]
    ],
    "muerto": null,
-   "n_entradas": 44,
+   "n_entradas": 46,
    "operados": [
     "7707371",
     "7733542",
@@ -19838,11 +20884,13 @@
     "7798488",
     "7798899",
     "7799719",
-    "7799728"
+    "7799728",
+    "7806037",
+    "7806039"
    ]
   },
   "azar25": {
-   "efectivo": 451.2787843339417,
+   "efectivo": 345.7618148261799,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -19866,17 +20914,6 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 99.14336082169129,
-     "entrada": 0.99073875,
-     "monto": 98.2251693712814,
-     "t_abre": 1797212022,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7742832": {
      "lado": "NO",
      "acciones": 103.06071443925579,
@@ -19886,6 +20923,28 @@
      "event_id": "1544553",
      "ultimo": 0.9875,
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806033": {
+     "lado": "NO",
+     "acciones": 112.66648107103397,
+     "entrada": 0.9095,
+     "monto": 102.4701645341054,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806035": {
+     "lado": "NO",
+     "acciones": 112.3586209954345,
+     "entrada": 0.9095,
+     "monto": 102.19016579534768,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Ángel Sepúlveda: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -20513,6 +21572,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 98.2251693712814,
+     "pnl": 0.9181914504098927,
+     "motivo": "resolucion",
+     "t_abre": 1797212022,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -20571,10 +21643,14 @@
     [
      1797219439,
      781.92
+    ],
+    [
+     1797227276,
+     781.27
     ]
    ],
    "muerto": null,
-   "n_entradas": 52,
+   "n_entradas": 54,
    "operados": [
     "7707364",
     "7707371",
@@ -20627,11 +21703,13 @@
     "7799736",
     "7801735",
     "7801882",
-    "7801900"
+    "7801900",
+    "7806033",
+    "7806035"
    ]
   },
   "azar26": {
-   "efectivo": 457.4713363435577,
+   "efectivo": 348.7599894059013,
    "posiciones": {
     "7742832": {
      "lado": "NO",
@@ -20666,15 +21744,26 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7806034": {
      "lado": "NO",
-     "acciones": 90.70079476365945,
-     "entrada": 0.99073875,
-     "monto": 89.8607920281545,
-     "t_abre": 1797206322,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 109.7773283770195,
+     "entrada": 0.9095,
+     "monto": 99.84248015889924,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Efraín Álvarez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806036": {
+     "lado": "NO",
+     "acciones": 109.47736288336083,
+     "entrada": 0.9095,
+     "monto": 99.56966154241667,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Ricardo Marín: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -21224,6 +22313,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 89.8607920281545,
+     "pnl": 0.8400027355049389,
+     "motivo": "resolucion",
+     "t_abre": 1797206322,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -21282,10 +22384,14 @@
     [
      1797219439,
      761.96
+    ],
+    [
+     1797227276,
+     761.24
     ]
    ],
    "muerto": null,
-   "n_entradas": 46,
+   "n_entradas": 48,
    "operados": [
     "7707424",
     "7733544",
@@ -21332,11 +22438,13 @@
     "7801331",
     "7801349",
     "7801882",
-    "7801900"
+    "7801900",
+    "7806034",
+    "7806036"
    ]
   },
   "azar27": {
-   "efectivo": 442.2383119828286,
+   "efectivo": 330.6274519894267,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -21371,15 +22479,26 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7806033": {
      "lado": "NO",
-     "acciones": 76.41688323668724,
-     "entrada": 0.99073875,
-     "monto": 75.70916737681146,
-     "t_abre": 1797188818,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 103.51016310469319,
+     "entrada": 0.9095,
+     "monto": 94.14249334371846,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806034": {
+     "lado": "NO",
+     "acciones": 103.22732257984681,
+     "entrada": 0.9095,
+     "monto": 93.88524988637067,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Efraín Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -21851,6 +22970,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 75.70916737681146,
+     "pnl": 0.7077158598757762,
+     "motivo": "resolucion",
+     "t_abre": 1797188818,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -21909,10 +23041,14 @@
     [
      1797219439,
      718.6
+    ],
+    [
+     1797227276,
+     717.78
     ]
    ],
    "muerto": null,
-   "n_entradas": 40,
+   "n_entradas": 42,
    "operados": [
     "7611715",
     "7707371",
@@ -21953,11 +23089,13 @@
     "7798120",
     "7799677",
     "7799719",
-    "7799725"
+    "7799725",
+    "7806033",
+    "7806034"
    ]
   },
   "azar28": {
-   "efectivo": 417.4108186823708,
+   "efectivo": 221.4505835348957,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -21992,15 +23130,37 @@
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7799679": {
+     "lado": "SI",
+     "acciones": 103.50669754667196,
+     "entrada": 0.91429875,
+     "monto": 94.63604418355024,
+     "t_abre": 1797227276,
+     "event_id": "1555750",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda",
+     "categoria": "deportes"
+    },
+    "7806043": {
      "lado": "NO",
-     "acciones": 87.43786379603502,
-     "entrada": 0.99073875,
-     "monto": 86.62807987995399,
-     "t_abre": 1797202961,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 103.91440507941905,
+     "entrada": 0.9095,
+     "monto": 94.51015141973163,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Andres Montaño: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806049": {
+     "lado": "NO",
+     "acciones": 103.63045996726575,
+     "entrada": 0.9095,
+     "monto": 94.2519033402282,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Charly Rodríguez: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -22524,6 +23684,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 86.62807987995399,
+     "pnl": 0.809783916081031,
+     "motivo": "resolucion",
+     "t_abre": 1797202961,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -22582,10 +23755,14 @@
     [
      1797219439,
      722.21
+    ],
+    [
+     1797227276,
+     720.58
     ]
    ],
    "muerto": null,
-   "n_entradas": 44,
+   "n_entradas": 47,
    "operados": [
     "7707364",
     "7707371",
@@ -22629,12 +23806,15 @@
     "7798122",
     "7798462",
     "7798466",
+    "7799679",
     "7799721",
-    "7799725"
+    "7799725",
+    "7806043",
+    "7806049"
    ]
   },
   "azar29": {
-   "efectivo": 548.6881935784709,
+   "efectivo": 349.5689520334098,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -22667,6 +23847,28 @@
      "event_id": "1544553",
      "ultimo": 0.99,
      "pregunta": "Julián Álvarez: 2+ goals",
+     "categoria": "deportes"
+    },
+    "7758737": {
+     "lado": "SI",
+     "acciones": 109.61608545389284,
+     "entrada": 0.9095,
+     "monto": 99.69582972031553,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Roberto Alvarado: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7758738": {
+     "lado": "NO",
+     "acciones": 109.31656055497034,
+     "entrada": 0.9095,
+     "monto": 99.42341182474551,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Nicolás Ibáñez: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -23248,10 +24450,14 @@
     [
      1797219439,
      762.2
+    ],
+    [
+     1797227276,
+     760.12
     ]
    ],
    "muerto": null,
-   "n_entradas": 43,
+   "n_entradas": 45,
    "operados": [
     "7611715",
     "7733542",
@@ -23269,6 +24475,8 @@
     "7750940",
     "7751179",
     "7751190",
+    "7758737",
+    "7758738",
     "7776626",
     "7782367",
     "7783677",
@@ -23299,7 +24507,7 @@
    ]
   },
   "azar30": {
-   "efectivo": 350.1028804685209,
+   "efectivo": 233.9747072355196,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -23323,17 +24531,6 @@
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 79.24023947623664,
-     "entrada": 0.99073875,
-     "monto": 78.50637580838735,
-     "t_abre": 1797188818,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7493018": {
      "lado": "SI",
      "acciones": 94.21373575370995,
@@ -23341,7 +24538,7 @@
      "monto": 84.46552412996408,
      "t_abre": 1797206322,
      "event_id": "1487634",
-     "ultimo": 0.966,
+     "ultimo": 0.989,
      "pregunta": "O/U 0.5 Rounds",
      "categoria": "deportes"
     },
@@ -23354,6 +24551,28 @@
      "event_id": "1544553",
      "ultimo": 0.99,
      "pregunta": "Julián Álvarez: 2+ goals",
+     "categoria": "deportes"
+    },
+    "7806037": {
+     "lado": "NO",
+     "acciones": 107.5512364167019,
+     "entrada": 0.9095,
+     "monto": 97.81784952099038,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Bryan González: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806039": {
+     "lado": "SI",
+     "acciones": 107.25735369790829,
+     "entrada": 0.9095,
+     "monto": 97.55056318824758,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "José Castillo Pérez: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -23890,6 +25109,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 78.50637580838735,
+     "pnl": 0.7338636678492918,
+     "motivo": "resolucion",
+     "t_abre": 1797188818,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -23948,10 +25180,14 @@
     [
      1797219439,
      744.49
+    ],
+    [
+     1797227276,
+     745.8
     ]
    ],
    "muerto": null,
-   "n_entradas": 46,
+   "n_entradas": 48,
    "operados": [
     "7493018",
     "7611715",
@@ -23998,11 +25234,13 @@
     "7798130",
     "7798132",
     "7798488",
-    "7801717"
+    "7801717",
+    "7806037",
+    "7806039"
    ]
   },
   "azar31": {
-   "efectivo": 357.61334887672245,
+   "efectivo": 63.63801460287823,
    "posiciones": {
     "7742832": {
      "lado": "NO",
@@ -24044,19 +25282,52 @@
      "monto": 83.97279103490258,
      "t_abre": 1797206322,
      "event_id": "1487634",
-     "ultimo": 0.966,
+     "ultimo": 0.989,
      "pregunta": "O/U 0.5 Rounds",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7799678": {
      "lado": "NO",
-     "acciones": 98.98616800149406,
-     "entrada": 0.99073875,
-     "monto": 98.06943235309022,
-     "t_abre": 1797219439,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 107.70125253134694,
+     "entrada": 0.91429875,
+     "monto": 98.47112056284485,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7799679": {
+     "lado": "SI",
+     "acciones": 107.55797933702785,
+     "entrada": 0.91429875,
+     "monto": 98.3401260603704,
+     "t_abre": 1797227276,
+     "event_id": "1555750",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda",
+     "categoria": "deportes"
+    },
+    "7806043": {
+     "lado": "NO",
+     "acciones": 107.9816446593901,
+     "entrada": 0.9095,
+     "monto": 98.20930581771529,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Andres Montaño: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806045": {
+     "lado": "SI",
+     "acciones": 107.68658585421416,
+     "entrada": 0.9095,
+     "monto": 97.94094983440777,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "José Paradela: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -24580,6 +25851,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 98.06943235309022,
+     "pnl": 0.9167356484038436,
+     "motivo": "resolucion",
+     "t_abre": 1797219439,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -24638,10 +25922,14 @@
     [
      1797219439,
      749.2
+    ],
+    [
+     1797227276,
+     748.79
     ]
    ],
    "muerto": null,
-   "n_entradas": 45,
+   "n_entradas": 49,
    "operados": [
     "7493018",
     "7707371",
@@ -24687,11 +25975,15 @@
     "7798462",
     "7798466",
     "7798852",
-    "7799677"
+    "7799677",
+    "7799678",
+    "7799679",
+    "7806043",
+    "7806045"
    ]
   },
   "azar32": {
-   "efectivo": 468.6103020820533,
+   "efectivo": 254.38561775988936,
    "posiciones": {
     "7742838": {
      "lado": "NO",
@@ -24726,15 +26018,37 @@
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7799679": {
+     "lado": "SI",
+     "acciones": 109.49922786475518,
+     "entrada": 0.91429875,
+     "monto": 100.11500716271084,
+     "t_abre": 1797227276,
+     "event_id": "1555750",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda",
+     "categoria": "deportes"
+    },
+    "7806039": {
+     "lado": "SI",
+     "acciones": 109.93053966475074,
+     "entrada": 0.9095,
+     "monto": 99.9818258250908,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "José Castillo Pérez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806047": {
      "lado": "NO",
-     "acciones": 85.58077511355377,
-     "entrada": 0.99073875,
-     "monto": 84.78819016003337,
-     "t_abre": 1797199334,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 109.63015552272235,
+     "entrada": 0.9095,
+     "monto": 99.70862644791598,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Agustín Palavecino: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -25258,6 +26572,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 84.78819016003337,
+     "pnl": 0.7925849535204037,
+     "motivo": "resolucion",
+     "t_abre": 1797199334,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -25316,10 +26643,14 @@
     [
      1797219439,
      764.12
+    ],
+    [
+     1797227276,
+     762.3
     ]
    ],
    "muerto": null,
-   "n_entradas": 44,
+   "n_entradas": 47,
    "operados": [
     "7611715",
     "7707371",
@@ -25364,11 +26695,14 @@
     "7798851",
     "7798915",
     "7799677",
-    "7799721"
+    "7799679",
+    "7799721",
+    "7806039",
+    "7806047"
    ]
   },
   "azar33": {
-   "efectivo": 419.9484902502626,
+   "efectivo": 224.8205920896067,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -25403,15 +26737,37 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7799679": {
+     "lado": "SI",
+     "acciones": 99.29303810133885,
+     "entrada": 0.91429875,
+     "monto": 90.7835006197565,
+     "t_abre": 1797227276,
+     "event_id": "1555750",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda",
+     "categoria": "deportes"
+    },
+    "7806033": {
      "lado": "NO",
-     "acciones": 76.73333307567698,
-     "entrada": 0.99073875,
-     "monto": 76.02268649472987,
-     "t_abre": 1797193385,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 99.68414824727901,
+     "entrada": 0.9095,
+     "monto": 90.66273283090025,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806037": {
+     "lado": "NO",
+     "acciones": 99.41176227122168,
+     "entrada": 0.9095,
+     "monto": 90.4149977856761,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Bryan González: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -25883,6 +27239,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 76.02268649472987,
+     "pnl": 0.7106465809471132,
+     "motivo": "resolucion",
+     "t_abre": 1797193385,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -25941,10 +27310,14 @@
     [
      1797219439,
      692.91
+    ],
+    [
+     1797227276,
+     691.25
     ]
    ],
    "muerto": null,
-   "n_entradas": 40,
+   "n_entradas": 43,
    "operados": [
     "7707364",
     "7707371",
@@ -25985,11 +27358,14 @@
     "7798122",
     "7798462",
     "7798488",
-    "7801349"
+    "7799679",
+    "7801349",
+    "7806033",
+    "7806037"
    ]
   },
   "azar34": {
-   "efectivo": 446.01034651609103,
+   "efectivo": 227.43546114979426,
    "posiciones": {
     "7742838": {
      "lado": "NO",
@@ -26000,17 +27376,6 @@
      "event_id": "1544553",
      "ultimo": 0.99,
      "pregunta": "Julián Álvarez: 2+ goals",
-     "categoria": "deportes"
-    },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 77.93283868827933,
-     "entrada": 0.99073875,
-     "monto": 77.2110831859775,
-     "t_abre": 1797188818,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
      "categoria": "deportes"
     },
     "7740424": {
@@ -26033,6 +27398,39 @@
      "event_id": "1544553",
      "ultimo": 0.9875,
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7758737": {
+     "lado": "SI",
+     "acciones": 108.91586350415584,
+     "entrada": 0.9095,
+     "monto": 99.05897785702973,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Roberto Alvarado: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7799678": {
+     "lado": "NO",
+     "acciones": 108.19618752080702,
+     "entrada": 0.91429875,
+     "monto": 98.92363900503946,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7806033": {
+     "lado": "NO",
+     "acciones": 108.32886992029344,
+     "entrada": 0.9095,
+     "monto": 98.52510719250688,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -26595,6 +27993,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 77.2110831859775,
+     "pnl": 0.721755502301832,
+     "motivo": "resolucion",
+     "t_abre": 1797188818,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -26653,10 +28064,14 @@
     [
      1797219439,
      756.16
+    ],
+    [
+     1797227276,
+     754.26
     ]
    ],
    "muerto": null,
-   "n_entradas": 47,
+   "n_entradas": 50,
    "operados": [
     "7707364",
     "7707371",
@@ -26675,6 +28090,7 @@
     "7750926",
     "7751179",
     "7751180",
+    "7758737",
     "7781679",
     "7782346",
     "7782353",
@@ -26703,12 +28119,14 @@
     "7798487",
     "7798488",
     "7798851",
+    "7799678",
     "7799718",
-    "7801337"
+    "7801337",
+    "7806033"
    ]
   },
   "azar35": {
-   "efectivo": 413.95661344484756,
+   "efectivo": 261.7487236774554,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -26743,26 +28161,37 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7758738": {
      "lado": "NO",
-     "acciones": 88.63133674244243,
-     "entrada": 0.99073875,
-     "monto": 87.81049977503649,
-     "t_abre": 1797202961,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 110.15204462235542,
+     "entrada": 0.9095,
+     "monto": 100.18328458403225,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Nicolás Ibáñez: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7795626": {
-     "lado": "SI",
-     "acciones": 59.033822283342325,
+    "7799678": {
+     "lado": "NO",
+     "acciones": 109.42420040865692,
      "entrada": 0.91429875,
-     "monto": 53.974549921382035,
-     "t_abre": 1797212022,
-     "event_id": "1554806",
-     "ultimo": 0.655,
-     "pregunta": "Exact Margin: Bulls by 6-10",
+     "monto": 100.04640965338452,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7806040": {
+     "lado": "NO",
+     "acciones": 109.55838873640477,
+     "entrada": 0.9095,
+     "monto": 99.64335455576013,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Rey: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -27299,6 +28728,32 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 87.81049977503649,
+     "pnl": 0.8208369674059384,
+     "motivo": "resolucion",
+     "t_abre": 1797202961,
+     "t_cierra": 1797227276
+    },
+    {
+     "mercado_id": "7795626",
+     "pregunta": "Exact Margin: Bulls by 6-10",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 53.974549921382035,
+     "pnl": 5.059272361960289,
+     "motivo": "resolucion",
+     "t_abre": 1797212022,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -27357,10 +28812,14 @@
     [
      1797219439,
      744.23
+    ],
+    [
+     1797227276,
+     762.82
     ]
    ],
    "muerto": null,
-   "n_entradas": 46,
+   "n_entradas": 49,
    "operados": [
     "7707371",
     "7733542",
@@ -27380,6 +28839,7 @@
     "7750919",
     "7750926",
     "7751190",
+    "7758738",
     "7781679",
     "7782357",
     "7782367",
@@ -27407,11 +28867,13 @@
     "7798133",
     "7798462",
     "7798915",
-    "7799725"
+    "7799678",
+    "7799725",
+    "7806040"
    ]
   },
   "azar36": {
-   "efectivo": 368.4900873820561,
+   "efectivo": 265.1565731807395,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -27453,19 +28915,30 @@
      "monto": 85.92139957017488,
      "t_abre": 1797206322,
      "event_id": "1487634",
-     "ultimo": 0.966,
+     "ultimo": 0.989,
      "pregunta": "O/U 0.5 Rounds",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7758737": {
+     "lado": "SI",
+     "acciones": 109.20189358716762,
+     "entrada": 0.9095,
+     "monto": 99.31912221752894,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Roberto Alvarado: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806034": {
      "lado": "NO",
-     "acciones": 95.03334168779844,
-     "entrada": 0.99073875,
-     "monto": 94.15321415209232,
-     "t_abre": 1797212022,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 108.90350046353612,
+     "entrada": 0.9095,
+     "monto": 99.0477336715861,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Efraín Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -27963,6 +29436,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 94.15321415209232,
+     "pnl": 0.8801275357061229,
+     "motivo": "resolucion",
+     "t_abre": 1797212022,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -28021,10 +29507,14 @@
     [
      1797219439,
      755.69
+    ],
+    [
+     1797227276,
+     757.25
     ]
    ],
    "muerto": null,
-   "n_entradas": 43,
+   "n_entradas": 45,
    "operados": [
     "7493018",
     "7611715",
@@ -28044,6 +29534,7 @@
     "7750940",
     "7751182",
     "7751183",
+    "7758737",
     "7776626",
     "7781679",
     "7783673",
@@ -28068,11 +29559,12 @@
     "7798915",
     "7799728",
     "7801882",
-    "7801888"
+    "7801888",
+    "7806034"
    ]
   },
   "azar37": {
-   "efectivo": 474.21285479592325,
+   "efectivo": 346.0507881719906,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -28096,17 +29588,6 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 76.74553797350016,
-     "entrada": 0.99073875,
-     "monto": 76.03477835994309,
-     "t_abre": 1797193385,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7493018": {
      "lado": "SI",
      "acciones": 100.12693319285749,
@@ -28114,8 +29595,30 @@
      "monto": 89.76688827804574,
      "t_abre": 1797206322,
      "event_id": "1487634",
-     "ultimo": 0.966,
+     "ultimo": 0.989,
      "pregunta": "O/U 0.5 Rounds",
+     "categoria": "deportes"
+    },
+    "7806035": {
+     "lado": "NO",
+     "acciones": 112.8026067265914,
+     "entrada": 0.9095,
+     "monto": 102.59397081783489,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Ángel Sepúlveda: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806037": {
+     "lado": "NO",
+     "acciones": 112.49437468894774,
+     "entrada": 0.9095,
+     "monto": 102.31363377959796,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Bryan González: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -28678,6 +30181,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 76.03477835994309,
+     "pnl": 0.7107596135570731,
+     "motivo": "resolucion",
+     "t_abre": 1797193385,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -28736,10 +30252,14 @@
     [
      1797219439,
      780.9
+    ],
+    [
+     1797227276,
+     782.22
     ]
    ],
    "muerto": null,
-   "n_entradas": 47,
+   "n_entradas": 49,
    "operados": [
     "7493018",
     "7707364",
@@ -28787,11 +30307,13 @@
     "7799719",
     "7799722",
     "7801881",
-    "7801888"
+    "7801888",
+    "7806035",
+    "7806037"
    ]
   },
   "azar38": {
-   "efectivo": 436.8318578385379,
+   "efectivo": 241.8192635096904,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -28826,15 +30348,37 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7758738": {
      "lado": "NO",
-     "acciones": 83.83912788351007,
-     "entrada": 0.99073875,
-     "monto": 83.06267276039891,
-     "t_abre": 1797206322,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 102.43030332926395,
+     "entrada": 0.9095,
+     "monto": 93.16036087796556,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Nicolás Ibáñez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7799678": {
+     "lado": "NO",
+     "acciones": 101.75348154314835,
+     "entrada": 0.91429875,
+     "monto": 93.03308098304862,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7806040": {
+     "lado": "NO",
+     "acciones": 101.87826316805217,
+     "entrada": 0.9095,
+     "monto": 92.65828035134345,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Rey: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -29345,6 +30889,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 83.06267276039891,
+     "pnl": 0.7764551231111625,
+     "motivo": "resolucion",
+     "t_abre": 1797206322,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -29403,10 +30960,14 @@
     [
      1797219439,
      710.98
+    ],
+    [
+     1797227276,
+     709.35
     ]
    ],
    "muerto": null,
-   "n_entradas": 43,
+   "n_entradas": 46,
    "operados": [
     "7707364",
     "7733544",
@@ -29424,6 +30985,7 @@
     "7750931",
     "7751179",
     "7751190",
+    "7758738",
     "7781679",
     "7782369",
     "7782797",
@@ -29450,11 +31012,13 @@
     "7798852",
     "7798915",
     "7799677",
-    "7801717"
+    "7799678",
+    "7801717",
+    "7806040"
    ]
   },
   "azar39": {
-   "efectivo": 463.8859887489211,
+   "efectivo": 351.35675416802485,
    "posiciones": {
     "7742832": {
      "lado": "NO",
@@ -29489,15 +31053,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7806033": {
      "lado": "NO",
-     "acciones": 83.4089839023206,
-     "entrada": 0.99073875,
-     "monto": 82.63651245015524,
-     "t_abre": 1797199334,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 107.8649171937475,
+     "entrada": 0.9095,
+     "monto": 98.10314218771335,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806034": {
+     "lado": "NO",
+     "acciones": 107.57017734524845,
+     "entrada": 0.9095,
+     "monto": 97.83507629550347,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Efraín Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -30073,6 +31648,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 82.63651245015524,
+     "pnl": 0.7724714521653624,
+     "motivo": "resolucion",
+     "t_abre": 1797199334,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -30131,10 +31719,14 @@
     [
      1797219439,
      748.77
+    ],
+    [
+     1797227276,
+     747.98
     ]
    ],
    "muerto": null,
-   "n_entradas": 48,
+   "n_entradas": 50,
    "operados": [
     "7733542",
     "7733544",
@@ -30183,11 +31775,13 @@
     "7798852",
     "7799719",
     "7799721",
-    "7801882"
+    "7801882",
+    "7806033",
+    "7806034"
    ]
   },
   "azar40": {
-   "efectivo": 456.84491511444986,
+   "efectivo": 335.5559359508251,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -30211,17 +31805,6 @@
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 81.39462912924161,
-     "entrada": 0.99073875,
-     "monto": 80.64081312021843,
-     "t_abre": 1797193385,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7493018": {
      "lado": "SI",
      "acciones": 100.42303232167076,
@@ -30229,8 +31812,30 @@
      "monto": 90.03235029278868,
      "t_abre": 1797206322,
      "event_id": "1487634",
-     "ultimo": 0.966,
+     "ultimo": 0.989,
      "pregunta": "O/U 0.5 Rounds",
+     "categoria": "deportes"
+    },
+    "7806033": {
+     "lado": "NO",
+     "acciones": 111.57828622858804,
+     "entrada": 0.9095,
+     "monto": 101.48045132490083,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806034": {
+     "lado": "NO",
+     "acciones": 111.27339963492639,
+     "entrada": 0.9095,
+     "monto": 101.20315696796555,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Efraín Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -30806,6 +32411,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 80.64081312021843,
+     "pnl": 0.7538160090231827,
+     "motivo": "resolucion",
+     "t_abre": 1797193385,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -30864,10 +32482,14 @@
     [
      1797219439,
      772.31
+    ],
+    [
+     1797227276,
+     773.73
     ]
    ],
    "muerto": null,
-   "n_entradas": 48,
+   "n_entradas": 50,
    "operados": [
     "7493018",
     "7733542",
@@ -30916,11 +32538,13 @@
     "7798915",
     "7799677",
     "7799721",
-    "7801337"
+    "7801337",
+    "7806033",
+    "7806034"
    ]
   },
   "azar41": {
-   "efectivo": 371.06239190113575,
+   "efectivo": 147.83224859721656,
    "posiciones": {
     "7742832": {
      "lado": "NO",
@@ -30944,17 +32568,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 77.94348368217531,
-     "entrada": 0.99073875,
-     "monto": 77.22162959392377,
-     "t_abre": 1797188818,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7493018": {
      "lado": "SI",
      "acciones": 98.05216780408573,
@@ -30962,7 +32575,7 @@
      "monto": 87.90679702269591,
      "t_abre": 1797206322,
      "event_id": "1487634",
-     "ultimo": 0.966,
+     "ultimo": 0.989,
      "pregunta": "O/U 0.5 Rounds",
      "categoria": "deportes"
     },
@@ -30975,6 +32588,39 @@
      "event_id": "1544553",
      "ultimo": 0.99,
      "pregunta": "Julián Álvarez: 2+ goals",
+     "categoria": "deportes"
+    },
+    "7758737": {
+     "lado": "SI",
+     "acciones": 110.62978461171986,
+     "entrada": 0.9095,
+     "monto": 100.6177891043592,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Roberto Alvarado: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7799678": {
+     "lado": "NO",
+     "acciones": 109.89878366781173,
+     "entrada": 0.91429875,
+     "monto": 100.48032053400068,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7806040": {
+     "lado": "NO",
+     "acciones": 110.0335539832157,
+     "entrada": 0.9095,
+     "monto": 100.07551734773467,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Rey: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -31524,6 +33170,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 77.22162959392377,
+     "pnl": 0.721854088251547,
+     "motivo": "resolucion",
+     "t_abre": 1797188818,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -31582,10 +33241,14 @@
     [
      1797219439,
      765.82
+    ],
+    [
+     1797227276,
+     766.13
     ]
    ],
    "muerto": null,
-   "n_entradas": 47,
+   "n_entradas": 50,
    "operados": [
     "7493018",
     "7707424",
@@ -31611,6 +33274,7 @@
     "7750931",
     "7751180",
     "7751185",
+    "7758737",
     "7782347",
     "7782349",
     "7782353",
@@ -31630,14 +33294,16 @@
     "7798119",
     "7798120",
     "7798466",
+    "7799678",
     "7799719",
     "7799721",
     "7801717",
-    "7801900"
+    "7801900",
+    "7806040"
    ]
   },
   "azar42": {
-   "efectivo": 445.95074809479684,
+   "efectivo": 238.04788497971504,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -31672,15 +33338,37 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7799678": {
      "lado": "NO",
-     "acciones": 79.22066517774789,
-     "entrada": 0.99073875,
-     "monto": 78.48698279237047,
-     "t_abre": 1797188818,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 104.86735201234772,
+     "entrada": 0.91429875,
+     "monto": 95.88008886069952,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7806036": {
+     "lado": "NO",
+     "acciones": 105.2804190927209,
+     "entrada": 0.9095,
+     "monto": 95.75254116482967,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Ricardo Marín: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806037": {
+     "lado": "NO",
+     "acciones": 104.99274136041831,
+     "entrada": 0.9095,
+     "monto": 95.49089826730045,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Bryan González: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -32178,6 +33866,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 78.48698279237047,
+     "pnl": 0.7336823853774206,
+     "motivo": "resolucion",
+     "t_abre": 1797188818,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -32236,10 +33937,14 @@
     [
      1797219439,
      731.84
+    ],
+    [
+     1797227276,
+     730.06
     ]
    ],
    "muerto": null,
-   "n_entradas": 42,
+   "n_entradas": 45,
    "operados": [
     "7707371",
     "7733544",
@@ -32282,11 +33987,14 @@
     "7796946",
     "7798127",
     "7798129",
-    "7799740"
+    "7799678",
+    "7799740",
+    "7806036",
+    "7806037"
    ]
   },
   "azar43": {
-   "efectivo": 476.94206406316005,
+   "efectivo": 357.3193952861923,
    "posiciones": {
     "7742832": {
      "lado": "NO",
@@ -32321,15 +34029,26 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7758738": {
      "lado": "NO",
-     "acciones": 81.32109321421504,
-     "entrada": 0.99073875,
-     "monto": 80.56795823968488,
-     "t_abre": 1797206322,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 110.62049259999579,
+     "entrada": 0.9095,
+     "monto": 100.60933801969617,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Nicolás Ibáñez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806041": {
+     "lado": "NO",
+     "acciones": 110.31822316820961,
+     "entrada": 0.9095,
+     "monto": 100.33442397148664,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Fernando González: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -32879,6 +34598,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 80.56795823968488,
+     "pnl": 0.7531349745301554,
+     "motivo": "resolucion",
+     "t_abre": 1797206322,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -32937,10 +34669,14 @@
     [
      1797219439,
      767.96
+    ],
+    [
+     1797227276,
+     767.09
     ]
    ],
    "muerto": null,
-   "n_entradas": 46,
+   "n_entradas": 48,
    "operados": [
     "7707424",
     "7733542",
@@ -32963,6 +34699,7 @@
     "7750926",
     "7750940",
     "7751185",
+    "7758738",
     "7781679",
     "7784787",
     "7784791",
@@ -32987,11 +34724,12 @@
     "7799725",
     "7801337",
     "7801349",
-    "7801900"
+    "7801900",
+    "7806041"
    ]
   },
   "azar44": {
-   "efectivo": 593.8757983596828,
+   "efectivo": 380.5512677905669,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -33024,6 +34762,28 @@
      "event_id": "1544553",
      "ultimo": 0.99,
      "pregunta": "Julián Álvarez: 2+ goals",
+     "categoria": "deportes"
+    },
+    "7806036": {
+     "lado": "NO",
+     "acciones": 117.4361643346456,
+     "entrada": 0.9095,
+     "monto": 106.80819146236017,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Ricardo Marín: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806049": {
+     "lado": "NO",
+     "acciones": 117.11527114541583,
+     "entrada": 0.9095,
+     "monto": 106.5163391067557,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Charly Rodríguez: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -33696,10 +35456,14 @@
     [
      1797219439,
      816.58
+    ],
+    [
+     1797227276,
+     814.35
     ]
    ],
    "muerto": null,
-   "n_entradas": 50,
+   "n_entradas": 52,
    "operados": [
     "7611715",
     "7733542",
@@ -33750,11 +35514,13 @@
     "7799718",
     "7801331",
     "7801717",
-    "7801888"
+    "7801888",
+    "7806036",
+    "7806049"
    ]
   },
   "azar45": {
-   "efectivo": 327.3402259839637,
+   "efectivo": 225.53531653982674,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -33789,17 +35555,6 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
-     "lado": "NO",
-     "acciones": 85.72547843149064,
-     "entrada": 0.99073875,
-     "monto": 84.931553344367,
-     "t_abre": 1797202961,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7493018": {
      "lado": "SI",
      "acciones": 86.23412842993602,
@@ -33807,8 +35562,30 @@
      "monto": 77.31155969407953,
      "t_abre": 1797206322,
      "event_id": "1487634",
-     "ultimo": 0.966,
+     "ultimo": 0.989,
      "pregunta": "O/U 0.5 Rounds",
+     "categoria": "deportes"
+    },
+    "7758737": {
+     "lado": "SI",
+     "acciones": 103.23636662670054,
+     "entrada": 0.9095,
+     "monto": 93.89347544698414,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Roberto Alvarado: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806033": {
+     "lado": "NO",
+     "acciones": 102.95427424809614,
+     "entrada": 0.9095,
+     "monto": 93.63691242864344,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -34280,6 +36057,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 84.931553344367,
+     "pnl": 0.7939250871236396,
+     "motivo": "resolucion",
+     "t_abre": 1797202961,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -34338,10 +36128,14 @@
     [
      1797219439,
      714.57
+    ],
+    [
+     1797227276,
+     715.88
     ]
    ],
    "muerto": null,
-   "n_entradas": 41,
+   "n_entradas": 43,
    "operados": [
     "7493018",
     "7707364",
@@ -34361,6 +36155,7 @@
     "7747483",
     "7750921",
     "7750926",
+    "7758737",
     "7781679",
     "7782353",
     "7782369",
@@ -34383,11 +36178,12 @@
     "7798493",
     "7798851",
     "7798915",
-    "7799730"
+    "7799730",
+    "7806033"
    ]
   },
   "azar46": {
-   "efectivo": 419.40468735236993,
+   "efectivo": 133.28672547888812,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -34422,15 +36218,48 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7758737": {
+     "lado": "SI",
+     "acciones": 101.9174294551109,
+     "entrada": 0.9095,
+     "monto": 92.69390208942336,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Roberto Alvarado: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7799678": {
      "lado": "NO",
-     "acciones": 83.5357002480477,
-     "entrada": 0.99073875,
-     "monto": 82.76205524412548,
-     "t_abre": 1797199334,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 101.24399655099869,
+     "entrada": 0.91429875,
+     "monto": 92.56725949158242,
+     "t_abre": 1797227276,
+     "event_id": "1555751",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
+     "categoria": "deportes"
+    },
+    "7799679": {
+     "lado": "SI",
+     "acciones": 101.10931333747462,
+     "entrada": 0.91429875,
+     "monto": 92.44411879781137,
+     "t_abre": 1797227276,
+     "event_id": "1555750",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda",
+     "categoria": "deportes"
+    },
+    "7806040": {
+     "lado": "NO",
+     "acciones": 101.09772594031045,
+     "entrada": 0.9095,
+     "monto": 91.94838174271236,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Rey: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -34928,6 +36757,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 82.76205524412548,
+     "pnl": 0.7736450039222262,
+     "motivo": "resolucion",
+     "t_abre": 1797199334,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -34986,10 +36828,14 @@
     [
      1797219439,
      707.42
+    ],
+    [
+     1797227276,
+     704.86
     ]
    ],
    "muerto": null,
-   "n_entradas": 42,
+   "n_entradas": 46,
    "operados": [
     "7707364",
     "7733542",
@@ -35008,6 +36854,7 @@
     "7750913",
     "7750919",
     "7750926",
+    "7758737",
     "7776626",
     "7781679",
     "7782367",
@@ -35032,11 +36879,14 @@
     "7798466",
     "7798487",
     "7798851",
-    "7799728"
+    "7799678",
+    "7799679",
+    "7799728",
+    "7806040"
    ]
   },
   "azar47": {
-   "efectivo": 328.5181253054562,
+   "efectivo": 320.4187774122348,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -35071,26 +36921,26 @@
      "pregunta": "Julián Álvarez: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7806033": {
      "lado": "NO",
-     "acciones": 80.4466075556767,
-     "entrada": 0.99073875,
-     "monto": 79.7015714114517,
-     "t_abre": 1797193385,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 103.14186422733617,
+     "entrada": 0.9095,
+     "monto": 93.80752551476225,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Romo: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7795626": {
-     "lado": "SI",
-     "acciones": 98.81276741964857,
-     "entrada": 0.91429875,
-     "monto": 90.34438973582542,
-     "t_abre": 1797212022,
-     "event_id": "1554806",
-     "ultimo": 0.655,
-     "pregunta": "Exact Margin: Bulls by 6-10",
+    "7806037": {
+     "lado": "NO",
+     "acciones": 102.86003007562888,
+     "entrada": 0.9095,
+     "monto": 93.55119735378447,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Bryan González: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -35523,6 +37373,32 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 79.7015714114517,
+     "pnl": 0.7450361442250113,
+     "motivo": "resolucion",
+     "t_abre": 1797193385,
+     "t_cierra": 1797227276
+    },
+    {
+     "mercado_id": "7795626",
+     "pregunta": "Exact Margin: Bulls by 6-10",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 90.34438973582542,
+     "pnl": 8.46837768382315,
+     "motivo": "resolucion",
+     "t_abre": 1797212022,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -35581,10 +37457,14 @@
     [
      1797219439,
      681.89
+    ],
+    [
+     1797227276,
+     715.23
     ]
    ],
    "muerto": null,
-   "n_entradas": 38,
+   "n_entradas": 40,
    "operados": [
     "7707364",
     "7707371",
@@ -35623,11 +37503,13 @@
     "7798127",
     "7799721",
     "7799722",
-    "7801349"
+    "7801349",
+    "7806033",
+    "7806037"
    ]
   },
   "azar48": {
-   "efectivo": 466.00156194150304,
+   "efectivo": 255.51060193886912,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -35662,15 +37544,37 @@
      "pregunta": "Julián Álvarez: 2+ goals",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7758737": {
+     "lado": "SI",
+     "acciones": 108.52805645209966,
+     "entrada": 0.9095,
+     "monto": 98.70626734318463,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Roberto Alvarado: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7799679": {
+     "lado": "SI",
+     "acciones": 107.81094295517438,
+     "entrada": 0.91429875,
+     "monto": 98.57141038023725,
+     "t_abre": 1797227276,
+     "event_id": "1555750",
+     "ultimo": 0.905,
+     "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda",
+     "categoria": "deportes"
+    },
+    "7806040": {
      "lado": "NO",
-     "acciones": 84.96101530535937,
-     "entrada": 0.99073875,
-     "monto": 84.17417010236261,
-     "t_abre": 1797199334,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 107.94315292421268,
+     "entrada": 0.9095,
+     "monto": 98.17429758457143,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Luis Rey: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -36194,6 +38098,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 84.17417010236261,
+     "pnl": 0.7868452029967585,
+     "motivo": "resolucion",
+     "t_abre": 1797199334,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -36252,10 +38169,14 @@
     [
      1797219439,
      753.36
+    ],
+    [
+     1797227276,
+     751.58
     ]
    ],
    "muerto": null,
-   "n_entradas": 44,
+   "n_entradas": 47,
    "operados": [
     "7611715",
     "7707371",
@@ -36275,6 +38196,7 @@
     "7747485",
     "7750919",
     "7751182",
+    "7758737",
     "7776626",
     "7781679",
     "7782356",
@@ -36298,13 +38220,15 @@
     "7798466",
     "7798487",
     "7798915",
+    "7799679",
     "7799731",
     "7801337",
-    "7801882"
+    "7801882",
+    "7806040"
    ]
   },
   "azar49": {
-   "efectivo": 475.8998019402958,
+   "efectivo": 354.8515956027199,
    "posiciones": {
     "7742832": {
      "lado": "NO",
@@ -36335,19 +38259,30 @@
      "monto": 82.05848656711336,
      "t_abre": 1797206322,
      "event_id": "1487634",
-     "ultimo": 0.966,
+     "ultimo": 0.989,
      "pregunta": "O/U 0.5 Rounds",
      "categoria": "deportes"
     },
-    "7746806": {
+    "7758738": {
      "lado": "NO",
-     "acciones": 82.70434257312806,
-     "entrada": 0.99073875,
-     "monto": 81.93839698047267,
-     "t_abre": 1797206322,
-     "event_id": "1545362",
-     "ultimo": 0.985,
-     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "acciones": 112.16674310096674,
+     "entrada": 0.9095,
+     "monto": 102.01565285032925,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Nicolás Ibáñez: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7806035": {
+     "lado": "NO",
+     "acciones": 111.86024855456263,
+     "entrada": 0.9095,
+     "monto": 101.7368960603747,
+     "t_abre": 1797227276,
+     "event_id": "1547397",
+     "ultimo": 0.9,
+     "pregunta": "Ángel Sepúlveda: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -36884,6 +38819,19 @@
      "motivo": "resolucion",
      "t_abre": 1797212022,
      "t_cierra": 1797219439
+    },
+    {
+     "mercado_id": "7746806",
+     "pregunta": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99073875,
+     "salida": 1.0,
+     "monto": 81.93839698047267,
+     "pnl": 0.7659455926553846,
+     "motivo": "resolucion",
+     "t_abre": 1797206322,
+     "t_cierra": 1797227276
     }
    ],
    "curva": [
@@ -36942,10 +38890,14 @@
     [
      1797219439,
      776.59
+    ],
+    [
+     1797227276,
+     777.81
     ]
    ],
    "muerto": null,
-   "n_entradas": 45,
+   "n_entradas": 47,
    "operados": [
     "7493018",
     "7611715",
@@ -36968,6 +38920,7 @@
     "7750921",
     "7750926",
     "7751179",
+    "7758738",
     "7782347",
     "7782369",
     "7784985",
@@ -36991,7 +38944,8 @@
     "7798466",
     "7798914",
     "7799718",
-    "7799730"
+    "7799730",
+    "7806035"
    ]
   }
  },
@@ -37204,10 +39158,6 @@
   ]
  },
  "mercados": {
-  "7785115": {
-   "pregunta": "Ryan Gauld: 1+ goals + assists",
-   "evento": "1542578"
-  },
   "7493018": {
    "pregunta": "O/U 0.5 Rounds",
    "evento": "1487634"
@@ -37292,20 +39242,12 @@
    "pregunta": "Rolando Mandragora: 2+ goals + assists",
    "evento": "1544824"
   },
-  "7784791": {
-   "pregunta": "M25 Lima: Jonatan Santiago Hidalgo vs Jacob Israel Ramos Vasquez",
-   "evento": "1552292"
-  },
   "7782351": {
    "pregunta": "M25 Punta Cana: Daniel Tazabekov vs Alberto Puello",
    "evento": "1551840"
   },
   "7746806": {
    "pregunta": "Michael Olise: Anytime Goalscorer",
-   "evento": "1545362"
-  },
-  "7746831": {
-   "pregunta": "Michael Olise: 1+ goals + assists",
    "evento": "1545362"
   },
   "7798160": {
@@ -37328,10 +39270,6 @@
    "pregunta": "Williams Kokolo: 1+ goals + assists",
    "evento": "1555072"
   },
-  "7782774": {
-   "pregunta": "W50 Punta Cana: Nuria Brancaccio vs Barbara Gatica",
-   "evento": "1551900"
-  },
   "7799727": {
    "pregunta": "Gonçalo Nogueira: 2+ goals + assists",
    "evento": "1555786"
@@ -37347,30 +39285,6 @@
   "7442033": {
    "pregunta": "Wilmington (OH) Fightin' Quakers vs. Wright State Raiders (W)",
    "evento": "1477026"
-  },
-  "7800116": {
-   "pregunta": "Afonso Bastardo: Anytime Goalscorer",
-   "evento": "1545758"
-  },
-  "7800151": {
-   "pregunta": "Afonso Bastardo: 2+ goals",
-   "evento": "1545758"
-  },
-  "7800152": {
-   "pregunta": "Afonso Bastardo: 3+ goals",
-   "evento": "1545758"
-  },
-  "7800198": {
-   "pregunta": "Afonso Bastardo: 1+ goals + assists",
-   "evento": "1545758"
-  },
-  "7800199": {
-   "pregunta": "Afonso Bastardo: 2+ goals + assists",
-   "evento": "1545758"
-  },
-  "7800200": {
-   "pregunta": "Afonso Bastardo: 3+ goals + assists",
-   "evento": "1545758"
   },
   "7799679": {
    "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda",
@@ -37404,633 +39318,441 @@
    "pregunta": "Alisson Jesus: 1+ goals + assists",
    "evento": "1556414"
   },
-  "7782796": {
-   "pregunta": "Spread: Arkansas Razorbacks (-35.5)",
-   "evento": "1476958"
-  },
-  "7782797": {
-   "pregunta": "Spread: Arkansas Razorbacks (-11.5)",
-   "evento": "1476958"
-  },
-  "7782804": {
-   "pregunta": "Spread: Arkansas Razorbacks (-45.5)",
-   "evento": "1476958"
-  },
-  "7782808": {
-   "pregunta": "Spread: Arkansas Razorbacks (-51.5)",
-   "evento": "1476958"
-  },
   "7799678": {
    "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez",
    "evento": "1555751"
-  },
-  "7795602": {
-   "pregunta": "Exact Margin: Rockets by 1-5",
-   "evento": "1554806"
-  },
-  "7795605": {
-   "pregunta": "Exact Margin: Rockets by 6-10",
-   "evento": "1554806"
-  },
-  "7795609": {
-   "pregunta": "Exact Margin: Rockets by 11-15",
-   "evento": "1554806"
-  },
-  "7795613": {
-   "pregunta": "Exact Margin: Rockets by 16-20",
-   "evento": "1554806"
-  },
-  "7795617": {
-   "pregunta": "Exact Margin: Rockets by 21+",
-   "evento": "1554806"
-  },
-  "7795621": {
-   "pregunta": "Exact Margin: Bulls by 1-5",
-   "evento": "1554806"
   },
   "7795626": {
    "pregunta": "Exact Margin: Bulls by 6-10",
    "evento": "1554806"
   },
-  "7795630": {
-   "pregunta": "Exact Margin: Bulls by 11-15",
-   "evento": "1554806"
-  },
-  "7795634": {
-   "pregunta": "Exact Margin: Bulls by 16-20",
-   "evento": "1554806"
-  },
-  "7795638": {
-   "pregunta": "Exact Margin: Bulls by 21+",
-   "evento": "1554806"
-  },
-  "7795642": {
-   "pregunta": "Exact Margin: Other",
-   "evento": "1554806"
-  },
-  "7785275": {
-   "pregunta": "Alperen Sengün: Points O/U 19.5",
-   "evento": "1477087"
-  },
-  "7785285": {
-   "pregunta": "Tari Eason: Points O/U 8.5",
-   "evento": "1477087"
-  },
-  "7785293": {
-   "pregunta": "Amen Thompson: Rebounds O/U 6.5",
-   "evento": "1477087"
-  },
-  "7785327": {
-   "pregunta": "Jabari Smith Jr.: Points O/U 9.5",
-   "evento": "1477087"
-  },
-  "7785329": {
-   "pregunta": "Jabari Smith Jr.: Assists O/U 1.5",
-   "evento": "1477087"
-  },
-  "7785333": {
-   "pregunta": "Tari Eason: Assists O/U 1.5",
-   "evento": "1477087"
-  },
-  "7785341": {
-   "pregunta": "Kevin Durant: Points O/U 24.5",
-   "evento": "1477087"
-  },
-  "7785347": {
-   "pregunta": "Alperen Sengün: Rebounds O/U 7.5",
-   "evento": "1477087"
-  },
-  "7785354": {
-   "pregunta": "Amen Thompson: Rebounds O/U 7.5",
-   "evento": "1477087"
-  },
-  "7785357": {
-   "pregunta": "Fred VanVleet: Rebounds O/U 1.5",
-   "evento": "1477087"
-  },
-  "7785575": {
-   "pregunta": "Jabari Smith Jr.: Rebounds O/U 9.5",
-   "evento": "1477087"
-  },
-  "7785579": {
-   "pregunta": "Kevin Durant: Rebounds O/U 3.5",
-   "evento": "1477087"
-  },
-  "7785588": {
-   "pregunta": "Alperen Sengün: Assists O/U 11.5",
-   "evento": "1477087"
-  },
-  "7785589": {
-   "pregunta": "Amen Thompson: Assists O/U 1.5",
-   "evento": "1477087"
-  },
-  "7785597": {
-   "pregunta": "Kevin Durant: Assists O/U 5.5",
-   "evento": "1477087"
-  },
-  "7785598": {
-   "pregunta": "Alperen Sengün: 3-Pointers Made O/U 0.5",
-   "evento": "1477087"
-  },
-  "7785606": {
-   "pregunta": "Jabari Smith Jr.: 3-Pointers Made O/U 1.5",
-   "evento": "1477087"
-  },
-  "7787262": {
-   "pregunta": "Buddy Hield: 3-Pointers Made O/U 5.5",
-   "evento": "1477087"
-  },
-  "7712880": {
-   "pregunta": "Exact Score: Club Alianza Lima 0 - 1 Club Universitario de Deportes?",
-   "evento": "1536738"
-  },
-  "7712890": {
-   "pregunta": "Exact Score: Club Alianza Lima 1 - 3 Club Universitario de Deportes?",
-   "evento": "1536738"
-  },
-  "7712897": {
-   "pregunta": "Exact Score: Club Alianza Lima 3 - 2 Club Universitario de Deportes?",
-   "evento": "1536738"
-  },
-  "7712901": {
-   "pregunta": "Exact Score: Club Alianza Lima 2 - 4 Club Universitario de Deportes?",
-   "evento": "1536738"
-  },
-  "7712877": {
-   "pregunta": "Club Alianza Lima vs. Club Universitario de Deportes: Draw at halftime?",
-   "evento": "1536737"
-  },
-  "7712103": {
-   "pregunta": "Will Club Universitario de Deportes win on 2026-12-13?",
-   "evento": "1536559"
-  },
-  "7791353": {
-   "pregunta": "M15 Singapore: Shu Matsuoka vs Kazuki Nakajima",
-   "evento": "1554063"
-  },
-  "7441720": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies",
-   "evento": "1476941"
-  },
-  "7781847": {
-   "pregunta": "Spread: UCLA Bruins (-8.5)",
-   "evento": "1476941"
-  },
-  "7781848": {
-   "pregunta": "Spread: UCLA Bruins (-6.5)",
-   "evento": "1476941"
-  },
-  "7781849": {
-   "pregunta": "Spread: UCLA Bruins (-10.5)",
-   "evento": "1476941"
-  },
-  "7781850": {
-   "pregunta": "Spread: UCLA Bruins (-4.5)",
-   "evento": "1476941"
-  },
-  "7781851": {
-   "pregunta": "Spread: UCLA Bruins (-12.5)",
-   "evento": "1476941"
-  },
-  "7781852": {
-   "pregunta": "Spread: UCLA Bruins (-2.5)",
-   "evento": "1476941"
-  },
-  "7781853": {
-   "pregunta": "Spread: UCLA Bruins (-14.5)",
-   "evento": "1476941"
-  },
-  "7781854": {
-   "pregunta": "Spread: UCLA Bruins (-16.5)",
-   "evento": "1476941"
-  },
-  "7781855": {
-   "pregunta": "Spread: Washington Huskies (-1.5)",
-   "evento": "1476941"
-  },
-  "7781856": {
-   "pregunta": "Spread: UCLA Bruins (-18.5)",
-   "evento": "1476941"
-  },
-  "7781857": {
-   "pregunta": "Spread: Washington Huskies (-3.5)",
-   "evento": "1476941"
-  },
-  "7781858": {
-   "pregunta": "Spread: UCLA Bruins (-20.5)",
-   "evento": "1476941"
-  },
-  "7781859": {
-   "pregunta": "Spread: Washington Huskies (-5.5)",
-   "evento": "1476941"
-  },
-  "7781860": {
-   "pregunta": "Spread: UCLA Bruins (-22.5)",
-   "evento": "1476941"
-  },
-  "7781861": {
-   "pregunta": "Spread: Washington Huskies (-7.5)",
-   "evento": "1476941"
-  },
-  "7781862": {
-   "pregunta": "Spread: UCLA Bruins (-24.5)",
-   "evento": "1476941"
-  },
-  "7781863": {
-   "pregunta": "Spread: Washington Huskies (-10.5)",
-   "evento": "1476941"
-  },
-  "7781864": {
-   "pregunta": "Spread: UCLA Bruins (-27.5)",
-   "evento": "1476941"
-  },
-  "7781865": {
-   "pregunta": "Spread: Washington Huskies (-13.5)",
-   "evento": "1476941"
-  },
-  "7781866": {
-   "pregunta": "Spread: UCLA Bruins (-30.5)",
-   "evento": "1476941"
-  },
-  "7781867": {
-   "pregunta": "Spread: Washington Huskies (-16.5)",
-   "evento": "1476941"
-  },
-  "7781868": {
-   "pregunta": "Spread: UCLA Bruins (-33.5)",
-   "evento": "1476941"
-  },
-  "7781869": {
-   "pregunta": "Spread: Washington Huskies (-19.5)",
-   "evento": "1476941"
-  },
-  "7781870": {
-   "pregunta": "Spread: UCLA Bruins (-36.5)",
-   "evento": "1476941"
-  },
-  "7781871": {
-   "pregunta": "Spread: Washington Huskies (-22.5)",
-   "evento": "1476941"
-  },
-  "7781872": {
-   "pregunta": "Spread: UCLA Bruins (-39.5)",
-   "evento": "1476941"
-  },
-  "7781873": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 145.5",
-   "evento": "1476941"
-  },
-  "7781874": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 147.5",
-   "evento": "1476941"
-  },
-  "7781875": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 143.5",
-   "evento": "1476941"
-  },
-  "7781876": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 149.5",
-   "evento": "1476941"
-  },
-  "7781877": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 141.5",
-   "evento": "1476941"
-  },
-  "7781878": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 151.5",
-   "evento": "1476941"
-  },
-  "7781879": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 139.5",
-   "evento": "1476941"
-  },
-  "7781880": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 153.5",
-   "evento": "1476941"
-  },
-  "7781881": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 137.5",
-   "evento": "1476941"
-  },
-  "7781882": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 155.5",
-   "evento": "1476941"
-  },
-  "7781883": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 135.5",
-   "evento": "1476941"
-  },
-  "7781884": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 157.5",
-   "evento": "1476941"
-  },
-  "7781885": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 133.5",
-   "evento": "1476941"
-  },
-  "7781886": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 159.5",
-   "evento": "1476941"
-  },
-  "7781887": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 131.5",
-   "evento": "1476941"
-  },
-  "7781888": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 161.5",
-   "evento": "1476941"
-  },
-  "7781889": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 129.5",
-   "evento": "1476941"
-  },
-  "7781890": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 164.5",
-   "evento": "1476941"
-  },
-  "7781891": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 126.5",
-   "evento": "1476941"
-  },
-  "7781892": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 167.5",
-   "evento": "1476941"
-  },
-  "7781893": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 123.5",
-   "evento": "1476941"
-  },
-  "7781894": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 170.5",
-   "evento": "1476941"
-  },
-  "7781895": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 120.5",
-   "evento": "1476941"
-  },
-  "7781896": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 173.5",
-   "evento": "1476941"
-  },
-  "7781897": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 117.5",
-   "evento": "1476941"
-  },
-  "7781898": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 176.5",
-   "evento": "1476941"
-  },
-  "7781899": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 114.5",
-   "evento": "1476941"
-  },
-  "7785224": {
-   "pregunta": "Spread: UCLA Bruins (-9.5)",
-   "evento": "1476941"
-  },
-  "7805609": {
-   "pregunta": "UCLA Bruins vs. Washington Huskies: O/U 144.5",
-   "evento": "1476941"
-  },
-  "7790562": {
-   "pregunta": "W15 Singapore: YU-CHING WANG vs Caitlin Diane Woo",
-   "evento": "1553913"
-  },
-  "7715190": {
-   "pregunta": "Exact Score: Antigua GFC 2 - 1 CSD Xelajú MC?",
-   "evento": "1537250"
-  },
-  "7714008": {
-   "pregunta": "Will Antigua GFC win on 2026-12-13?",
-   "evento": "1537037"
-  },
-  "7441664": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys",
-   "evento": "1476919"
-  },
-  "7783280": {
-   "pregunta": "Spread: McNeese State Cowboys (-2.5)",
-   "evento": "1476919"
-  },
-  "7783282": {
-   "pregunta": "Spread: McNeese State Cowboys (-4.5)",
-   "evento": "1476919"
-  },
-  "7783283": {
-   "pregunta": "Spread: McNeese State Cowboys (-6.5)",
-   "evento": "1476919"
-  },
-  "7783284": {
-   "pregunta": "Spread: Loyola Marymount Lions (-1.5)",
-   "evento": "1476919"
-  },
-  "7783285": {
-   "pregunta": "Spread: McNeese State Cowboys (-8.5)",
-   "evento": "1476919"
-  },
-  "7783286": {
-   "pregunta": "Spread: Loyola Marymount Lions (-3.5)",
-   "evento": "1476919"
-  },
-  "7783287": {
-   "pregunta": "Spread: McNeese State Cowboys (-10.5)",
-   "evento": "1476919"
-  },
-  "7783288": {
-   "pregunta": "Spread: Loyola Marymount Lions (-5.5)",
-   "evento": "1476919"
-  },
-  "7783289": {
-   "pregunta": "Spread: McNeese State Cowboys (-12.5)",
-   "evento": "1476919"
-  },
-  "7783290": {
-   "pregunta": "Spread: Loyola Marymount Lions (-7.5)",
-   "evento": "1476919"
-  },
-  "7783291": {
-   "pregunta": "Spread: McNeese State Cowboys (-14.5)",
-   "evento": "1476919"
-  },
-  "7783292": {
-   "pregunta": "Spread: Loyola Marymount Lions (-9.5)",
-   "evento": "1476919"
-  },
-  "7783293": {
-   "pregunta": "Spread: McNeese State Cowboys (-16.5)",
-   "evento": "1476919"
-  },
-  "7783294": {
-   "pregunta": "Spread: Loyola Marymount Lions (-11.5)",
-   "evento": "1476919"
-  },
-  "7783295": {
-   "pregunta": "Spread: McNeese State Cowboys (-18.5)",
-   "evento": "1476919"
-  },
-  "7783296": {
-   "pregunta": "Spread: Loyola Marymount Lions (-13.5)",
-   "evento": "1476919"
-  },
-  "7783297": {
-   "pregunta": "Spread: McNeese State Cowboys (-21.5)",
-   "evento": "1476919"
-  },
-  "7783298": {
-   "pregunta": "Spread: Loyola Marymount Lions (-16.5)",
-   "evento": "1476919"
-  },
-  "7783299": {
-   "pregunta": "Spread: McNeese State Cowboys (-24.5)",
-   "evento": "1476919"
-  },
-  "7783300": {
-   "pregunta": "Spread: Loyola Marymount Lions (-19.5)",
-   "evento": "1476919"
-  },
-  "7783301": {
-   "pregunta": "Spread: McNeese State Cowboys (-27.5)",
-   "evento": "1476919"
-  },
-  "7783302": {
-   "pregunta": "Spread: Loyola Marymount Lions (-22.5)",
-   "evento": "1476919"
-  },
-  "7783303": {
-   "pregunta": "Spread: McNeese State Cowboys (-30.5)",
-   "evento": "1476919"
-  },
-  "7783304": {
-   "pregunta": "Spread: Loyola Marymount Lions (-25.5)",
-   "evento": "1476919"
-  },
-  "7783305": {
-   "pregunta": "Spread: McNeese State Cowboys (-33.5)",
-   "evento": "1476919"
-  },
-  "7783306": {
-   "pregunta": "Spread: Loyola Marymount Lions (-28.5)",
-   "evento": "1476919"
-  },
-  "7783307": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 146.5",
-   "evento": "1476919"
-  },
-  "7783308": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 148.5",
-   "evento": "1476919"
-  },
-  "7783309": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 144.5",
-   "evento": "1476919"
-  },
-  "7783310": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 150.5",
-   "evento": "1476919"
-  },
-  "7783311": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 142.5",
-   "evento": "1476919"
-  },
-  "7783312": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 152.5",
-   "evento": "1476919"
-  },
-  "7783313": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 140.5",
-   "evento": "1476919"
-  },
-  "7783314": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 154.5",
-   "evento": "1476919"
-  },
-  "7783315": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 138.5",
-   "evento": "1476919"
-  },
-  "7783316": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 156.5",
-   "evento": "1476919"
-  },
-  "7783317": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 136.5",
-   "evento": "1476919"
-  },
-  "7783318": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 158.5",
-   "evento": "1476919"
-  },
-  "7783319": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 134.5",
-   "evento": "1476919"
-  },
-  "7783320": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 160.5",
-   "evento": "1476919"
-  },
-  "7783321": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 132.5",
-   "evento": "1476919"
-  },
-  "7783322": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 162.5",
-   "evento": "1476919"
-  },
-  "7783323": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 130.5",
-   "evento": "1476919"
-  },
-  "7783324": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 165.5",
-   "evento": "1476919"
-  },
-  "7783325": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 127.5",
-   "evento": "1476919"
-  },
-  "7783326": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 168.5",
-   "evento": "1476919"
-  },
-  "7783327": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 124.5",
-   "evento": "1476919"
-  },
-  "7783328": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 171.5",
-   "evento": "1476919"
-  },
-  "7783329": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 121.5",
-   "evento": "1476919"
-  },
-  "7783330": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 174.5",
-   "evento": "1476919"
-  },
-  "7783331": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 118.5",
-   "evento": "1476919"
-  },
-  "7783332": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 177.5",
-   "evento": "1476919"
-  },
-  "7783333": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 115.5",
-   "evento": "1476919"
-  },
-  "7785228": {
-   "pregunta": "Loyola Marymount Lions vs. McNeese State Cowboys: O/U 145.5",
-   "evento": "1476919"
-  },
-  "7793676": {
-   "pregunta": "Spread: McNeese State Cowboys (-3.5)",
-   "evento": "1476919"
-  },
-  "7442251": {
-   "pregunta": "Chaminade Silverswords vs. Hawaii Rainbow Warriors (W)",
-   "evento": "1477083"
+  "7791641": {
+   "pregunta": "Nonthaburi 4: Naoya Honda vs Josip Simundza",
+   "evento": "1554172"
+  },
+  "7791792": {
+   "pregunta": "Set 1 Winner: Naoya Honda vs Josip Simundza",
+   "evento": "1554172"
+  },
+  "7791793": {
+   "pregunta": "Set 2 Winner: Naoya Honda vs Josip Simundza",
+   "evento": "1554172"
+  },
+  "7791794": {
+   "pregunta": "Naoya Honda vs. Josip Simundza: Total Sets O/U 2.5",
+   "evento": "1554172"
+  },
+  "7791795": {
+   "pregunta": "Honda vs. Simundza: Match O/U 21.5",
+   "evento": "1554172"
+  },
+  "7791796": {
+   "pregunta": "Honda vs. Simundza: Match O/U 22.5",
+   "evento": "1554172"
+  },
+  "7791797": {
+   "pregunta": "Honda vs. Simundza: Match O/U 23.5",
+   "evento": "1554172"
+  },
+  "7791798": {
+   "pregunta": "Set Handicap: Naoya Honda (-1.5) vs Josip Simundza (+1.5)",
+   "evento": "1554172"
+  },
+  "7791799": {
+   "pregunta": "Set Handicap: Josip Simundza (-1.5) vs Naoya Honda (+1.5)",
+   "evento": "1554172"
+  },
+  "7790352": {
+   "pregunta": "Nonthaburi 4: Tai Leonard Sach vs Seong-Chan Hong",
+   "evento": "1553767"
+  },
+  "7790401": {
+   "pregunta": "Set 1 Winner: Tai Leonard Sach vs Seong-Chan Hong",
+   "evento": "1553767"
+  },
+  "7790402": {
+   "pregunta": "Set 2 Winner: Tai Leonard Sach vs Seong-Chan Hong",
+   "evento": "1553767"
+  },
+  "7790407": {
+   "pregunta": "Set Handicap: Tai Leonard Sach (-1.5) vs Seong-Chan Hong (+1.5)",
+   "evento": "1553767"
+  },
+  "7790408": {
+   "pregunta": "Set Handicap: Seong-Chan Hong (-1.5) vs Tai Leonard Sach (+1.5)",
+   "evento": "1553767"
+  },
+  "7788895": {
+   "pregunta": "Nonthaburi 4: Pierre Delage vs Julien De Cuyper",
+   "evento": "1553401"
+  },
+  "7789130": {
+   "pregunta": "Set Handicap: Pierre Delage (-1.5) vs Julien De Cuyper (+1.5)",
+   "evento": "1553401"
+  },
+  "7789133": {
+   "pregunta": "Set Handicap: Julien De Cuyper (-1.5) vs Pierre Delage (+1.5)",
+   "evento": "1553401"
+  },
+  "7791355": {
+   "pregunta": "M15 Singapore: Imran Daniel Abdul Hazli vs Barney Fitzpatrick",
+   "evento": "1554065"
+  },
+  "7714932": {
+   "pregunta": "Will James Cook III score the first touchdown?",
+   "evento": "1537247"
+  },
+  "7796565": {
+   "pregunta": "Exact Margin: Pelicans by 11-15",
+   "evento": "1555018"
+  },
+  "7786081": {
+   "pregunta": "CD Guadalajara vs. CF Cruz Azul: O/U 1.5",
+   "evento": "1552706"
+  },
+  "7786082": {
+   "pregunta": "CD Guadalajara vs. CF Cruz Azul: O/U 2.5",
+   "evento": "1552706"
+  },
+  "7786089": {
+   "pregunta": "CD Guadalajara vs. CF Cruz Azul: Both Teams to Score",
+   "evento": "1552706"
+  },
+  "7786090": {
+   "pregunta": "CD Guadalajara vs. CF Cruz Azul: Both Teams to Score in First Half",
+   "evento": "1552706"
+  },
+  "7786091": {
+   "pregunta": "CD Guadalajara vs. CF Cruz Azul: 1st Half O/U 0.5",
+   "evento": "1552706"
+  },
+  "7786092": {
+   "pregunta": "CD Guadalajara vs. CF Cruz Azul: 1st Half O/U 1.5",
+   "evento": "1552706"
+  },
+  "7786093": {
+   "pregunta": "CD Guadalajara vs. CF Cruz Azul: 1st Half O/U 2.5",
+   "evento": "1552706"
+  },
+  "7786097": {
+   "pregunta": "CD Guadalajara vs. CF Cruz Azul: CD Guadalajara O/U 1.5",
+   "evento": "1552706"
+  },
+  "7786102": {
+   "pregunta": "CD Guadalajara vs. CF Cruz Azul: CF Cruz Azul O/U 0.5",
+   "evento": "1552706"
+  },
+  "7786108": {
+   "pregunta": "CD Guadalajara vs. CF Cruz Azul: CD Guadalajara 1st Half O/U 0.5",
+   "evento": "1552706"
+  },
+  "7786109": {
+   "pregunta": "CD Guadalajara vs. CF Cruz Azul: CD Guadalajara 1st Half O/U 1.5",
+   "evento": "1552706"
+  },
+  "7786112": {
+   "pregunta": "CD Guadalajara vs. CF Cruz Azul: CF Cruz Azul 1st Half O/U 0.5",
+   "evento": "1552706"
+  },
+  "7787026": {
+   "pregunta": "1st Half Spread: CD Guadalajara (-1.5)",
+   "evento": "1552706"
+  },
+  "7800870": {
+   "pregunta": "CD Guadalajara vs. CF Cruz Azul: Team to Advance",
+   "evento": "1552706"
+  },
+  "7785970": {
+   "pregunta": "CD Guadalajara to score first vs. CF Cruz Azul?",
+   "evento": "1552660"
+  },
+  "7785971": {
+   "pregunta": "CF Cruz Azul to score first vs. CD Guadalajara?",
+   "evento": "1552660"
+  },
+  "7785935": {
+   "pregunta": "Exact Score: CD Guadalajara 1 - 0 CF Cruz Azul?",
+   "evento": "1552659"
+  },
+  "7785941": {
+   "pregunta": "Exact Score: CD Guadalajara 2 - 1 CF Cruz Azul?",
+   "evento": "1552659"
+  },
+  "7785930": {
+   "pregunta": "CD Guadalajara leading at halftime?",
+   "evento": "1552658"
+  },
+  "7785931": {
+   "pregunta": "CD Guadalajara vs. CF Cruz Azul: Draw at halftime?",
+   "evento": "1552658"
+  },
+  "7785932": {
+   "pregunta": "CF Cruz Azul leading at halftime?",
+   "evento": "1552658"
+  },
+  "7758737": {
+   "pregunta": "Roberto Alvarado: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7758738": {
+   "pregunta": "Nicolás Ibáñez: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7758739": {
+   "pregunta": "Roberto Alvarado: 2+ goals",
+   "evento": "1547397"
+  },
+  "7758743": {
+   "pregunta": "Roberto Alvarado: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7758744": {
+   "pregunta": "Roberto Alvarado: 2+ goals + assists",
+   "evento": "1547397"
+  },
+  "7758745": {
+   "pregunta": "Roberto Alvarado: 3+ goals + assists",
+   "evento": "1547397"
+  },
+  "7758746": {
+   "pregunta": "Nicolás Ibáñez: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806033": {
+   "pregunta": "Luis Romo: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806034": {
+   "pregunta": "Efraín Álvarez: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806035": {
+   "pregunta": "Ángel Sepúlveda: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806036": {
+   "pregunta": "Ricardo Marín: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806037": {
+   "pregunta": "Bryan González: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806038": {
+   "pregunta": "Diego Campillo: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806039": {
+   "pregunta": "José Castillo Pérez: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806040": {
+   "pregunta": "Luis Rey: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806041": {
+   "pregunta": "Fernando González: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806042": {
+   "pregunta": "Erik Lira: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806043": {
+   "pregunta": "Andres Montaño: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806045": {
+   "pregunta": "José Paradela: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806046": {
+   "pregunta": "Willer Ditta: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806047": {
+   "pregunta": "Agustín Palavecino: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806048": {
+   "pregunta": "Carlos Rotondi: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806049": {
+   "pregunta": "Charly Rodríguez: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806050": {
+   "pregunta": "Alan Mozo: Anytime Goalscorer",
+   "evento": "1547397"
+  },
+  "7806051": {
+   "pregunta": "Luis Romo: 2+ goals",
+   "evento": "1547397"
+  },
+  "7806053": {
+   "pregunta": "Efraín Álvarez: 2+ goals",
+   "evento": "1547397"
+  },
+  "7806057": {
+   "pregunta": "Ricardo Marín: 2+ goals",
+   "evento": "1547397"
+  },
+  "7806059": {
+   "pregunta": "Bryan González: 2+ goals",
+   "evento": "1547397"
+  },
+  "7806061": {
+   "pregunta": "Diego Campillo: 2+ goals",
+   "evento": "1547397"
+  },
+  "7806062": {
+   "pregunta": "Diego Campillo: 3+ goals",
+   "evento": "1547397"
+  },
+  "7806063": {
+   "pregunta": "José Castillo Pérez: 2+ goals",
+   "evento": "1547397"
+  },
+  "7806065": {
+   "pregunta": "Luis Rey: 2+ goals",
+   "evento": "1547397"
+  },
+  "7806067": {
+   "pregunta": "Fernando González: 2+ goals",
+   "evento": "1547397"
+  },
+  "7806085": {
+   "pregunta": "Alan Mozo: 2+ goals",
+   "evento": "1547397"
+  },
+  "7806087": {
+   "pregunta": "Luis Romo: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806088": {
+   "pregunta": "Luis Romo: 2+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806090": {
+   "pregunta": "Efraín Álvarez: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806091": {
+   "pregunta": "Efraín Álvarez: 2+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806093": {
+   "pregunta": "Ángel Sepúlveda: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806094": {
+   "pregunta": "Ángel Sepúlveda: 2+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806096": {
+   "pregunta": "Ricardo Marín: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806097": {
+   "pregunta": "Ricardo Marín: 2+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806099": {
+   "pregunta": "Bryan González: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806100": {
+   "pregunta": "Bryan González: 2+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806102": {
+   "pregunta": "Diego Campillo: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806103": {
+   "pregunta": "Diego Campillo: 2+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806104": {
+   "pregunta": "Diego Campillo: 3+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806105": {
+   "pregunta": "José Castillo Pérez: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806106": {
+   "pregunta": "José Castillo Pérez: 2+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806107": {
+   "pregunta": "José Castillo Pérez: 3+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806108": {
+   "pregunta": "Luis Rey: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806109": {
+   "pregunta": "Luis Rey: 2+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806111": {
+   "pregunta": "Fernando González: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806112": {
+   "pregunta": "Fernando González: 2+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806114": {
+   "pregunta": "Erik Lira: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806117": {
+   "pregunta": "Andres Montaño: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806120": {
+   "pregunta": "Jesús Orozco: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806121": {
+   "pregunta": "Jesús Orozco: 2+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806123": {
+   "pregunta": "José Paradela: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806126": {
+   "pregunta": "Willer Ditta: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806129": {
+   "pregunta": "Agustín Palavecino: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806132": {
+   "pregunta": "Carlos Rotondi: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806135": {
+   "pregunta": "Charly Rodríguez: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806138": {
+   "pregunta": "Alan Mozo: 1+ goals + assists",
+   "evento": "1547397"
+  },
+  "7806139": {
+   "pregunta": "Alan Mozo: 2+ goals + assists",
+   "evento": "1547397"
+  },
+  "7790566": {
+   "pregunta": "W15 Singapore: xu yunzhang vs Vidhi Jani",
+   "evento": "1553915"
   }
  },
  "senales": [
@@ -39295,6 +41017,86 @@
    "precio": 0.9695,
    "monto": 71.23,
    "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors"
+  },
+  {
+   "t": "2026-12-14 05:47",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7758737",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 125.95,
+   "pregunta": "Roberto Alvarado: Anytime Goalscorer"
+  },
+  {
+   "t": "2026-12-14 05:47",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7758738",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 125.58,
+   "pregunta": "Nicolás Ibáñez: Anytime Goalscorer"
+  },
+  {
+   "t": "2026-12-14 05:47",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7799678",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 125.58,
+   "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez"
+  },
+  {
+   "t": "2026-12-14 05:47",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7799679",
+   "lado": "SI",
+   "precio": 0.905,
+   "monto": 125.4,
+   "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda"
+  },
+  {
+   "t": "2026-12-14 05:47",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7758737",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 71.17,
+   "pregunta": "Roberto Alvarado: Anytime Goalscorer"
+  },
+  {
+   "t": "2026-12-14 05:47",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7758738",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 70.97,
+   "pregunta": "Nicolás Ibáñez: Anytime Goalscorer"
+  },
+  {
+   "t": "2026-12-14 05:47",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7799678",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 70.97,
+   "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez"
+  },
+  {
+   "t": "2026-12-14 05:47",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7799679",
+   "lado": "SI",
+   "precio": 0.905,
+   "monto": 70.88,
+   "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda"
   }
  ],
  "cementerio": [],
@@ -39302,5 +41104,5 @@
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2026-12-14T03:37:19.429049+00:00"
+ "actualizado": "2026-12-14T05:47:56.509474+00:00"
 }

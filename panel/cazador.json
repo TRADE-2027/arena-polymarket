@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T03:37:19.429049+00:00",
+ "actualizado": "2026-12-14T05:47:56.509474+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 894.55,
-   "abiertas": 1,
+   "valor": 889.37,
+   "abiertas": 5,
    "cerradas": 49,
    "ganadas": 49,
    "perdidas": 0,
    "suerte": {
-    "pnl": 394.55,
+    "pnl": 389.37,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 49,
@@ -181,13 +181,13 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 544.08,
-   "abiertas": 1,
+   "valor": 541.15,
+   "abiertas": 5,
    "cerradas": 48,
    "ganadas": 39,
    "perdidas": 9,
    "suerte": {
-    "pnl": 44.08,
+    "pnl": 41.15,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 48,
@@ -344,16 +344,16 @@
     "min_horas_desde_fin": 0.2291,
     "horas_max_desde_fin": 21.3501
    },
-   "valor": 501.4,
-   "abiertas": 2,
-   "cerradas": 2,
-   "ganadas": 2,
+   "valor": 502.23,
+   "abiertas": 1,
+   "cerradas": 3,
+   "ganadas": 3,
    "perdidas": 0,
    "suerte": {
-    "pnl": 1.4,
+    "pnl": 2.23,
     "percentil": 0.0,
     "color": "gris",
-    "n_cerradas": 2,
+    "n_cerradas": 3,
     "le_gano_a": 0,
     "de": 50
    },
@@ -384,11 +384,104 @@
      "motivo": "resolucion",
      "abre": "2026-12-14 01:33",
      "cierra": "2026-12-14 03:37"
+    },
+    {
+     "bot": "caza-g0-cac5b6",
+     "fase": "en vivo",
+     "mercado": "Michael Olise: Anytime Goalscorer",
+     "lado": "NO",
+     "entrada": 0.9907,
+     "salida": 1.0,
+     "monto": 54.25,
+     "pnl": 0.51,
+     "motivo": "resolucion",
+     "abre": "2026-12-13 19:06",
+     "cierra": "2026-12-14 05:47"
     }
    ]
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-14 05:47",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7799679",
+   "lado": "SI",
+   "precio": 0.905,
+   "monto": 70.88,
+   "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda"
+  },
+  {
+   "t": "2026-12-14 05:47",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7799678",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 70.97,
+   "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez"
+  },
+  {
+   "t": "2026-12-14 05:47",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7758738",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 70.97,
+   "pregunta": "Nicolás Ibáñez: Anytime Goalscorer"
+  },
+  {
+   "t": "2026-12-14 05:47",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7758737",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 71.17,
+   "pregunta": "Roberto Alvarado: Anytime Goalscorer"
+  },
+  {
+   "t": "2026-12-14 05:47",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7799679",
+   "lado": "SI",
+   "precio": 0.905,
+   "monto": 125.4,
+   "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda"
+  },
+  {
+   "t": "2026-12-14 05:47",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7799678",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 125.58,
+   "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez"
+  },
+  {
+   "t": "2026-12-14 05:47",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7758738",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 125.58,
+   "pregunta": "Nicolás Ibáñez: Anytime Goalscorer"
+  },
+  {
+   "t": "2026-12-14 05:47",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7758737",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 125.95,
+   "pregunta": "Roberto Alvarado: Anytime Goalscorer"
+  },
   {
    "t": "2026-12-14 03:37",
    "bot": "caza-g1-0f844f",
@@ -862,86 +955,6 @@
    "precio": 0.9005,
    "monto": 67.42,
    "pregunta": "M25 Punta Cana: Michael Alejandro Beltran Rubio vs ENMANUEL FELIX"
-  },
-  {
-   "t": "2026-12-13 23:02",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7783677",
-   "lado": "NO",
-   "precio": 0.9005,
-   "monto": 99.1,
-   "pregunta": "M15 Santiago: Cristobal Maldonado Pinilla vs Matias Rojas"
-  },
-  {
-   "t": "2026-12-13 23:02",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7783673",
-   "lado": "SI",
-   "precio": 0.9005,
-   "monto": 101.96,
-   "pregunta": "M15 Santiago: Felipe Jose Rivadeneira Gallegos vs Luka Ivankovic Roman"
-  },
-  {
-   "t": "2026-12-13 23:02",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7782369",
-   "lado": "SI",
-   "precio": 0.9005,
-   "monto": 102.11,
-   "pregunta": "M25 Punta Cana: Anirudh Rao vs Antoine Voisin"
-  },
-  {
-   "t": "2026-12-13 23:02",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7782367",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 102.26,
-   "pregunta": "M25 Punta Cana: Aydan Gomez Osorio vs Damian Rossi"
-  },
-  {
-   "t": "2026-12-13 23:02",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7782353",
-   "lado": "SI",
-   "precio": 0.9005,
-   "monto": 102.41,
-   "pregunta": "M25 Punta Cana: Michael Alejandro Beltran Rubio vs ENMANUEL FELIX"
-  },
-  {
-   "t": "2026-12-13 22:02",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7750926",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 62.5,
-   "pregunta": "Tim Weah: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-13 22:02",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7750921",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 63.83,
-   "pregunta": "Igor Paixão: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-13 22:02",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7750919",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 63.83,
-   "pregunta": "Matteo Politano: 1+ goals + assists"
   }
  ],
  "radar": {
