@@ -350,7 +350,7 @@
      "monto": 35.65,
      "t_abre": 1797138708,
      "event_id": "1185010",
-     "ultimo": 0.89,
+     "ultimo": 0.9,
      "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?"
     },
     "7181819": {
@@ -360,7 +360,7 @@
      "monto": 35.59382662983426,
      "t_abre": 1797138708,
      "event_id": "1071679",
-     "ultimo": 0.855,
+     "ultimo": 0.85,
      "pregunta": "Next Claude Opus (5.6+) released by December 15, 2026?"
     },
     "7403844": {
@@ -380,7 +380,7 @@
      "monto": 35.65793216584677,
      "t_abre": 1797213415,
      "event_id": "1193553",
-     "ultimo": 0.8714999999999999,
+     "ultimo": 0.869,
      "pregunta": "No change in Bank of England’s interest rates after December 2026 meeting?",
      "categoria": "economia"
     }
@@ -432,6 +432,10 @@
     [
      1797213415,
      499.31
+    ],
+    [
+     1797237544,
+     499.41
     ]
    ],
    "muerto": null,
@@ -445,7 +449,7 @@
    ]
   },
   "cier-g5-6e6981": {
-   "efectivo": 450.04462315564797,
+   "efectivo": 452.25689602136464,
    "posiciones": {
     "5673503": {
      "lado": "SI",
@@ -454,7 +458,7 @@
      "monto": 10.0,
      "t_abre": 1797138708,
      "event_id": "1185010",
-     "ultimo": 0.89,
+     "ultimo": 0.9,
      "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?"
     },
     "5727013": {
@@ -464,7 +468,7 @@
      "monto": 9.995580110497238,
      "t_abre": 1797138708,
      "event_id": "1193553",
-     "ultimo": 0.8714999999999999,
+     "ultimo": 0.869,
      "pregunta": "No change in Bank of England’s interest rates after December 2026 meeting?"
     },
     "7181819": {
@@ -474,7 +478,7 @@
      "monto": 9.990965878478542,
      "t_abre": 1797138708,
      "event_id": "1071679",
-     "ultimo": 0.855,
+     "ultimo": 0.85,
      "pregunta": "Next Claude Opus (5.6+) released by December 15, 2026?"
     },
     "7403844": {
@@ -487,18 +491,33 @@
      "ultimo": 0.9705,
      "pregunta": "Another NVIDIA board member announced resignation or removal by December 15, 2026?"
     },
-    "7442272": {
-     "lado": "NO",
-     "acciones": 12.248288709988742,
-     "entrada": 0.8150000000000001,
-     "monto": 9.982355298640826,
-     "t_abre": 1797138708,
-     "event_id": "1477089",
-     "ultimo": 0.28500000000000003,
-     "pregunta": "Clippers vs. Spurs"
+    "4570988": {
+     "lado": "SI",
+     "acciones": 10.298630933065224,
+     "entrada": 0.9745,
+     "monto": 10.036015844272061,
+     "t_abre": 1797237544,
+     "event_id": "1025328",
+     "ultimo": 0.9545,
+     "pregunta": "Will the Bank of Russia announce no change at the December 2026 meeting?",
+     "categoria": "economia"
     }
    },
-   "cerradas": [],
+   "cerradas": [
+    {
+     "mercado_id": "7442272",
+     "pregunta": "Clippers vs. Spurs",
+     "lado": "NO",
+     "categoria": "",
+     "entrada": 0.8150000000000001,
+     "salida": 1.0,
+     "monto": 9.982355298640826,
+     "pnl": 2.265933411347916,
+     "motivo": "resolucion",
+     "t_abre": 1797138708,
+     "t_cierra": 1797237544
+    }
+   ],
    "curva": [
     [
      1797138516,
@@ -531,11 +550,16 @@
     [
      1797213415,
      493.02
+    ],
+    [
+     1797237544,
+     501.59
     ]
    ],
    "muerto": null,
-   "n_entradas": 5,
+   "n_entradas": 6,
    "operados": [
+    "4570988",
     "5673503",
     "5727013",
     "7181819",
@@ -544,7 +568,7 @@
    ]
   },
   "cier-g4-4f2d47": {
-   "efectivo": 432.54445934770456,
+   "efectivo": 434.71619821585966,
    "posiciones": {
     "5673503": {
      "lado": "SI",
@@ -553,7 +577,7 @@
      "monto": 10.0,
      "t_abre": 1797138708,
      "event_id": "1185010",
-     "ultimo": 0.89,
+     "ultimo": 0.9,
      "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?"
     },
     "7181819": {
@@ -563,7 +587,7 @@
      "monto": 9.995580110497238,
      "t_abre": 1797138708,
      "event_id": "1071679",
-     "ultimo": 0.855,
+     "ultimo": 0.85,
      "pregunta": "Next Claude Opus (5.6+) released by December 15, 2026?"
     },
     "7403844": {
@@ -576,16 +600,6 @@
      "ultimo": 0.9705,
      "pregunta": "Another NVIDIA board member announced resignation or removal by December 15, 2026?"
     },
-    "7442272": {
-     "lado": "NO",
-     "acciones": 12.253945464963914,
-     "entrada": 0.8150000000000001,
-     "monto": 9.986965553945591,
-     "t_abre": 1797138708,
-     "event_id": "1477089",
-     "ultimo": 0.28500000000000003,
-     "pregunta": "Clippers vs. Spurs"
-    },
     "7488574": {
      "lado": "SI",
      "acciones": 11.211054790443521,
@@ -593,7 +607,7 @@
      "monto": 9.977838763494734,
      "t_abre": 1797138708,
      "event_id": "1486517",
-     "ultimo": 0.91,
+     "ultimo": 0.925,
      "pregunta": "US x Iran effective ceasefire continues through December 15, 2026?"
     },
     "5673504": {
@@ -614,9 +628,20 @@
      "monto": 9.907526008980476,
      "t_abre": 1797213415,
      "event_id": "1193553",
-     "ultimo": 0.8714999999999999,
+     "ultimo": 0.869,
      "pregunta": "No change in Bank of England’s interest rates after December 2026 meeting?",
      "categoria": "economia"
+    },
+    "7393476": {
+     "lado": "NO",
+     "acciones": 12.393615976409103,
+     "entrada": 0.8135,
+     "monto": 10.082206596808806,
+     "t_abre": 1797237544,
+     "event_id": "634802",
+     "ultimo": 0.7935,
+     "pregunta": "Iran full airspace closure by December 15, 2026?",
+     "categoria": "otros"
     }
    },
    "cerradas": [
@@ -645,6 +670,19 @@
      "motivo": "resolucion",
      "t_abre": 1797138708,
      "t_cierra": 1797213415
+    },
+    {
+     "mercado_id": "7442272",
+     "pregunta": "Clippers vs. Spurs",
+     "lado": "NO",
+     "categoria": "",
+     "entrada": 0.8150000000000001,
+     "salida": 1.0,
+     "monto": 9.986965553945591,
+     "pnl": 2.266979911018323,
+     "motivo": "resolucion",
+     "t_abre": 1797138708,
+     "t_cierra": 1797237544
     }
    ],
    "curva": [
@@ -679,15 +717,20 @@
     [
      1797213415,
      495.15
+    ],
+    [
+     1797237544,
+     503.86
     ]
    ],
    "muerto": null,
-   "n_entradas": 9,
+   "n_entradas": 10,
    "operados": [
     "5673503",
     "5673504",
     "5727013",
     "7181819",
+    "7393476",
     "7403844",
     "7442272",
     "7442363",
@@ -705,7 +748,7 @@
      "monto": 21.95,
      "t_abre": 1797138708,
      "event_id": "1185010",
-     "ultimo": 0.89,
+     "ultimo": 0.9,
      "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?"
     },
     "7181819": {
@@ -715,7 +758,7 @@
      "monto": 21.928704861878455,
      "t_abre": 1797138708,
      "event_id": "1071679",
-     "ultimo": 0.855,
+     "ultimo": 0.85,
      "pregunta": "Next Claude Opus (5.6+) released by December 15, 2026?"
     },
     "7403844": {
@@ -735,7 +778,7 @@
      "monto": 21.86689687158005,
      "t_abre": 1797138708,
      "event_id": "1486517",
-     "ultimo": 0.91,
+     "ultimo": 0.925,
      "pregunta": "US x Iran effective ceasefire continues through December 15, 2026?"
     },
     "5727013": {
@@ -745,7 +788,7 @@
      "monto": 21.974657327379827,
      "t_abre": 1797213415,
      "event_id": "1193553",
-     "ultimo": 0.8714999999999999,
+     "ultimo": 0.869,
      "pregunta": "No change in Bank of England’s interest rates after December 2026 meeting?",
      "categoria": "economia"
     }
@@ -797,6 +840,10 @@
     [
      1797213415,
      500.07
+    ],
+    [
+     1797237544,
+     500.49
     ]
    ],
    "muerto": null,
@@ -820,7 +867,7 @@
      "monto": 26.4,
      "t_abre": 1797138708,
      "event_id": "1185010",
-     "ultimo": 0.89,
+     "ultimo": 0.9,
      "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?"
     },
     "5727013": {
@@ -830,7 +877,7 @@
      "monto": 26.369195138121547,
      "t_abre": 1797138708,
      "event_id": "1193553",
-     "ultimo": 0.8714999999999999,
+     "ultimo": 0.869,
      "pregunta": "No change in Bank of England’s interest rates after December 2026 meeting?"
     },
     "7181819": {
@@ -840,7 +887,7 @@
      "monto": 26.337059108039778,
      "t_abre": 1797138708,
      "event_id": "1071679",
-     "ultimo": 0.855,
+     "ultimo": 0.85,
      "pregunta": "Next Claude Opus (5.6+) released by December 15, 2026?"
     },
     "7403844": {
@@ -887,6 +934,10 @@
     [
      1797213415,
      498.71
+    ],
+    [
+     1797237544,
+     498.77
     ]
    ],
    "muerto": null,
@@ -899,85 +950,8 @@
    ]
   },
   "favo-g1-c4c2e2": {
-   "efectivo": 361.0963681026523,
+   "efectivo": 422.86336025109216,
    "posiciones": {
-    "3128886": {
-     "lado": "NO",
-     "acciones": 12.77034071194828,
-     "entrada": 0.9605,
-     "monto": 12.265912253826324,
-     "t_abre": 1797189991,
-     "event_id": "699735",
-     "ultimo": 0.9465,
-     "pregunta": "US announces end of Iranian blockade by December 31, 2026?",
-     "categoria": "otros"
-    },
-    "5673504": {
-     "lado": "NO",
-     "acciones": 13.182342112723868,
-     "entrada": 0.93,
-     "monto": 12.259578164833197,
-     "t_abre": 1797189991,
-     "event_id": "5673504",
-     "ultimo": 0.91,
-     "pregunta": "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?",
-     "categoria": "economia"
-    },
-    "5727014": {
-     "lado": "SI",
-     "acciones": 13.845242625022921,
-     "entrada": 0.885,
-     "monto": 12.253039723145285,
-     "t_abre": 1797189991,
-     "event_id": "1193553",
-     "ultimo": 0.87,
-     "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-     "categoria": "economia"
-    },
-    "7596125": {
-     "lado": "NO",
-     "acciones": 12.836658787005529,
-     "entrada": 0.954,
-     "monto": 12.246172482803274,
-     "t_abre": 1797189991,
-     "event_id": "7596125",
-     "ultimo": 0.963,
-     "pregunta": "Will Elon Musk post 360-379 tweets from December 8 to December 15, 2026?",
-     "categoria": "otros"
-    },
-    "7650809": {
-     "lado": "NO",
-     "acciones": 13.391376379768626,
-     "entrada": 0.9135,
-     "monto": 12.23302232291864,
-     "t_abre": 1797189991,
-     "event_id": "1520953",
-     "ultimo": 0.9855,
-     "pregunta": "Will Ethereum dip to $1,400 December 7-13?",
-     "categoria": "cripto"
-    },
-    "7681550": {
-     "lado": "SI",
-     "acciones": 13.076342460143605,
-     "entrada": 0.935,
-     "monto": 12.226380200234273,
-     "t_abre": 1797189991,
-     "event_id": "7681550",
-     "ultimo": 0.945,
-     "pregunta": "Will the price of Bitcoin be above $44,000 on December 15?",
-     "categoria": "cripto"
-    },
-    "7729926": {
-     "lado": "NO",
-     "acciones": 12.931105115739726,
-     "entrada": 0.9450000000000001,
-     "monto": 12.219894334374041,
-     "t_abre": 1797189991,
-     "event_id": "1520951",
-     "ultimo": 0.9505,
-     "pregunta": "Will Bitcoin reach $50,000 December 7-13?",
-     "categoria": "cripto"
-    },
     "1105744": {
      "lado": "SI",
      "acciones": 12.89082649824445,
@@ -985,7 +959,7 @@
      "monto": 12.317184719072573,
      "t_abre": 1797213415,
      "event_id": "143443",
-     "ultimo": 0.9355,
+     "ultimo": 0.926,
      "pregunta": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
      "categoria": "otros"
     },
@@ -996,7 +970,7 @@
      "monto": 12.310790869129443,
      "t_abre": 1797213415,
      "event_id": "1509647",
-     "ultimo": 0.8625,
+     "ultimo": 0.902,
      "pregunta": "Will Elon Musk post 260-279 tweets from December 8 to December 15, 2026?",
      "categoria": "otros"
     },
@@ -1007,19 +981,41 @@
      "monto": 12.30387171641433,
      "t_abre": 1797213415,
      "event_id": "1519457",
-     "ultimo": 0.865,
+     "ultimo": 0.845,
      "pregunta": "Exact Score: Any Other Score?",
      "categoria": "deportes"
     },
-    "7787346": {
+    "7491744": {
      "lado": "NO",
-     "acciones": 12.87641464626301,
-     "entrada": 0.9550000000000001,
-     "monto": 12.296975987181176,
-     "t_abre": 1797213415,
-     "event_id": "1553053",
-     "ultimo": 0.935,
-     "pregunta": "Will Bitcoin dip to $46,000 on December 13?",
+     "acciones": 13.813748490475499,
+     "entrada": 0.8905000000000001,
+     "monto": 12.301143030768433,
+     "t_abre": 1797237544,
+     "event_id": "1487211",
+     "ultimo": 0.8705,
+     "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 505m?",
+     "categoria": "otros"
+    },
+    "7547386": {
+     "lado": "SI",
+     "acciones": 13.584852388416746,
+     "entrada": 0.905,
+     "monto": 12.294291411517156,
+     "t_abre": 1797237544,
+     "event_id": "1497725",
+     "ultimo": 0.885,
+     "pregunta": "Howard Lutnick publicly testifies before Congress by December 17?",
+     "categoria": "politica"
+    },
+    "7660144": {
+     "lado": "SI",
+     "acciones": 13.884241044895482,
+     "entrada": 0.885,
+     "monto": 12.287553324732501,
+     "t_abre": 1797237544,
+     "event_id": "1523642",
+     "ultimo": 0.865,
+     "pregunta": "Will the price of Bitcoin be above $46,000 on December 14?",
      "categoria": "cripto"
     }
    },
@@ -1192,6 +1188,110 @@
      "motivo": "resolucion",
      "t_abre": 1797189991,
      "t_cierra": 1797213415
+    },
+    {
+     "mercado_id": "7650809",
+     "pregunta": "Will Ethereum dip to $1,400 December 7-13?",
+     "lado": "NO",
+     "categoria": "cripto",
+     "entrada": 0.9135,
+     "salida": 1.0,
+     "monto": 12.23302232291864,
+     "pnl": 1.158354056849987,
+     "motivo": "resolucion",
+     "t_abre": 1797189991,
+     "t_cierra": 1797237544
+    },
+    {
+     "mercado_id": "7787346",
+     "pregunta": "Will Bitcoin dip to $46,000 on December 13?",
+     "lado": "NO",
+     "categoria": "cripto",
+     "entrada": 0.9550000000000001,
+     "salida": 1.0,
+     "monto": 12.296975987181176,
+     "pnl": 0.5794386590818341,
+     "motivo": "resolucion",
+     "t_abre": 1797213415,
+     "t_cierra": 1797237544
+    },
+    {
+     "mercado_id": "3128886",
+     "pregunta": "US announces end of Iranian blockade by December 31, 2026?",
+     "lado": "NO",
+     "categoria": "otros",
+     "entrada": 0.9605,
+     "salida": 0.9255,
+     "monto": 12.265912253826324,
+     "pnl": -0.44696192491819,
+     "motivo": "horas_max",
+     "t_abre": 1797189991,
+     "t_cierra": 1797237544
+    },
+    {
+     "mercado_id": "5673504",
+     "pregunta": "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?",
+     "lado": "NO",
+     "categoria": "economia",
+     "entrada": 0.93,
+     "salida": 0.89,
+     "monto": 12.259578164833197,
+     "pnl": -0.5272936845089546,
+     "motivo": "horas_max",
+     "t_abre": 1797189991,
+     "t_cierra": 1797237544
+    },
+    {
+     "mercado_id": "5727014",
+     "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+     "lado": "SI",
+     "categoria": "economia",
+     "entrada": 0.885,
+     "salida": 0.875,
+     "monto": 12.253039723145285,
+     "pnl": -0.1384524262502289,
+     "motivo": "horas_max",
+     "t_abre": 1797189991,
+     "t_cierra": 1797237544
+    },
+    {
+     "mercado_id": "7596125",
+     "pregunta": "Will Elon Musk post 360-379 tweets from December 8 to December 15, 2026?",
+     "lado": "NO",
+     "categoria": "otros",
+     "entrada": 0.954,
+     "salida": 0.9515,
+     "monto": 12.246172482803274,
+     "pnl": -0.032091646967513654,
+     "motivo": "horas_max",
+     "t_abre": 1797189991,
+     "t_cierra": 1797237544
+    },
+    {
+     "mercado_id": "7681550",
+     "pregunta": "Will the price of Bitcoin be above $44,000 on December 15?",
+     "lado": "SI",
+     "categoria": "cripto",
+     "entrada": 0.935,
+     "salida": 0.9199999999999999,
+     "monto": 12.226380200234273,
+     "pnl": -0.19614513690215674,
+     "motivo": "horas_max",
+     "t_abre": 1797189991,
+     "t_cierra": 1797237544
+    },
+    {
+     "mercado_id": "7729926",
+     "pregunta": "Will Bitcoin reach $50,000 December 7-13?",
+     "lado": "NO",
+     "categoria": "cripto",
+     "entrada": 0.9450000000000001,
+     "salida": 0.9645,
+     "monto": 12.219894334374041,
+     "pnl": 0.2521565497569238,
+     "motivo": "horas_max",
+     "t_abre": 1797189991,
+     "t_cierra": 1797237544
     }
    ],
    "curva": [
@@ -1218,10 +1318,14 @@
     [
      1797213415,
      495.59
+    ],
+    [
+     1797237544,
+     495.19
     ]
    ],
    "muerto": null,
-   "n_entradas": 24,
+   "n_entradas": 27,
    "operados": [
     "1105744",
     "1107582",
@@ -1239,18 +1343,21 @@
     "7181819",
     "7442363",
     "7488574",
+    "7491744",
+    "7547386",
     "7596120",
     "7596125",
     "7617630",
     "7644635",
     "7650809",
+    "7660144",
     "7681550",
     "7729926",
     "7787346"
    ]
   },
   "impu-g0-ce9ff5": {
-   "efectivo": 407.73838975354175,
+   "efectivo": 430.1898425236379,
    "posiciones": {
     "7748255": {
      "lado": "NO",
@@ -1259,7 +1366,7 @@
      "monto": 12.791868527393529,
      "t_abre": 1797139235,
      "event_id": "1520951",
-     "ultimo": 0.935,
+     "ultimo": 0.96,
      "pregunta": "Will Bitcoin dip to $46,000 December 7-13?"
     },
     "7373957": {
@@ -1269,7 +1376,7 @@
      "monto": 12.832876474588016,
      "t_abre": 1797143505,
      "event_id": "1375815",
-     "ultimo": 0.585,
+     "ultimo": 0.595,
      "pregunta": "Russia x Ukraine major prisoner exchange by December 15, 2026?",
      "categoria": "otros"
     },
@@ -1280,7 +1387,7 @@
      "monto": 12.929483032927534,
      "t_abre": 1797169174,
      "event_id": "1520953",
-     "ultimo": 0.435,
+     "ultimo": 0.15,
      "pregunta": "Will Ethereum reach $1,500 December 7-13?",
      "categoria": "cripto"
     },
@@ -1291,42 +1398,31 @@
      "monto": 12.572589920043026,
      "t_abre": 1797213415,
      "event_id": "1486517",
-     "ultimo": 0.91,
+     "ultimo": 0.925,
      "pregunta": "US x Iran effective ceasefire continues through December 15, 2026?",
      "categoria": "politica"
     },
-    "7787345": {
+    "7660124": {
      "lado": "NO",
-     "acciones": 16.31904965731176,
-     "entrada": 0.77,
-     "monto": 12.565668236130055,
-     "t_abre": 1797213415,
-     "event_id": "1553053",
-     "ultimo": 0.75,
-     "pregunta": "Will Bitcoin dip to $47,000 on December 13?",
+     "acciones": 16.09709142215975,
+     "entrada": 0.79,
+     "monto": 12.716702223506203,
+     "t_abre": 1797237544,
+     "event_id": "1523640",
+     "ultimo": 0.77,
+     "pregunta": "Will the price of Ethereum be above $1,500 on December 14?",
      "categoria": "cripto"
     },
-    "7788883": {
+    "7728390": {
      "lado": "SI",
-     "acciones": 18.88317726722633,
-     "entrada": 0.665,
-     "monto": 12.55731288270551,
-     "t_abre": 1797213415,
-     "event_id": "1553391",
-     "ultimo": 0.645,
-     "pregunta": "Valorant: Fnatic vs G2 Esports (BO5) - Red Bull Home Ground Playoffs",
-     "categoria": "deportes"
-    },
-    "7790619": {
-     "lado": "NO",
-     "acciones": 12.674388581762313,
-     "entrada": 0.99,
-     "monto": 12.54764469594469,
-     "t_abre": 1797213415,
-     "event_id": "1553957",
-     "ultimo": 0.9995,
-     "pregunta": "Counter-Strike: BoysBand vs Young27 (BO3) - CCT Europe Contenders #12 Playoffs",
-     "categoria": "deportes"
+     "acciones": 19.551477711843166,
+     "entrada": 0.65,
+     "monto": 12.708460512698059,
+     "t_abre": 1797237544,
+     "event_id": "1540462",
+     "ultimo": 0.63,
+     "pregunta": "Will Elon Musk post 65-89 tweets from December 12 to December 14, 2026?",
+     "categoria": "otros"
     }
    },
    "cerradas": [
@@ -1420,6 +1516,45 @@
      "motivo": "tomar_ganancia",
      "t_abre": 1797143505,
      "t_cierra": 1797213415
+    },
+    {
+     "mercado_id": "7787345",
+     "pregunta": "Will Bitcoin dip to $47,000 on December 13?",
+     "lado": "NO",
+     "categoria": "cripto",
+     "entrada": 0.77,
+     "salida": 1.0,
+     "monto": 12.565668236130055,
+     "pnl": 3.753381421181704,
+     "motivo": "resolucion",
+     "t_abre": 1797213415,
+     "t_cierra": 1797237544
+    },
+    {
+     "mercado_id": "7788883",
+     "pregunta": "Valorant: Fnatic vs G2 Esports (BO5) - Red Bull Home Ground Playoffs",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.665,
+     "salida": 1.0,
+     "monto": 12.55731288270551,
+     "pnl": 6.32586438452082,
+     "motivo": "resolucion",
+     "t_abre": 1797213415,
+     "t_cierra": 1797237544
+    },
+    {
+     "mercado_id": "7790619",
+     "pregunta": "Counter-Strike: BoysBand vs Young27 (BO3) - CCT Europe Contenders #12 Playoffs",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.99,
+     "salida": 1.0,
+     "monto": 12.54764469594469,
+     "pnl": 0.12674388581762308,
+     "motivo": "resolucion",
+     "t_abre": 1797213415,
+     "t_cierra": 1797237544
     }
    ],
    "curva": [
@@ -1446,10 +1581,14 @@
     [
      1797213415,
      490.26
+    ],
+    [
+     1797237544,
+     496.03
     ]
    ],
    "muerto": null,
-   "n_entradas": 14,
+   "n_entradas": 16,
    "operados": [
     "3128768",
     "4418549",
@@ -1457,6 +1596,8 @@
     "7442272",
     "7488574",
     "7638297",
+    "7660124",
+    "7728390",
     "7729927",
     "7748255",
     "7770268",
@@ -1477,7 +1618,7 @@
      "monto": 66.3,
      "t_abre": 1797139235,
      "event_id": "634802",
-     "ultimo": 0.24,
+     "ultimo": 0.215,
      "pregunta": "Iran full airspace closure by December 31?"
     }
    },
@@ -1520,6 +1661,10 @@
     [
      1797213415,
      434.54
+    ],
+    [
+     1797237544,
+     430.85
     ]
    ],
    "muerto": null,
@@ -1961,6 +2106,10 @@
     [
      1797213415,
      234.5
+    ],
+    [
+     1797237544,
+     234.5
     ]
    ],
    "muerto": null,
@@ -2000,7 +2149,7 @@
    ]
   },
   "volu-g0-654821": {
-   "efectivo": 231.04629810297376,
+   "efectivo": 93.8617338620697,
    "posiciones": {
     "3128886": {
      "lado": "NO",
@@ -2009,7 +2158,7 @@
      "monto": 67.5,
      "t_abre": 1797139235,
      "event_id": "699735",
-     "ultimo": 0.9465,
+     "ultimo": 0.9455,
      "pregunta": "US announces end of Iranian blockade by December 31, 2026?"
     },
     "7287077": {
@@ -2019,7 +2168,7 @@
      "monto": 67.3129810159056,
      "t_abre": 1797139235,
      "event_id": "1448088",
-     "ultimo": 0.9535,
+     "ultimo": 0.9515,
      "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2026?"
     },
     "3399468": {
@@ -2029,7 +2178,7 @@
      "monto": 67.11181234111449,
      "t_abre": 1797143505,
      "event_id": "711714",
-     "ultimo": 0.895,
+     "ultimo": 0.925,
      "pregunta": "Israel x Iran ceasefire continues through December 31?",
      "categoria": "politica"
     },
@@ -2040,8 +2189,30 @@
      "monto": 67.0289085400061,
      "t_abre": 1797169174,
      "event_id": "1520951",
-     "ultimo": 0.9505,
+     "ultimo": 0.9845,
      "pregunta": "Will Bitcoin reach $50,000 December 7-13?",
+     "categoria": "cripto"
+    },
+    "7729927": {
+     "lado": "NO",
+     "acciones": 78.96423429511545,
+     "entrada": 0.87,
+     "monto": 68.69888383675044,
+     "t_abre": 1797237544,
+     "event_id": "7729927",
+     "ultimo": 0.85,
+     "pregunta": "Will Ethereum reach $1,500 December 7-13?",
+     "categoria": "cripto"
+    },
+    "7748255": {
+     "lado": "NO",
+     "acciones": 69.88334735117716,
+     "entrada": 0.98,
+     "monto": 68.48568040415363,
+     "t_abre": 1797237544,
+     "event_id": "7748255",
+     "ultimo": 0.96,
+     "pregunta": "Will Bitcoin dip to $46,000 December 7-13?",
      "categoria": "cripto"
     }
    },
@@ -2070,15 +2241,21 @@
     [
      1797213415,
      504.17
+    ],
+    [
+     1797237544,
+     505.9
     ]
    ],
    "muerto": null,
-   "n_entradas": 4,
+   "n_entradas": 6,
    "operados": [
     "3128886",
     "3399468",
     "7287077",
-    "7729926"
+    "7729926",
+    "7729927",
+    "7748255"
    ]
   },
   "reve-g5-3f5e3b": {
@@ -2091,7 +2268,7 @@
      "monto": 44.27683999999999,
      "t_abre": 1797143505,
      "event_id": "91942",
-     "ultimo": 0.3405,
+     "ultimo": 0.3415,
      "pregunta": "Will there be at least 10000 measles cases in the U.S. in 2026?",
      "categoria": "otros"
     },
@@ -2113,7 +2290,7 @@
      "monto": 44.930533761992855,
      "t_abre": 1797169174,
      "event_id": "634802",
-     "ultimo": 0.76,
+     "ultimo": 0.785,
      "pregunta": "Iran full airspace closure by December 31?",
      "categoria": "otros"
     },
@@ -2124,7 +2301,7 @@
      "monto": 46.21497499893754,
      "t_abre": 1797213415,
      "event_id": "1539284",
-     "ultimo": 0.505,
+     "ultimo": 0.515,
      "pregunta": "KK Crvena Zvezda vs. Borac",
      "categoria": "deportes"
     }
@@ -2164,6 +2341,10 @@
     [
      1797213415,
      489.74
+    ],
+    [
+     1797237544,
+     492.65
     ]
    ],
    "muerto": null,
@@ -2186,7 +2367,7 @@
      "monto": 26.4,
      "t_abre": 1797143505,
      "event_id": "143443",
-     "ultimo": 0.945,
+     "ultimo": 0.9465,
      "pregunta": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
      "categoria": "otros"
     },
@@ -2197,7 +2378,7 @@
      "monto": 26.371185116279072,
      "t_abre": 1797143505,
      "event_id": "143691",
-     "ultimo": 0.965,
+     "ultimo": 0.9635,
      "pregunta": "Will the U.S. invade Cuba in 2026?",
      "categoria": "politica"
     },
@@ -2208,7 +2389,7 @@
      "monto": 26.34226718119829,
      "t_abre": 1797143505,
      "event_id": "89502",
-     "ultimo": 0.9535,
+     "ultimo": 0.9545,
      "pregunta": "Will Bitcoin dip to $30,000 by December 31, 2026?",
      "categoria": "cripto"
     },
@@ -2241,7 +2422,7 @@
      "monto": 26.254710534249583,
      "t_abre": 1797143505,
      "event_id": "699735",
-     "ultimo": 0.9465,
+     "ultimo": 0.9455,
      "pregunta": "US announces end of Iranian blockade by December 31, 2026?",
      "categoria": "otros"
     },
@@ -2252,7 +2433,7 @@
      "monto": 26.2260985896426,
      "t_abre": 1797143505,
      "event_id": "711714",
-     "ultimo": 0.895,
+     "ultimo": 0.925,
      "pregunta": "Israel x Iran ceasefire continues through December 31?",
      "categoria": "politica"
     },
@@ -2263,7 +2444,7 @@
      "monto": 26.196478525353122,
      "t_abre": 1797143505,
      "event_id": "1045598",
-     "ultimo": 0.9295,
+     "ultimo": 0.9299999999999999,
      "pregunta": "Russia military action against an EU country by December 31, 2026?",
      "categoria": "otros"
     },
@@ -2285,7 +2466,7 @@
      "monto": 26.13765642458415,
      "t_abre": 1797143505,
      "event_id": "86832",
-     "ultimo": 0.9315,
+     "ultimo": 0.931,
      "pregunta": "Will Viking Therapeutics be acquired before 2027?",
      "categoria": "otros"
     },
@@ -2296,7 +2477,7 @@
      "monto": 26.108479505784615,
      "t_abre": 1797143505,
      "event_id": "89519",
-     "ultimo": 0.9135,
+     "ultimo": 0.9125,
      "pregunta": "Will Ethereum dip to $1,000 by December 31, 2026?",
      "categoria": "cripto"
     }
@@ -2322,6 +2503,10 @@
     [
      1797213415,
      494.31
+    ],
+    [
+     1797237544,
+     495.12
     ]
    ],
    "muerto": null,
@@ -2364,6 +2549,10 @@
     [
      1797213415,
      500.0
+    ],
+    [
+     1797237544,
+     500.0
     ]
    ],
    "muerto": null,
@@ -2371,17 +2560,17 @@
    "operados": []
   },
   "volu-g6-25cf00": {
-   "efectivo": 482.2909538083614,
+   "efectivo": 480.5855154026153,
    "posiciones": {
-    "7729926": {
+    "7748255": {
      "lado": "NO",
-     "acciones": 16.946801451654704,
-     "entrada": 0.9450000000000001,
-     "monto": 16.014727371813695,
-     "t_abre": 1797189991,
-     "event_id": "1520951",
-     "ultimo": 0.9505,
-     "pregunta": "Will Bitcoin reach $50,000 December 7-13?",
+     "acciones": 18.41900857741537,
+     "entrada": 0.98,
+     "monto": 18.050628405867062,
+     "t_abre": 1797237544,
+     "event_id": "7748255",
+     "ultimo": 0.96,
+     "pregunta": "Will Bitcoin dip to $46,000 December 7-13?",
      "categoria": "cripto"
     }
    },
@@ -2411,6 +2600,19 @@
      "motivo": "horas_max",
      "t_abre": 1797143505,
      "t_cierra": 1797189991
+    },
+    {
+     "mercado_id": "7729926",
+     "pregunta": "Will Bitcoin reach $50,000 December 7-13?",
+     "lado": "NO",
+     "categoria": "cripto",
+     "entrada": 0.9450000000000001,
+     "salida": 0.9645,
+     "monto": 16.014727371813695,
+     "pnl": 0.33046262830726647,
+     "motivo": "horas_max",
+     "t_abre": 1797189991,
+     "t_cierra": 1797237544
     }
    ],
    "curva": [
@@ -2433,40 +2635,56 @@
     [
      1797213415,
      498.4
+    ],
+    [
+     1797237544,
+     498.27
     ]
    ],
    "muerto": null,
-   "n_entradas": 3,
+   "n_entradas": 4,
    "operados": [
     "3128886",
     "7287077",
-    "7729926"
+    "7729926",
+    "7748255"
    ]
   },
   "cier-g4-17d30f": {
-   "efectivo": 485.21935471331545,
+   "efectivo": 475.624323080733,
    "posiciones": {
-    "7650777": {
+    "7644635": {
      "lado": "NO",
-     "acciones": 10.164520515601351,
-     "entrada": 0.989,
-     "monto": 10.052710789929737,
-     "t_abre": 1797189991,
-     "event_id": "1520951",
-     "ultimo": 0.9925,
-     "pregunta": "Will Bitcoin dip to $44,000 December 7-13?",
+     "acciones": 11.698693703461087,
+     "entrada": 0.865,
+     "monto": 10.11937005349384,
+     "t_abre": 1797237544,
+     "event_id": "1519457",
+     "ultimo": 0.845,
+     "pregunta": "Exact Score: Any Other Score?",
+     "categoria": "deportes"
+    },
+    "7660144": {
+     "lado": "SI",
+     "acciones": 11.429028899449102,
+     "entrada": 0.885,
+     "monto": 10.114690576012455,
+     "t_abre": 1797237544,
+     "event_id": "1523642",
+     "ultimo": 0.865,
+     "pregunta": "Will the price of Bitcoin be above $46,000 on December 14?",
      "categoria": "cripto"
     },
-    "7787346": {
+    "7728394": {
      "lado": "NO",
-     "acciones": 10.584627445775185,
-     "entrada": 0.9550000000000001,
-     "monto": 10.108319210715303,
-     "t_abre": 1797213415,
-     "event_id": "1553053",
-     "ultimo": 0.935,
-     "pregunta": "Will Bitcoin dip to $46,000 on December 13?",
-     "categoria": "cripto"
+     "acciones": 10.34283270020734,
+     "entrada": 0.9775,
+     "monto": 10.110118964452676,
+     "t_abre": 1797237544,
+     "event_id": "1540462",
+     "ultimo": 0.9575,
+     "pregunta": "Will Elon Musk post 115-139 tweets from December 12 to December 14, 2026?",
+     "categoria": "otros"
     }
    },
    "cerradas": [
@@ -2560,6 +2778,32 @@
      "motivo": "tomar_ganancia",
      "t_abre": 1797189991,
      "t_cierra": 1797213415
+    },
+    {
+     "mercado_id": "7650777",
+     "pregunta": "Will Bitcoin dip to $44,000 December 7-13?",
+     "lado": "NO",
+     "categoria": "cripto",
+     "entrada": 0.989,
+     "salida": 1.0,
+     "monto": 10.052710789929737,
+     "pnl": 0.1118097256716144,
+     "motivo": "resolucion",
+     "t_abre": 1797189991,
+     "t_cierra": 1797237544
+    },
+    {
+     "mercado_id": "7787346",
+     "pregunta": "Will Bitcoin dip to $46,000 on December 13?",
+     "lado": "NO",
+     "categoria": "cripto",
+     "entrada": 0.9550000000000001,
+     "salida": 1.0,
+     "monto": 10.108319210715303,
+     "pnl": 0.4763082350598822,
+     "motivo": "resolucion",
+     "t_abre": 1797213415,
+     "t_cierra": 1797237544
     }
    ],
    "curva": [
@@ -2582,10 +2826,14 @@
     [
      1797213415,
      505.2
+    ],
+    [
+     1797237544,
+     505.3
     ]
    ],
    "muerto": null,
-   "n_entradas": 9,
+   "n_entradas": 12,
    "operados": [
     "7442363",
     "7600835",
@@ -2593,8 +2841,11 @@
     "7617630",
     "7638252",
     "7638294",
+    "7644635",
     "7650777",
     "7650809",
+    "7660144",
+    "7728394",
     "7787346"
    ]
   },
@@ -2608,7 +2859,7 @@
      "monto": 9.976331360946746,
      "t_abre": 1797143505,
      "event_id": "89502",
-     "ultimo": 0.7304999999999999,
+     "ultimo": 0.7005,
      "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
      "categoria": "cripto"
     },
@@ -2619,7 +2870,7 @@
      "monto": 9.970992855870655,
      "t_abre": 1797143505,
      "event_id": "500753",
-     "ultimo": 0.56,
+     "ultimo": 0.58,
      "pregunta": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
      "categoria": "otros"
     },
@@ -2683,6 +2934,10 @@
     [
      1797213415,
      488.22
+    ],
+    [
+     1797237544,
+     488.14
     ]
    ],
    "muerto": null,
@@ -2705,7 +2960,7 @@
      "monto": 10.0,
      "t_abre": 1797143505,
      "event_id": "32226",
-     "ultimo": 0.018,
+     "ultimo": 0.017,
      "pregunta": "Jeffrey Epstein foul play confirmed by December 31, 2026?",
      "categoria": "otros"
     },
@@ -2727,7 +2982,7 @@
      "monto": 9.821235521235522,
      "t_abre": 1797143505,
      "event_id": "143443",
-     "ultimo": 0.055,
+     "ultimo": 0.0535,
      "pregunta": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
      "categoria": "otros"
     },
@@ -2749,7 +3004,7 @@
      "monto": 9.682118529924226,
      "t_abre": 1797143505,
      "event_id": "143669",
-     "ultimo": 0.093,
+     "ultimo": 0.0925,
      "pregunta": "US strike on Cuba by December 31?",
      "categoria": "otros"
     }
@@ -2775,6 +3030,10 @@
     [
      1797213415,
      478.22
+    ],
+    [
+     1797237544,
+     477.72
     ]
    ],
    "muerto": null,
@@ -2789,10 +3048,10 @@
   }
  },
  "azar": {
-  "p_entrada": 0.0025933609958506223,
+  "p_entrada": 0.0027210884353741495,
   "libros": {
    "azar0": {
-    "efectivo": 378.55625037902007,
+    "efectivo": 389.42298243295943,
     "posiciones": {
      "1107878": {
       "lado": "NO",
@@ -2801,7 +3060,7 @@
       "monto": 21.025000000000002,
       "t_abre": 1797139235,
       "event_id": "143691",
-      "ultimo": 0.965,
+      "ultimo": 0.9635,
       "pregunta": "Will the U.S. invade Cuba in 2026?"
      },
      "1119647": {
@@ -2811,18 +3070,8 @@
       "monto": 21.006780499742405,
       "t_abre": 1797139235,
       "event_id": "145916",
-      "ultimo": 0.996,
+      "ultimo": 0.995,
       "pregunta": "New \"Stranger Things\" episode released by December 31? "
-     },
-     "7650749": {
-      "lado": "NO",
-      "acciones": 20.352796369291006,
-      "entrada": 0.99,
-      "monto": 20.149268405598097,
-      "t_abre": 1797139235,
-      "event_id": "1520951",
-      "ultimo": 0.999,
-      "pregunta": "Will Bitcoin reach $60,000 December 7-13?"
      },
      "616914": {
       "lado": "NO",
@@ -2835,16 +3084,16 @@
       "pregunta": "Will 12 or more Fed rate cuts happen in 2026?",
       "categoria": "economia"
      },
-     "1393068": {
+     "7722009": {
       "lado": "SI",
-      "acciones": 941.4069875874357,
-      "entrada": 0.0205,
-      "monto": 19.298843245542432,
-      "t_abre": 1797213415,
-      "event_id": "89502",
-      "ultimo": 0.0005,
-      "pregunta": "Will Bitcoin reach $500,000 by December 31, 2026?",
-      "categoria": "cripto"
+      "acciones": 35.32735362845983,
+      "entrada": 0.535,
+      "monto": 18.900134191226012,
+      "t_abre": 1797237544,
+      "event_id": "1539284",
+      "ultimo": 0.515,
+      "pregunta": "KK Crvena Zvezda vs. Borac",
+      "categoria": "deportes"
      }
     },
     "cerradas": [
@@ -2886,6 +3135,32 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797143505,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7650749",
+      "pregunta": "Will Bitcoin reach $60,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 20.149268405598097,
+      "pnl": 0.2035279636929097,
+      "motivo": "resolucion",
+      "t_abre": 1797139235,
+      "t_cierra": 1797237544
+     },
+     {
+      "mercado_id": "1393068",
+      "pregunta": "Will Bitcoin reach $500,000 by December 31, 2026?",
+      "lado": "SI",
+      "categoria": "cripto",
+      "entrada": 0.0205,
+      "salida": 0.01,
+      "monto": 19.298843245542432,
+      "pnl": -9.884773369668075,
+      "motivo": "cortar_perdida",
+      "t_abre": 1797213415,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -2920,10 +3195,14 @@
      [
       1797213415,
       461.24
+     ],
+     [
+      1797237544,
+      469.45
      ]
     ],
     "muerto": null,
-    "n_entradas": 8,
+    "n_entradas": 9,
     "operados": [
      "1107878",
      "1119647",
@@ -2932,7 +3211,8 @@
      "678409",
      "7442386",
      "7596125",
-     "7650749"
+     "7650749",
+     "7722009"
     ]
    },
    "azar1": {
@@ -2955,7 +3235,7 @@
       "monto": 20.280753592397406,
       "t_abre": 1797139235,
       "event_id": "1519457",
-      "ultimo": 0.135,
+      "ultimo": 0.155,
       "pregunta": "Exact Score: Any Other Score?"
      },
      "701496": {
@@ -2976,7 +3256,7 @@
       "monto": 18.69128019701766,
       "t_abre": 1797149570,
       "event_id": "91942",
-      "ultimo": 0.3405,
+      "ultimo": 0.3415,
       "pregunta": "Will there be at least 10000 measles cases in the U.S. in 2026?",
       "categoria": "otros"
      },
@@ -3089,6 +3369,10 @@
      [
       1797213415,
       464.63
+     ],
+     [
+      1797237544,
+      466.53
      ]
     ],
     "muerto": null,
@@ -3116,7 +3400,7 @@
       "monto": 19.769828825357145,
       "t_abre": 1797139235,
       "event_id": "1360483",
-      "ultimo": 0.986,
+      "ultimo": 0.9915,
       "pregunta": "Will Google have the best AI model on December 15, 2026?"
      },
      "1339768": {
@@ -3126,7 +3410,7 @@
       "monto": 19.02531784391198,
       "t_abre": 1797143505,
       "event_id": "89502",
-      "ultimo": 0.7304999999999999,
+      "ultimo": 0.7005,
       "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "categoria": "cripto"
      },
@@ -3137,7 +3421,7 @@
       "monto": 19.004854492010303,
       "t_abre": 1797143505,
       "event_id": "770451",
-      "ultimo": 0.9915,
+      "ultimo": 0.9935,
       "pregunta": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
       "categoria": "economia"
      }
@@ -3228,6 +3512,10 @@
      [
       1797213415,
       482.41
+     ],
+     [
+      1797237544,
+      481.8
      ]
     ],
     "muerto": null,
@@ -3263,7 +3551,7 @@
       "monto": 19.67467685095887,
       "t_abre": 1797149570,
       "event_id": "153719",
-      "ultimo": 0.0155,
+      "ultimo": 0.014,
       "pregunta": "Will Satoshi move any Bitcoin in 2026?",
       "categoria": "cripto"
      },
@@ -3365,6 +3653,10 @@
      [
       1797213415,
       461.61
+     ],
+     [
+      1797237544,
+      460.73
      ]
     ],
     "muerto": null,
@@ -3380,7 +3672,7 @@
     ]
    },
    "azar4": {
-    "efectivo": 368.3124932330092,
+    "efectivo": 350.2041381204705,
     "posiciones": {
      "1105750": {
       "lado": "NO",
@@ -3410,7 +3702,7 @@
       "monto": 20.109743575341884,
       "t_abre": 1797143505,
       "event_id": "1193553",
-      "ultimo": 0.87,
+      "ultimo": 0.895,
       "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
       "categoria": "economia"
      },
@@ -3425,16 +3717,16 @@
       "pregunta": "Exact Score: Any Other Score?",
       "categoria": "deportes"
      },
-     "7650777": {
+     "7596128": {
       "lado": "SI",
-      "acciones": 685.1853564762373,
-      "entrada": 0.0275,
-      "monto": 18.842597303096525,
-      "t_abre": 1797213415,
-      "event_id": "1520951",
-      "ultimo": 0.0075,
-      "pregunta": "Will Bitcoin dip to $44,000 December 7-13?",
-      "categoria": "cripto"
+      "acciones": 842.2490750018015,
+      "entrada": 0.021500000000000002,
+      "monto": 18.108355112538735,
+      "t_abre": 1797237544,
+      "event_id": "1509647",
+      "ultimo": 0.0015,
+      "pregunta": "Will Elon Musk post 420-439 tweets from December 8 to December 15, 2026?",
+      "categoria": "otros"
      }
     },
     "cerradas": [
@@ -3463,6 +3755,19 @@
       "motivo": "resolucion",
       "t_abre": 1797189991,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7650777",
+      "pregunta": "Will Bitcoin dip to $44,000 December 7-13?",
+      "lado": "SI",
+      "categoria": "cripto",
+      "entrada": 0.0275,
+      "salida": 0.0,
+      "monto": 18.842597303096525,
+      "pnl": -18.842597303096525,
+      "motivo": "resolucion",
+      "t_abre": 1797213415,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -3497,22 +3802,27 @@
      [
       1797213415,
       455.02
+     ],
+     [
+      1797237544,
+      433.61
      ]
     ],
     "muerto": null,
-    "n_entradas": 7,
+    "n_entradas": 8,
     "operados": [
      "1105750",
      "2299952",
      "567621",
      "5727014",
+     "7596128",
      "7650777",
      "7734507",
      "7797646"
     ]
    },
    "azar5": {
-    "efectivo": 420.2330411130583,
+    "efectivo": 439.68447623588776,
     "posiciones": {
      "1345724": {
       "lado": "NO",
@@ -3523,17 +3833,6 @@
       "event_id": "200480",
       "ultimo": 0.996,
       "pregunta": "Will Alberta join the US? "
-     },
-     "7650801": {
-      "lado": "NO",
-      "acciones": 19.45143512282946,
-      "entrada": 0.99,
-      "monto": 19.256920771601163,
-      "t_abre": 1797149570,
-      "event_id": "1520953",
-      "ultimo": 0.999,
-      "pregunta": "Will Ethereum reach $1,900 December 7-13?",
-      "categoria": "cripto"
      }
     },
     "cerradas": [
@@ -3575,6 +3874,19 @@
       "motivo": "resolucion",
       "t_abre": 1797149570,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7650801",
+      "pregunta": "Will Ethereum reach $1,900 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 19.256920771601163,
+      "pnl": 0.19451435122829608,
+      "motivo": "resolucion",
+      "t_abre": 1797149570,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -3609,6 +3921,10 @@
      [
       1797213415,
       460.82
+     ],
+     [
+      1797237544,
+      460.84
      ]
     ],
     "muerto": null,
@@ -3651,7 +3967,7 @@
       "monto": 18.53393175893035,
       "t_abre": 1797169174,
       "event_id": "91942",
-      "ultimo": 0.3405,
+      "ultimo": 0.3415,
       "pregunta": "Will there be at least 10000 measles cases in the U.S. in 2026?",
       "categoria": "otros"
      }
@@ -3729,6 +4045,10 @@
      [
       1797213415,
       464.28
+     ],
+     [
+      1797237544,
+      464.33
      ]
     ],
     "muerto": null,
@@ -3782,7 +4102,7 @@
       "monto": 19.955837339965335,
       "t_abre": 1797143505,
       "event_id": "1185010",
-      "ultimo": 0.10999999999999999,
+      "ultimo": 0.09999999999999998,
       "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
       "categoria": "economia"
      }
@@ -3847,6 +4167,10 @@
      [
       1797213415,
       460.76
+     ],
+     [
+      1797237544,
+      459.28
      ]
     ],
     "muerto": null,
@@ -3969,6 +4293,10 @@
      [
       1797213415,
       461.34
+     ],
+     [
+      1797237544,
+      461.34
      ]
     ],
     "muerto": null,
@@ -3992,7 +4320,7 @@
       "monto": 20.1,
       "t_abre": 1797143505,
       "event_id": "143443",
-      "ultimo": 0.9355,
+      "ultimo": 0.926,
       "pregunta": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
       "categoria": "otros"
      },
@@ -4068,6 +4396,10 @@
      [
       1797213415,
       465.87
+     ],
+     [
+      1797237544,
+      465.67
      ]
     ],
     "muerto": null,
@@ -4089,7 +4421,7 @@
       "monto": 21.025000000000002,
       "t_abre": 1797139235,
       "event_id": "34889",
-      "ultimo": 0.04,
+      "ultimo": 0.039,
       "pregunta": "Will Hamas agree to disarm by December 31?"
      },
      "6367369": {
@@ -4099,7 +4431,7 @@
       "monto": 19.765265346534655,
       "t_abre": 1797169174,
       "event_id": "711714",
-      "ultimo": 0.992,
+      "ultimo": 0.9925,
       "pregunta": "Israel x Iran ceasefire continues through December 15?",
       "categoria": "politica"
      }
@@ -4137,6 +4469,10 @@
      [
       1797213415,
       495.67
+     ],
+     [
+      1797237544,
+      495.26
      ]
     ],
     "muerto": null,
@@ -4188,7 +4524,7 @@
       "monto": 17.605504358844776,
       "t_abre": 1797213415,
       "event_id": "31195",
-      "ultimo": 0.9935,
+      "ultimo": 0.994,
       "pregunta": "Putin out as President of Russia by December 31, 2026?",
       "categoria": "politica"
      }
@@ -4292,6 +4628,10 @@
      [
       1797213415,
       438.01
+     ],
+     [
+      1797237544,
+      438.02
      ]
     ],
     "muerto": null,
@@ -4309,7 +4649,7 @@
     ]
    },
    "azar12": {
-    "efectivo": 426.48555539806455,
+    "efectivo": 407.0845263822552,
     "posiciones": {
      "3399468": {
       "lado": "NO",
@@ -4318,7 +4658,7 @@
       "monto": 21.95,
       "t_abre": 1797138708,
       "event_id": "711714",
-      "ultimo": 0.10499999999999998,
+      "ultimo": 0.07499999999999996,
       "pregunta": "Israel x Iran ceasefire continues through December 31?"
      },
      "2264328": {
@@ -4328,7 +4668,7 @@
       "monto": 20.007116842105265,
       "t_abre": 1797149570,
       "event_id": "486199",
-      "ultimo": 0.983,
+      "ultimo": 0.9825,
       "pregunta": "Russia x Ukraine ceasefire by December 31, 2026?",
       "categoria": "politica"
      },
@@ -4339,9 +4679,20 @@
       "monto": 19.46005370566344,
       "t_abre": 1797189991,
       "event_id": "500753",
-      "ultimo": 0.56,
+      "ultimo": 0.58,
       "pregunta": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
       "categoria": "otros"
+     },
+     "1057916": {
+      "lado": "SI",
+      "acciones": 705.491964211248,
+      "entrada": 0.0275,
+      "monto": 19.40102901580932,
+      "t_abre": 1797237544,
+      "event_id": "89502",
+      "ultimo": 0.0075,
+      "pregunta": "Will Bitcoin dip to $15,000 by December 31, 2026?",
+      "categoria": "cripto"
      }
     },
     "cerradas": [
@@ -4391,11 +4742,16 @@
      [
       1797213415,
       488.91
+     ],
+     [
+      1797237544,
+      468.5
      ]
     ],
     "muerto": null,
-    "n_entradas": 4,
+    "n_entradas": 5,
     "operados": [
+     "1057916",
      "1472548",
      "2264328",
      "2299955",
@@ -4403,7 +4759,7 @@
     ]
    },
    "azar13": {
-    "efectivo": 439.70307080158557,
+    "efectivo": 447.2857396929255,
     "posiciones": {
      "3215011": {
       "lado": "NO",
@@ -4426,20 +4782,23 @@
       "ultimo": 0.91,
       "pregunta": "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?",
       "categoria": "economia"
-     },
-     "1388704": {
-      "lado": "SI",
-      "acciones": 758.2668891339921,
-      "entrada": 0.0265,
-      "monto": 20.09407256205079,
-      "t_abre": 1797213415,
-      "event_id": "212877",
-      "ultimo": 0.0065,
-      "pregunta": "Will Samuel Alito announce his retirement by December 31, 2026?",
-      "categoria": "otros"
      }
     },
-    "cerradas": [],
+    "cerradas": [
+     {
+      "mercado_id": "1388704",
+      "pregunta": "Will Samuel Alito announce his retirement by December 31, 2026?",
+      "lado": "SI",
+      "categoria": "otros",
+      "entrada": 0.0265,
+      "salida": 0.01,
+      "monto": 20.09407256205079,
+      "pnl": -12.51140367071087,
+      "motivo": "cortar_perdida",
+      "t_abre": 1797213415,
+      "t_cierra": 1797237544
+     }
+    ],
     "curva": [
      [
       1797138516,
@@ -4472,6 +4831,10 @@
      [
       1797213415,
       484.69
+     ],
+     [
+      1797237544,
+      487.34
      ]
     ],
     "muerto": null,
@@ -4483,7 +4846,7 @@
     ]
    },
    "azar14": {
-    "efectivo": 407.3038722686064,
+    "efectivo": 388.12226789367185,
     "posiciones": {
      "7668029": {
       "lado": "SI",
@@ -4527,6 +4890,17 @@
       "ultimo": 0.9945,
       "pregunta": "Clarity Act (H.R.3633) signed into law in 2026?",
       "categoria": "otros"
+     },
+     "5673503": {
+      "lado": "NO",
+      "acciones": 159.84670312445502,
+      "entrada": 0.11999999999999998,
+      "monto": 19.1816043749346,
+      "t_abre": 1797237544,
+      "event_id": "1185010",
+      "ultimo": 0.09999999999999998,
+      "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+      "categoria": "economia"
      }
     },
     "cerradas": [
@@ -4601,13 +4975,18 @@
      [
       1797213415,
       477.15
+     ],
+     [
+      1797237544,
+      473.96
      ]
     ],
     "muerto": null,
-    "n_entradas": 7,
+    "n_entradas": 8,
     "operados": [
      "1131170",
      "1163699",
+     "5673503",
      "677396",
      "678414",
      "701492",
@@ -4625,7 +5004,7 @@
       "monto": 21.95,
       "t_abre": 1797138516,
       "event_id": "500753",
-      "ultimo": 0.43999999999999995,
+      "ultimo": 0.42000000000000004,
       "pregunta": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?"
      },
      "2126461": {
@@ -4665,7 +5044,7 @@
       "monto": 19.239257335898678,
       "t_abre": 1797143505,
       "event_id": "1193553",
-      "ultimo": 0.13,
+      "ultimo": 0.10499999999999998,
       "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
       "categoria": "economia"
      },
@@ -4676,7 +5055,7 @@
       "monto": 18.713185039110744,
       "t_abre": 1797149570,
       "event_id": "7373957",
-      "ultimo": 0.585,
+      "ultimo": 0.595,
       "pregunta": "Russia x Ukraine major prisoner exchange by December 15, 2026?",
       "categoria": "otros"
      }
@@ -4741,6 +5120,10 @@
      [
       1797213415,
       463.45
+     ],
+     [
+      1797237544,
+      459.82
      ]
     ],
     "muerto": null,
@@ -4766,7 +5149,7 @@
       "monto": 19.45593591570122,
       "t_abre": 1797139235,
       "event_id": "89519",
-      "ultimo": 0.0365,
+      "ultimo": 0.0355,
       "pregunta": "Will Ethereum dip to $800 by December 31, 2026?"
      },
      "7596122": {
@@ -4776,7 +5159,7 @@
       "monto": 18.819755833386626,
       "t_abre": 1797143505,
       "event_id": "1509647",
-      "ultimo": 0.745,
+      "ultimo": 0.6950000000000001,
       "pregunta": "Will Elon Musk post 300-319 tweets from December 8 to December 15, 2026?",
       "categoria": "otros"
      },
@@ -4891,6 +5274,10 @@
      [
       1797213415,
       445.78
+     ],
+     [
+      1797237544,
+      444.32
      ]
     ],
     "muerto": null,
@@ -4907,7 +5294,7 @@
     ]
    },
    "azar17": {
-    "efectivo": 438.7618603305988,
+    "efectivo": 504.68838604746327,
     "posiciones": {
      "559651": {
       "lado": "NO",
@@ -4929,20 +5316,23 @@
       "ultimo": 0.9925,
       "pregunta": "Zelenskyy out as Ukraine president by end of 2026?",
       "categoria": "politica"
-     },
-     "7442272": {
-      "lado": "NO",
-      "acciones": 65.9265257168645,
-      "entrada": 0.30500000000000005,
-      "monto": 20.107590343643675,
-      "t_abre": 1797213415,
-      "event_id": "7442272",
-      "ultimo": 0.28500000000000003,
-      "pregunta": "Clippers vs. Spurs",
-      "categoria": "deportes"
      }
     },
-    "cerradas": [],
+    "cerradas": [
+     {
+      "mercado_id": "7442272",
+      "pregunta": "Clippers vs. Spurs",
+      "lado": "NO",
+      "categoria": "deportes",
+      "entrada": 0.30500000000000005,
+      "salida": 1.0,
+      "monto": 20.107590343643675,
+      "pnl": 45.818935373220825,
+      "motivo": "resolucion",
+      "t_abre": 1797213415,
+      "t_cierra": 1797237544
+     }
+    ],
     "curva": [
      [
       1797138516,
@@ -4975,6 +5365,10 @@
      [
       1797213415,
       498.87
+     ],
+     [
+      1797237544,
+      546.01
      ]
     ],
     "muerto": null,
@@ -4995,7 +5389,7 @@
       "monto": 19.210444013394685,
       "t_abre": 1797189991,
       "event_id": "634802",
-      "ultimo": 0.3155,
+      "ultimo": 0.2065,
       "pregunta": "Iran full airspace closure by December 15, 2026?",
       "categoria": "otros"
      }
@@ -5073,6 +5467,10 @@
      [
       1797213415,
       452.53
+     ],
+     [
+      1797237544,
+      447.25
      ]
     ],
     "muerto": null,
@@ -5105,7 +5503,7 @@
       "monto": 19.5173552884919,
       "t_abre": 1797143505,
       "event_id": "699735",
-      "ultimo": 0.9465,
+      "ultimo": 0.9455,
       "pregunta": "US announces end of Iranian blockade by December 31, 2026?",
       "categoria": "otros"
      },
@@ -5116,7 +5514,7 @@
       "monto": 18.819468552188415,
       "t_abre": 1797143505,
       "event_id": "1360483",
-      "ultimo": 0.9845,
+      "ultimo": 0.9865,
       "pregunta": "Will OpenAI have the best AI model on December 15, 2026?",
       "categoria": "otros"
      },
@@ -5127,7 +5525,7 @@
       "monto": 18.81259089186298,
       "t_abre": 1797143505,
       "event_id": "634802",
-      "ultimo": 0.6845,
+      "ultimo": 0.7935,
       "pregunta": "Iran full airspace closure by December 15, 2026?",
       "categoria": "otros"
      },
@@ -5138,7 +5536,7 @@
       "monto": 18.949885959309665,
       "t_abre": 1797189991,
       "event_id": "89502",
-      "ultimo": 0.9,
+      "ultimo": 0.901,
       "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
       "categoria": "cripto"
      }
@@ -5216,6 +5614,10 @@
      [
       1797213415,
       493.04
+     ],
+     [
+      1797237544,
+      495.85
      ]
     ],
     "muerto": null,
@@ -5232,7 +5634,7 @@
     ]
    },
    "azar20": {
-    "efectivo": 392.8199623798276,
+    "efectivo": 395.41190768673124,
     "posiciones": {
      "2853074": {
       "lado": "NO",
@@ -5255,17 +5657,6 @@
       "ultimo": 0.989,
       "pregunta": "Will Dune 3 or Avengers: Doomsday gross more on their opening weekend?",
       "categoria": "otros"
-     },
-     "7729926": {
-      "lado": "SI",
-      "acciones": 259.1945306903637,
-      "entrada": 0.0695,
-      "monto": 18.01401988298028,
-      "t_abre": 1797213415,
-      "event_id": "1520951",
-      "ultimo": 0.0495,
-      "pregunta": "Will Bitcoin reach $50,000 December 7-13?",
-      "categoria": "cripto"
      }
     },
     "cerradas": [
@@ -5320,6 +5711,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797189991,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7729926",
+      "pregunta": "Will Bitcoin reach $50,000 December 7-13?",
+      "lado": "SI",
+      "categoria": "cripto",
+      "entrada": 0.0695,
+      "salida": 0.01,
+      "monto": 18.01401988298028,
+      "pnl": -15.422074576076641,
+      "motivo": "cortar_perdida",
+      "t_abre": 1797213415,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -5354,6 +5758,10 @@
      [
       1797213415,
       442.93
+     ],
+     [
+      1797237544,
+      432.69
      ]
     ],
     "muerto": null,
@@ -5408,7 +5816,7 @@
       "monto": 20.806020387974662,
       "t_abre": 1797139235,
       "event_id": "1519457",
-      "ultimo": 0.135,
+      "ultimo": 0.155,
       "pregunta": "Exact Score: Any Other Score?"
      },
      "1115301": {
@@ -5481,6 +5889,10 @@
      [
       1797213415,
       467.21
+     ],
+     [
+      1797237544,
+      469.1
      ]
     ],
     "muerto": null,
@@ -5496,7 +5908,7 @@
     ]
    },
    "azar22": {
-    "efectivo": 333.8243506880417,
+    "efectivo": 335.2036054636757,
     "posiciones": {
      "616906": {
       "lado": "NO",
@@ -5508,17 +5920,6 @@
       "ultimo": 0.9995,
       "pregunta": "Will 4 Fed rate cuts happen in 2026?"
      },
-     "7650803": {
-      "lado": "NO",
-      "acciones": 19.403246391184673,
-      "entrada": 0.99,
-      "monto": 19.209213927272828,
-      "t_abre": 1797143505,
-      "event_id": "1520953",
-      "ultimo": 0.998,
-      "pregunta": "Will Ethereum reach $1,800 December 7-13?",
-      "categoria": "cripto"
-     },
      "1105742": {
       "lado": "NO",
       "acciones": 19.858918847596815,
@@ -5526,7 +5927,7 @@
       "monto": 19.21350398504992,
       "t_abre": 1797149570,
       "event_id": "143443",
-      "ultimo": 0.945,
+      "ultimo": 0.9465,
       "pregunta": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
       "categoria": "otros"
      },
@@ -5537,7 +5938,7 @@
       "monto": 19.197537414296452,
       "t_abre": 1797149570,
       "event_id": "1523642",
-      "ultimo": 0.9745,
+      "ultimo": 0.978,
       "pregunta": "Will the price of Bitcoin be above $44,000 on December 14?",
       "categoria": "cripto"
      },
@@ -5548,7 +5949,7 @@
       "monto": 18.02286854316202,
       "t_abre": 1797213415,
       "event_id": "31195",
-      "ultimo": 0.9935,
+      "ultimo": 0.994,
       "pregunta": "Putin out as President of Russia by December 31, 2026?",
       "categoria": "politica"
      },
@@ -5559,9 +5960,20 @@
       "monto": 18.025429975085274,
       "t_abre": 1797213415,
       "event_id": "73130",
-      "ultimo": 0.982,
+      "ultimo": 0.98,
       "pregunta": "Will the U.S. invade Iran before 2027?",
       "categoria": "politica"
+     },
+     "678407": {
+      "lado": "NO",
+      "acciones": 18.20605213691989,
+      "entrada": 0.99,
+      "monto": 18.023991615550692,
+      "t_abre": 1797237544,
+      "event_id": "79831",
+      "ultimo": 0.9995,
+      "pregunta": "Will Wicked: For Good be the top grossing movie of 2026?",
+      "categoria": "otros"
      }
     },
     "cerradas": [
@@ -5629,6 +6041,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797189991,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7650803",
+      "pregunta": "Will Ethereum reach $1,800 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 19.209213927272828,
+      "pnl": 0.1940324639118458,
+      "motivo": "resolucion",
+      "t_abre": 1797143505,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -5663,10 +6088,14 @@
      [
       1797213415,
       448.25
+     ],
+     [
+      1797237544,
+      448.53
      ]
     ],
     "muerto": null,
-    "n_entradas": 11,
+    "n_entradas": 12,
     "operados": [
      "1105742",
      "1393068",
@@ -5674,6 +6103,7 @@
      "616906",
      "665374",
      "676742",
+     "678407",
      "678409",
      "701495",
      "7596115",
@@ -5682,7 +6112,7 @@
     ]
    },
    "azar23": {
-    "efectivo": 388.9458710585602,
+    "efectivo": 354.14502488828805,
     "posiciones": {
      "5727014": {
       "lado": "NO",
@@ -5691,7 +6121,7 @@
       "monto": 21.025000000000002,
       "t_abre": 1797139235,
       "event_id": "1193553",
-      "ultimo": 0.13,
+      "ultimo": 0.10499999999999998,
       "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?"
      },
      "4570988": {
@@ -5701,7 +6131,7 @@
       "monto": 18.39034937646267,
       "t_abre": 1797149570,
       "event_id": "1025328",
-      "ultimo": 0.962,
+      "ultimo": 0.9545,
       "pregunta": "Will the Bank of Russia announce no change at the December 2026 meeting?",
       "categoria": "economia"
      },
@@ -5715,6 +6145,28 @@
       "ultimo": 0.9945,
       "pregunta": "Will the US confirm that aliens exist before 2027?",
       "categoria": "otros"
+     },
+     "1388704": {
+      "lado": "SI",
+      "acciones": 666.7339675506199,
+      "entrada": 0.0265,
+      "monto": 17.668450140091426,
+      "t_abre": 1797237544,
+      "event_id": "212877",
+      "ultimo": 0.0065,
+      "pregunta": "Will Samuel Alito announce his retirement by December 31, 2026?",
+      "categoria": "otros"
+     },
+     "7509829": {
+      "lado": "NO",
+      "acciones": 33.26678840811792,
+      "entrada": 0.515,
+      "monto": 17.13239603018073,
+      "t_abre": 1797237544,
+      "event_id": "1482464",
+      "ultimo": 0.495,
+      "pregunta": "Spread: Jaguars (-6.5)",
+      "categoria": "deportes"
      }
     },
     "cerradas": [
@@ -5816,11 +6268,16 @@
      [
       1797213415,
       443.05
+     ],
+     [
+      1797237544,
+      425.51
      ]
     ],
     "muerto": null,
-    "n_entradas": 8,
+    "n_entradas": 10,
     "operados": [
+     "1388704",
      "1393068",
      "2176270",
      "4570988",
@@ -5828,11 +6285,12 @@
      "616910",
      "616912",
      "676739",
-     "703257"
+     "703257",
+     "7509829"
     ]
    },
    "azar24": {
-    "efectivo": 404.60477038501654,
+    "efectivo": 386.64271951705956,
     "posiciones": {
      "1469758": {
       "lado": "NO",
@@ -5841,7 +6299,7 @@
       "monto": 21.025000000000002,
       "t_abre": 1797139235,
       "event_id": "237598",
-      "ultimo": 0.994,
+      "ultimo": 0.9945,
       "pregunta": "Will Alireza Arafi be head of state in Iran end of 2026?"
      },
      "1731346": {
@@ -5853,6 +6311,17 @@
       "event_id": "310530",
       "ultimo": 0.993,
       "pregunta": "Iran agrees to surrender enriched uranium stockpile by December 31, 2026?"
+     },
+     "2299955": {
+      "lado": "NO",
+      "acciones": 40.822842881720355,
+      "entrada": 0.44000000000000006,
+      "monto": 17.962050867956957,
+      "t_abre": 1797237544,
+      "event_id": "500753",
+      "ultimo": 0.42000000000000004,
+      "pregunta": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
+      "categoria": "otros"
      }
     },
     "cerradas": [
@@ -5954,14 +6423,19 @@
      [
       1797213415,
       446.81
+     ],
+     [
+      1797237544,
+      446.0
      ]
     ],
     "muerto": null,
-    "n_entradas": 7,
+    "n_entradas": 8,
     "operados": [
      "1469758",
      "1731346",
      "2299952",
+     "2299955",
      "573656",
      "616908",
      "616911",
@@ -5978,7 +6452,7 @@
       "monto": 21.025000000000002,
       "t_abre": 1797139235,
       "event_id": "634802",
-      "ultimo": 0.24,
+      "ultimo": 0.215,
       "pregunta": "Iran full airspace closure by December 31?"
      },
      "6949180": {
@@ -5998,7 +6472,7 @@
       "monto": 19.867611400499644,
       "t_abre": 1797213415,
       "event_id": "34889",
-      "ultimo": 0.04,
+      "ultimo": 0.039,
       "pregunta": "Will Hamas agree to disarm by December 31?",
       "categoria": "otros"
      }
@@ -6050,6 +6524,10 @@
      [
       1797213415,
       487.6
+     ],
+     [
+      1797237544,
+      486.1
      ]
     ],
     "muerto": null,
@@ -6091,7 +6569,7 @@
       "monto": 18.007371891758552,
       "t_abre": 1797143505,
       "event_id": "711714",
-      "ultimo": 0.10499999999999998,
+      "ultimo": 0.07499999999999996,
       "pregunta": "Israel x Iran ceasefire continues through December 31?",
       "categoria": "politica"
      },
@@ -6124,7 +6602,7 @@
       "monto": 17.756484839014956,
       "t_abre": 1797189991,
       "event_id": "770451",
-      "ultimo": 0.9915,
+      "ultimo": 0.9935,
       "pregunta": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
       "categoria": "economia"
      }
@@ -6214,6 +6692,10 @@
      [
       1797213415,
       445.1
+     ],
+     [
+      1797237544,
+      439.99
      ]
     ],
     "muerto": null,
@@ -6241,7 +6723,7 @@
       "monto": 20.4256093220339,
       "t_abre": 1797139235,
       "event_id": "1463102",
-      "ultimo": 0.9755,
+      "ultimo": 0.9725,
       "pregunta": "Will Sheikh Hasina return to Bangladesh by December 17?"
      },
      "7681550": {
@@ -6251,7 +6733,7 @@
       "monto": 20.40999301527042,
       "t_abre": 1797139235,
       "event_id": "1529426",
-      "ultimo": 0.945,
+      "ultimo": 0.94,
       "pregunta": "Will the price of Bitcoin be above $44,000 on December 15?"
      },
      "7734507": {
@@ -6271,7 +6753,7 @@
       "monto": 19.60614980183551,
       "t_abre": 1797143505,
       "event_id": "91942",
-      "ultimo": 0.3405,
+      "ultimo": 0.3415,
       "pregunta": "Will there be at least 10000 measles cases in the U.S. in 2026?",
       "categoria": "otros"
      },
@@ -6282,7 +6764,7 @@
       "monto": 19.555868001386788,
       "t_abre": 1797149570,
       "event_id": "500753",
-      "ultimo": 0.56,
+      "ultimo": 0.58,
       "pregunta": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
       "categoria": "otros"
      },
@@ -6293,7 +6775,7 @@
       "monto": 19.480951390027272,
       "t_abre": 1797169174,
       "event_id": "259355",
-      "ultimo": 0.961,
+      "ultimo": 0.96,
       "pregunta": "Cuban regime falls by December 31, 2026?",
       "categoria": "otros"
      }
@@ -6345,6 +6827,10 @@
      [
       1797213415,
       484.7
+     ],
+     [
+      1797237544,
+      485.19
      ]
     ],
     "muerto": null,
@@ -6360,7 +6846,7 @@
     ]
    },
    "azar28": {
-    "efectivo": 385.32090777289204,
+    "efectivo": 367.43356995743443,
     "posiciones": {
      "663583": {
       "lado": "NO",
@@ -6391,6 +6877,17 @@
       "event_id": "51456",
       "ultimo": 0.9995,
       "pregunta": "Will 9 Fed rate cuts happen in 2026?",
+      "categoria": "economia"
+     },
+     "5727014": {
+      "lado": "SI",
+      "acciones": 19.549003077002883,
+      "entrada": 0.915,
+      "monto": 17.887337815457638,
+      "t_abre": 1797237544,
+      "event_id": "1193553",
+      "ultimo": 0.895,
+      "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
       "categoria": "economia"
      }
     },
@@ -6480,12 +6977,17 @@
      [
       1797213415,
       444.96
+     ],
+     [
+      1797237544,
+      444.57
      ]
     ],
     "muerto": null,
-    "n_entradas": 7,
+    "n_entradas": 8,
     "operados": [
      "3215011",
+     "5727014",
      "616911",
      "663583",
      "666861",
@@ -6514,7 +7016,7 @@
       "monto": 21.033857046717173,
       "t_abre": 1797139235,
       "event_id": "255195",
-      "ultimo": 0.9825,
+      "ultimo": 0.9855,
       "pregunta": "Iran leadership change by December 31, 2026?"
      },
      "3215012": {
@@ -6602,6 +7104,10 @@
      [
       1797213415,
       503.3
+     ],
+     [
+      1797237544,
+      503.36
      ]
     ],
     "muerto": null,
@@ -6616,7 +7122,7 @@
     ]
    },
    "azar30": {
-    "efectivo": 371.05157629807223,
+    "efectivo": 391.00520435948124,
     "posiciones": {
      "2299954": {
       "lado": "SI",
@@ -6625,7 +7131,7 @@
       "monto": 21.025000000000002,
       "t_abre": 1797139235,
       "event_id": "500753",
-      "ultimo": 0.17,
+      "ultimo": 0.175,
       "pregunta": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?"
      },
      "3128768": {
@@ -6635,18 +7141,8 @@
       "monto": 20.9387462195122,
       "t_abre": 1797139235,
       "event_id": "634802",
-      "ultimo": 0.24,
+      "ultimo": 0.215,
       "pregunta": "Iran full airspace closure by December 31?"
-     },
-     "7650753": {
-      "lado": "NO",
-      "acciones": 19.953628061408992,
-      "entrada": 0.99,
-      "monto": 19.7540917807949,
-      "t_abre": 1797139235,
-      "event_id": "1520951",
-      "ultimo": 0.999,
-      "pregunta": "Will Bitcoin reach $58,000 December 7-13?"
      },
      "1107307": {
       "lado": "SI",
@@ -6712,6 +7208,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797139235,
       "t_cierra": 1797169174
+     },
+     {
+      "mercado_id": "7650753",
+      "pregunta": "Will Bitcoin reach $58,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 19.7540917807949,
+      "pnl": 0.19953628061409034,
+      "motivo": "resolucion",
+      "t_abre": 1797139235,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -6746,6 +7255,10 @@
      [
       1797213415,
       428.48
+     ],
+     [
+      1797237544,
+      427.85
      ]
     ],
     "muerto": null,
@@ -6762,7 +7275,7 @@
     ]
    },
    "azar31": {
-    "efectivo": 432.19660567429156,
+    "efectivo": 392.79352190956325,
     "posiciones": {
      "2154920": {
       "lado": "NO",
@@ -6795,6 +7308,28 @@
       "ultimo": 0.9985,
       "pregunta": "Will Bitcoin reach $150,000 by December 31, 2026?",
       "categoria": "cripto"
+     },
+     "1321561": {
+      "lado": "SI",
+      "acciones": 19.898729335652263,
+      "entrada": 0.99,
+      "monto": 19.69974204229574,
+      "t_abre": 1797237544,
+      "event_id": "196914",
+      "ultimo": 0.9945,
+      "pregunta": "Will SpaceX have the highest IPO Market Cap 2026?",
+      "categoria": "otros"
+     },
+     "2126461": {
+      "lado": "NO",
+      "acciones": 19.902365376194503,
+      "entrada": 0.99,
+      "monto": 19.703341722432558,
+      "t_abre": 1797237544,
+      "event_id": "435099",
+      "ultimo": 0.9965,
+      "pregunta": "Will Crude Oil reach a new all-time high by December 31?",
+      "categoria": "otros"
      }
     },
     "cerradas": [
@@ -6857,11 +7392,17 @@
      [
       1797213415,
       490.04
+     ],
+     [
+      1797237544,
+      490.26
      ]
     ],
     "muerto": null,
-    "n_entradas": 5,
+    "n_entradas": 7,
     "operados": [
+     "1321561",
+     "2126461",
      "2154920",
      "678408",
      "701491",
@@ -6870,7 +7411,7 @@
     ]
    },
    "azar32": {
-    "efectivo": 390.45700545947926,
+    "efectivo": 372.3319589182565,
     "posiciones": {
      "1469737": {
       "lado": "SI",
@@ -6879,7 +7420,7 @@
       "monto": 20.35775377358491,
       "t_abre": 1797139235,
       "event_id": "237598",
-      "ultimo": 0.982,
+      "ultimo": 0.986,
       "pregunta": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
      },
      "6367369": {
@@ -6889,7 +7430,7 @@
       "monto": 20.350403904754074,
       "t_abre": 1797139235,
       "event_id": "711714",
-      "ultimo": 0.992,
+      "ultimo": 0.9925,
       "pregunta": "Israel x Iran ceasefire continues through December 15?"
      },
      "616905": {
@@ -6902,6 +7443,17 @@
       "ultimo": 0.999,
       "pregunta": "Will 3 Fed rate cuts happen in 2026?",
       "categoria": "economia"
+     },
+     "1535973": {
+      "lado": "NO",
+      "acciones": 18.308127819416935,
+      "entrada": 0.99,
+      "monto": 18.125046541222765,
+      "t_abre": 1797237544,
+      "event_id": "255195",
+      "ultimo": 0.9855,
+      "pregunta": "Iran leadership change by December 31, 2026?",
+      "categoria": "otros"
      }
     },
     "cerradas": [
@@ -6990,14 +7542,19 @@
      [
       1797213415,
       450.78
+     ],
+     [
+      1797237544,
+      450.79
      ]
     ],
     "muerto": null,
-    "n_entradas": 7,
+    "n_entradas": 8,
     "operados": [
      "1057883",
      "1163699",
      "1469737",
+     "1535973",
      "1796138",
      "567689",
      "616905",
@@ -7005,7 +7562,7 @@
     ]
    },
    "azar33": {
-    "efectivo": 362.7913286739804,
+    "efectivo": 363.0859769031442,
     "posiciones": {
      "1345531": {
       "lado": "NO",
@@ -7024,7 +7581,7 @@
       "monto": 21.02639848106061,
       "t_abre": 1797139235,
       "event_id": "634802",
-      "ultimo": 0.24,
+      "ultimo": 0.215,
       "pregunta": "Iran full airspace closure by December 31?"
      },
      "2299955": {
@@ -7034,7 +7591,7 @@
       "monto": 19.79363609851038,
       "t_abre": 1797149570,
       "event_id": "500753",
-      "ultimo": 0.43999999999999995,
+      "ultimo": 0.42000000000000004,
       "pregunta": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
       "categoria": "otros"
      },
@@ -7045,7 +7602,7 @@
       "monto": 19.755288909538805,
       "t_abre": 1797149570,
       "event_id": "7596121",
-      "ultimo": 0.765,
+      "ultimo": 0.735,
       "pregunta": "Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026?",
       "categoria": "otros"
      },
@@ -7060,15 +7617,15 @@
       "pregunta": "Exact Score: Any Other Score?",
       "categoria": "deportes"
      },
-     "7596117": {
-      "lado": "NO",
-      "acciones": 19.03751903426017,
-      "entrada": 0.99,
-      "monto": 18.847143843917568,
-      "t_abre": 1797213415,
-      "event_id": "1509647",
-      "ultimo": 0.9965,
-      "pregunta": "Will Elon Musk post 220-239 tweets from December 8 to December 15, 2026?",
+     "1553591": {
+      "lado": "SI",
+      "acciones": 312.3811800849387,
+      "entrada": 0.06,
+      "monto": 18.74287080509632,
+      "t_abre": 1797237544,
+      "event_id": "259355",
+      "ultimo": 0.04,
+      "pregunta": "Cuban regime falls by December 31, 2026?",
       "categoria": "otros"
      }
     },
@@ -7085,6 +7642,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797169174,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7596117",
+      "pregunta": "Will Elon Musk post 220-239 tweets from December 8 to December 15, 2026?",
+      "lado": "NO",
+      "categoria": "otros",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 18.847143843917568,
+      "pnl": 0.19037519034260342,
+      "motivo": "resolucion",
+      "t_abre": 1797213415,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -7119,12 +7689,17 @@
      [
       1797213415,
       468.96
+     ],
+     [
+      1797237544,
+      459.99
      ]
     ],
     "muerto": null,
-    "n_entradas": 7,
+    "n_entradas": 8,
     "operados": [
      "1345531",
+     "1553591",
      "2264328",
      "2299955",
      "3128768",
@@ -7134,7 +7709,7 @@
     ]
    },
    "azar34": {
-    "efectivo": 410.01686517944273,
+    "efectivo": 400.6744370557653,
     "posiciones": {
      "1323083": {
       "lado": "SI",
@@ -7147,17 +7722,6 @@
       "pregunta": "Will Hezbollah disarm by December 31?",
       "categoria": "otros"
      },
-     "7650803": {
-      "lado": "NO",
-      "acciones": 19.252861261286704,
-      "entrada": 0.99,
-      "monto": 19.060332648673835,
-      "t_abre": 1797189991,
-      "event_id": "7650803",
-      "ultimo": 0.998,
-      "pregunta": "Will Ethereum reach $1,800 December 7-13?",
-      "categoria": "cripto"
-     },
      "1105744": {
       "lado": "SI",
       "acciones": 19.954499601104622,
@@ -7165,20 +7729,31 @@
       "monto": 19.066524368855468,
       "t_abre": 1797213415,
       "event_id": "143443",
-      "ultimo": 0.9355,
+      "ultimo": 0.926,
       "pregunta": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
       "categoria": "otros"
      },
-     "4713375": {
-      "lado": "NO",
-      "acciones": 810.6587638798393,
-      "entrada": 0.023499999999999948,
-      "monto": 19.05048095117618,
-      "t_abre": 1797213415,
-      "event_id": "1045438",
-      "ultimo": 0.0034999999999999476,
-      "pregunta": "Bank of Japan increases interest rates by 25 bps after the December 2026 meeting?",
-      "categoria": "economia"
+     "665224": {
+      "lado": "SI",
+      "acciones": 630.6597880225877,
+      "entrada": 0.0295,
+      "monto": 18.604463746666337,
+      "t_abre": 1797237544,
+      "event_id": "73056",
+      "ultimo": 0.0095,
+      "pregunta": "Ukraine signs peace deal with Russia by December 31, 2026?",
+      "categoria": "otros"
+     },
+     "7668115": {
+      "lado": "SI",
+      "acciones": 77.01026926423906,
+      "entrada": 0.235,
+      "monto": 18.097413277096177,
+      "t_abre": 1797237544,
+      "event_id": "1525223",
+      "ultimo": 0.215,
+      "pregunta": "Exact Score: Any Other Score?",
+      "categoria": "deportes"
      }
     },
     "cerradas": [
@@ -7194,6 +7769,32 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797139235,
       "t_cierra": 1797143505
+     },
+     {
+      "mercado_id": "7650803",
+      "pregunta": "Will Ethereum reach $1,800 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 19.060332648673835,
+      "pnl": 0.19252861261286824,
+      "motivo": "resolucion",
+      "t_abre": 1797189991,
+      "t_cierra": 1797237544
+     },
+     {
+      "mercado_id": "4713375",
+      "pregunta": "Bank of Japan increases interest rates by 25 bps after the December 2026 meeting?",
+      "lado": "NO",
+      "categoria": "economia",
+      "entrada": 0.023499999999999948,
+      "salida": 0.01,
+      "monto": 19.05048095117618,
+      "pnl": -10.943893312377787,
+      "motivo": "cortar_perdida",
+      "t_abre": 1797213415,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -7228,20 +7829,26 @@
      [
       1797213415,
       457.68
+     ],
+     [
+      1797237544,
+      448.64
      ]
     ],
     "muerto": null,
-    "n_entradas": 5,
+    "n_entradas": 7,
     "operados": [
      "1105744",
      "1323083",
      "4713375",
+     "665224",
      "676739",
-     "7650803"
+     "7650803",
+     "7668115"
     ]
    },
    "azar35": {
-    "efectivo": 419.577869991129,
+    "efectivo": 420.73368040432854,
     "posiciones": {
      "616909": {
       "lado": "NO",
@@ -7265,30 +7872,46 @@
       "pregunta": "Exact Score: Any Other Score?",
       "categoria": "deportes"
      },
-     "7650809": {
-      "lado": "NO",
-      "acciones": 20.486239774304487,
-      "entrada": 0.9805,
-      "monto": 20.08675809870555,
-      "t_abre": 1797169174,
-      "event_id": "1520953",
-      "ultimo": 0.9855,
-      "pregunta": "Will Ethereum dip to $1,400 December 7-13?",
-      "categoria": "cripto"
-     },
-     "7788883": {
-      "lado": "NO",
-      "acciones": 53.67364848771398,
-      "entrada": 0.375,
-      "monto": 20.127618182892743,
-      "t_abre": 1797213415,
-      "event_id": "1553391",
-      "ultimo": 0.355,
-      "pregunta": "Valorant: Fnatic vs G2 Esports (BO5) - Red Bull Home Ground Playoffs",
-      "categoria": "deportes"
+     "7596122": {
+      "lado": "SI",
+      "acciones": 59.47824418801507,
+      "entrada": 0.325,
+      "monto": 19.330429361104898,
+      "t_abre": 1797237544,
+      "event_id": "1509647",
+      "ultimo": 0.305,
+      "pregunta": "Will Elon Musk post 300-319 tweets from December 8 to December 15, 2026?",
+      "categoria": "otros"
      }
     },
-    "cerradas": [],
+    "cerradas": [
+     {
+      "mercado_id": "7650809",
+      "pregunta": "Will Ethereum dip to $1,400 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.9805,
+      "salida": 1.0,
+      "monto": 20.08675809870555,
+      "pnl": 0.3994816755989383,
+      "motivo": "resolucion",
+      "t_abre": 1797169174,
+      "t_cierra": 1797237544
+     },
+     {
+      "mercado_id": "7788883",
+      "pregunta": "Valorant: Fnatic vs G2 Esports (BO5) - Red Bull Home Ground Playoffs",
+      "lado": "NO",
+      "categoria": "deportes",
+      "entrada": 0.375,
+      "salida": 0.0,
+      "monto": 20.127618182892743,
+      "pnl": -20.127618182892743,
+      "motivo": "resolucion",
+      "t_abre": 1797213415,
+      "t_cierra": 1797237544
+     }
+    ],
     "curva": [
      [
       1797138516,
@@ -7321,19 +7944,24 @@
      [
       1797213415,
       499.61
+     ],
+     [
+      1797237544,
+      479.67
      ]
     ],
     "muerto": null,
-    "n_entradas": 4,
+    "n_entradas": 5,
     "operados": [
      "616909",
+     "7596122",
      "7650809",
      "7668115",
      "7788883"
     ]
    },
    "azar36": {
-    "efectivo": 366.46261238105456,
+    "efectivo": 353.3870757261891,
     "posiciones": {
      "701495": {
       "lado": "NO",
@@ -7345,16 +7973,6 @@
       "ultimo": 0.9985,
       "pregunta": "Will Bitcoin reach $110,000 by December 31, 2026?"
      },
-     "7650809": {
-      "lado": "NO",
-      "acciones": 23.393837691430438,
-      "entrada": 0.899,
-      "monto": 21.031060084595964,
-      "t_abre": 1797139235,
-      "event_id": "1520953",
-      "ultimo": 0.9855,
-      "pregunta": "Will Ethereum dip to $1,400 December 7-13?"
-     },
      "1535973": {
       "lado": "SI",
       "acciones": 533.8341045231717,
@@ -7362,7 +7980,7 @@
       "monto": 20.018778919618942,
       "t_abre": 1797143505,
       "event_id": "255195",
-      "ultimo": 0.0175,
+      "ultimo": 0.0145,
       "pregunta": "Iran leadership change by December 31, 2026?",
       "categoria": "otros"
      },
@@ -7387,6 +8005,28 @@
       "ultimo": 0.215,
       "pregunta": "Exact Score: Any Other Score?",
       "categoria": "deportes"
+     },
+     "1361061": {
+      "lado": "SI",
+      "acciones": 151.83173052963375,
+      "entrada": 0.12050000000000001,
+      "monto": 18.29572352882087,
+      "t_abre": 1797237544,
+      "event_id": "203716",
+      "ultimo": 0.1005,
+      "pregunta": "Will Minnesota Vikings win the 2027 NFL NFC Championship?",
+      "categoria": "deportes"
+     },
+     "7549274": {
+      "lado": "NO",
+      "acciones": 18.357223047954587,
+      "entrada": 0.99,
+      "monto": 18.173650817475043,
+      "t_abre": 1797237544,
+      "event_id": "1498084",
+      "ultimo": 0.984,
+      "pregunta": "Will Vladimir Putin attend the G20 Summit?",
+      "categoria": "politica"
      }
     },
     "cerradas": [
@@ -7415,6 +8055,19 @@
       "motivo": "resolucion",
       "t_abre": 1797149570,
       "t_cierra": 1797189991
+     },
+     {
+      "mercado_id": "7650809",
+      "pregunta": "Will Ethereum dip to $1,400 December 7-13?",
+      "lado": "NO",
+      "categoria": "",
+      "entrada": 0.899,
+      "salida": 1.0,
+      "monto": 21.031060084595964,
+      "pnl": 2.3627776068344737,
+      "motivo": "resolucion",
+      "t_abre": 1797139235,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -7449,15 +8102,21 @@
      [
       1797213415,
       456.38
+     ],
+     [
+      1797237544,
+      451.97
      ]
     ],
     "muerto": null,
-    "n_entradas": 7,
+    "n_entradas": 9,
     "operados": [
+     "1361061",
      "1535973",
      "2696747",
      "637910",
      "701495",
+     "7549274",
      "7650809",
      "7667340",
      "7770281"
@@ -7473,7 +8132,7 @@
       "monto": 20.512223611111114,
       "t_abre": 1797139235,
       "event_id": "145916",
-      "ultimo": 0.996,
+      "ultimo": 0.995,
       "pregunta": "New \"Stranger Things\" episode released by December 31? "
      },
      "678407": {
@@ -7604,6 +8263,10 @@
      [
       1797213415,
       444.92
+     ],
+     [
+      1797237544,
+      444.9
      ]
     ],
     "muerto": null,
@@ -7630,7 +8293,7 @@
       "monto": 21.025000000000002,
       "t_abre": 1797139235,
       "event_id": "32226",
-      "ultimo": 0.018,
+      "ultimo": 0.017,
       "pregunta": "Jeffrey Epstein foul play confirmed by December 31, 2026?"
      },
      "1796138": {
@@ -7759,6 +8422,10 @@
      [
       1797213415,
       473.89
+     ],
+     [
+      1797237544,
+      473.32
      ]
     ],
     "muerto": null,
@@ -7785,7 +8452,7 @@
       "monto": 20.34492211538462,
       "t_abre": 1797139235,
       "event_id": "500753",
-      "ultimo": 0.56,
+      "ultimo": 0.58,
       "pregunta": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?"
      },
      "665531": {
@@ -7899,6 +8566,10 @@
      [
       1797213415,
       426.78
+     ],
+     [
+      1797237544,
+      427.45
      ]
     ],
     "muerto": null,
@@ -7914,18 +8585,8 @@
     ]
    },
    "azar40": {
-    "efectivo": 388.0588216423667,
+    "efectivo": 389.6531900931055,
     "posiciones": {
-     "7650780": {
-      "lado": "NO",
-      "acciones": 21.23737373737374,
-      "entrada": 0.99,
-      "monto": 21.025000000000002,
-      "t_abre": 1797139235,
-      "event_id": "1520951",
-      "ultimo": 0.996,
-      "pregunta": "Will Bitcoin dip to $42,000 December 7-13?"
-     },
      "2154920": {
       "lado": "NO",
       "acciones": 20.298287289562293,
@@ -7966,8 +8627,19 @@
       "monto": 19.66303522124361,
       "t_abre": 1797169174,
       "event_id": "1045598",
-      "ultimo": 0.9295,
+      "ultimo": 0.9299999999999999,
       "pregunta": "Russia military action against an EU country by December 31, 2026?",
+      "categoria": "otros"
+     },
+     "5880782": {
+      "lado": "NO",
+      "acciones": 19.84141948144945,
+      "entrada": 0.99,
+      "monto": 19.643005286634956,
+      "t_abre": 1797237544,
+      "event_id": "1211791",
+      "ultimo": 0.9925,
+      "pregunta": "France declares state of emergency by December 31, 2026?",
       "categoria": "otros"
      }
     },
@@ -7984,6 +8656,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797149570,
       "t_cierra": 1797169174
+     },
+     {
+      "mercado_id": "7650780",
+      "pregunta": "Will Bitcoin dip to $42,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 21.025000000000002,
+      "pnl": 0.21237373737373844,
+      "motivo": "resolucion",
+      "t_abre": 1797139235,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -8018,21 +8703,26 @@
      [
       1797213415,
       488.54
+     ],
+     [
+      1797237544,
+      488.68
      ]
     ],
     "muerto": null,
-    "n_entradas": 6,
+    "n_entradas": 7,
     "operados": [
      "1796138",
      "2154920",
      "4713962",
+     "5880782",
      "616912",
      "7650780",
      "948958"
     ]
    },
    "azar41": {
-    "efectivo": 386.8479904415785,
+    "efectivo": 367.433854673669,
     "posiciones": {
      "7667340": {
       "lado": "NO",
@@ -8051,7 +8741,7 @@
       "monto": 20.370395246218894,
       "t_abre": 1797139235,
       "event_id": "699735",
-      "ultimo": 0.0535,
+      "ultimo": 0.0545,
       "pregunta": "US announces end of Iranian blockade by December 31, 2026?"
      },
      "1057916": {
@@ -8083,9 +8773,20 @@
       "monto": 18.865153326203508,
       "t_abre": 1797143505,
       "event_id": "1529426",
-      "ultimo": 0.945,
+      "ultimo": 0.94,
       "pregunta": "Will the price of Bitcoin be above $44,000 on December 15?",
       "categoria": "cripto"
+     },
+     "2374271": {
+      "lado": "SI",
+      "acciones": 705.9685733785265,
+      "entrada": 0.0275,
+      "monto": 19.414135767909478,
+      "t_abre": 1797237544,
+      "event_id": "48978",
+      "ultimo": 0.0075,
+      "pregunta": "Will Ukraine recapture Crimean territory by December 31, 2026?",
+      "categoria": "otros"
      }
     },
     "cerradas": [
@@ -8161,13 +8862,18 @@
      [
       1797213415,
       482.73
+     ],
+     [
+      1797237544,
+      468.82
      ]
     ],
     "muerto": null,
-    "n_entradas": 8,
+    "n_entradas": 9,
     "operados": [
      "1057916",
      "1731346",
+     "2374271",
      "3128886",
      "3215011",
      "616912",
@@ -8177,7 +8883,7 @@
     ]
    },
    "azar42": {
-    "efectivo": 357.1349298396197,
+    "efectivo": 360.0722645746984,
     "posiciones": {
      "616904": {
       "lado": "NO",
@@ -8189,16 +8895,6 @@
       "ultimo": 0.999,
       "pregunta": "Will 2 Fed rate cuts happen in 2026?"
      },
-     "7650819": {
-      "lado": "NO",
-      "acciones": 21.245041180109176,
-      "entrada": 0.99,
-      "monto": 21.032590768308083,
-      "t_abre": 1797139235,
-      "event_id": "1520953",
-      "ultimo": 0.9985,
-      "pregunta": "Will Ethereum dip to $900 December 7-13?"
-     },
      "678747": {
       "lado": "NO",
       "acciones": 355.8643297922033,
@@ -8209,17 +8905,6 @@
       "ultimo": 0.03600000000000003,
       "pregunta": "Will Israel strike 4 countries in 2026?",
       "categoria": "otros"
-     },
-     "7650791": {
-      "lado": "NO",
-      "acciones": 19.481235573149757,
-      "entrada": 0.99,
-      "monto": 19.28642321741826,
-      "t_abre": 1797143505,
-      "event_id": "1520951",
-      "ultimo": 0.9995,
-      "pregunta": "Will Bitcoin dip to $34,000 December 7-13?",
-      "categoria": "cripto"
      },
      "665513": {
       "lado": "NO",
@@ -8241,6 +8926,28 @@
       "event_id": "83798",
       "ultimo": 0.993,
       "pregunta": "China x Japan military clash before 2027?",
+      "categoria": "otros"
+     },
+     "3215012": {
+      "lado": "NO",
+      "acciones": 23.194840902003353,
+      "entrada": 0.8150000000000001,
+      "monto": 18.903795335132735,
+      "t_abre": 1797237544,
+      "event_id": "770451",
+      "ultimo": 0.795,
+      "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "categoria": "economia"
+     },
+     "7596126": {
+      "lado": "SI",
+      "acciones": 640.1744638321195,
+      "entrada": 0.0295,
+      "monto": 18.885146683047523,
+      "t_abre": 1797237544,
+      "event_id": "1509647",
+      "ultimo": 0.0095,
+      "pregunta": "Will Elon Musk post 380-399 tweets from December 8 to December 15, 2026?",
       "categoria": "otros"
      }
     },
@@ -8270,6 +8977,32 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797189991,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7650791",
+      "pregunta": "Will Bitcoin dip to $34,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 19.28642321741826,
+      "pnl": 0.19481235573149647,
+      "motivo": "resolucion",
+      "t_abre": 1797143505,
+      "t_cierra": 1797237544
+     },
+     {
+      "mercado_id": "7650819",
+      "pregunta": "Will Ethereum dip to $900 December 7-13?",
+      "lado": "NO",
+      "categoria": "",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 21.032590768308083,
+      "pnl": 0.21245041180109325,
+      "motivo": "resolucion",
+      "t_abre": 1797139235,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -8304,36 +9037,30 @@
      [
       1797213415,
       470.2
+     ],
+     [
+      1797237544,
+      456.98
      ]
     ],
     "muerto": null,
-    "n_entradas": 8,
+    "n_entradas": 10,
     "operados": [
+     "3215012",
      "616904",
      "665480",
      "665513",
      "678747",
      "687642",
      "6949180",
+     "7596126",
      "7650791",
      "7650819"
     ]
    },
    "azar43": {
-    "efectivo": 467.24187498316496,
-    "posiciones": {
-     "7650761": {
-      "lado": "NO",
-      "acciones": 20.303030303030305,
-      "entrada": 0.99,
-      "monto": 20.1,
-      "t_abre": 1797143505,
-      "event_id": "1520951",
-      "ultimo": 0.9965,
-      "pregunta": "Will Bitcoin reach $54,000 December 7-13?",
-      "categoria": "cripto"
-     }
-    },
+    "efectivo": 487.5449052861953,
+    "posiciones": {},
     "cerradas": [
      {
       "mercado_id": "677396",
@@ -8347,6 +9074,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797169174,
       "t_cierra": 1797189991
+     },
+     {
+      "mercado_id": "7650761",
+      "pregunta": "Will Bitcoin reach $54,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 20.1,
+      "pnl": 0.20303030303030312,
+      "motivo": "resolucion",
+      "t_abre": 1797143505,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -8381,6 +9121,10 @@
      [
       1797213415,
       487.47
+     ],
+     [
+      1797237544,
+      487.54
      ]
     ],
     "muerto": null,
@@ -8391,7 +9135,7 @@
     ]
    },
    "azar44": {
-    "efectivo": 459.80951098259976,
+    "efectivo": 460.0133847205695,
     "posiciones": {
      "4570988": {
       "lado": "SI",
@@ -8400,23 +9144,37 @@
       "monto": 20.1,
       "t_abre": 1797169174,
       "event_id": "1025328",
-      "ultimo": 0.962,
+      "ultimo": 0.9545,
       "pregunta": "Will the Bank of Russia announce no change at the December 2026 meeting?",
       "categoria": "economia"
      },
-     "7650761": {
+     "1119647": {
       "lado": "NO",
-      "acciones": 20.2934232498992,
+      "acciones": 20.29247425447421,
       "entrada": 0.99,
-      "monto": 20.090489017400206,
-      "t_abre": 1797189991,
-      "event_id": "1520951",
-      "ultimo": 0.9965,
-      "pregunta": "Will Bitcoin reach $54,000 December 7-13?",
-      "categoria": "cripto"
+      "monto": 20.08954951192947,
+      "t_abre": 1797237544,
+      "event_id": "145916",
+      "ultimo": 0.995,
+      "pregunta": "New \"Stranger Things\" episode released by December 31? ",
+      "categoria": "otros"
      }
     },
-    "cerradas": [],
+    "cerradas": [
+     {
+      "mercado_id": "7650761",
+      "pregunta": "Will Bitcoin reach $54,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 20.090489017400206,
+      "pnl": 0.20293423249899334,
+      "motivo": "resolucion",
+      "t_abre": 1797189991,
+      "t_cierra": 1797237544
+     }
+    ],
     "curva": [
      [
       1797138516,
@@ -8449,11 +9207,16 @@
      [
       1797213415,
       499.82
+     ],
+     [
+      1797237544,
+      499.84
      ]
     ],
     "muerto": null,
-    "n_entradas": 2,
+    "n_entradas": 3,
     "operados": [
+     "1119647",
      "4570988",
      "7650761"
     ]
@@ -8533,6 +9296,10 @@
      [
       1797213415,
       473.45
+     ],
+     [
+      1797237544,
+      473.45
      ]
     ],
     "muerto": null,
@@ -8544,19 +9311,8 @@
     ]
    },
    "azar46": {
-    "efectivo": 347.99533729075796,
+    "efectivo": 366.50502786384175,
     "posiciones": {
-     "7650765": {
-      "lado": "NO",
-      "acciones": 18.50969057308379,
-      "entrada": 0.99,
-      "monto": 18.324593667352953,
-      "t_abre": 1797169174,
-      "event_id": "1520951",
-      "ultimo": 0.996,
-      "pregunta": "Will Bitcoin reach $52,000 December 7-13?",
-      "categoria": "cripto"
-     },
      "4713376": {
       "lado": "NO",
       "acciones": 18.57974812231864,
@@ -8564,7 +9320,7 @@
       "monto": 18.393950641095454,
       "t_abre": 1797189991,
       "event_id": "1045438",
-      "ultimo": 0.9985,
+      "ultimo": 0.9975,
       "pregunta": "Bank of Japan increases interest rates by 50+ bps after the December 2026 meeting?",
       "categoria": "economia"
      },
@@ -8575,7 +9331,7 @@
       "monto": 18.404391833614557,
       "t_abre": 1797213415,
       "event_id": "259355",
-      "ultimo": 0.039,
+      "ultimo": 0.04,
       "pregunta": "Cuban regime falls by December 31, 2026?",
       "categoria": "otros"
      },
@@ -8586,7 +9342,7 @@
       "monto": 18.15359300252598,
       "t_abre": 1797213415,
       "event_id": "500753",
-      "ultimo": 0.83,
+      "ultimo": 0.825,
       "pregunta": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
       "categoria": "otros"
      },
@@ -8652,6 +9408,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797169174,
       "t_cierra": 1797189991
+     },
+     {
+      "mercado_id": "7650765",
+      "pregunta": "Will Bitcoin reach $52,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 18.324593667352953,
+      "pnl": 0.1850969057308376,
+      "motivo": "resolucion",
+      "t_abre": 1797169174,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -8686,6 +9455,10 @@
      [
       1797213415,
       440.96
+     ],
+     [
+      1797237544,
+      441.22
      ]
     ],
     "muerto": null,
@@ -8703,7 +9476,7 @@
     ]
    },
    "azar47": {
-    "efectivo": 393.65749558590784,
+    "efectivo": 376.64324290350015,
     "posiciones": {
      "3215073": {
       "lado": "NO",
@@ -8723,9 +9496,20 @@
       "monto": 17.24746983359396,
       "t_abre": 1797213415,
       "event_id": "143691",
-      "ultimo": 0.035,
+      "ultimo": 0.0365,
       "pregunta": "Will the U.S. invade Cuba in 2026?",
       "categoria": "politica"
+     },
+     "4713373": {
+      "lado": "SI",
+      "acciones": 829.9635454833028,
+      "entrada": 0.0205,
+      "monto": 17.014252682407708,
+      "t_abre": 1797237544,
+      "event_id": "1045438",
+      "ultimo": 0.0005,
+      "pregunta": "Bank of Japan decreases interest rates by 25 bps after the December 2026 meeting?",
+      "categoria": "economia"
      }
     },
     "cerradas": [
@@ -8839,10 +9623,14 @@
      [
       1797213415,
       422.77
+     ],
+     [
+      1797237544,
+      406.64
      ]
     ],
     "muerto": null,
-    "n_entradas": 8,
+    "n_entradas": 9,
     "operados": [
      "1105753",
      "1107878",
@@ -8850,6 +9638,7 @@
      "2374271",
      "3215073",
      "4570947",
+     "4713373",
      "616902",
      "7650811"
     ]
@@ -8864,7 +9653,7 @@
       "monto": 21.95,
       "t_abre": 1797138708,
       "event_id": "699735",
-      "ultimo": 0.9465,
+      "ultimo": 0.9455,
       "pregunta": "US announces end of Iranian blockade by December 31, 2026?"
      },
      "1107878": {
@@ -8874,7 +9663,7 @@
       "monto": 21.01025107087629,
       "t_abre": 1797139235,
       "event_id": "143691",
-      "ultimo": 0.035,
+      "ultimo": 0.0365,
       "pregunta": "Will the U.S. invade Cuba in 2026?"
      },
      "7596125": {
@@ -8884,7 +9673,7 @@
       "monto": 19.904509184814202,
       "t_abre": 1797139235,
       "event_id": "1509647",
-      "ultimo": 0.963,
+      "ultimo": 0.9715,
       "pregunta": "Will Elon Musk post 360-379 tweets from December 8 to December 15, 2026?"
      },
      "1361061": {
@@ -8916,7 +9705,7 @@
       "monto": 18.707732787174656,
       "t_abre": 1797213415,
       "event_id": "31195",
-      "ultimo": 0.9935,
+      "ultimo": 0.994,
       "pregunta": "Putin out as President of Russia by December 31, 2026?",
       "categoria": "politica"
      }
@@ -8981,6 +9770,10 @@
      [
       1797213415,
       465.43
+     ],
+     [
+      1797237544,
+      466.06
      ]
     ],
     "muerto": null,
@@ -8997,7 +9790,7 @@
     ]
    },
    "azar49": {
-    "efectivo": 395.04118270715037,
+    "efectivo": 356.8608611262381,
     "posiciones": {
      "616913": {
       "lado": "NO",
@@ -9016,7 +9809,7 @@
       "monto": 21.959246714646465,
       "t_abre": 1797138708,
       "event_id": "153719",
-      "ultimo": 0.9845,
+      "ultimo": 0.986,
       "pregunta": "Will Satoshi move any Bitcoin in 2026?"
      },
      "1163699": {
@@ -9036,9 +9829,31 @@
       "monto": 20.109635206099433,
       "t_abre": 1797143505,
       "event_id": "1448088",
-      "ultimo": 0.0465,
+      "ultimo": 0.0485,
       "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2026?",
       "categoria": "otros"
+     },
+     "7374009": {
+      "lado": "SI",
+      "acciones": 32.37826585310017,
+      "entrada": 0.59,
+      "monto": 19.103176853329096,
+      "t_abre": 1797237544,
+      "event_id": "1373158",
+      "ultimo": 0.57,
+      "pregunta": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
+      "categoria": "otros"
+     },
+     "7762431": {
+      "lado": "NO",
+      "acciones": 37.042999471035344,
+      "entrada": 0.515,
+      "monto": 19.077144727583203,
+      "t_abre": 1797237544,
+      "event_id": "1548029",
+      "ultimo": 0.495,
+      "pregunta": "Kk Cacak 94 vs. OKK Beograd",
+      "categoria": "deportes"
      }
     },
     "cerradas": [
@@ -9088,15 +9903,21 @@
      [
       1797213415,
       474.55
+     ],
+     [
+      1797237544,
+      473.81
      ]
     ],
     "muerto": null,
-    "n_entradas": 5,
+    "n_entradas": 7,
     "operados": [
      "1144471",
      "1163699",
      "616913",
      "7287077",
+     "7374009",
+     "7762431",
      "7770281"
     ]
    },
@@ -9110,7 +9931,7 @@
       "monto": 21.95,
       "t_abre": 1797138516,
       "event_id": "48802",
-      "ultimo": 0.013,
+      "ultimo": 0.0135,
       "pregunta": "US recession by end of 2026?"
      },
      "616914": {
@@ -9150,7 +9971,7 @@
       "monto": 19.045286490033895,
       "t_abre": 1797143505,
       "event_id": "1509647",
-      "ultimo": 0.745,
+      "ultimo": 0.6950000000000001,
       "pregunta": "Will Elon Musk post 300-319 tweets from December 8 to December 15, 2026?",
       "categoria": "otros"
      }
@@ -9214,6 +10035,10 @@
      [
       1797213415,
       488.71
+     ],
+     [
+      1797237544,
+      487.9
      ]
     ],
     "muerto": null,
@@ -9229,7 +10054,7 @@
     ]
    },
    "azar51": {
-    "efectivo": 364.8931129372919,
+    "efectivo": 365.4887181358496,
     "posiciones": {
      "701493": {
       "lado": "NO",
@@ -9262,17 +10087,6 @@
       "pregunta": "Will US withdraw from NATO before 2027?",
       "categoria": "otros"
      },
-     "7650811": {
-      "lado": "NO",
-      "acciones": 19.258962607840637,
-      "entrada": 0.99,
-      "monto": 19.066372981762232,
-      "t_abre": 1797143505,
-      "event_id": "1520953",
-      "ultimo": 0.995,
-      "pregunta": "Will Ethereum dip to $1,300 December 7-13?",
-      "categoria": "cripto"
-     },
      "3215010": {
       "lado": "NO",
       "acciones": 19.022316426346713,
@@ -9280,9 +10094,20 @@
       "monto": 18.832093262083244,
       "t_abre": 1797169174,
       "event_id": "770451",
-      "ultimo": 0.9915,
+      "ultimo": 0.9935,
       "pregunta": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
       "categoria": "economia"
+     },
+     "7485804": {
+      "lado": "SI",
+      "acciones": 18.851876170992895,
+      "entrada": 0.99,
+      "monto": 18.663357409282966,
+      "t_abre": 1797237544,
+      "event_id": "711714",
+      "ultimo": 0.987,
+      "pregunta": "Israel x Iran ceasefire continues through December 18?",
+      "categoria": "politica"
      }
     },
     "cerradas": [
@@ -9336,6 +10161,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797189991,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7650811",
+      "pregunta": "Will Ethereum dip to $1,300 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 19.066372981762232,
+      "pnl": 0.19258962607840502,
+      "motivo": "resolucion",
+      "t_abre": 1797143505,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -9370,16 +10208,21 @@
      [
       1797213415,
       464.13
+     ],
+     [
+      1797237544,
+      464.21
      ]
     ],
     "muerto": null,
-    "n_entradas": 9,
+    "n_entradas": 10,
     "operados": [
      "1105741",
      "2299952",
      "3215010",
      "665480",
      "701493",
+     "7485804",
      "7596117",
      "7638252",
      "7638291",
@@ -9387,7 +10230,7 @@
     ]
    },
    "azar52": {
-    "efectivo": 408.3314363909652,
+    "efectivo": 389.49530557252854,
     "posiciones": {
      "1090496": {
       "lado": "NO",
@@ -9419,6 +10262,17 @@
       "event_id": "83798",
       "ultimo": 0.993,
       "pregunta": "China x Japan military clash before 2027?",
+      "categoria": "otros"
+     },
+     "7491736": {
+      "lado": "NO",
+      "acciones": 19.25000594628177,
+      "entrada": 0.9785,
+      "monto": 18.836130818436715,
+      "t_abre": 1797237544,
+      "event_id": "1487211",
+      "ultimo": 0.9585,
+      "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
       "categoria": "otros"
      }
     },
@@ -9495,17 +10349,22 @@
      [
       1797213415,
       468.56
+     ],
+     [
+      1797237544,
+      468.18
      ]
     ],
     "muerto": null,
-    "n_entradas": 6,
+    "n_entradas": 7,
     "operados": [
      "1090496",
      "3215011",
      "4570946",
      "616906",
      "687642",
-     "701491"
+     "701491",
+     "7491736"
     ]
    },
    "azar53": {
@@ -9518,7 +10377,7 @@
       "monto": 21.23621851851852,
       "t_abre": 1797138516,
       "event_id": "255195",
-      "ultimo": 0.0175,
+      "ultimo": 0.0145,
       "pregunta": "Iran leadership change by December 31, 2026?"
      },
      "7762431": {
@@ -9538,7 +10397,7 @@
       "monto": 18.76660092974391,
       "t_abre": 1797139235,
       "event_id": "1509647",
-      "ultimo": 0.9945,
+      "ultimo": 0.988,
       "pregunta": "Will Elon Musk post 240-259 tweets from December 8 to December 15, 2026?"
      },
      "4570988": {
@@ -9548,7 +10407,7 @@
       "monto": 18.021910300401874,
       "t_abre": 1797143505,
       "event_id": "1025328",
-      "ultimo": 0.038000000000000034,
+      "ultimo": 0.045499999999999985,
       "pregunta": "Will the Bank of Russia announce no change at the December 2026 meeting?",
       "categoria": "economia"
      },
@@ -9649,6 +10508,10 @@
      [
       1797213415,
       424.4
+     ],
+     [
+      1797237544,
+      425.02
      ]
     ],
     "muerto": null,
@@ -9666,7 +10529,7 @@
     ]
    },
    "azar54": {
-    "efectivo": 406.6291148194256,
+    "efectivo": 388.0776698286131,
     "posiciones": {
      "1105748": {
       "lado": "NO",
@@ -9696,8 +10559,19 @@
       "monto": 18.646640800485336,
       "t_abre": 1797189991,
       "event_id": "143669",
-      "ultimo": 0.093,
+      "ultimo": 0.0925,
       "pregunta": "US strike on Cuba by December 31?",
+      "categoria": "otros"
+     },
+     "678410": {
+      "lado": "SI",
+      "acciones": 904.9485361371933,
+      "entrada": 0.0205,
+      "monto": 18.551444990812463,
+      "t_abre": 1797237544,
+      "event_id": "79831",
+      "ultimo": 0.0005,
+      "pregunta": "Will Michael be the top grossing movie of 2026?",
       "categoria": "otros"
      }
     },
@@ -9774,15 +10648,20 @@
      [
       1797213415,
       461.56
+     ],
+     [
+      1797237544,
+      443.38
      ]
     ],
     "muerto": null,
-    "n_entradas": 6,
+    "n_entradas": 7,
     "operados": [
      "1105748",
      "1107582",
      "3215073",
      "573656",
+     "678410",
      "701486",
      "7667460"
     ]
@@ -9797,7 +10676,7 @@
       "monto": 20.314220007069768,
       "t_abre": 1797138516,
       "event_id": "79230",
-      "ultimo": 0.991,
+      "ultimo": 0.9915,
       "pregunta": "China x Taiwan military clash before 2027?"
      },
      "1107307": {
@@ -9818,7 +10697,7 @@
       "monto": 18.35069247867886,
       "t_abre": 1797149570,
       "event_id": "143691",
-      "ultimo": 0.965,
+      "ultimo": 0.9635,
       "pregunta": "Will the U.S. invade Cuba in 2026?",
       "categoria": "politica"
      },
@@ -9829,7 +10708,7 @@
       "monto": 18.316633671982075,
       "t_abre": 1797169174,
       "event_id": "89502",
-      "ultimo": 0.0465,
+      "ultimo": 0.0455,
       "pregunta": "Will Bitcoin dip to $30,000 by December 31, 2026?",
       "categoria": "cripto"
      },
@@ -9851,7 +10730,7 @@
       "monto": 17.94170696034515,
       "t_abre": 1797169174,
       "event_id": "634802",
-      "ultimo": 0.6845,
+      "ultimo": 0.7935,
       "pregunta": "Iran full airspace closure by December 15, 2026?",
       "categoria": "otros"
      }
@@ -9927,6 +10806,10 @@
      [
       1797213415,
       447.57
+     ],
+     [
+      1797237544,
+      450.31
      ]
     ],
     "muerto": null,
@@ -9953,7 +10836,7 @@
       "monto": 21.025000000000002,
       "t_abre": 1797139235,
       "event_id": "32226",
-      "ultimo": 0.018,
+      "ultimo": 0.017,
       "pregunta": "Jeffrey Epstein foul play confirmed by December 31, 2026?"
      },
      "1107582": {
@@ -9963,7 +10846,7 @@
       "monto": 20.547107432432437,
       "t_abre": 1797139235,
       "event_id": "143669",
-      "ultimo": 0.093,
+      "ultimo": 0.0925,
       "pregunta": "US strike on Cuba by December 31?"
      },
      "7403844": {
@@ -9983,7 +10866,7 @@
       "monto": 20.393337804478065,
       "t_abre": 1797139235,
       "event_id": "1519457",
-      "ultimo": 0.865,
+      "ultimo": 0.845,
       "pregunta": "Exact Score: Any Other Score?"
      },
      "7373957": {
@@ -9993,7 +10876,7 @@
       "monto": 18.98334222153815,
       "t_abre": 1797189991,
       "event_id": "7373957",
-      "ultimo": 0.585,
+      "ultimo": 0.595,
       "pregunta": "Russia x Ukraine major prisoner exchange by December 15, 2026?",
       "categoria": "otros"
      },
@@ -10056,6 +10939,10 @@
      [
       1797213415,
       470.62
+     ],
+     [
+      1797237544,
+      469.73
      ]
     ],
     "muerto": null,
@@ -10090,7 +10977,7 @@
       "monto": 20.323328434894623,
       "t_abre": 1797139235,
       "event_id": "1185010",
-      "ultimo": 0.89,
+      "ultimo": 0.9,
       "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?"
      },
      "701554": {
@@ -10100,7 +10987,7 @@
       "monto": 18.987501729064352,
       "t_abre": 1797143505,
       "event_id": "89519",
-      "ultimo": 0.9635,
+      "ultimo": 0.9645,
       "pregunta": "Will Ethereum dip to $800 by December 31, 2026?",
       "categoria": "cripto"
      },
@@ -10198,6 +11085,10 @@
      [
       1797213415,
       472.41
+     ],
+     [
+      1797237544,
+      472.65
      ]
     ],
     "muerto": null,
@@ -10254,7 +11145,7 @@
       "monto": 20.12107405165888,
       "t_abre": 1797149570,
       "event_id": "1185010",
-      "ultimo": 0.10999999999999999,
+      "ultimo": 0.09999999999999998,
       "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
       "categoria": "economia"
      },
@@ -10317,6 +11208,10 @@
      [
       1797213415,
       484.51
+     ],
+     [
+      1797237544,
+      483.02
      ]
     ],
     "muerto": null,
@@ -10350,7 +11245,7 @@
       "monto": 21.033857046717173,
       "t_abre": 1797139235,
       "event_id": "1045598",
-      "ultimo": 0.9295,
+      "ultimo": 0.9299999999999999,
       "pregunta": "Russia military action against an EU country by December 31, 2026?"
      },
      "7667030": {
@@ -10370,7 +11265,7 @@
       "monto": 19.96528056087168,
       "t_abre": 1797143505,
       "event_id": "1463102",
-      "ultimo": 0.9755,
+      "ultimo": 0.9725,
       "pregunta": "Will Sheikh Hasina return to Bangladesh by December 17?",
       "categoria": "otros"
      },
@@ -10433,6 +11328,10 @@
      [
       1797213415,
       482.87
+     ],
+     [
+      1797237544,
+      482.82
      ]
     ],
     "muerto": null,
@@ -10447,7 +11346,7 @@
     ]
    },
    "azar60": {
-    "efectivo": 399.7061654310948,
+    "efectivo": 361.9997615063808,
     "posiciones": {
      "1105744": {
       "lado": "SI",
@@ -10456,7 +11355,7 @@
       "monto": 21.025000000000002,
       "t_abre": 1797139235,
       "event_id": "143443",
-      "ultimo": 0.9355,
+      "ultimo": 0.926,
       "pregunta": "Will Nicolás Maduro be the leader of Venezuela end of 2026?"
      },
      "6949180": {
@@ -10476,7 +11375,7 @@
       "monto": 20.052285640463367,
       "t_abre": 1797143505,
       "event_id": "500753",
-      "ultimo": 0.17,
+      "ultimo": 0.175,
       "pregunta": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
       "categoria": "otros"
      },
@@ -10489,6 +11388,28 @@
       "event_id": "85299",
       "ultimo": 0.5215000000000001,
       "pregunta": "AI bubble burst in 2026?",
+      "categoria": "otros"
+     },
+     "1393070": {
+      "lado": "SI",
+      "acciones": 938.0635865437845,
+      "entrada": 0.0205,
+      "monto": 19.230303524147583,
+      "t_abre": 1797237544,
+      "event_id": "89502",
+      "ultimo": 0.0005,
+      "pregunta": "Will Bitcoin reach $1,000,000 by December 31, 2026?",
+      "categoria": "cripto"
+     },
+     "7373957": {
+      "lado": "NO",
+      "acciones": 30.04243967571769,
+      "entrada": 0.615,
+      "monto": 18.47610040056638,
+      "t_abre": 1797237544,
+      "event_id": "1375815",
+      "ultimo": 0.595,
+      "pregunta": "Russia x Ukraine major prisoner exchange by December 15, 2026?",
       "categoria": "otros"
      }
     },
@@ -10539,31 +11460,27 @@
      [
       1797213415,
       478.03
+     ],
+     [
+      1797237544,
+      459.0
      ]
     ],
     "muerto": null,
-    "n_entradas": 5,
+    "n_entradas": 7,
     "operados": [
      "1105744",
+     "1393070",
      "2299954",
      "691340",
      "6949180",
+     "7373957",
      "7596125"
     ]
    },
    "azar61": {
-    "efectivo": 438.9848992848467,
+    "efectivo": 460.2222730222204,
     "posiciones": {
-     "7650745": {
-      "lado": "NO",
-      "acciones": 21.23737373737374,
-      "entrada": 0.99,
-      "monto": 21.025000000000002,
-      "t_abre": 1797139235,
-      "event_id": "1520951",
-      "ultimo": 0.9995,
-      "pregunta": "Will Bitcoin reach $62,000 December 7-13?"
-     },
      "2299954": {
       "lado": "NO",
       "acciones": 23.515761633882686,
@@ -10571,7 +11488,7 @@
       "monto": 20.105976196969696,
       "t_abre": 1797143505,
       "event_id": "500753",
-      "ultimo": 0.83,
+      "ultimo": 0.825,
       "pregunta": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
       "categoria": "otros"
      },
@@ -10600,6 +11517,19 @@
       "motivo": "resolucion",
       "t_abre": 1797149570,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7650745",
+      "pregunta": "Will Bitcoin reach $62,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 21.025000000000002,
+      "pnl": 0.21237373737373844,
+      "motivo": "resolucion",
+      "t_abre": 1797139235,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -10634,6 +11564,10 @@
      [
       1797213415,
       499.95
+     ],
+     [
+      1797237544,
+      499.84
      ]
     ],
     "muerto": null,
@@ -10646,7 +11580,7 @@
     ]
    },
    "azar62": {
-    "efectivo": 435.0631344231971,
+    "efectivo": 464.8365929962183,
     "posiciones": {
      "1105753": {
       "lado": "NO",
@@ -10657,27 +11591,6 @@
       "event_id": "143443",
       "ultimo": 0.9995,
       "pregunta": "Will Dan Caine be the leader of Venezuela end of 2026?"
-     },
-     "7650782": {
-      "lado": "NO",
-      "acciones": 21.246320249209266,
-      "entrada": 0.99,
-      "monto": 21.033857046717173,
-      "t_abre": 1797139235,
-      "event_id": "1520951",
-      "ultimo": 0.9985,
-      "pregunta": "Will Bitcoin dip to $40,000 December 7-13?"
-     },
-     "703258": {
-      "lado": "SI",
-      "acciones": 852.7138323811959,
-      "entrada": 0.0235,
-      "monto": 20.038775060958102,
-      "t_abre": 1797213415,
-      "event_id": "90178",
-      "ultimo": 0.0035,
-      "pregunta": "Will Jesus Christ return before 2027?",
-      "categoria": "otros"
      }
     },
     "cerradas": [
@@ -10706,6 +11619,32 @@
       "motivo": "resolucion",
       "t_abre": 1797189991,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7650782",
+      "pregunta": "Will Bitcoin dip to $40,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 21.033857046717173,
+      "pnl": 0.21246320249209205,
+      "motivo": "resolucion",
+      "t_abre": 1797139235,
+      "t_cierra": 1797237544
+     },
+     {
+      "mercado_id": "703258",
+      "pregunta": "Will Jesus Christ return before 2027?",
+      "lado": "SI",
+      "categoria": "otros",
+      "entrada": 0.0235,
+      "salida": 0.01,
+      "monto": 20.038775060958102,
+      "pnl": -11.511636737146143,
+      "motivo": "cortar_perdida",
+      "t_abre": 1797213415,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -10740,6 +11679,10 @@
      [
       1797213415,
       481.42
+     ],
+     [
+      1797237544,
+      487.0
      ]
     ],
     "muerto": null,
@@ -10753,7 +11696,7 @@
     ]
    },
    "azar63": {
-    "efectivo": 360.9874701742541,
+    "efectivo": 361.2299275196776,
     "posiciones": {
      "676741": {
       "lado": "NO",
@@ -10787,17 +11730,6 @@
       "pregunta": "Exact Score: Any Other Score?",
       "categoria": "deportes"
      },
-     "7650780": {
-      "lado": "NO",
-      "acciones": 18.679075637023523,
-      "entrada": 0.99,
-      "monto": 18.492284880653287,
-      "t_abre": 1797169174,
-      "event_id": "1520951",
-      "ultimo": 0.996,
-      "pregunta": "Will Bitcoin dip to $42,000 December 7-13?",
-      "categoria": "cripto"
-     },
      "7596119": {
       "lado": "NO",
       "acciones": 18.740145499765354,
@@ -10805,7 +11737,7 @@
       "monto": 18.5527440447677,
       "t_abre": 1797189991,
       "event_id": "7596119",
-      "ultimo": 0.9945,
+      "ultimo": 0.988,
       "pregunta": "Will Elon Musk post 240-259 tweets from December 8 to December 15, 2026?",
       "categoria": "otros"
      },
@@ -10819,6 +11751,17 @@
       "ultimo": 0.505,
       "pregunta": "Kk Cacak 94 vs. OKK Beograd",
       "categoria": "deportes"
+     },
+     "5673504": {
+      "lado": "SI",
+      "acciones": 167.60562083272774,
+      "entrada": 0.11,
+      "monto": 18.436618291600052,
+      "t_abre": 1797237544,
+      "event_id": "1185010",
+      "ultimo": 0.09,
+      "pregunta": "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?",
+      "categoria": "economia"
      }
     },
     "cerradas": [
@@ -10847,6 +11790,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797139235,
       "t_cierra": 1797143505
+     },
+     {
+      "mercado_id": "7650780",
+      "pregunta": "Will Bitcoin dip to $42,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 18.492284880653287,
+      "pnl": 0.186790756370236,
+      "motivo": "resolucion",
+      "t_abre": 1797169174,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -10881,13 +11837,18 @@
      [
       1797213415,
       458.67
+     ],
+     [
+      1797237544,
+      455.27
      ]
     ],
     "muerto": null,
-    "n_entradas": 8,
+    "n_entradas": 9,
     "operados": [
      "1469758",
      "2126461",
+     "5673504",
      "676741",
      "7596119",
      "7650780",
@@ -10897,7 +11858,7 @@
     ]
    },
    "azar64": {
-    "efectivo": 327.9962928767254,
+    "efectivo": 334.72738836172647,
     "posiciones": {
      "1731346": {
       "lado": "NO",
@@ -10916,7 +11877,7 @@
       "monto": 21.02678606313132,
       "t_abre": 1797139235,
       "event_id": "73130",
-      "ultimo": 0.018,
+      "ultimo": 0.02,
       "pregunta": "Will the U.S. invade Iran before 2027?"
      },
      "1469738": {
@@ -10951,17 +11912,6 @@
       "ultimo": 0.9995,
       "pregunta": "Will 5 Fed rate cuts happen in 2026?",
       "categoria": "economia"
-     },
-     "677396": {
-      "lado": "SI",
-      "acciones": 673.1095485001069,
-      "entrada": 0.026000000000000002,
-      "monto": 17.500848261002783,
-      "t_abre": 1797213415,
-      "event_id": "79222",
-      "ultimo": 0.006,
-      "pregunta": "Iran Nuke before 2027?",
-      "categoria": "otros"
      }
     },
     "cerradas": [
@@ -11016,6 +11966,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797189991,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "677396",
+      "pregunta": "Iran Nuke before 2027?",
+      "lado": "SI",
+      "categoria": "otros",
+      "entrada": 0.026000000000000002,
+      "salida": 0.01,
+      "monto": 17.500848261002783,
+      "pnl": -10.769752776001713,
+      "motivo": "cortar_perdida",
+      "t_abre": 1797213415,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -11050,6 +12013,10 @@
      [
       1797213415,
       421.88
+     ],
+     [
+      1797237544,
+      425.61
      ]
     ],
     "muerto": null,
@@ -11068,7 +12035,7 @@
     ]
    },
    "azar65": {
-    "efectivo": 388.0173077783739,
+    "efectivo": 407.81205865805134,
     "posiciones": {
      "1105753": {
       "lado": "NO",
@@ -11091,17 +12058,6 @@
       "pregunta": "Bab el-Mandeb Strait effectively closed by December 31?",
       "categoria": "otros"
      },
-     "7650813": {
-      "lado": "NO",
-      "acciones": 19.79475087967748,
-      "entrada": 0.99,
-      "monto": 19.596803370880703,
-      "t_abre": 1797143505,
-      "event_id": "1520953",
-      "ultimo": 0.9965,
-      "pregunta": "Will Ethereum dip to $1,200 December 7-13?",
-      "categoria": "cripto"
-     },
      "7668029": {
       "lado": "SI",
       "acciones": 72.59401570857347,
@@ -11120,7 +12076,7 @@
       "monto": 19.539631405729057,
       "t_abre": 1797149570,
       "event_id": "48802",
-      "ultimo": 0.013,
+      "ultimo": 0.0135,
       "pregunta": "US recession by end of 2026?",
       "categoria": "economia"
      }
@@ -11138,6 +12094,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797139235,
       "t_cierra": 1797143505
+     },
+     {
+      "mercado_id": "7650813",
+      "pregunta": "Will Ethereum dip to $1,200 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 19.596803370880703,
+      "pnl": 0.19794750879677636,
+      "motivo": "resolucion",
+      "t_abre": 1797143505,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -11172,6 +12141,10 @@
      [
       1797213415,
       472.58
+     ],
+     [
+      1797237544,
+      472.95
      ]
     ],
     "muerto": null,
@@ -11186,7 +12159,7 @@
     ]
    },
    "azar66": {
-    "efectivo": 417.7696743442252,
+    "efectivo": 426.98622137995716,
     "posiciones": {
      "3399468": {
       "lado": "NO",
@@ -11195,7 +12168,7 @@
       "monto": 21.95,
       "t_abre": 1797138516,
       "event_id": "711714",
-      "ultimo": 0.10499999999999998,
+      "ultimo": 0.07499999999999996,
       "pregunta": "Israel x Iran ceasefire continues through December 31?"
      },
      "6949180": {
@@ -11215,29 +12188,18 @@
       "monto": 20.93450915456948,
       "t_abre": 1797139235,
       "event_id": "89502",
-      "ultimo": 0.9,
+      "ultimo": 0.901,
       "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?"
      },
-     "7650765": {
+     "677396": {
       "lado": "NO",
-      "acciones": 20.184718688446452,
+      "acciones": 20.54446428060899,
       "entrada": 0.99,
-      "monto": 19.982871501561988,
-      "t_abre": 1797143505,
-      "event_id": "1520951",
-      "ultimo": 0.996,
-      "pregunta": "Will Bitcoin reach $52,000 December 7-13?",
-      "categoria": "cripto"
-     },
-     "6439059": {
-      "lado": "SI",
-      "acciones": 937.0847985088393,
-      "entrada": 0.0225,
-      "monto": 21.084407966448882,
-      "t_abre": 1797213415,
-      "event_id": "1285841",
-      "ultimo": 0.0025,
-      "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 260m?",
+      "monto": 20.339019637802902,
+      "t_abre": 1797237544,
+      "event_id": "79222",
+      "ultimo": 0.994,
+      "pregunta": "Iran Nuke before 2027?",
       "categoria": "otros"
      }
     },
@@ -11254,6 +12216,32 @@
       "motivo": "tomar_ganancia",
       "t_abre": 1797169174,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7650765",
+      "pregunta": "Will Bitcoin reach $52,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 19.982871501561988,
+      "pnl": 0.20184718688446424,
+      "motivo": "resolucion",
+      "t_abre": 1797143505,
+      "t_cierra": 1797237544
+     },
+     {
+      "mercado_id": "6439059",
+      "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 260m?",
+      "lado": "SI",
+      "categoria": "otros",
+      "entrada": 0.0225,
+      "salida": 0.01,
+      "monto": 21.084407966448882,
+      "pnl": -11.71355998136049,
+      "motivo": "cortar_perdida",
+      "t_abre": 1797213415,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -11288,13 +12276,18 @@
      [
       1797213415,
       505.75
+     ],
+     [
+      1797237544,
+      506.03
      ]
     ],
     "muerto": null,
-    "n_entradas": 6,
+    "n_entradas": 7,
     "operados": [
      "3399468",
      "6439059",
+     "677396",
      "6949180",
      "701503",
      "7442272",
@@ -11341,7 +12334,7 @@
       "monto": 18.84075488256677,
       "t_abre": 1797149570,
       "event_id": "1523642",
-      "ultimo": 0.025499999999999967,
+      "ultimo": 0.02200000000000002,
       "pregunta": "Will the price of Bitcoin be above $44,000 on December 14?",
       "categoria": "cripto"
      },
@@ -11430,6 +12423,10 @@
      [
       1797213415,
       480.21
+     ],
+     [
+      1797237544,
+      479.12
      ]
     ],
     "muerto": null,
@@ -11446,7 +12443,7 @@
     ]
    },
    "azar68": {
-    "efectivo": 434.9252433457296,
+    "efectivo": 414.44826456436306,
     "posiciones": {
      "1553591": {
       "lado": "NO",
@@ -11455,7 +12452,7 @@
       "monto": 21.025000000000002,
       "t_abre": 1797139235,
       "event_id": "259355",
-      "ultimo": 0.961,
+      "ultimo": 0.96,
       "pregunta": "Cuban regime falls by December 31, 2026?"
      },
      "700396": {
@@ -11476,7 +12473,7 @@
       "monto": 19.28760372715211,
       "t_abre": 1797143505,
       "event_id": "1448088",
-      "ultimo": 0.0465,
+      "ultimo": 0.0485,
       "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2026?",
       "categoria": "otros"
      },
@@ -11489,6 +12486,17 @@
       "event_id": "500753",
       "ultimo": 0.9915,
       "pregunta": "Will Anthropic's valuation hit (HIGH) $3.0T by December 31?",
+      "categoria": "otros"
+     },
+     "7366995": {
+      "lado": "SI",
+      "acciones": 431.0942901340323,
+      "entrada": 0.0475,
+      "monto": 20.476978781366533,
+      "t_abre": 1797237544,
+      "event_id": "1463102",
+      "ultimo": 0.0275,
+      "pregunta": "Will Sheikh Hasina return to Bangladesh by December 17?",
       "categoria": "otros"
      }
     },
@@ -11552,16 +12560,21 @@
      [
       1797213415,
       508.81
+     ],
+     [
+      1797237544,
+      500.76
      ]
     ],
     "muerto": null,
-    "n_entradas": 6,
+    "n_entradas": 7,
     "operados": [
      "1553591",
      "2299952",
      "676746",
      "700396",
      "7287077",
+     "7366995",
      "7770284"
     ]
    },
@@ -11575,7 +12588,7 @@
       "monto": 21.025000000000002,
       "t_abre": 1797139235,
       "event_id": "1520951",
-      "ultimo": 0.9505,
+      "ultimo": 0.9845,
       "pregunta": "Will Bitcoin reach $50,000 December 7-13?"
      },
      "616902": {
@@ -11650,6 +12663,10 @@
      [
       1797213415,
       505.4
+     ],
+     [
+      1797237544,
+      506.18
      ]
     ],
     "muerto": null,
@@ -11662,7 +12679,7 @@
     ]
    },
    "azar70": {
-    "efectivo": 372.78383257133686,
+    "efectivo": 372.9752789843146,
     "posiciones": {
      "1090496": {
       "lado": "SI",
@@ -11693,7 +12710,7 @@
       "monto": 19.741262235435066,
       "t_abre": 1797189991,
       "event_id": "500753",
-      "ultimo": 0.83,
+      "ultimo": 0.825,
       "pregunta": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
       "categoria": "otros"
      },
@@ -11719,16 +12736,16 @@
       "pregunta": "Will Bitcoin reach $150,000 by December 31, 2026?",
       "categoria": "cripto"
      },
-     "7650780": {
-      "lado": "NO",
-      "acciones": 19.454324957582223,
-      "entrada": 0.99,
-      "monto": 19.2597817080064,
-      "t_abre": 1797213415,
-      "event_id": "1520951",
-      "ultimo": 0.996,
-      "pregunta": "Will Bitcoin dip to $42,000 December 7-13?",
-      "categoria": "cripto"
+     "1361061": {
+      "lado": "SI",
+      "acciones": 159.85791323323187,
+      "entrada": 0.12050000000000001,
+      "monto": 19.26287854460444,
+      "t_abre": 1797237544,
+      "event_id": "203716",
+      "ultimo": 0.1005,
+      "pregunta": "Will Minnesota Vikings win the 2027 NFL NFC Championship?",
+      "categoria": "deportes"
      }
     },
     "cerradas": [
@@ -11744,6 +12761,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797189991,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7650780",
+      "pregunta": "Will Bitcoin dip to $42,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 19.2597817080064,
+      "pnl": 0.19454324957582259,
+      "motivo": "resolucion",
+      "t_abre": 1797213415,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -11778,12 +12808,17 @@
      [
       1797213415,
       479.22
+     ],
+     [
+      1797237544,
+      475.98
      ]
     ],
     "muerto": null,
-    "n_entradas": 7,
+    "n_entradas": 8,
     "operados": [
      "1090496",
+     "1361061",
      "1796138",
      "2299954",
      "676740",
@@ -11812,7 +12847,7 @@
       "monto": 19.036392626220614,
       "t_abre": 1797149570,
       "event_id": "634802",
-      "ultimo": 0.76,
+      "ultimo": 0.785,
       "pregunta": "Iran full airspace closure by December 31?",
       "categoria": "otros"
      },
@@ -11845,7 +12880,7 @@
       "monto": 18.354233541036116,
       "t_abre": 1797169174,
       "event_id": "79041",
-      "ultimo": 0.9915,
+      "ultimo": 0.9925,
       "pregunta": "Will NVIDIA be the largest company in the world by market cap on December 31?",
       "categoria": "otros"
      },
@@ -11934,6 +12969,10 @@
      [
       1797213415,
       461.55
+     ],
+     [
+      1797237544,
+      462.21
      ]
     ],
     "muerto": null,
@@ -11951,7 +12990,7 @@
     ]
    },
    "azar72": {
-    "efectivo": 357.2378922339648,
+    "efectivo": 357.11252982026315,
     "posiciones": {
      "677396": {
       "lado": "NO",
@@ -11970,7 +13009,7 @@
       "monto": 21.027796962121215,
       "t_abre": 1797139235,
       "event_id": "143443",
-      "ultimo": 0.0645,
+      "ultimo": 0.07399999999999995,
       "pregunta": "Will Nicolás Maduro be the leader of Venezuela end of 2026?"
      },
      "7668029": {
@@ -11993,17 +13032,6 @@
       "ultimo": 0.495,
       "pregunta": "Kk Cacak 94 vs. OKK Beograd"
      },
-     "7650817": {
-      "lado": "NO",
-      "acciones": 18.9651008535351,
-      "entrada": 0.99,
-      "monto": 18.77544984499975,
-      "t_abre": 1797143505,
-      "event_id": "1520953",
-      "ultimo": 0.9975,
-      "pregunta": "Will Ethereum dip to $1,000 December 7-13?",
-      "categoria": "cripto"
-     },
      "1163699": {
       "lado": "NO",
       "acciones": 19.127267534963444,
@@ -12013,6 +13041,17 @@
       "event_id": "158505",
       "ultimo": 0.9945,
       "pregunta": "Clarity Act (H.R.3633) signed into law in 2026?",
+      "categoria": "otros"
+     },
+     "1107582": {
+      "lado": "NO",
+      "acciones": 20.582709722088143,
+      "entrada": 0.9275,
+      "monto": 19.090463267236753,
+      "t_abre": 1797237544,
+      "event_id": "143669",
+      "ultimo": 0.9075,
+      "pregunta": "US strike on Cuba by December 31?",
       "categoria": "otros"
      }
     },
@@ -12042,6 +13081,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797143505,
       "t_cierra": 1797149570
+     },
+     {
+      "mercado_id": "7650817",
+      "pregunta": "Will Ethereum dip to $1,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 18.77544984499975,
+      "pnl": 0.18965100853534977,
+      "motivo": "resolucion",
+      "t_abre": 1797143505,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -12076,12 +13128,17 @@
      [
       1797213415,
       472.03
+     ],
+     [
+      1797237544,
+      474.48
      ]
     ],
     "muerto": null,
-    "n_entradas": 8,
+    "n_entradas": 9,
     "operados": [
      "1105744",
+     "1107582",
      "1163699",
      "1343220",
      "616913",
@@ -12092,7 +13149,7 @@
     ]
    },
    "azar73": {
-    "efectivo": 378.56468206106433,
+    "efectivo": 405.85409472604874,
     "posiciones": {
      "1163699": {
       "lado": "NO",
@@ -12111,7 +13168,7 @@
       "monto": 21.0281256104798,
       "t_abre": 1797139235,
       "event_id": "500753",
-      "ultimo": 0.17,
+      "ultimo": 0.175,
       "pregunta": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?"
      },
      "3215014": {
@@ -12142,23 +13199,26 @@
       "monto": 19.507573364079192,
       "t_abre": 1797169174,
       "event_id": "34044",
-      "ultimo": 0.997,
+      "ultimo": 0.9965,
       "pregunta": "Will China invade Taiwan by end of 2026?",
       "categoria": "politica"
-     },
-     "7442272": {
-      "lado": "NO",
-      "acciones": 27.289412664984383,
-      "entrada": 0.7150000000000001,
-      "monto": 19.511930055463836,
-      "t_abre": 1797169174,
-      "event_id": "1477089",
-      "ultimo": 0.28500000000000003,
-      "pregunta": "Clippers vs. Spurs",
-      "categoria": "deportes"
      }
     },
-    "cerradas": [],
+    "cerradas": [
+     {
+      "mercado_id": "7442272",
+      "pregunta": "Clippers vs. Spurs",
+      "lado": "NO",
+      "categoria": "deportes",
+      "entrada": 0.7150000000000001,
+      "salida": 1.0,
+      "monto": 19.511930055463836,
+      "pnl": 7.777482609520547,
+      "motivo": "resolucion",
+      "t_abre": 1797169174,
+      "t_cierra": 1797237544
+     }
+    ],
     "curva": [
      [
       1797138516,
@@ -12191,6 +13251,10 @@
      [
       1797213415,
       471.5
+     ],
+     [
+      1797237544,
+      491.52
      ]
     ],
     "muerto": null,
@@ -12224,7 +13288,7 @@
       "monto": 20.086818289714614,
       "t_abre": 1797143505,
       "event_id": "153719",
-      "ultimo": 0.0155,
+      "ultimo": 0.014,
       "pregunta": "Will Satoshi move any Bitcoin in 2026?",
       "categoria": "cripto"
      },
@@ -12235,7 +13299,7 @@
       "monto": 19.59743035320157,
       "t_abre": 1797143505,
       "event_id": "86832",
-      "ultimo": 0.0685,
+      "ultimo": 0.069,
       "pregunta": "Will Viking Therapeutics be acquired before 2027?",
       "categoria": "otros"
      },
@@ -12257,7 +13321,7 @@
       "monto": 19.627521602198296,
       "t_abre": 1797213415,
       "event_id": "7366995",
-      "ultimo": 0.0245,
+      "ultimo": 0.0275,
       "pregunta": "Will Sheikh Hasina return to Bangladesh by December 17?",
       "categoria": "otros"
      }
@@ -12309,6 +13373,10 @@
      [
       1797213415,
       479.43
+     ],
+     [
+      1797237544,
+      479.94
      ]
     ],
     "muerto": null,
@@ -12323,18 +13391,8 @@
     ]
    },
    "azar75": {
-    "efectivo": 378.14116005713936,
+    "efectivo": 398.4089270403239,
     "posiciones": {
-     "7650815": {
-      "lado": "NO",
-      "acciones": 20.267766983184533,
-      "entrada": 0.99,
-      "monto": 20.065089313352686,
-      "t_abre": 1797139235,
-      "event_id": "1520953",
-      "ultimo": 0.998,
-      "pregunta": "Will Ethereum dip to $1,100 December 7-13?"
-     },
      "7668115": {
       "lado": "NO",
       "acciones": 24.606521902712153,
@@ -12425,6 +13483,19 @@
       "motivo": "resolucion",
       "t_abre": 1797189991,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7650815",
+      "pregunta": "Will Ethereum dip to $1,100 December 7-13?",
+      "lado": "NO",
+      "categoria": "",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 20.065089313352686,
+      "pnl": 0.20267766983184643,
+      "motivo": "resolucion",
+      "t_abre": 1797139235,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -12459,6 +13530,10 @@
      [
       1797213415,
       417.68
+     ],
+     [
+      1797237544,
+      417.73
      ]
     ],
     "muerto": null,
@@ -12475,7 +13550,7 @@
     ]
    },
    "azar76": {
-    "efectivo": 416.8614657610244,
+    "efectivo": 398.61212996568736,
     "posiciones": {
      "2696747": {
       "lado": "NO",
@@ -12498,6 +13573,17 @@
       "ultimo": 0.9965,
       "pregunta": "Bank of Japan increases interest rates by 25 bps after the December 2026 meeting?",
       "categoria": "economia"
+     },
+     "676740": {
+      "lado": "NO",
+      "acciones": 18.433672520542505,
+      "entrada": 0.99,
+      "monto": 18.24933579533708,
+      "t_abre": 1797237544,
+      "event_id": "79041",
+      "ultimo": 0.9995,
+      "pregunta": "Will Microsoft be the largest company in the world by market cap on December 31?",
+      "categoria": "otros"
      }
     },
     "cerradas": [
@@ -12586,21 +13672,26 @@
      [
       1797213415,
       453.96
+     ],
+     [
+      1797237544,
+      454.14
      ]
     ],
     "muerto": null,
-    "n_entradas": 6,
+    "n_entradas": 7,
     "operados": [
      "1345724",
      "2696747",
      "4713375",
      "666861",
+     "676740",
      "703257",
      "7650788"
     ]
    },
    "azar77": {
-    "efectivo": 395.1064770622566,
+    "efectivo": 414.17902182216756,
     "posiciones": {
      "4713962": {
       "lado": "SI",
@@ -12609,20 +13700,9 @@
       "monto": 20.1,
       "t_abre": 1797143505,
       "event_id": "1045598",
-      "ultimo": 0.0705,
+      "ultimo": 0.07,
       "pregunta": "Russia military action against an EU country by December 31, 2026?",
       "categoria": "otros"
-     },
-     "7650815": {
-      "lado": "NO",
-      "acciones": 19.072544759910976,
-      "entrada": 0.99,
-      "monto": 18.881819312311865,
-      "t_abre": 1797143505,
-      "event_id": "1520953",
-      "ultimo": 0.998,
-      "pregunta": "Will Ethereum dip to $1,100 December 7-13?",
-      "categoria": "cripto"
      },
      "3215013": {
       "lado": "SI",
@@ -12642,7 +13722,7 @@
       "monto": 18.868215652533888,
       "t_abre": 1797213415,
       "event_id": "89519",
-      "ultimo": 0.0365,
+      "ultimo": 0.0355,
       "pregunta": "Will Ethereum dip to $800 by December 31, 2026?",
       "categoria": "cripto"
      }
@@ -12699,6 +13779,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797189991,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7650815",
+      "pregunta": "Will Ethereum dip to $1,100 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 18.881819312311865,
+      "pnl": 0.19072544759911025,
+      "motivo": "resolucion",
+      "t_abre": 1797143505,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -12733,6 +13826,10 @@
      [
       1797213415,
       462.68
+     ],
+     [
+      1797237544,
+      462.26
      ]
     ],
     "muerto": null,
@@ -12749,7 +13846,7 @@
     ]
    },
    "azar78": {
-    "efectivo": 371.98999340034504,
+    "efectivo": 393.5119595064577,
     "posiciones": {
      "678408": {
       "lado": "NO",
@@ -12760,16 +13857,6 @@
       "event_id": "79831",
       "ultimo": 0.9995,
       "pregunta": "Will Wuthering Heights be the top grossing movie of 2026?"
-     },
-     "7650745": {
-      "lado": "NO",
-      "acciones": 20.71013862553354,
-      "entrada": 0.99,
-      "monto": 20.503037239278203,
-      "t_abre": 1797139235,
-      "event_id": "1520951",
-      "ultimo": 0.9995,
-      "pregunta": "Will Bitcoin reach $62,000 December 7-13?"
      },
      "1105754": {
       "lado": "NO",
@@ -12793,16 +13880,16 @@
       "pregunta": "Will Bitcoin reach $90,000 by December 31, 2026?",
       "categoria": "cripto"
      },
-     "7650807": {
-      "lado": "NO",
-      "acciones": 19.81372437251926,
-      "entrada": 0.99,
-      "monto": 19.61558712879407,
-      "t_abre": 1797143505,
-      "event_id": "1520953",
-      "ultimo": 0.9955,
-      "pregunta": "Will Ethereum reach $1,600 December 7-13?",
-      "categoria": "cripto"
+     "4570987": {
+      "lado": "SI",
+      "acciones": 612.9644158690368,
+      "entrada": 0.031,
+      "monto": 19.001896891940138,
+      "t_abre": 1797237544,
+      "event_id": "1025328",
+      "ultimo": 0.011,
+      "pregunta": "Will the Bank of Russia announce a 25 bps decrease at the December 2026 meeting?",
+      "categoria": "economia"
      }
     },
     "cerradas": [
@@ -12830,6 +13917,32 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797169174,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7650745",
+      "pregunta": "Will Bitcoin reach $62,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 20.503037239278203,
+      "pnl": 0.20710138625533503,
+      "motivo": "resolucion",
+      "t_abre": 1797139235,
+      "t_cierra": 1797237544
+     },
+     {
+      "mercado_id": "7650807",
+      "pregunta": "Will Ethereum reach $1,600 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 19.61558712879407,
+      "pnl": 0.19813724372519204,
+      "motivo": "resolucion",
+      "t_abre": 1797143505,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -12864,14 +13977,19 @@
      [
       1797213415,
       472.58
+     ],
+     [
+      1797237544,
+      460.42
      ]
     ],
     "muerto": null,
-    "n_entradas": 7,
+    "n_entradas": 8,
     "operados": [
      "1105754",
      "1105755",
      "1345531",
+     "4570987",
      "665224",
      "678408",
      "7650745",
@@ -12898,7 +14016,7 @@
       "monto": 20.632128053953572,
       "t_abre": 1797139235,
       "event_id": "699735",
-      "ultimo": 0.9465,
+      "ultimo": 0.9455,
       "pregunta": "US announces end of Iranian blockade by December 31, 2026?"
      },
      "4570946": {
@@ -12918,7 +14036,7 @@
       "monto": 20.62132709492788,
       "t_abre": 1797139235,
       "event_id": "1185010",
-      "ultimo": 0.89,
+      "ultimo": 0.9,
       "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?"
      },
      "2299954": {
@@ -12928,7 +14046,7 @@
       "monto": 19.140307902363055,
       "t_abre": 1797143505,
       "event_id": "500753",
-      "ultimo": 0.17,
+      "ultimo": 0.175,
       "pregunta": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
       "categoria": "otros"
      }
@@ -12993,6 +14111,10 @@
      [
       1797213415,
       466.61
+     ],
+     [
+      1797237544,
+      467.33
      ]
     ],
     "muerto": null,
@@ -13028,7 +14150,7 @@
       "monto": 19.99625969970909,
       "t_abre": 1797149570,
       "event_id": "89502",
-      "ultimo": 0.0225,
+      "ultimo": 0.0285,
       "pregunta": "Will Bitcoin dip to $25,000 by December 31, 2026?",
       "categoria": "cripto"
      },
@@ -13061,7 +14183,7 @@
       "monto": 20.1813870463538,
       "t_abre": 1797213415,
       "event_id": "91942",
-      "ultimo": 0.6595,
+      "ultimo": 0.6585,
       "pregunta": "Will there be at least 10000 measles cases in the U.S. in 2026?",
       "categoria": "otros"
      }
@@ -13113,6 +14235,10 @@
      [
       1797213415,
       501.43
+     ],
+     [
+      1797237544,
+      504.56
      ]
     ],
     "muerto": null,
@@ -13147,7 +14273,7 @@
       "monto": 19.003018444495606,
       "t_abre": 1797143505,
       "event_id": "1509647",
-      "ultimo": 0.9945,
+      "ultimo": 0.988,
       "pregunta": "Will Elon Musk post 240-259 tweets from December 8 to December 15, 2026?",
       "categoria": "otros"
      },
@@ -13158,7 +14284,7 @@
       "monto": 18.998388618183675,
       "t_abre": 1797143505,
       "event_id": "1525205",
-      "ultimo": 0.795,
+      "ultimo": 0.785,
       "pregunta": "Exact Score: Any Other Score?",
       "categoria": "deportes"
      }
@@ -13249,6 +14375,10 @@
      [
       1797213415,
       445.54
+     ],
+     [
+      1797237544,
+      445.18
      ]
     ],
     "muerto": null,
@@ -13264,7 +14394,7 @@
     ]
    },
    "azar82": {
-    "efectivo": 375.9676667681478,
+    "efectivo": 359.14739114184005,
     "posiciones": {
      "676741": {
       "lado": "NO",
@@ -13297,6 +14427,17 @@
       "ultimo": 0.996,
       "pregunta": "Will Alberta join the US? ",
       "categoria": "otros"
+     },
+     "560317": {
+      "lado": "SI",
+      "acciones": 646.9336779349134,
+      "entrada": 0.026000000000000002,
+      "monto": 16.820275626307748,
+      "t_abre": 1797237544,
+      "event_id": "31195",
+      "ultimo": 0.006,
+      "pregunta": "Putin out as President of Russia by December 31, 2026?",
+      "categoria": "politica"
      }
     },
     "cerradas": [
@@ -13411,14 +14552,19 @@
      [
       1797213415,
       418.41
+     ],
+     [
+      1797237544,
+      405.48
      ]
     ],
     "muerto": null,
-    "n_entradas": 9,
+    "n_entradas": 10,
     "operados": [
      "1105755",
      "1343219",
      "1345724",
+     "560317",
      "616902",
      "676741",
      "678407",
@@ -13428,7 +14574,7 @@
     ]
    },
    "azar83": {
-    "efectivo": 405.0762140194492,
+    "efectivo": 427.3286173367731,
     "posiciones": {
      "1090496": {
       "lado": "NO",
@@ -13447,7 +14593,7 @@
       "monto": 21.006984691798273,
       "t_abre": 1797139235,
       "event_id": "143443",
-      "ultimo": 0.0645,
+      "ultimo": 0.07399999999999995,
       "pregunta": "Will Nicolás Maduro be the leader of Venezuela end of 2026?"
      },
      "1107582": {
@@ -13457,7 +14603,7 @@
       "monto": 20.758155478758802,
       "t_abre": 1797139235,
       "event_id": "143669",
-      "ultimo": 0.907,
+      "ultimo": 0.9075,
       "pregunta": "US strike on Cuba by December 31?"
      },
      "676746": {
@@ -13469,16 +14615,6 @@
       "event_id": "79041",
       "ultimo": 0.9995,
       "pregunta": "Will SpaceX be the largest company in the world by market cap on December 31?"
-     },
-     "7650809": {
-      "lado": "NO",
-      "acciones": 22.252403317323886,
-      "entrada": 0.899,
-      "monto": 20.004910582274174,
-      "t_abre": 1797139235,
-      "event_id": "1520953",
-      "ultimo": 0.9855,
-      "pregunta": "Will Ethereum dip to $1,400 December 7-13?"
      }
     },
     "cerradas": [
@@ -13520,6 +14656,19 @@
       "motivo": "resolucion",
       "t_abre": 1797169174,
       "t_cierra": 1797189991
+     },
+     {
+      "mercado_id": "7650809",
+      "pregunta": "Will Ethereum dip to $1,400 December 7-13?",
+      "lado": "NO",
+      "categoria": "",
+      "entrada": 0.899,
+      "salida": 1.0,
+      "monto": 20.004910582274174,
+      "pnl": 2.247492735049711,
+      "motivo": "resolucion",
+      "t_abre": 1797139235,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -13554,6 +14703,10 @@
      [
       1797213415,
       507.67
+     ],
+     [
+      1797237544,
+      510.81
      ]
     ],
     "muerto": null,
@@ -13570,7 +14723,7 @@
     ]
    },
    "azar84": {
-    "efectivo": 360.78716473626065,
+    "efectivo": 342.46916831340684,
     "posiciones": {
      "1393068": {
       "lado": "NO",
@@ -13590,7 +14743,7 @@
       "monto": 19.137208624074756,
       "t_abre": 1797149570,
       "event_id": "634802",
-      "ultimo": 0.76,
+      "ultimo": 0.785,
       "pregunta": "Iran full airspace closure by December 31?",
       "categoria": "otros"
      },
@@ -13601,7 +14754,7 @@
       "monto": 18.49125455423076,
       "t_abre": 1797169174,
       "event_id": "259355",
-      "ultimo": 0.961,
+      "ultimo": 0.96,
       "pregunta": "Cuban regime falls by December 31, 2026?",
       "categoria": "otros"
      },
@@ -13626,6 +14779,17 @@
       "ultimo": 0.992,
       "pregunta": "US-Iran Final Nuclear Deal by December 31, 2026?",
       "categoria": "otros"
+     },
+     "1107878": {
+      "lado": "NO",
+      "acciones": 18.625314105596118,
+      "entrada": 0.9835,
+      "monto": 18.31799642285378,
+      "t_abre": 1797237544,
+      "event_id": "143691",
+      "ultimo": 0.9635,
+      "pregunta": "Will the U.S. invade Cuba in 2026?",
+      "categoria": "politica"
      }
     },
     "cerradas": [
@@ -13714,12 +14878,17 @@
      [
       1797213415,
       455.04
+     ],
+     [
+      1797237544,
+      455.3
      ]
     ],
     "muerto": null,
-    "n_entradas": 9,
+    "n_entradas": 10,
     "operados": [
      "1057916",
+     "1107878",
      "1393068",
      "1553591",
      "2154920",
@@ -13731,18 +14900,8 @@
     ]
    },
    "azar85": {
-    "efectivo": 408.78856507043156,
+    "efectivo": 429.2659119434167,
     "posiciones": {
-     "7650785": {
-      "lado": "NO",
-      "acciones": 20.477346872985173,
-      "entrada": 0.99,
-      "monto": 20.272573404255322,
-      "t_abre": 1797139235,
-      "event_id": "1520951",
-      "ultimo": 0.9995,
-      "pregunta": "Will Bitcoin dip to $38,000 December 7-13?"
-     },
      "3215014": {
       "lado": "NO",
       "acciones": 19.818818810312997,
@@ -13772,7 +14931,7 @@
       "monto": 19.621400582822126,
       "t_abre": 1797189991,
       "event_id": "1193553",
-      "ultimo": 0.13,
+      "ultimo": 0.10499999999999998,
       "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
       "categoria": "economia"
      }
@@ -13790,6 +14949,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797139235,
       "t_cierra": 1797143505
+     },
+     {
+      "mercado_id": "7650785",
+      "pregunta": "Will Bitcoin dip to $38,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 20.272573404255322,
+      "pnl": 0.2047734687298508,
+      "motivo": "resolucion",
+      "t_abre": 1797139235,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -13824,6 +14996,10 @@
      [
       1797213415,
       484.99
+     ],
+     [
+      1797237544,
+      481.84
      ]
     ],
     "muerto": null,
@@ -13837,7 +15013,7 @@
     ]
    },
    "azar86": {
-    "efectivo": 377.8200540235012,
+    "efectivo": 395.9221994195504,
     "posiciones": {
      "4713376": {
       "lado": "NO",
@@ -13846,7 +15022,7 @@
       "monto": 20.382017272727275,
       "t_abre": 1797139235,
       "event_id": "1045438",
-      "ultimo": 0.9985,
+      "ultimo": 0.9975,
       "pregunta": "Bank of Japan increases interest rates by 50+ bps after the December 2026 meeting?"
      },
      "678747": {
@@ -13867,20 +15043,9 @@
       "monto": 17.937419631788117,
       "t_abre": 1797169174,
       "event_id": "1193553",
-      "ultimo": 0.87,
+      "ultimo": 0.895,
       "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
       "categoria": "economia"
-     },
-     "7650745": {
-      "lado": "NO",
-      "acciones": 18.10214539604922,
-      "entrada": 0.99,
-      "monto": 17.921123942088727,
-      "t_abre": 1797169174,
-      "event_id": "1520951",
-      "ultimo": 0.9995,
-      "pregunta": "Will Bitcoin reach $62,000 December 7-13?",
-      "categoria": "cripto"
      }
     },
     "cerradas": [
@@ -13935,6 +15100,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797149570,
       "t_cierra": 1797169174
+     },
+     {
+      "mercado_id": "7650745",
+      "pregunta": "Will Bitcoin reach $62,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 17.921123942088727,
+      "pnl": 0.18102145396049352,
+      "motivo": "resolucion",
+      "t_abre": 1797169174,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -13969,6 +15147,10 @@
      [
       1797213415,
       446.07
+     ],
+     [
+      1797237544,
+      446.57
      ]
     ],
     "muerto": null,
@@ -14047,7 +15229,7 @@
       "monto": 18.89155377122971,
       "t_abre": 1797213415,
       "event_id": "255195",
-      "ultimo": 0.9825,
+      "ultimo": 0.9855,
       "pregunta": "Iran leadership change by December 31, 2026?",
       "categoria": "otros"
      }
@@ -14112,6 +15294,10 @@
      [
       1797213415,
       469.8
+     ],
+     [
+      1797237544,
+      469.85
      ]
     ],
     "muerto": null,
@@ -14147,7 +15333,7 @@
       "monto": 19.998791289281666,
       "t_abre": 1797139235,
       "event_id": "1519457",
-      "ultimo": 0.135,
+      "ultimo": 0.155,
       "pregunta": "Exact Score: Any Other Score?"
      },
      "1393068": {
@@ -14168,7 +15354,7 @@
       "monto": 19.138091199773175,
       "t_abre": 1797143505,
       "event_id": "1045598",
-      "ultimo": 0.0705,
+      "ultimo": 0.07,
       "pregunta": "Russia military action against an EU country by December 31, 2026?",
       "categoria": "otros"
      },
@@ -14257,6 +15443,10 @@
      [
       1797213415,
       450.19
+     ],
+     [
+      1797237544,
+      451.88
      ]
     ],
     "muerto": null,
@@ -14273,7 +15463,7 @@
     ]
    },
    "azar89": {
-    "efectivo": 346.07934856222477,
+    "efectivo": 329.1916543415141,
     "posiciones": {
      "676741": {
       "lado": "NO",
@@ -14327,6 +15517,17 @@
       "event_id": "1373158",
       "ultimo": 0.43000000000000005,
       "pregunta": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
+      "categoria": "otros"
+     },
+     "4570948": {
+      "lado": "SI",
+      "acciones": 823.7899619858878,
+      "entrada": 0.0205,
+      "monto": 16.8876942207107,
+      "t_abre": 1797237544,
+      "event_id": "1025305",
+      "ultimo": 0.0005,
+      "pregunta": "Will the ECB announce a 50+ bps increase at the December 2026 meeting?",
       "categoria": "otros"
      }
     },
@@ -14429,15 +15630,20 @@
      [
       1797213415,
       420.09
+     ],
+     [
+      1797237544,
+      403.62
      ]
     ],
     "muerto": null,
-    "n_entradas": 10,
+    "n_entradas": 11,
     "operados": [
      "1343220",
      "1393068",
      "1469758",
      "2264328",
+     "4570948",
      "5673504",
      "6367369",
      "676741",
@@ -14447,7 +15653,7 @@
     ]
    },
    "azar90": {
-    "efectivo": 412.70107017910016,
+    "efectivo": 412.88497071085544,
     "posiciones": {
      "7667857": {
       "lado": "SI",
@@ -14456,7 +15662,7 @@
       "monto": 20.069793644859814,
       "t_abre": 1797143505,
       "event_id": "1525205",
-      "ultimo": 0.205,
+      "ultimo": 0.215,
       "pregunta": "Exact Score: Any Other Score?",
       "categoria": "deportes"
      },
@@ -14467,20 +15673,20 @@
       "monto": 18.773911918162902,
       "t_abre": 1797213415,
       "event_id": "79831",
-      "ultimo": 0.496,
+      "ultimo": 0.472,
       "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
       "categoria": "otros"
      },
-     "7650765": {
-      "lado": "NO",
-      "acciones": 18.93399953917049,
-      "entrada": 0.99,
-      "monto": 18.744659543778784,
-      "t_abre": 1797213415,
-      "event_id": "1520951",
-      "ultimo": 0.996,
-      "pregunta": "Will Bitcoin reach $52,000 December 7-13?",
-      "categoria": "cripto"
+     "616906": {
+      "lado": "SI",
+      "acciones": 914.6389759714723,
+      "entrada": 0.0205,
+      "monto": 18.750099007415184,
+      "t_abre": 1797237544,
+      "event_id": "51456",
+      "ultimo": 0.0005,
+      "pregunta": "Will 4 Fed rate cuts happen in 2026?",
+      "categoria": "economia"
      }
     },
     "cerradas": [
@@ -14522,6 +15728,19 @@
       "motivo": "resolucion",
       "t_abre": 1797143505,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7650765",
+      "pregunta": "Will Bitcoin reach $52,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 18.744659543778784,
+      "pnl": 0.18933999539170543,
+      "motivo": "resolucion",
+      "t_abre": 1797213415,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -14556,12 +15775,17 @@
      [
       1797213415,
       466.4
+     ],
+     [
+      1797237544,
+      448.13
      ]
     ],
     "muerto": null,
-    "n_entradas": 6,
+    "n_entradas": 7,
     "operados": [
      "1105754",
+     "616906",
      "678416",
      "7507140",
      "7638294",
@@ -14570,7 +15794,7 @@
     ]
    },
    "azar91": {
-    "efectivo": 382.07529071726833,
+    "efectivo": 391.1967937892301,
     "posiciones": {
      "1469737": {
       "lado": "NO",
@@ -14579,7 +15803,7 @@
       "monto": 20.162462195121954,
       "t_abre": 1797139235,
       "event_id": "237598",
-      "ultimo": 0.018000000000000016,
+      "ultimo": 0.014000000000000012,
       "pregunta": "Will Mojtaba Khamenei be head of state in Iran end of 2026?"
      },
      "4970927": {
@@ -14612,17 +15836,6 @@
       "ultimo": 0.215,
       "pregunta": "Exact Score: Any Other Score?",
       "categoria": "deportes"
-     },
-     "1105753": {
-      "lado": "SI",
-      "acciones": 912.1503071961781,
-      "entrada": 0.0205,
-      "monto": 18.69908129752165,
-      "t_abre": 1797213415,
-      "event_id": "143443",
-      "ultimo": 0.0005,
-      "pregunta": "Will Dan Caine be the leader of Venezuela end of 2026?",
-      "categoria": "otros"
      }
     },
     "cerradas": [
@@ -14651,6 +15864,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797143505,
       "t_cierra": 1797149570
+     },
+     {
+      "mercado_id": "1105753",
+      "pregunta": "Will Dan Caine be the leader of Venezuela end of 2026?",
+      "lado": "SI",
+      "categoria": "otros",
+      "entrada": 0.0205,
+      "salida": 0.01,
+      "monto": 18.69908129752165,
+      "pnl": -9.57757822555987,
+      "motivo": "cortar_perdida",
+      "t_abre": 1797213415,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -14685,6 +15911,10 @@
      [
       1797213415,
       446.91
+     ],
+     [
+      1797237544,
+      453.48
      ]
     ],
     "muerto": null,
@@ -14745,17 +15975,6 @@
       "pregunta": "Opensea FDV above $500M one day after launch?",
       "categoria": "otros"
      },
-     "7650753": {
-      "lado": "SI",
-      "acciones": 908.1273423892253,
-      "entrada": 0.021,
-      "monto": 19.070674190173733,
-      "t_abre": 1797213415,
-      "event_id": "1520951",
-      "ultimo": 0.001,
-      "pregunta": "Will Bitcoin reach $58,000 December 7-13?",
-      "categoria": "cripto"
-     },
      "7762431": {
       "lado": "SI",
       "acciones": 34.93436153693866,
@@ -14768,7 +15987,21 @@
       "categoria": "deportes"
      }
     },
-    "cerradas": [],
+    "cerradas": [
+     {
+      "mercado_id": "7650753",
+      "pregunta": "Will Bitcoin reach $58,000 December 7-13?",
+      "lado": "SI",
+      "categoria": "cripto",
+      "entrada": 0.021,
+      "salida": 0.0,
+      "monto": 19.070674190173733,
+      "pnl": -19.070674190173733,
+      "motivo": "resolucion",
+      "t_abre": 1797213415,
+      "t_cierra": 1797237544
+     }
+    ],
     "curva": [
      [
       1797138516,
@@ -14801,6 +16034,10 @@
      [
       1797213415,
       455.53
+     ],
+     [
+      1797237544,
+      454.63
      ]
     ],
     "muerto": null,
@@ -14815,7 +16052,7 @@
     ]
    },
    "azar93": {
-    "efectivo": 345.3612730734202,
+    "efectivo": 363.8122742133195,
     "posiciones": {
      "1105748": {
       "lado": "NO",
@@ -14827,17 +16064,6 @@
       "ultimo": 0.9995,
       "pregunta": "Will Marco Rubio be the leader of Venezuela end of 2026?"
      },
-     "7650799": {
-      "lado": "NO",
-      "acciones": 17.9725839486687,
-      "entrada": 0.99,
-      "monto": 17.792858109182013,
-      "t_abre": 1797143505,
-      "event_id": "1520953",
-      "ultimo": 0.9985,
-      "pregunta": "Will Ethereum reach $2,000 December 7-13?",
-      "categoria": "cripto"
-     },
      "701504": {
       "lado": "NO",
       "acciones": 18.627270408749805,
@@ -14845,7 +16071,7 @@
       "monto": 18.44099770466231,
       "t_abre": 1797149570,
       "event_id": "89502",
-      "ultimo": 0.9775,
+      "ultimo": 0.9715,
       "pregunta": "Will Bitcoin dip to $25,000 by December 31, 2026?",
       "categoria": "cripto"
      },
@@ -14860,16 +16086,16 @@
       "pregunta": "Will Anthropic's valuation hit (HIGH) $3.0T by December 31?",
       "categoria": "otros"
      },
-     "7650749": {
+     "616910": {
       "lado": "NO",
-      "acciones": 18.153001737311246,
+      "acciones": 17.85311570311172,
       "entrada": 0.99,
-      "monto": 17.971471719938133,
-      "t_abre": 1797189991,
-      "event_id": "7650749",
-      "ultimo": 0.999,
-      "pregunta": "Will Bitcoin reach $60,000 December 7-13?",
-      "categoria": "cripto"
+      "monto": 17.674584546080602,
+      "t_abre": 1797237544,
+      "event_id": "51456",
+      "ultimo": 0.9995,
+      "pregunta": "Will 8 Fed rate cuts happen in 2026?",
+      "categoria": "economia"
      }
     },
     "cerradas": [
@@ -14937,6 +16163,32 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797139235,
       "t_cierra": 1797213415
+     },
+     {
+      "mercado_id": "7650749",
+      "pregunta": "Will Bitcoin reach $60,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 17.971471719938133,
+      "pnl": 0.18153001737311314,
+      "motivo": "resolucion",
+      "t_abre": 1797189991,
+      "t_cierra": 1797237544
+     },
+     {
+      "mercado_id": "7650799",
+      "pregunta": "Will Ethereum reach $2,000 December 7-13?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 17.792858109182013,
+      "pnl": 0.17972583948668586,
+      "motivo": "resolucion",
+      "t_abre": 1797143505,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -14971,10 +16223,14 @@
      [
       1797213415,
       439.73
+     ],
+     [
+      1797237544,
+      439.84
      ]
     ],
     "muerto": null,
-    "n_entradas": 10,
+    "n_entradas": 11,
     "operados": [
      "1105748",
      "1119647",
@@ -14982,6 +16238,7 @@
      "2299952",
      "4418549",
      "616906",
+     "616910",
      "701504",
      "7485804",
      "7650749",
@@ -15008,7 +16265,7 @@
       "monto": 19.925412720408964,
       "t_abre": 1797139235,
       "event_id": "1509647",
-      "ultimo": 0.9945,
+      "ultimo": 0.988,
       "pregunta": "Will Elon Musk post 240-259 tweets from December 8 to December 15, 2026?"
      },
      "678414": {
@@ -15120,6 +16377,10 @@
      [
       1797213415,
       467.88
+     ],
+     [
+      1797237544,
+      467.75
      ]
     ],
     "muerto": null,
@@ -15155,7 +16416,7 @@
       "monto": 21.03348379987374,
       "t_abre": 1797139235,
       "event_id": "1463102",
-      "ultimo": 0.0245,
+      "ultimo": 0.0275,
       "pregunta": "Will Sheikh Hasina return to Bangladesh by December 17?"
      },
      "7729927": {
@@ -15165,7 +16426,7 @@
       "monto": 20.664959635796787,
       "t_abre": 1797139235,
       "event_id": "1520953",
-      "ultimo": 0.565,
+      "ultimo": 0.85,
       "pregunta": "Will Ethereum reach $1,500 December 7-13?"
      },
      "4713375": {
@@ -15235,6 +16496,10 @@
      [
       1797213415,
       486.51
+     ],
+     [
+      1797237544,
+      496.36
      ]
     ],
     "muerto": null,
@@ -15258,7 +16523,7 @@
       "monto": 20.94403816233062,
       "t_abre": 1797138708,
       "event_id": "48802",
-      "ultimo": 0.013,
+      "ultimo": 0.0135,
       "pregunta": "US recession by end of 2026?"
      },
      "1361061": {
@@ -15375,6 +16640,10 @@
      [
       1797213415,
       442.65
+     ],
+     [
+      1797237544,
+      442.97
      ]
     ],
     "muerto": null,
@@ -15420,7 +16689,7 @@
       "monto": 21.034750454483653,
       "t_abre": 1797139235,
       "event_id": "73130",
-      "ultimo": 0.018,
+      "ultimo": 0.02,
       "pregunta": "Will the U.S. invade Iran before 2027?"
      },
      "676741": {
@@ -15440,7 +16709,7 @@
       "monto": 18.718265297238975,
       "t_abre": 1797143505,
       "event_id": "1509647",
-      "ultimo": 0.745,
+      "ultimo": 0.6950000000000001,
       "pregunta": "Will Elon Musk post 300-319 tweets from December 8 to December 15, 2026?",
       "categoria": "otros"
      },
@@ -15503,6 +16772,10 @@
      [
       1797213415,
       462.74
+     ],
+     [
+      1797237544,
+      462.66
      ]
     ],
     "muerto": null,
@@ -15518,7 +16791,7 @@
     ]
    },
    "azar98": {
-    "efectivo": 426.38987327243666,
+    "efectivo": 428.4071867081776,
     "posiciones": {
      "7403844": {
       "lado": "SI",
@@ -15539,17 +16812,6 @@
       "event_id": "30828",
       "ultimo": 0.9965,
       "pregunta": "Xi Jinping out before 2027?"
-     },
-     "7729926": {
-      "lado": "SI",
-      "acciones": 201.73134357409856,
-      "entrada": 0.095,
-      "monto": 19.164477639539363,
-      "t_abre": 1797189991,
-      "event_id": "1520951",
-      "ultimo": 0.0495,
-      "pregunta": "Will Bitcoin reach $50,000 December 7-13?",
-      "categoria": "cripto"
      }
     },
     "cerradas": [
@@ -15565,6 +16827,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1797149570,
       "t_cierra": 1797169174
+     },
+     {
+      "mercado_id": "7729926",
+      "pregunta": "Will Bitcoin reach $50,000 December 7-13?",
+      "lado": "SI",
+      "categoria": "cripto",
+      "entrada": 0.095,
+      "salida": 0.01,
+      "monto": 19.164477639539363,
+      "pnl": -17.14716420379838,
+      "motivo": "cortar_perdida",
+      "t_abre": 1797189991,
+      "t_cierra": 1797237544
      }
     ],
     "curva": [
@@ -15599,6 +16874,10 @@
      [
       1797213415,
       466.46
+     ],
+     [
+      1797237544,
+      458.49
      ]
     ],
     "muerto": null,
@@ -15640,7 +16919,7 @@
       "monto": 20.17339468376478,
       "t_abre": 1797139235,
       "event_id": "1520953",
-      "ultimo": 0.565,
+      "ultimo": 0.85,
       "pregunta": "Will Ethereum reach $1,500 December 7-13?"
      },
      "701553": {
@@ -15650,7 +16929,7 @@
       "monto": 18.680528078047796,
       "t_abre": 1797189991,
       "event_id": "89519",
-      "ultimo": 0.9135,
+      "ultimo": 0.9125,
       "pregunta": "Will Ethereum dip to $1,000 by December 31, 2026?",
       "categoria": "cripto"
      }
@@ -15715,6 +16994,10 @@
      [
       1797213415,
       465.95
+     ],
+     [
+      1797237544,
+      474.26
      ]
     ],
     "muerto": null,
@@ -18413,6 +19696,246 @@
    "monto": 8.24,
    "precio": 0.505,
    "motivo": "impulso",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "cier-g5-6e6981",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the Bank of Russia announce no change at the December 2026 meeting?",
+   "mercado_id": "4570988",
+   "monto": 10.04,
+   "precio": 0.955,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Iran full airspace closure by December 15, 2026?",
+   "mercado_id": "7393476",
+   "monto": 10.08,
+   "precio": 0.793,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "US announces end of Iranian blockade by December 31, 2026?",
+   "mercado_id": "3128886",
+   "monto": 12.27,
+   "precio": 0.946,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?",
+   "mercado_id": "5673504",
+   "monto": 12.26,
+   "precio": 0.91,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+   "mercado_id": "5727014",
+   "monto": 12.25,
+   "precio": 0.895,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "Will Elon Musk post 360-379 tweets from December 8 to December 15, 2026?",
+   "mercado_id": "7596125",
+   "monto": 12.25,
+   "precio": 0.972,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "Will the price of Bitcoin be above $44,000 on December 15?",
+   "mercado_id": "7681550",
+   "monto": 12.23,
+   "precio": 0.94,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "Will Bitcoin reach $50,000 December 7-13?",
+   "mercado_id": "7729926",
+   "monto": 12.22,
+   "precio": 0.985,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 505m?",
+   "mercado_id": "7491744",
+   "monto": 12.3,
+   "precio": 0.871,
+   "motivo": "favorito",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Howard Lutnick publicly testifies before Congress by December 17?",
+   "mercado_id": "7547386",
+   "monto": 12.29,
+   "precio": 0.885,
+   "motivo": "favorito",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the price of Bitcoin be above $46,000 on December 14?",
+   "mercado_id": "7660144",
+   "monto": 12.29,
+   "precio": 0.865,
+   "motivo": "favorito",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "impu-g0-ce9ff5",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will the price of Ethereum be above $1,500 on December 14?",
+   "mercado_id": "7660124",
+   "monto": 12.72,
+   "precio": 0.77,
+   "motivo": "impulso",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "impu-g0-ce9ff5",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will Elon Musk post 65-89 tweets from December 12 to December 14, 2026?",
+   "mercado_id": "7728390",
+   "monto": 12.71,
+   "precio": 0.63,
+   "motivo": "impulso",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "volu-g0-654821",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will Ethereum reach $1,500 December 7-13?",
+   "mercado_id": "7729927",
+   "monto": 68.7,
+   "precio": 0.85,
+   "motivo": "volumen",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "volu-g0-654821",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will Bitcoin dip to $46,000 December 7-13?",
+   "mercado_id": "7748255",
+   "monto": 68.49,
+   "precio": 0.96,
+   "motivo": "volumen",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "volu-g6-25cf00",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "Will Bitcoin reach $50,000 December 7-13?",
+   "mercado_id": "7729926",
+   "monto": 16.01,
+   "precio": 0.985,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "volu-g6-25cf00",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will Bitcoin dip to $46,000 December 7-13?",
+   "mercado_id": "7748255",
+   "monto": 18.05,
+   "precio": 0.96,
+   "motivo": "volumen",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "cier-g4-17d30f",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "7644635",
+   "monto": 10.12,
+   "precio": 0.845,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "cier-g4-17d30f",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the price of Bitcoin be above $46,000 on December 14?",
+   "mercado_id": "7660144",
+   "monto": 10.11,
+   "precio": 0.865,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-14 08:39",
+   "bot": "cier-g4-17d30f",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will Elon Musk post 115-139 tweets from December 12 to December 14, 2026?",
+   "mercado_id": "7728394",
+   "monto": 10.11,
+   "precio": 0.958,
+   "motivo": "cierre_cercano",
    "graduado": false
   }
  ],
