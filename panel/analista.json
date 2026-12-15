@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T16:09:19.635217+00:00",
+ "actualizado": "2026-12-15T17:58:03.782746+00:00",
  "inicio": "2026-12-13T10:56:18.274798+00:00",
  "valor": 500.0,
  "azar_valores": [
@@ -36,10 +36,30 @@
  },
  "mercados_medidos": 34,
  "brier": {
-  "n": 1,
-  "analista": 0.0001,
-  "mercado": 0.0001,
+  "n": 3,
+  "analista": 0.0051,
+  "mercado": 0.0003,
   "ultimos": [
+   {
+    "mercado_id": "7745881",
+    "pregunta": "Russia x Ukraine prisoner exchange by December 20, 2026?",
+    "t": "2026-12-15T02:06:59.623808+00:00",
+    "prob": 0.88,
+    "precio": 0.972,
+    "resultado": 1.0,
+    "b_analista": 0.0144,
+    "b_mercado": 0.000784
+   },
+   {
+    "mercado_id": "6992421",
+    "pregunta": "Russia x Ukraine prisoner exchange by December 31, 2026?",
+    "t": "2026-12-15T02:06:59.623808+00:00",
+    "prob": 0.97,
+    "precio": 0.997,
+    "resultado": 1.0,
+    "b_analista": 0.0009,
+    "b_mercado": 9e-06
+   },
    {
     "mercado_id": "7687067",
     "pregunta": "Israel x Iran ceasefire continues through December 13?",
