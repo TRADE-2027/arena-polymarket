@@ -70,7 +70,7 @@
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 65.20966611765749,
+   "efectivo": 475.4434040058868,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -83,28 +83,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7779964": {
-     "lado": "NO",
-     "acciones": 185.55964507744125,
-     "entrada": 0.9095,
-     "monto": 168.7664971979328,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7779975": {
-     "lado": "NO",
-     "acciones": 185.01384061068902,
-     "entrada": 0.9095,
-     "monto": 168.27008803542165,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
-     "categoria": "deportes"
-    },
     "7821010": {
      "lado": "NO",
      "acciones": 184.04358324177556,
@@ -112,7 +90,7 @@
      "monto": 168.27081810347636,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -123,30 +101,30 @@
      "monto": 167.7888948275375,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7821368": {
-     "lado": "NO",
-     "acciones": 184.4855249427637,
+    "7805160": {
+     "lado": "SI",
+     "acciones": 180.87415607636655,
      "entrada": 0.9095,
-     "monto": 167.78958493544357,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 164.50504495145537,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
      "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
      "categoria": "deportes"
     },
-    "7821374": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 183.94287988907828,
+     "acciones": 180.60814478316394,
      "entrada": 0.9095,
-     "monto": 167.2960492591167,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 164.2631076802876,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -1086,6 +1064,58 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779964",
+     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 168.7664971979328,
+     "pnl": 16.79314787950844,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 168.27008803542165,
+     "pnl": 16.743752575267365,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821368",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 167.78958493544357,
+     "pnl": 16.695940007320132,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 167.2960492591167,
+     "pnl": 16.646830629961585,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -1184,10 +1214,14 @@
     [
      1797290371,
      1188.19
+    ],
+    [
+     1797298377,
+     1164.93
     ]
    ],
    "muerto": null,
-   "n_entradas": 79,
+   "n_entradas": 81,
    "operados": [
     "7707364",
     "7707371",
@@ -1260,6 +1294,8 @@
     "7799718",
     "7801881",
     "7801882",
+    "7805160",
+    "7805165",
     "7817830",
     "7818973",
     "7818976",
@@ -1422,6 +1458,10 @@
     [
      1797290371,
      502.23
+    ],
+    [
+     1797298377,
+     502.23
     ]
    ],
    "muerto": null,
@@ -1434,7 +1474,7 @@
    ]
   },
   "caza-g1-0f844f": {
-   "efectivo": 86.278380530875,
+   "efectivo": 495.81061980779805,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -1447,70 +1487,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7779964": {
-     "lado": "NO",
-     "acciones": 103.41438220656084,
-     "entrada": 0.9095,
-     "monto": 94.05538061686708,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7779975": {
-     "lado": "NO",
-     "acciones": 103.13180340209713,
-     "entrada": 0.9095,
-     "monto": 93.79837519420734,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
-     "categoria": "deportes"
-    },
-    "7821010": {
-     "lado": "NO",
-     "acciones": 102.59089419801761,
-     "entrada": 0.91429875,
-     "monto": 93.79872632662976,
-     "t_abre": 1797290371,
-     "event_id": "1550989",
-     "ultimo": 0.905,
-     "pregunta": "Matteo Pessina: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821016": {
+    "7805160": {
      "lado": "SI",
-     "acciones": 102.31794425965876,
-     "entrada": 0.91429875,
-     "monto": 93.54916853917568,
-     "t_abre": 1797290371,
-     "event_id": "1550989",
-     "ultimo": 0.905,
-     "pregunta": "Andrea Carboni: 1+ goals + assists",
+     "acciones": 72.75977532104142,
+     "entrada": 0.9095,
+     "monto": 66.17501565448717,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
+     "ultimo": 0.9,
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
      "categoria": "deportes"
     },
-    "7821368": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 102.85816439996856,
+     "acciones": 72.68781011574677,
      "entrada": 0.9095,
-     "monto": 93.5495005217714,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 66.10956330027169,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821374": {
-     "lado": "NO",
-     "acciones": 102.57710545531012,
-     "entrada": 0.9095,
-     "monto": 93.29387741160456,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -2437,6 +2433,84 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779964",
+     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 94.05538061686708,
+     "pnl": 9.359001589693762,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 93.79837519420734,
+     "pnl": 9.333428207889796,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821368",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 93.5495005217714,
+     "pnl": 9.308663878197152,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 93.29387741160456,
+     "pnl": 9.283228043705563,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821010",
+     "pregunta": "Matteo Pessina: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 0.633625,
+     "monto": 93.79872632662976,
+     "pnl": -28.79457099041086,
+     "motivo": "cortar_perdida",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821016",
+     "pregunta": "Andrea Carboni: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 0.633625,
+     "monto": 93.54916853917568,
+     "pnl": -28.7179611076494,
+     "motivo": "cortar_perdida",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -2535,10 +2609,14 @@
     [
      1797290371,
      713.26
+    ],
+    [
+     1797298377,
+     697.47
     ]
    ],
    "muerto": null,
-   "n_entradas": 78,
+   "n_entradas": 80,
    "operados": [
     "7707364",
     "7707371",
@@ -2610,6 +2688,8 @@
     "7801881",
     "7801882",
     "7801888",
+    "7805160",
+    "7805165",
     "7817830",
     "7818973",
     "7818976",
@@ -3775,7 +3855,7 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 678.8647467980625,
+   "efectivo": 823.7209718030246,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -3795,19 +3875,8 @@
      "monto": 131.922230602723,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821384": {
-     "lado": "NO",
-     "acciones": 144.8562250049621,
-     "entrada": 0.9095,
-     "monto": 131.74673664201305,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "João Palhinha: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -4734,6 +4803,19 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7821384",
+     "pregunta": "João Palhinha: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 131.74673664201305,
+     "pnl": 13.109488362949065,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -4832,6 +4914,10 @@
     [
      1797290371,
      1005.86
+    ],
+    [
+     1797298377,
+     983.55
     ]
    ],
    "muerto": null,
@@ -4914,7 +5000,7 @@
    ]
   },
   "azar1": {
-   "efectivo": 516.5017300614421,
+   "efectivo": 798.7392559097653,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -4927,37 +5013,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7779964": {
-     "lado": "NO",
-     "acciones": 137.70430216624445,
+    "7805160": {
+     "lado": "SI",
+     "acciones": 143.07129562784613,
      "entrada": 0.9095,
-     "monto": 125.24206282019932,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
+     "monto": 130.12334337352604,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
      "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7821374": {
-     "lado": "NO",
-     "acciones": 137.5161643258137,
-     "entrada": 0.9095,
-     "monto": 125.07095145432756,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821375": {
-     "lado": "NO",
-     "acciones": 137.14040272979113,
-     "entrada": 0.9095,
-     "monto": 124.72919628274504,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
      "categoria": "deportes"
     }
    },
@@ -5767,6 +5831,45 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779964",
+     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 125.24206282019932,
+     "pnl": 12.462239346045124,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 125.07095145432756,
+     "pnl": 12.445212871486135,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821375",
+     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 124.72919628274504,
+     "pnl": 12.411206447046098,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -5865,10 +5968,14 @@
     [
      1797290371,
      953.59
+    ],
+    [
+     1797298377,
+     993.47
     ]
    ],
    "muerto": null,
-   "n_entradas": 66,
+   "n_entradas": 67,
    "operados": [
     "7733544",
     "7740424",
@@ -5927,6 +6034,7 @@
     "7801888",
     "7801900",
     "7803734",
+    "7805160",
     "7806035",
     "7806036",
     "7815259",
@@ -5939,7 +6047,7 @@
    ]
   },
   "azar2": {
-   "efectivo": 352.68045973433925,
+   "efectivo": 829.6524684981785,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -5950,50 +6058,6 @@
      "event_id": "1543523",
      "ultimo": 0.9695,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 106.83055977366215,
-     "entrada": 0.9997734875,
-     "monto": 106.8063613164914,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
-    "7779964": {
-     "lado": "NO",
-     "acciones": 123.60549639973989,
-     "entrada": 0.9095,
-     "monto": 112.41919897556343,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7779975": {
-     "lado": "NO",
-     "acciones": 123.2677455699954,
-     "entrada": 0.9095,
-     "monto": 112.11201459591081,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
-     "categoria": "deportes"
-    },
-    "7821375": {
-     "lado": "NO",
-     "acciones": 123.26820702044182,
-     "entrada": 0.9095,
-     "monto": 112.11243428509184,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -6699,6 +6763,58 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779964",
+     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 112.41919897556343,
+     "pnl": 11.186297424176459,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 112.11201459591081,
+     "pnl": 11.155730974084591,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 106.8063613164914,
+     "pnl": 0.02419845717074054,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821375",
+     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 112.11243428509184,
+     "pnl": 11.155772735349984,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -6797,6 +6913,10 @@
     [
      1797290371,
      855.96
+    ],
+    [
+     1797298377,
+     893.03
     ]
    ],
    "muerto": null,
@@ -6864,7 +6984,7 @@
    ]
   },
   "azar3": {
-   "efectivo": 394.84375117853074,
+   "efectivo": 669.8125967205049,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -6884,7 +7004,7 @@
      "monto": 125.54673552165721,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -6895,30 +7015,8 @@
      "monto": 125.21271003148411,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821375": {
-     "lado": "NO",
-     "acciones": 137.67251718534052,
-     "entrada": 0.9095,
-     "monto": 125.21315438006721,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821392": {
-     "lado": "NO",
-     "acciones": 137.29632835663355,
-     "entrada": 0.9095,
-     "monto": 124.87101064035821,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Gianluca Prestianni: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -7741,6 +7839,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7821375",
+     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 125.21315438006721,
+     "pnl": 12.459362805273315,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821392",
+     "pregunta": "Gianluca Prestianni: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 124.87101064035821,
+     "pnl": 12.425317716275345,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -7839,6 +7963,10 @@
     [
      1797290371,
      954.67
+    ],
+    [
+     1797298377,
+     912.23
     ]
    ],
    "muerto": null,
@@ -7915,7 +8043,7 @@
    ]
   },
   "azar4": {
-   "efectivo": 363.75327591870723,
+   "efectivo": 724.787543736629,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -7928,17 +8056,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 108.22016042974246,
-     "entrada": 0.9997734875,
-     "monto": 108.19564721065312,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
     "7821016": {
      "lado": "SI",
      "acciones": 126.08335717231036,
@@ -7946,30 +8063,8 @@
      "monto": 115.2778558584469,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821384": {
-     "lado": "NO",
-     "acciones": 126.57999300063456,
-     "entrada": 0.9095,
-     "monto": 115.12450363407713,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "João Palhinha: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821387": {
-     "lado": "NO",
-     "acciones": 126.23411438754475,
-     "entrada": 0.9095,
-     "monto": 114.80992703547194,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -8701,6 +8796,45 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 108.19564721065312,
+     "pnl": 0.024513219089342897,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821384",
+     "pregunta": "João Palhinha: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 115.12450363407713,
+     "pnl": 11.45548936655743,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821387",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 114.80992703547194,
+     "pnl": 11.424187352072806,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -8799,6 +8933,10 @@
     [
      1797290371,
      877.76
+    ],
+    [
+     1797298377,
+     870.94
     ]
    ],
    "muerto": null,
@@ -8868,7 +9006,7 @@
    ]
   },
   "azar5": {
-   "efectivo": 287.4058229098861,
+   "efectivo": 680.1567013767484,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -8881,17 +9019,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 118.56096676111645,
-     "entrada": 0.9997734875,
-     "monto": 118.53411122013296,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
     "7821010": {
      "lado": "NO",
      "acciones": 129.3838658937488,
@@ -8899,7 +9026,7 @@
      "monto": 118.29550685682217,
      "t_abre": 1797285634,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -8910,30 +9037,8 @@
      "monto": 117.98077374569074,
      "t_abre": 1797285634,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7779964": {
-     "lado": "NO",
-     "acciones": 137.1886725348365,
-     "entrada": 0.9095,
-     "monto": 124.77309767043381,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7821368": {
-     "lado": "NO",
-     "acciones": 137.00123917090932,
-     "entrada": 0.9095,
-     "monto": 124.60262702594201,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -9782,6 +9887,45 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779964",
+     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 124.77309767043381,
+     "pnl": 12.4155748644027,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 118.53411122013296,
+     "pnl": 0.0268555409834903,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821368",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 124.60262702594201,
+     "pnl": 12.398612144967302,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -9880,6 +10024,10 @@
     [
      1797290371,
      951.32
+    ],
+    [
+     1797298377,
+     912.72
     ]
    ],
    "muerto": null,
@@ -9959,7 +10107,7 @@
    ]
   },
   "azar6": {
-   "efectivo": 616.0051454128345,
+   "efectivo": 757.1255881060031,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -9972,26 +10120,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7779964": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 132.44836884263384,
+     "acciones": 135.8937196759636,
      "entrada": 0.9095,
-     "monto": 120.46179146237549,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
+     "monto": 123.59533804528891,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7821375": {
-     "lado": "NO",
-     "acciones": 132.2674118958237,
-     "entrada": 0.9095,
-     "monto": 120.29721111925164,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -10827,6 +10964,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779964",
+     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 120.46179146237549,
+     "pnl": 11.986577380258353,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821375",
+     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 120.29721111925164,
+     "pnl": 11.970200776572057,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -10925,10 +11088,14 @@
     [
      1797290371,
      918.45
+    ],
+    [
+     1797298377,
+     943.63
     ]
    ],
    "muerto": null,
-   "n_entradas": 67,
+   "n_entradas": 68,
    "operados": [
     "7707364",
     "7733544",
@@ -10988,6 +11155,7 @@
     "7801331",
     "7801717",
     "7803730",
+    "7805165",
     "7806034",
     "7815257",
     "7818973",
@@ -11000,7 +11168,7 @@
    ]
   },
   "azar7": {
-   "efectivo": 562.121077876091,
+   "efectivo": 694.0866622154504,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -11013,26 +11181,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7779975": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 123.85609097837158,
+     "acciones": 127.07793274202749,
      "entrada": 0.9095,
-     "monto": 112.64711474482895,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
+     "monto": 115.577379828874,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
-     "categoria": "deportes"
-    },
-    "7821374": {
-     "lado": "NO",
-     "acciones": 123.68687318986173,
-     "entrada": 0.9095,
-     "monto": 112.49321116617924,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -11764,6 +11921,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 112.64711474482895,
+     "pnl": 11.208976233542629,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 112.49321116617924,
+     "pnl": 11.193662023682492,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -11862,10 +12045,14 @@
     [
      1797290371,
      858.86
+    ],
+    [
+     1797298377,
+     882.41
     ]
    ],
    "muerto": null,
-   "n_entradas": 59,
+   "n_entradas": 60,
    "operados": [
     "7493018",
     "7707364",
@@ -11916,6 +12103,7 @@
     "7799374",
     "7800272",
     "7803729",
+    "7805165",
     "7806033",
     "7806037",
     "7815257",
@@ -11929,7 +12117,7 @@
    ]
   },
   "azar8": {
-   "efectivo": 648.0092804853123,
+   "efectivo": 663.6626085981286,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -11942,17 +12130,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7779975": {
-     "lado": "NO",
-     "acciones": 138.51957401600018,
-     "entrada": 0.9095,
-     "monto": 125.98355256755215,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
-     "categoria": "deportes"
-    },
     "7821010": {
      "lado": "NO",
      "acciones": 137.6042875973306,
@@ -11960,8 +12137,19 @@
      "monto": 125.81142814487988,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7805160": {
+     "lado": "SI",
+     "acciones": 135.09207905792624,
+     "entrada": 0.9095,
+     "monto": 122.86624590318392,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
+     "ultimo": 0.9,
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
      "categoria": "deportes"
     }
    },
@@ -12784,6 +12972,19 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 125.98355256755215,
+     "pnl": 12.536021448448025,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -12882,10 +13083,14 @@
     [
      1797290371,
      960.58
+    ],
+    [
+     1797298377,
+     938.06
     ]
    ],
    "muerto": null,
-   "n_entradas": 66,
+   "n_entradas": 67,
    "operados": [
     "7493018",
     "7733544",
@@ -12944,6 +13149,7 @@
     "7801331",
     "7801717",
     "7803729",
+    "7805160",
     "7806033",
     "7806034",
     "7818973",
@@ -12956,7 +13162,7 @@
    ]
   },
   "azar9": {
-   "efectivo": 434.62545104098166,
+   "efectivo": 659.3664983068462,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -12969,37 +13175,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 100.72867700258251,
-     "entrada": 0.9997734875,
-     "monto": 100.70586069813297,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
-    "7821374": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 116.54547302730539,
+     "acciones": 119.58231600607725,
      "entrada": 0.9095,
-     "monto": 105.99810771833425,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 108.76011640752725,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821384": {
-     "lado": "NO",
-     "acciones": 116.22701364350387,
-     "entrada": 0.9095,
-     "monto": 105.70846890876676,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "João Palhinha: 3+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -13679,6 +13863,45 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 100.70586069813297,
+     "pnl": 0.022816304449548852,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 105.99810771833425,
+     "pnl": 10.547365308971138,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821384",
+     "pregunta": "João Palhinha: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 105.70846890876676,
+     "pnl": 10.518544734737105,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -13777,10 +14000,14 @@
     [
      1797290371,
      808.17
+    ],
+    [
+     1797298377,
+     830.36
     ]
    ],
    "muerto": null,
-   "n_entradas": 56,
+   "n_entradas": 57,
    "operados": [
     "7611715",
     "7707364",
@@ -13828,6 +14055,7 @@
     "7799375",
     "7799678",
     "7803730",
+    "7805165",
     "7806041",
     "7806045",
     "7815257",
@@ -13841,7 +14069,7 @@
    ]
   },
   "azar10": {
-   "efectivo": 286.727567330851,
+   "efectivo": 573.0770612791724,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -13854,28 +14082,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 120.05067724690932,
-     "entrada": 0.9997734875,
-     "monto": 120.02348426787943,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
-    "7779964": {
-     "lado": "NO",
-     "acciones": 141.90888679831167,
-     "entrada": 0.9095,
-     "monto": 129.06613254306447,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7821016": {
      "lado": "SI",
      "acciones": 140.97120504685023,
@@ -13883,30 +14089,30 @@
      "monto": 128.88979656032888,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7821374": {
-     "lado": "NO",
-     "acciones": 141.5264833385967,
+    "7805160": {
+     "lado": "SI",
+     "acciones": 142.08514129550508,
      "entrada": 0.9095,
-     "monto": 128.7183365964537,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 129.22643600826186,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
      "categoria": "deportes"
     },
-    "7821392": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 141.13976358445368,
+     "acciones": 141.89101815468726,
      "entrada": 0.9095,
-     "monto": 128.3666149800606,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 129.04988101168806,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Gianluca Prestianni: 2+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -14768,6 +14974,58 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779964",
+     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 129.06613254306447,
+     "pnl": 12.8427542552472,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 120.02348426787943,
+     "pnl": 0.027192979029891262,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 128.7183365964537,
+     "pnl": 12.808146742143009,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821392",
+     "pregunta": "Gianluca Prestianni: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 128.3666149800606,
+     "pnl": 12.773148604393072,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -14866,10 +15124,14 @@
     [
      1797290371,
      981.4
+    ],
+    [
+     1797298377,
+     985.27
     ]
    ],
    "muerto": null,
-   "n_entradas": 72,
+   "n_entradas": 74,
    "operados": [
     "7493018",
     "7707364",
@@ -14929,6 +15191,8 @@
     "7803730",
     "7803733",
     "7803734",
+    "7805160",
+    "7805165",
     "7806039",
     "7806050",
     "7815259",
@@ -14946,7 +15210,7 @@
    ]
   },
   "azar11": {
-   "efectivo": 489.7239848666328,
+   "efectivo": 754.019354343252,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -14966,30 +15230,8 @@
      "monto": 120.51306717548002,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821374": {
-     "lado": "NO",
-     "acciones": 132.32847788467518,
-     "entrada": 0.9095,
-     "monto": 120.35275063611206,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821384": {
-     "lado": "NO",
-     "acciones": 131.96689159194398,
-     "entrada": 0.9095,
-     "monto": 120.02388790287304,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "João Palhinha: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -15786,6 +16028,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 120.35275063611206,
+     "pnl": 11.975727248563118,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821384",
+     "pregunta": "João Palhinha: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 120.02388790287304,
+     "pnl": 11.943003689070935,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -15884,6 +16152,10 @@
     [
      1797290371,
      917.62
+    ],
+    [
+     1797298377,
+     910.44
     ]
    ],
    "muerto": null,
@@ -15957,7 +16229,7 @@
    ]
   },
   "azar12": {
-   "efectivo": 887.7748195586131,
+   "efectivo": 760.7408517454982,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -15968,6 +16240,17 @@
      "event_id": "1543523",
      "ultimo": 0.9695,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
+     "categoria": "deportes"
+    },
+    "7805165": {
+     "lado": "NO",
+     "acciones": 139.67451106444742,
+     "entrada": 0.9095,
+     "monto": 127.03396781311493,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
+     "ultimo": 0.9,
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -16901,10 +17184,14 @@
     [
      1797290371,
      971.21
+    ],
+    [
+     1797298377,
+     969.88
     ]
    ],
    "muerto": null,
-   "n_entradas": 65,
+   "n_entradas": 66,
    "operados": [
     "7707371",
     "7707424",
@@ -16964,6 +17251,7 @@
     "7801882",
     "7803729",
     "7803736",
+    "7805165",
     "7806033",
     "7806035",
     "7816434",
@@ -16974,7 +17262,7 @@
    ]
   },
   "azar13": {
-   "efectivo": 379.0059568394702,
+   "efectivo": 763.1180055595345,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -16987,48 +17275,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 112.95959196854741,
-     "entrada": 0.9997734875,
-     "monto": 112.93400520897163,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
-    "7779975": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 132.29947727121845,
+     "acciones": 137.4639415851974,
      "entrada": 0.9095,
-     "monto": 120.32637457817317,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
+     "monto": 125.02345487173703,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
-     "categoria": "deportes"
-    },
-    "7821387": {
-     "lado": "NO",
-     "acciones": 132.1187237468015,
-     "entrada": 0.9095,
-     "monto": 120.16197924771596,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821392": {
-     "lado": "NO",
-     "acciones": 131.75771060523408,
-     "entrada": 0.9095,
-     "monto": 119.8336377954604,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Gianluca Prestianni: 2+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -17825,6 +18080,58 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 120.32637457817317,
+     "pnl": 11.973102693045277,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 112.93400520897163,
+     "pnl": 0.02558675957578771,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821387",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 120.16197924771596,
+     "pnl": 11.95674449908553,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821392",
+     "pregunta": "Gianluca Prestianni: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 119.8336377954604,
+     "pnl": 11.924072809773676,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -17923,10 +18230,14 @@
     [
      1797290371,
      916.16
+    ],
+    [
+     1797298377,
+     954.53
     ]
    ],
    "muerto": null,
-   "n_entradas": 66,
+   "n_entradas": 67,
    "operados": [
     "7733542",
     "7733544",
@@ -17984,6 +18295,7 @@
     "7801735",
     "7801900",
     "7803730",
+    "7805165",
     "7806033",
     "7815256",
     "7817830",
@@ -17997,7 +18309,7 @@
    ]
   },
   "azar14": {
-   "efectivo": 624.0224628322178,
+   "efectivo": 735.6610644011273,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -18010,17 +18322,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 111.63860156890954,
-     "entrada": 0.9997734875,
-     "monto": 111.61331403017165,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
     "7821010": {
      "lado": "NO",
      "acciones": 131.63065218481995,
@@ -18028,7 +18329,7 @@
      "monto": 120.34974075426567,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
      "categoria": "deportes"
     }
@@ -18852,6 +19153,19 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 111.61331403017165,
+     "pnl": 0.02528753873788503,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -18950,6 +19264,10 @@
     [
      1797290371,
      918.88
+    ],
+    [
+     1797298377,
+     885.37
     ]
    ],
    "muerto": null,
@@ -19024,7 +19342,7 @@
    ]
   },
   "azar15": {
-   "efectivo": 475.73999310857556,
+   "efectivo": 731.9609929080543,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -19044,30 +19362,8 @@
      "monto": 108.91621188610107,
      "t_abre": 1797285634,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821374": {
-     "lado": "NO",
-     "acciones": 128.2857697155156,
-     "entrada": 0.9095,
-     "monto": 116.67590755626144,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821375": {
-     "lado": "NO",
-     "acciones": 127.93523008396309,
-     "entrada": 0.9095,
-     "monto": 116.35709176136443,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -19825,6 +20121,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 116.67590755626144,
+     "pnl": 11.609862159254178,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821375",
+     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 116.35709176136443,
+     "pnl": 11.578138322598662,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -19923,6 +20245,10 @@
     [
      1797290371,
      889.58
+    ],
+    [
+     1797298377,
+     884.83
     ]
    ],
    "muerto": null,
@@ -19993,7 +20319,7 @@
    ]
   },
   "azar16": {
-   "efectivo": 368.56272230167616,
+   "efectivo": 520.8557898198919,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -20006,17 +20332,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7779975": {
-     "lado": "NO",
-     "acciones": 129.94500515992542,
-     "entrada": 0.9095,
-     "monto": 118.18498219295216,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
-     "categoria": "deportes"
-    },
     "7821010": {
      "lado": "NO",
      "acciones": 129.08637633983471,
@@ -20024,30 +20339,30 @@
      "monto": 118.02351252954045,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7821387": {
-     "lado": "NO",
-     "acciones": 129.59484090547352,
+    "7805160": {
+     "lado": "SI",
+     "acciones": 130.09849542995767,
      "entrada": 0.9095,
-     "monto": 117.86650780352817,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 118.32458159354648,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
      "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
      "categoria": "deportes"
     },
-    "7821392": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 129.24072424948858,
+     "acciones": 129.92074898639387,
      "entrada": 0.9095,
-     "monto": 117.54443870490987,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 118.16292120312522,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Gianluca Prestianni: 2+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -20805,6 +21120,45 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 118.18498219295216,
+     "pnl": 11.760022966973253,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821387",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 117.86650780352817,
+     "pnl": 11.728333101945353,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821392",
+     "pregunta": "Gianluca Prestianni: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 117.54443870490987,
+     "pnl": 11.696285544578714,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -20903,10 +21257,14 @@
     [
      1797290371,
      898.66
+    ],
+    [
+     1797298377,
+     902.15
     ]
    ],
    "muerto": null,
-   "n_entradas": 63,
+   "n_entradas": 65,
    "operados": [
     "7611715",
     "7707371",
@@ -20961,6 +21319,8 @@
     "7799845",
     "7801334",
     "7801337",
+    "7805160",
+    "7805165",
     "7806033",
     "7806048",
     "7816435",
@@ -20974,7 +21334,7 @@
    ]
   },
   "azar17": {
-   "efectivo": 510.9846490908687,
+   "efectivo": 918.304085238796,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -20985,39 +21345,6 @@
      "event_id": "1543523",
      "ultimo": 0.9695,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7779975": {
-     "lado": "NO",
-     "acciones": 136.02075972762194,
-     "entrada": 0.9095,
-     "monto": 123.71088097227214,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
-     "categoria": "deportes"
-    },
-    "7821374": {
-     "lado": "NO",
-     "acciones": 135.83492201894953,
-     "entrada": 0.9095,
-     "monto": 123.54186157623458,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821387": {
-     "lado": "NO",
-     "acciones": 135.4637544013558,
-     "entrada": 0.9095,
-     "monto": 123.20428462803311,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -21840,6 +22167,45 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 123.71088097227214,
+     "pnl": 12.3098787553498,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 123.54186157623458,
+     "pnl": 12.293060442714946,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821387",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 123.20428462803311,
+     "pnl": 12.259469773322692,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -21938,6 +22304,10 @@
     [
      1797290371,
      941.93
+    ],
+    [
+     1797298377,
+     982.66
     ]
    ],
    "muerto": null,
@@ -22013,7 +22383,7 @@
    ]
   },
   "azar18": {
-   "efectivo": 510.12832758151575,
+   "efectivo": 894.6644793582283,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -22024,39 +22394,6 @@
      "event_id": "1543523",
      "ultimo": 0.9695,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 115.43617770909802,
-     "entrada": 0.9997734875,
-     "monto": 115.41002997189469,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
-    "7779964": {
-     "lado": "NO",
-     "acciones": 134.6419640016294,
-     "entrada": 0.9095,
-     "monto": 122.45686625948193,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7821368": {
-     "lado": "NO",
-     "acciones": 134.45801006598515,
-     "entrada": 0.9095,
-     "monto": 122.28956015501349,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -22866,6 +23203,45 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779964",
+     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 122.45686625948193,
+     "pnl": 12.185097742147462,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 115.41002997189469,
+     "pnl": 0.02614773720333119,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821368",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 122.28956015501349,
+     "pnl": 12.16844991097166,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -22964,6 +23340,10 @@
     [
      1797290371,
      933.66
+    ],
+    [
+     1797298377,
+     960.63
     ]
    ],
    "muerto": null,
@@ -23038,7 +23418,7 @@
    ]
   },
   "azar19": {
-   "efectivo": 297.5396760324965,
+   "efectivo": 858.4715270279514,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -23051,28 +23431,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 123.51144285268386,
-     "entrada": 0.9997734875,
-     "monto": 123.48346596698468,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
-    "7779964": {
-     "lado": "NO",
-     "acciones": 146.20225786265965,
-     "entrada": 0.9095,
-     "monto": 132.97095352608895,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
     "7821010": {
      "lado": "NO",
      "acciones": 145.23620709365377,
@@ -23080,30 +23438,8 @@
      "monto": 132.7892826004688,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821368": {
-     "lado": "NO",
-     "acciones": 145.80828500806118,
-     "entrada": 0.9095,
-     "monto": 132.61263521483164,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821374": {
-     "lado": "NO",
-     "acciones": 145.40986527205013,
-     "entrada": 0.9095,
-     "monto": 132.2502724649296,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -23965,6 +24301,58 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779964",
+     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 132.97095352608895,
+     "pnl": 13.231304336570702,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 123.48346596698468,
+     "pnl": 0.027976885699175114,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821368",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 132.61263521483164,
+     "pnl": 13.195649793229535,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 132.2502724649296,
+     "pnl": 13.159592807120532,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -24063,6 +24451,10 @@
     [
      1797290371,
      1011.09
+    ],
+    [
+     1797298377,
+     1017.86
     ]
    ],
    "muerto": null,
@@ -24143,7 +24535,7 @@
    ]
   },
   "azar20": {
-   "efectivo": 475.48205370792755,
+   "efectivo": 615.7635310386914,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -24163,30 +24555,19 @@
      "monto": 116.42244122255066,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7821375": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 127.83679645432463,
+     "acciones": 126.4901624644855,
      "entrada": 0.9095,
-     "monto": 116.26756637520825,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 115.04280276144955,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821384": {
-     "lado": "NO",
-     "acciones": 127.48748363788889,
-     "entrada": 0.9095,
-     "monto": 115.94986636865994,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "João Palhinha: 3+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -24944,6 +25325,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7821375",
+     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 116.26756637520825,
+     "pnl": 11.56923007911638,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821384",
+     "pregunta": "João Palhinha: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 115.94986636865994,
+     "pnl": 11.537617269228946,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -25042,10 +25449,14 @@
     [
      1797290371,
      886.47
+    ],
+    [
+     1797298377,
+     878.33
     ]
    ],
    "muerto": null,
-   "n_entradas": 62,
+   "n_entradas": 63,
    "operados": [
     "7611715",
     "7707364",
@@ -25099,6 +25510,7 @@
     "7801331",
     "7801882",
     "7803734",
+    "7805165",
     "7806035",
     "7816433",
     "7816434",
@@ -25112,7 +25524,7 @@
    ]
   },
   "azar21": {
-   "efectivo": 595.4823404590209,
+   "efectivo": 851.9736649006546,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -25123,28 +25535,6 @@
      "event_id": "1543523",
      "ultimo": 0.9695,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7821375": {
-     "lado": "NO",
-     "acciones": 128.4211169541068,
-     "entrada": 0.9095,
-     "monto": 116.79900586976014,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821387": {
-     "lado": "NO",
-     "acciones": 128.070207487527,
-     "entrada": 0.9095,
-     "monto": 116.47985370990581,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -25915,6 +26305,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7821375",
+     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 116.79900586976014,
+     "pnl": 11.622111084346656,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821387",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 116.47985370990581,
+     "pnl": 11.59035377762119,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -26013,6 +26429,10 @@
     [
      1797290371,
      890.52
+    ],
+    [
+     1797298377,
+     916.17
     ]
    ],
    "muerto": null,
@@ -26083,7 +26503,7 @@
    ]
   },
   "azar22": {
-   "efectivo": 593.7109141801459,
+   "efectivo": 730.0684612717346,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -26096,26 +26516,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7779964": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 127.97816069023582,
+     "acciones": 131.30722896366996,
      "entrada": 0.9095,
-     "monto": 116.39613714776948,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
+     "monto": 119.42392474245783,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7821387": {
-     "lado": "NO",
-     "acciones": 127.80331114381065,
-     "entrada": 0.9095,
-     "monto": 116.23711148529578,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -26860,6 +27269,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779964",
+     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 116.39613714776948,
+     "pnl": 11.582023542466345,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821387",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 116.23711148529578,
+     "pnl": 11.566199658514861,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -26958,10 +27393,14 @@
     [
      1797290371,
      887.45
+    ],
+    [
+     1797298377,
+     911.78
     ]
    ],
    "muerto": null,
-   "n_entradas": 60,
+   "n_entradas": 61,
    "operados": [
     "7707364",
     "7707371",
@@ -27013,6 +27452,7 @@
     "7799679",
     "7803730",
     "7803734",
+    "7805165",
     "7806034",
     "7806036",
     "7815259",
@@ -27026,7 +27466,7 @@
    ]
   },
   "azar23": {
-   "efectivo": 633.5999609547675,
+   "efectivo": 779.2249460022982,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -27039,26 +27479,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7779975": {
-     "lado": "NO",
-     "acciones": 136.6760999624619,
+    "7805160": {
+     "lado": "SI",
+     "acciones": 140.2314258529711,
      "entrada": 0.9095,
-     "monto": 124.3069129158591,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
+     "monto": 127.54048181327722,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
      "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
-     "categoria": "deportes"
-    },
-    "7821368": {
-     "lado": "NO",
-     "acciones": 136.48936689834605,
-     "entrada": 0.9095,
-     "monto": 124.13707919404573,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
      "categoria": "deportes"
     }
    },
@@ -27894,6 +28323,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 124.3069129158591,
+     "pnl": 12.369187046602804,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821368",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 124.13707919404573,
+     "pnl": 12.352287704300323,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -27992,10 +28447,14 @@
     [
      1797290371,
      947.76
+    ],
+    [
+     1797298377,
+     973.75
     ]
    ],
    "muerto": null,
-   "n_entradas": 67,
+   "n_entradas": 68,
    "operados": [
     "7707364",
     "7707424",
@@ -28052,6 +28511,7 @@
     "7801349",
     "7803733",
     "7803734",
+    "7805160",
     "7806036",
     "7806037",
     "7817831",
@@ -28067,7 +28527,7 @@
    ]
   },
   "azar24": {
-   "efectivo": 392.9272501261533,
+   "efectivo": 775.7435092646382,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -28080,17 +28540,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 113.9534816407922,
-     "entrada": 0.9997734875,
-     "monto": 113.92766975278204,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
     "7821016": {
      "lado": "SI",
      "acciones": 134.0871439327203,
@@ -28098,30 +28547,8 @@
      "monto": 122.59570808875625,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821374": {
-     "lado": "NO",
-     "acciones": 134.61530626348406,
-     "entrada": 0.9095,
-     "monto": 122.43262104663876,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821384": {
-     "lado": "NO",
-     "acciones": 134.24747123420866,
-     "entrada": 0.9095,
-     "monto": 122.09807508751277,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "João Palhinha: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -28944,6 +29371,45 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 113.92766975278204,
+     "pnl": 0.02581188801016765,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 122.43262104663876,
+     "pnl": 12.1826852168453,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821384",
+     "pregunta": "João Palhinha: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 122.09807508751277,
+     "pnl": 12.149396146695892,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -29042,6 +29508,10 @@
     [
      1797290371,
      933.48
+    ],
+    [
+     1797298377,
+     926.23
     ]
    ],
    "muerto": null,
@@ -29118,7 +29588,7 @@
    ]
   },
   "azar25": {
-   "efectivo": 661.3955729850948,
+   "efectivo": 811.5686269843146,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -29131,26 +29601,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7821368": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 141.1235016646351,
+     "acciones": 144.79200738807526,
      "entrada": 0.9095,
-     "monto": 128.35182476398563,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 131.68833071945446,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821387": {
-     "lado": "NO",
-     "acciones": 140.73788305403923,
-     "entrada": 0.9095,
-     "monto": 128.00110463764867,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -30077,6 +30536,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7821368",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 128.35182476398563,
+     "pnl": 12.771676900649481,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821387",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 128.00110463764867,
+     "pnl": 12.736778416390564,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -30175,10 +30660,14 @@
     [
      1797290371,
      978.61
+    ],
+    [
+     1797298377,
+     1005.42
     ]
    ],
    "muerto": null,
-   "n_entradas": 74,
+   "n_entradas": 75,
    "operados": [
     "7707364",
     "7707371",
@@ -30244,6 +30733,7 @@
     "7801900",
     "7803734",
     "7803736",
+    "7805165",
     "7806033",
     "7806035",
     "7818976",
@@ -30257,7 +30747,7 @@
    ]
   },
   "azar26": {
-   "efectivo": 259.5406736202757,
+   "efectivo": 649.4785717643173,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -30270,17 +30760,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 114.47826844547882,
-     "entrada": 0.9997734875,
-     "monto": 114.45233768669756,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
     "7821010": {
      "lado": "NO",
      "acciones": 124.4288943182131,
@@ -30288,41 +30767,19 @@
      "monto": 113.76518253902434,
      "t_abre": 1797285634,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7779975": {
-     "lado": "NO",
-     "acciones": 132.37611251801238,
+    "7805160": {
+     "lado": "SI",
+     "acciones": 132.9805048279523,
      "entrada": 0.9095,
-     "monto": 120.39607433513224,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
+     "monto": 120.94576914102262,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
      "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
-     "categoria": "deportes"
-    },
-    "7821384": {
-     "lado": "NO",
-     "acciones": 132.19525429105812,
-     "entrada": 0.9095,
-     "monto": 120.23158377771735,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "João Palhinha: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821392": {
-     "lado": "NO",
-     "acciones": 131.83403203051483,
-     "entrada": 0.9095,
-     "monto": 119.90305213175323,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Gianluca Prestianni: 2+ goals + assists",
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
      "categoria": "deportes"
     }
    },
@@ -31106,6 +31563,58 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 120.39607433513224,
+     "pnl": 11.980038182880136,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 114.45233768669756,
+     "pnl": 0.02593075878125717,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821384",
+     "pregunta": "João Palhinha: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 120.23158377771735,
+     "pnl": 11.963670513340773,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821392",
+     "pregunta": "Gianluca Prestianni: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 119.90305213175323,
+     "pnl": 11.930979898761606,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -31204,10 +31713,14 @@
     [
      1797290371,
      916.69
+    ],
+    [
+     1797298377,
+     923.4
     ]
    ],
    "muerto": null,
-   "n_entradas": 66,
+   "n_entradas": 67,
    "operados": [
     "7707424",
     "7733544",
@@ -31266,6 +31779,7 @@
     "7803729",
     "7803730",
     "7803733",
+    "7805160",
     "7806034",
     "7806036",
     "7817832",
@@ -31278,7 +31792,7 @@
    ]
   },
   "azar27": {
-   "efectivo": 491.5381808217211,
+   "efectivo": 620.8531836762864,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -31298,7 +31812,7 @@
      "monto": 110.37821377466524,
      "t_abre": 1797285634,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -31309,19 +31823,8 @@
      "monto": 117.76866079719646,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821375": {
-     "lado": "NO",
-     "acciones": 129.31500285456534,
-     "entrada": 0.9095,
-     "monto": 117.61199509622716,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -32066,6 +32569,19 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7821375",
+     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 117.61199509622716,
+     "pnl": 11.703007758338174,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -32164,6 +32680,10 @@
     [
      1797290371,
      897.95
+    ],
+    [
+     1797298377,
+     847.25
     ]
    ],
    "muerto": null,
@@ -32233,7 +32753,7 @@
    ]
   },
   "azar28": {
-   "efectivo": 695.6169425936035,
+   "efectivo": 589.9517427008244,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -32246,15 +32766,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7779975": {
-     "lado": "NO",
-     "acciones": 125.58020821548803,
+    "7805160": {
+     "lado": "SI",
+     "acciones": 127.21467018000702,
      "entrada": 0.9095,
-     "monto": 114.21519937198636,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
+     "monto": 115.70174252871638,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
      "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
+     "categoria": "deportes"
+    },
+    "7805165": {
+     "lado": "NO",
+     "acciones": 127.04086374881881,
+     "entrada": 0.9095,
+     "monto": 115.5436655795507,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
+     "ultimo": 0.9,
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -33025,6 +33556,19 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 114.21519937198636,
+     "pnl": 11.36500884350167,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -33123,10 +33667,14 @@
     [
      1797290371,
      872.01
+    ],
+    [
+     1797298377,
+     882.15
     ]
    ],
    "muerto": null,
-   "n_entradas": 61,
+   "n_entradas": 63,
    "operados": [
     "7707364",
     "7707371",
@@ -33183,6 +33731,8 @@
     "7799845",
     "7803730",
     "7803733",
+    "7805160",
+    "7805165",
     "7806043",
     "7806049",
     "7818977",
@@ -33192,7 +33742,7 @@
    ]
   },
   "azar29": {
-   "efectivo": 632.84531852674,
+   "efectivo": 647.5316733436031,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -33212,19 +33762,19 @@
      "monto": 113.7310704101124,
      "t_abre": 1797285634,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7779975": {
-     "lado": "NO",
-     "acciones": 133.95689820160396,
+    "7805160": {
+     "lado": "SI",
+     "acciones": 131.13858535980305,
      "entrada": 0.9095,
-     "monto": 121.83379891435881,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
+     "monto": 119.27054338474086,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
      "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
      "categoria": "deportes"
     }
    },
@@ -33995,6 +34545,19 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 121.83379891435881,
+     "pnl": 12.123099287245154,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -34093,10 +34656,14 @@
     [
      1797290371,
      930.18
+    ],
+    [
+     1797298377,
+     910.61
     ]
    ],
    "muerto": null,
-   "n_entradas": 62,
+   "n_entradas": 63,
    "operados": [
     "7611715",
     "7733542",
@@ -34155,6 +34722,7 @@
     "7803729",
     "7803730",
     "7803734",
+    "7805160",
     "7820884",
     "7820888",
     "7820973",
@@ -34163,7 +34731,7 @@
    ]
   },
   "azar30": {
-   "efectivo": 380.38795707329496,
+   "efectivo": 752.6750297634641,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -34176,17 +34744,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 110.81612098340263,
-     "entrada": 0.9997734875,
-     "monto": 110.79101974679837,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
     "7821016": {
      "lado": "SI",
      "acciones": 130.40069533623495,
@@ -34194,30 +34751,8 @@
      "monto": 119.22519274505045,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821374": {
-     "lado": "NO",
-     "acciones": 130.91433693648085,
-     "entrada": 0.9095,
-     "monto": 119.06658944372934,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821375": {
-     "lado": "NO",
-     "acciones": 130.55661477028562,
-     "entrada": 0.9095,
-     "monto": 118.74124113357477,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -35027,6 +35562,45 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 110.79101974679837,
+     "pnl": 0.025101236604257338,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 119.06658944372934,
+     "pnl": 11.847747492751509,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821375",
+     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 118.74124113357477,
+     "pnl": 11.815373636710845,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -35125,6 +35699,10 @@
     [
      1797290371,
      907.81
+    ],
+    [
+     1797298377,
+     900.76
     ]
    ],
    "muerto": null,
@@ -35200,7 +35778,7 @@
    ]
   },
   "azar31": {
-   "efectivo": 386.6595208117083,
+   "efectivo": 654.5135172794869,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -35220,19 +35798,8 @@
      "monto": 115.64210212095229,
      "t_abre": 1797285634,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7779964": {
-     "lado": "NO",
-     "acciones": 134.10768897636484,
-     "entrada": 0.9095,
-     "monto": 121.97094312400381,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
      "categoria": "deportes"
     },
     "7821016": {
@@ -35242,19 +35809,8 @@
      "monto": 121.80430090968177,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821387": {
-     "lado": "NO",
-     "acciones": 133.7463074914137,
-     "entrada": 0.9095,
-     "monto": 121.64226666344074,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -36064,6 +36620,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779964",
+     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 121.97094312400381,
+     "pnl": 12.136745852361031,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821387",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 121.64226666344074,
+     "pnl": 12.104040827972952,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -36162,6 +36744,10 @@
     [
      1797290371,
      928.72
+    ],
+    [
+     1797298377,
+     889.28
     ]
    ],
    "muerto": null,
@@ -36237,7 +36823,7 @@
    ]
   },
   "azar32": {
-   "efectivo": 149.35389240385362,
+   "efectivo": 813.9782315678889,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -36250,39 +36836,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 116.53899514647549,
-     "entrada": 0.9997734875,
-     "monto": 116.51259760733737,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
-    "7779964": {
-     "lado": "NO",
-     "acciones": 137.4875811574671,
-     "entrada": 0.9095,
-     "monto": 125.04495506271633,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7779975": {
-     "lado": "NO",
-     "acciones": 137.11189766467703,
-     "entrada": 0.9095,
-     "monto": 124.70327092602375,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
-     "categoria": "deportes"
-    },
     "7821016": {
      "lado": "SI",
      "acciones": 136.3927685019059,
@@ -36290,30 +36843,8 @@
      "monto": 124.70373775033192,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821374": {
-     "lado": "NO",
-     "acciones": 136.93001256870053,
-     "entrada": 0.9095,
-     "monto": 124.53784643123313,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821375": {
-     "lado": "NO",
-     "acciones": 136.5558526267151,
-     "entrada": 0.9095,
-     "monto": 124.19754796399738,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -37110,6 +37641,71 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779964",
+     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 125.04495506271633,
+     "pnl": 12.442626094750779,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 124.70327092602375,
+     "pnl": 12.408626738653282,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 116.51259760733737,
+     "pnl": 0.0263975391381166,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 124.53784643123313,
+     "pnl": 12.392166137467399,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821375",
+     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 124.19754796399738,
+     "pnl": 12.358304662717728,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -37208,6 +37804,10 @@
     [
      1797290371,
      949.53
+    ],
+    [
+     1797298377,
+     969.61
     ]
    ],
    "muerto": null,
@@ -37284,7 +37884,7 @@
    ]
   },
   "azar33": {
-   "efectivo": 474.26699512402683,
+   "efectivo": 492.2239722792638,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -37304,7 +37904,7 @@
      "monto": 107.90601336964139,
      "t_abre": 1797285634,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -37315,19 +37915,19 @@
      "monto": 114.12222886656615,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7821374": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 125.31106536961379,
+     "acciones": 118.03638066451542,
      "entrada": 0.9095,
-     "monto": 113.97041395366374,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 107.35408821437677,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -38085,6 +38685,19 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 113.97041395366374,
+     "pnl": 11.340651415950049,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -38183,10 +38796,14 @@
     [
      1797290371,
      870.14
+    ],
+    [
+     1797298377,
+     819.63
     ]
    ],
    "muerto": null,
-   "n_entradas": 62,
+   "n_entradas": 63,
    "operados": [
     "7707364",
     "7707371",
@@ -38238,6 +38855,7 @@
     "7801349",
     "7803729",
     "7803736",
+    "7805165",
     "7806033",
     "7806037",
     "7816434",
@@ -38253,7 +38871,7 @@
    ]
   },
   "azar34": {
-   "efectivo": 495.4709218810889,
+   "efectivo": 514.8634400491266,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -38273,19 +38891,8 @@
      "monto": 114.2987879977676,
      "t_abre": 1797285634,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7779975": {
-     "lado": "NO",
-     "acciones": 134.7101891625813,
-     "entrada": 0.9095,
-     "monto": 122.51891704336767,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
      "categoria": "deportes"
     },
     "7821016": {
@@ -38295,8 +38902,19 @@
      "monto": 122.35152616231424,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7805160": {
+     "lado": "SI",
+     "acciones": 126.79238152231298,
+     "entrada": 0.9095,
+     "monto": 115.31767099454365,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
+     "ultimo": 0.9,
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
      "categoria": "deportes"
     }
    },
@@ -39132,6 +39750,19 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 122.51891704336767,
+     "pnl": 12.191272119213622,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -39230,10 +39861,14 @@
     [
      1797290371,
      934.16
+    ],
+    [
+     1797298377,
+     880.43
     ]
    ],
    "muerto": null,
-   "n_entradas": 68,
+   "n_entradas": 69,
    "operados": [
     "7707364",
     "7707371",
@@ -39295,6 +39930,7 @@
     "7801337",
     "7803729",
     "7803730",
+    "7805160",
     "7806033",
     "7818973",
     "7818977",
@@ -39306,7 +39942,7 @@
    ]
   },
   "azar35": {
-   "efectivo": 527.8378865671019,
+   "efectivo": 665.589790120321,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -39326,7 +39962,7 @@
      "monto": 117.58675503103878,
      "t_abre": 1797285634,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -39337,19 +39973,8 @@
      "monto": 125.45224332533397,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821375": {
-     "lado": "NO",
-     "acciones": 137.75190355321914,
-     "entrada": 0.9095,
-     "monto": 125.2853562816528,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -40198,6 +40823,19 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7821375",
+     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 125.2853562816528,
+     "pnl": 12.466547271566341,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -40296,6 +40934,10 @@
     [
      1797290371,
      956.53
+    ],
+    [
+     1797298377,
+     902.35
     ]
    ],
    "muerto": null,
@@ -40373,7 +41015,7 @@
    ]
   },
   "azar36": {
-   "efectivo": 753.999217281301,
+   "efectivo": 870.3577974787654,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -40384,17 +41026,6 @@
      "event_id": "1543523",
      "ultimo": 0.9695,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 116.35858019746449,
-     "entrada": 0.9997734875,
-     "monto": 116.33222352456751,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
      "categoria": "deportes"
     }
    },
@@ -41191,6 +41822,19 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 116.33222352456751,
+     "pnl": 0.026356672896980626,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -41289,6 +41933,10 @@
     [
      1797290371,
      935.38
+    ],
+    [
+     1797298377,
+     935.44
     ]
    ],
    "muerto": null,
@@ -41360,7 +42008,7 @@
    ]
   },
   "azar37": {
-   "efectivo": 394.85111064249054,
+   "efectivo": 775.9606174957223,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -41373,17 +42021,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 114.34575084679885,
-     "entrada": 0.9997734875,
-     "monto": 114.31985010491016,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
     "7821016": {
      "lado": "SI",
      "acciones": 124.59968355857919,
@@ -41391,30 +42028,8 @@
      "monto": 113.32341219652777,
      "t_abre": 1797285634,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821368": {
-     "lado": "NO",
-     "acciones": 133.5643596671223,
-     "entrada": 0.9095,
-     "monto": 121.47678511724772,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821387": {
-     "lado": "NO",
-     "acciones": 133.1993963393106,
-     "entrada": 0.9095,
-     "monto": 121.14485097060299,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -42224,6 +42839,45 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 114.31985010491016,
+     "pnl": 0.02590074188869096,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821368",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 121.47678511724772,
+     "pnl": 12.087574549874574,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821387",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 121.14485097060299,
+     "pnl": 12.054545368707608,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -42322,6 +42976,10 @@
     [
      1797290371,
      926.19
+    ],
+    [
+     1797298377,
+     921.15
     ]
    ],
    "muerto": null,
@@ -42397,7 +43055,7 @@
    ]
   },
   "azar38": {
-   "efectivo": 608.9167352001624,
+   "efectivo": 748.1850036615734,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -42410,26 +43068,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7821368": {
-     "lado": "NO",
-     "acciones": 130.8758475148736,
+    "7805160": {
+     "lado": "SI",
+     "acciones": 134.27796544707562,
      "entrada": 0.9095,
-     "monto": 119.03158331477755,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 122.12580957411528,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
      "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821384": {
-     "lado": "NO",
-     "acciones": 130.51823052065268,
-     "entrada": 0.9095,
-     "monto": 118.7063306585336,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "João Palhinha: 3+ goals + assists",
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
      "categoria": "deportes"
     }
    },
@@ -43239,6 +43886,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7821368",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 119.03158331477755,
+     "pnl": 11.844264200096063,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821384",
+     "pregunta": "João Palhinha: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 118.7063306585336,
+     "pnl": 11.811899862119077,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -43337,10 +44010,14 @@
     [
      1797290371,
      907.54
+    ],
+    [
+     1797298377,
+     932.41
     ]
    ],
    "muerto": null,
-   "n_entradas": 65,
+   "n_entradas": 66,
    "operados": [
     "7707364",
     "7733544",
@@ -43396,6 +44073,7 @@
     "7799677",
     "7799678",
     "7801717",
+    "7805160",
     "7806040",
     "7816434",
     "7817830",
@@ -43410,7 +44088,7 @@
    ]
   },
   "azar39": {
-   "efectivo": 611.8679652741114,
+   "efectivo": 743.9555802284669,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -43430,19 +44108,8 @@
      "monto": 120.29371053384324,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821387": {
-     "lado": "NO",
-     "acciones": 132.08761495435556,
-     "entrada": 0.9095,
-     "monto": 120.13368580098637,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -44278,6 +44945,19 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7821387",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 120.13368580098637,
+     "pnl": 11.953929153369188,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -44376,6 +45056,10 @@
     [
      1797290371,
      917.2
+    ],
+    [
+     1797298377,
+     896.86
     ]
    ],
    "muerto": null,
@@ -44451,7 +45135,7 @@
    ]
   },
   "azar40": {
-   "efectivo": 385.88844873293743,
+   "efectivo": 795.5739982437314,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -44464,48 +45148,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7779964": {
-     "lado": "NO",
-     "acciones": 135.1043189112331,
+    "7805160": {
+     "lado": "SI",
+     "acciones": 142.11880952522586,
      "entrada": 0.9095,
-     "monto": 122.8773780497665,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
+     "monto": 129.2570572631929,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
      "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7779975": {
-     "lado": "NO",
-     "acciones": 134.73514765960235,
-     "entrada": 0.9095,
-     "monto": 122.54161679640832,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
-     "categoria": "deportes"
-    },
-    "7821375": {
-     "lado": "NO",
-     "acciones": 134.735652038049,
-     "entrada": 0.9095,
-     "monto": 122.54207552860558,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821384": {
-     "lado": "NO",
-     "acciones": 134.36748816510243,
-     "entrada": 0.9095,
-     "monto": 122.20723048616065,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "João Palhinha: 3+ goals + assists",
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
      "categoria": "deportes"
     }
    },
@@ -45328,6 +45979,58 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779964",
+     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 122.8773780497665,
+     "pnl": 12.226940861466588,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 122.54161679640832,
+     "pnl": 12.193530863194027,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821375",
+     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 122.54207552860558,
+     "pnl": 12.193576509443432,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821384",
+     "pregunta": "João Palhinha: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 122.20723048616065,
+     "pnl": 12.160257678941775,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -45426,10 +46129,14 @@
     [
      1797290371,
      934.31
+    ],
+    [
+     1797298377,
+     986.85
     ]
    ],
    "muerto": null,
-   "n_entradas": 68,
+   "n_entradas": 69,
    "operados": [
     "7493018",
     "7733542",
@@ -45489,6 +46196,7 @@
     "7801337",
     "7803730",
     "7803733",
+    "7805160",
     "7806033",
     "7806034",
     "7818976",
@@ -45502,7 +46210,7 @@
    ]
   },
   "azar41": {
-   "efectivo": 637.1842274403558,
+   "efectivo": 655.5347107498843,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -45515,26 +46223,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7779975": {
-     "lado": "NO",
-     "acciones": 137.3627346493876,
+    "7805160": {
+     "lado": "SI",
+     "acciones": 140.93592181981643,
      "entrada": 0.9095,
-     "monto": 124.93140716361802,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
+     "monto": 128.18122089512303,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
      "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
      "categoria": "deportes"
     },
-    "7821368": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 137.1750634739337,
+     "acciones": 140.74336879457914,
      "entrada": 0.9095,
-     "monto": 124.7607202295427,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 128.00609391866973,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -46383,6 +47091,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 124.93140716361802,
+     "pnl": 12.431327485769572,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821368",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 124.7607202295427,
+     "pnl": 12.414343244391006,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -46481,10 +47215,14 @@
     [
      1797290371,
      952.52
+    ],
+    [
+     1797298377,
+     977.3
     ]
    ],
    "muerto": null,
-   "n_entradas": 68,
+   "n_entradas": 70,
    "operados": [
     "7493018",
     "7707424",
@@ -46547,6 +47285,8 @@
     "7803729",
     "7803733",
     "7803734",
+    "7805160",
+    "7805165",
     "7806040",
     "7818977",
     "7818989",
@@ -46557,7 +47297,7 @@
    ]
   },
   "azar42": {
-   "efectivo": 500.62437591345935,
+   "efectivo": 767.3254625040972,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -46570,28 +47310,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7779964": {
-     "lado": "NO",
-     "acciones": 133.5329820897607,
-     "entrada": 0.9095,
-     "monto": 121.44824721063735,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7779975": {
-     "lado": "NO",
-     "acciones": 133.1681045008773,
-     "entrada": 0.9095,
-     "monto": 121.11639104354789,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
-     "categoria": "deportes"
-    },
     "7821010": {
      "lado": "NO",
      "acciones": 132.46965987915857,
@@ -46599,7 +47317,7 @@
      "monto": 121.11684444043983,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
      "categoria": "deportes"
     }
@@ -47397,6 +48115,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779964",
+     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 121.44824721063735,
+     "pnl": 12.08473487912336,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 121.11639104354789,
+     "pnl": 12.051713457329399,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -47495,6 +48239,10 @@
     [
      1797290371,
      924.74
+    ],
+    [
+     1797298377,
+     917.63
     ]
    ],
    "muerto": null,
@@ -47568,7 +48316,7 @@
    ]
   },
   "azar43": {
-   "efectivo": 412.89044959706325,
+   "efectivo": 819.5699614833356,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -47581,17 +48329,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 121.12097291335962,
-     "entrada": 0.9997734875,
-     "monto": 121.09353749898258,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
     "7821010": {
      "lado": "NO",
      "acciones": 142.41364785724892,
@@ -47599,30 +48336,8 @@
      "monto": 130.20862021882286,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821368": {
-     "lado": "NO",
-     "acciones": 142.9746078566848,
-     "entrada": 0.9095,
-     "monto": 130.03540584565482,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821375": {
-     "lado": "NO",
-     "acciones": 142.58393111622803,
-     "entrada": 0.9095,
-     "monto": 129.6800853502094,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -48484,6 +49199,45 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 121.09353749898258,
+     "pnl": 0.027435414377038114,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821368",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 130.03540584565482,
+     "pnl": 12.939202011029977,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821375",
+     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 129.6800853502094,
+     "pnl": 12.903845766018634,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -48582,6 +49336,10 @@
     [
      1797290371,
      991.44
+    ],
+    [
+     1797298377,
+     983.74
     ]
    ],
    "muerto": null,
@@ -48661,7 +49419,7 @@
    ]
   },
   "azar44": {
-   "efectivo": 559.617802168615,
+   "efectivo": 837.3575276592921,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -48674,37 +49432,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
+    "7805160": {
      "lado": "SI",
-     "acciones": 123.05273920502765,
-     "entrada": 0.9997734875,
-     "monto": 123.02486622143846,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
-    "7821368": {
-     "lado": "NO",
-     "acciones": 145.3729833523997,
+     "acciones": 149.16080279354057,
      "entrada": 0.9095,
-     "monto": 132.21672835900753,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 135.66175014072513,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
      "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821374": {
-     "lado": "NO",
-     "acciones": 144.9757530739749,
-     "entrada": 0.9095,
-     "monto": 131.85544742078017,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
      "categoria": "deportes"
     }
    },
@@ -49579,6 +50315,45 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 123.02486622143846,
+     "pnl": 0.02787298358919088,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821368",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 132.21672835900753,
+     "pnl": 13.156254993392167,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 131.85544742078017,
+     "pnl": 13.12030565319472,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -49677,10 +50452,14 @@
     [
      1797290371,
      1008.07
+    ],
+    [
+     1797298377,
+     1035.75
     ]
    ],
    "muerto": null,
-   "n_entradas": 71,
+   "n_entradas": 72,
    "operados": [
     "7611715",
     "7733542",
@@ -49741,6 +50520,7 @@
     "7801717",
     "7801888",
     "7803734",
+    "7805160",
     "7806036",
     "7806049",
     "7815259",
@@ -49756,7 +50536,7 @@
    ]
   },
   "azar45": {
-   "efectivo": 355.0927419414338,
+   "efectivo": 613.2901941142175,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -49776,41 +50556,19 @@
      "monto": 106.83110473980923,
      "t_abre": 1797285634,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7779964": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 124.06359186053496,
+     "acciones": 124.59129348772464,
      "entrada": 0.9095,
-     "monto": 112.83583679715655,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
+     "monto": 113.31578142708555,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7821384": {
-     "lado": "NO",
-     "acciones": 123.89409057494298,
-     "entrada": 0.9095,
-     "monto": 112.68167537791064,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "João Palhinha: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821387": {
-     "lado": "NO",
-     "acciones": 123.5555511643912,
-     "entrada": 0.9095,
-     "monto": 112.37377378401379,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -50542,6 +51300,45 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779964",
+     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 112.83583679715655,
+     "pnl": 11.22775506337841,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821384",
+     "pregunta": "João Palhinha: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 112.68167537791064,
+     "pnl": 11.212415197032342,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821387",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 112.37377378401379,
+     "pnl": 11.181777380377412,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -50640,10 +51437,14 @@
     [
      1797290371,
      859.13
+    ],
+    [
+     1797298377,
+     865.14
     ]
    ],
    "muerto": null,
-   "n_entradas": 61,
+   "n_entradas": 62,
    "operados": [
     "7493018",
     "7707364",
@@ -50695,6 +51496,7 @@
     "7799730",
     "7800272",
     "7803736",
+    "7805165",
     "7806033",
     "7815257",
     "7815259",
@@ -50709,7 +51511,7 @@
    ]
   },
   "azar46": {
-   "efectivo": 142.2997623994466,
+   "efectivo": 516.9455454569593,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -50722,17 +51524,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 108.00254276021434,
-     "entrada": 0.9997734875,
-     "monto": 107.97807883424736,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
     "7821016": {
      "lado": "SI",
      "acciones": 117.12427213660445,
@@ -50740,19 +51531,8 @@
      "monto": 106.52452550824174,
      "t_abre": 1797285634,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7779975": {
-     "lado": "NO",
-     "acciones": 126.2395294007539,
-     "entrada": 0.9095,
-     "monto": 114.81485198998567,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: 2+ goals",
      "categoria": "deportes"
     },
     "7821010": {
@@ -50762,30 +51542,19 @@
      "monto": 114.6579867507523,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7821375": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 125.89935033315086,
+     "acciones": 122.10112260165813,
      "entrada": 0.9095,
-     "monto": 114.50545912800071,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 111.05097100620807,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821392": {
-     "lado": "NO",
-     "acciones": 125.55533156960172,
-     "entrada": 0.9095,
-     "monto": 114.19257406255277,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Gianluca Prestianni: 2+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -51556,6 +52325,58 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779975",
+     "pregunta": "Bachir Belloumi: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 114.81485198998567,
+     "pnl": 11.424677410768226,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 107.97807883424736,
+     "pnl": 0.02446392596698388,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821375",
+     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 114.50545912800071,
+     "pnl": 11.393891205150155,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821392",
+     "pregunta": "Gianluca Prestianni: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 114.19257406255277,
+     "pnl": 11.362757507048954,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -51654,10 +52475,14 @@
     [
      1797290371,
      873.04
+    ],
+    [
+     1797298377,
+     847.85
     ]
    ],
    "muerto": null,
-   "n_entradas": 66,
+   "n_entradas": 67,
    "operados": [
     "7707364",
     "7733542",
@@ -51712,6 +52537,7 @@
     "7799728",
     "7800272",
     "7803733",
+    "7805165",
     "7806040",
     "7816433",
     "7816434",
@@ -51728,7 +52554,7 @@
    ]
   },
   "azar47": {
-   "efectivo": 474.55137253280344,
+   "efectivo": 714.3400384273015,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -51741,37 +52567,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 106.201723215373,
-     "entrada": 0.9997734875,
-     "monto": 106.17766719754317,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
-    "7821368": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 125.54341016472682,
+     "acciones": 128.81454809221037,
      "entrada": 0.9095,
-     "monto": 114.18173154481904,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 117.15683148986534,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821374": {
-     "lado": "NO",
-     "acciones": 125.2003640042635,
-     "entrada": 0.9095,
-     "monto": 113.86973106187766,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -52464,6 +53268,45 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 106.17766719754317,
+     "pnl": 0.02405601782982103,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821368",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 114.18173154481904,
+     "pnl": 11.361678619907778,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 113.86973106187766,
+     "pnl": 11.330632942385847,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -52562,10 +53405,14 @@
     [
      1797290371,
      870.57
+    ],
+    [
+     1797298377,
+     894.47
     ]
    ],
    "muerto": null,
-   "n_entradas": 57,
+   "n_entradas": 58,
    "operados": [
     "7707364",
     "7707371",
@@ -52613,6 +53460,7 @@
     "7799721",
     "7799722",
     "7801349",
+    "7805165",
     "7806033",
     "7806037",
     "7815259",
@@ -52627,7 +53475,7 @@
    ]
   },
   "azar48": {
-   "efectivo": 281.37757900154406,
+   "efectivo": 551.8783996803004,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -52640,17 +53488,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 116.64820450086613,
-     "entrada": 0.9997734875,
-     "monto": 116.62178222444412,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
     "7821016": {
      "lado": "SI",
      "acciones": 127.28470368508806,
@@ -52658,7 +53495,7 @@
      "monto": 115.76543800158758,
      "t_abre": 1797285634,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -52669,30 +53506,19 @@
      "monto": 124.16834737155799,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7821374": {
-     "lado": "NO",
-     "acciones": 136.3421311417504,
+    "7805160": {
+     "lado": "SI",
+     "acciones": 130.24639092245027,
      "entrada": 0.9095,
-     "monto": 124.00316827342199,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 118.45909254396852,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7821375": {
-     "lado": "NO",
-     "acciones": 135.96957758010834,
-     "entrada": 0.9095,
-     "monto": 123.66433080910853,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
      "categoria": "deportes"
     }
    },
@@ -53515,6 +54341,45 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 116.62178222444412,
+     "pnl": 0.026422276422010782,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821374",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 124.00316827342199,
+     "pnl": 12.338962868328409,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821375",
+     "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 123.66433080910853,
+     "pnl": 12.305246770999801,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -53613,10 +54478,14 @@
     [
      1797290371,
      945.45
+    ],
+    [
+     1797298377,
+     904.41
     ]
    ],
    "muerto": null,
-   "n_entradas": 69,
+   "n_entradas": 70,
    "operados": [
     "7611715",
     "7707371",
@@ -53674,6 +54543,7 @@
     "7801337",
     "7801882",
     "7803730",
+    "7805160",
     "7806040",
     "7815256",
     "7815257",
@@ -53690,7 +54560,7 @@
    ]
   },
   "azar49": {
-   "efectivo": 155.64828653714952,
+   "efectivo": 445.6717688298769,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -53703,17 +54573,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7799375": {
-     "lado": "SI",
-     "acciones": 119.50751564455999,
-     "entrada": 0.9997734875,
-     "monto": 119.48044569842254,
-     "t_abre": 1797285634,
-     "event_id": "1555636",
-     "ultimo": 0.9995,
-     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
-     "categoria": "deportes"
-    },
     "7821016": {
      "lado": "SI",
      "acciones": 130.40261371459783,
@@ -53721,19 +54580,8 @@
      "monto": 118.60117717342672,
      "t_abre": 1797285634,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Andrea Carboni: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7779964": {
-     "lado": "NO",
-     "acciones": 138.0898176548403,
-     "entrada": 0.9095,
-     "monto": 125.59268915707723,
-     "t_abre": 1797290371,
-     "event_id": "1551279",
-     "ultimo": 0.9,
-     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
      "categoria": "deportes"
     },
     "7821010": {
@@ -53743,30 +54591,30 @@
      "monto": 125.42109874965934,
      "t_abre": 1797290371,
      "event_id": "1550989",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Matteo Pessina: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7821368": {
-     "lado": "NO",
-     "acciones": 137.7177054833336,
+    "7805160": {
+     "lado": "SI",
+     "acciones": 133.47928038584436,
      "entrada": 0.9095,
-     "monto": 125.2542531370919,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 121.39940551092545,
+     "t_abre": 1797298377,
+     "event_id": "1557494",
      "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
      "categoria": "deportes"
     },
-    "7821387": {
+    "7805165": {
      "lado": "NO",
-     "acciones": 137.34139317803707,
+     "acciones": 133.29691496109731,
      "entrada": 0.9095,
-     "monto": 124.91199709542471,
-     "t_abre": 1797290371,
-     "event_id": "1561777",
+     "monto": 121.233544157118,
+     "t_abre": 1797298377,
+     "event_id": "1557499",
      "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
      "categoria": "deportes"
     }
    },
@@ -54576,6 +55424,58 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797290371
+    },
+    {
+     "mercado_id": "7779964",
+     "pregunta": "Bachir Belloumi: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 125.59268915707723,
+     "pnl": 12.497128497763057,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7799375",
+     "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9997734875,
+     "salida": 1.0,
+     "monto": 119.48044569842254,
+     "pnl": 0.027069946137444845,
+     "motivo": "resolucion",
+     "t_abre": 1797285634,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821368",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 125.2542531370919,
+     "pnl": 12.463452346241695,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
+    },
+    {
+     "mercado_id": "7821387",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 124.91199709542471,
+     "pnl": 12.429396082612357,
+     "motivo": "resolucion",
+     "t_abre": 1797290371,
+     "t_cierra": 1797298377
     }
    ],
    "curva": [
@@ -54674,10 +55574,14 @@
     [
      1797290371,
      954.99
+    ],
+    [
+     1797298377,
+     925.6
     ]
    ],
    "muerto": null,
-   "n_entradas": 69,
+   "n_entradas": 71,
    "operados": [
     "7493018",
     "7611715",
@@ -54736,6 +55640,8 @@
     "7799730",
     "7800272",
     "7803730",
+    "7805160",
+    "7805165",
     "7806035",
     "7815259",
     "7817830",
@@ -54968,17 +55874,9 @@
    "pregunta": "Diego Campillo: 1+ goals + assists",
    "evento": "1547397"
   },
-  "7803735": {
-   "pregunta": "M25 Lima: Nahuel Hernando vs Juan Esteban Trujillo Hernandez",
-   "evento": "1557128"
-  },
   "7803543": {
    "pregunta": "Game Spread: Mariam Bolkvadze (-6.5) vs Liv Boulard (+6.5)",
    "evento": "1556912"
-  },
-  "7803883": {
-   "pregunta": "W50 Punta Cana: Luisa Meyer auf der Heide vs Jenna Dean",
-   "evento": "1557187"
   },
   "7805165": {
    "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit",
@@ -54988,129 +55886,17 @@
    "pregunta": "M25 Monastir: Facundo Grasso vs Pavel Skvortcov",
    "evento": "1555636"
   },
-  "7818632": {
-   "pregunta": "Orkun Kökçü: 1+ goals + assists",
-   "evento": "1560876"
-  },
   "7805160": {
    "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez",
    "evento": "1557494"
-  },
-  "7779962": {
-   "pregunta": "Roberto Férnandez: Anytime Goalscorer",
-   "evento": "1551278"
-  },
-  "7820987": {
-   "pregunta": "Quilindschy Hartman: Anytime Goalscorer",
-   "evento": "1551278"
-  },
-  "7820992": {
-   "pregunta": "Clemens Riedel: Anytime Goalscorer",
-   "evento": "1551278"
-  },
-  "7820996": {
-   "pregunta": "Vanja Drkušič: Anytime Goalscorer",
-   "evento": "1551278"
-  },
-  "7820999": {
-   "pregunta": "Ferran Jutglà: Anytime Goalscorer",
-   "evento": "1551278"
-  },
-  "7821007": {
-   "pregunta": "Yoel Lago: Anytime Goalscorer",
-   "evento": "1551278"
-  },
-  "7821036": {
-   "pregunta": "Quilindschy Hartman: 3+ goals",
-   "evento": "1551278"
   },
   "7779964": {
    "pregunta": "Bachir Belloumi: Anytime Goalscorer",
    "evento": "1551279"
   },
-  "7779967": {
-   "pregunta": "Kudus Mohammed: Anytime Goalscorer",
-   "evento": "1551279"
-  },
-  "7779969": {
-   "pregunta": "Omar Marmoush: Anytime Goalscorer",
-   "evento": "1551279"
-  },
   "7779975": {
    "pregunta": "Bachir Belloumi: 2+ goals",
    "evento": "1551279"
-  },
-  "7779976": {
-   "pregunta": "Bachir Belloumi: 3+ goals",
-   "evento": "1551279"
-  },
-  "7779977": {
-   "pregunta": "Dominic Solanke: 2+ goals",
-   "evento": "1551279"
-  },
-  "7779981": {
-   "pregunta": "Omar Marmoush: 2+ goals",
-   "evento": "1551279"
-  },
-  "7820884": {
-   "pregunta": "Matty Crooks: Anytime Goalscorer",
-   "evento": "1551279"
-  },
-  "7820888": {
-   "pregunta": "James Maddison: Anytime Goalscorer",
-   "evento": "1551279"
-  },
-  "7820898": {
-   "pregunta": "Pedro Porro: Anytime Goalscorer",
-   "evento": "1551279"
-  },
-  "7820907": {
-   "pregunta": "Lucas Gourna Douath: 2+ goals",
-   "evento": "1551279"
-  },
-  "7820911": {
-   "pregunta": "Ryan Giles: 2+ goals",
-   "evento": "1551279"
-  },
-  "7820917": {
-   "pregunta": "Regan Slater: 3+ goals",
-   "evento": "1551279"
-  },
-  "7820925": {
-   "pregunta": "Semi Ajayi: 3+ goals",
-   "evento": "1551279"
-  },
-  "7820954": {
-   "pregunta": "Andy Robertson: 2+ goals",
-   "evento": "1551279"
-  },
-  "7820960": {
-   "pregunta": "Pedro Porro: 3+ goals",
-   "evento": "1551279"
-  },
-  "7779549": {
-   "pregunta": "Gustavo Varela: 1+ goals + assists",
-   "evento": "1550989"
-  },
-  "7820955": {
-   "pregunta": "Jan Ziółkowski: 2+ goals",
-   "evento": "1550989"
-  },
-  "7820964": {
-   "pregunta": "Jhon Lucumí: 1+ goals + assists",
-   "evento": "1550989"
-  },
-  "7820970": {
-   "pregunta": "Francisco Conceição: 1+ goals + assists",
-   "evento": "1550989"
-  },
-  "7820973": {
-   "pregunta": "Andrea Cambiaso: 1+ goals + assists",
-   "evento": "1550989"
-  },
-  "7820979": {
-   "pregunta": "Bremer: 1+ goals + assists",
-   "evento": "1550989"
   },
   "7821010": {
    "pregunta": "Matteo Pessina: 1+ goals + assists",
@@ -55120,72 +55906,12 @@
    "pregunta": "Andrea Carboni: 1+ goals + assists",
    "evento": "1550989"
   },
-  "7821022": {
-   "pregunta": "Leonardo Colombo: 1+ goals + assists",
-   "evento": "1550989"
-  },
-  "7809802": {
-   "pregunta": "M25 Tauranga: Eric Tripathi vs Toshiki Karigyo",
-   "evento": "1558781"
-  },
-  "7820770": {
-   "pregunta": "M25 Lima: Leonel Cesar Castro vs Tomas GIANGRASSO",
-   "evento": "1561608"
-  },
-  "7800867": {
-   "pregunta": "Blumenau: Gabriel Schenekenberg vs Ignacio Carou",
-   "evento": "1556045"
-  },
-  "7801013": {
-   "pregunta": "Set 2 Winner: Gabriel Schenekenberg vs Ignacio Carou",
-   "evento": "1556045"
-  },
-  "7801017": {
-   "pregunta": "Gabriel Schenekenberg vs. Ignacio Carou: Total Sets O/U 2.5",
-   "evento": "1556045"
-  },
-  "7801020": {
-   "pregunta": "Schenekenberg vs. Carou: Match O/U 21.5",
-   "evento": "1556045"
-  },
-  "7801022": {
-   "pregunta": "Schenekenberg vs. Carou: Match O/U 22.5",
-   "evento": "1556045"
-  },
-  "7801025": {
-   "pregunta": "Schenekenberg vs. Carou: Match O/U 23.5",
-   "evento": "1556045"
-  },
-  "7801029": {
-   "pregunta": "Set Handicap: Gabriel Schenekenberg (-1.5) vs Ignacio Carou (+1.5)",
-   "evento": "1556045"
-  },
-  "7820767": {
-   "pregunta": "M25 Lima: Jonatan Santiago Hidalgo vs Rodrigo Varillas",
-   "evento": "1561605"
-  },
-  "7820769": {
-   "pregunta": "M25 Lima: Jaden Weekes vs Franco Davila Blotte",
-   "evento": "1561607"
-  },
-  "7821367": {
-   "pregunta": "Samuel Dahl: 1+ goals + assists",
-   "evento": "1561777"
-  },
   "7821368": {
    "pregunta": "Samuel Dahl: 2+ goals + assists",
    "evento": "1561777"
   },
   "7821370": {
    "pregunta": "Alexander Bah: 1+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821371": {
-   "pregunta": "Alexander Bah: 2+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821373": {
-   "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
    "evento": "1561777"
   },
   "7821374": {
@@ -55196,26 +55922,6 @@
    "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
    "evento": "1561777"
   },
-  "7821376": {
-   "pregunta": "Andreas Schjelderup: 1+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821377": {
-   "pregunta": "Andreas Schjelderup: 2+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821379": {
-   "pregunta": "Fredrik Aursnes: 1+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821382": {
-   "pregunta": "João Palhinha: 1+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821383": {
-   "pregunta": "João Palhinha: 2+ goals + assists",
-   "evento": "1561777"
-  },
   "7821384": {
    "pregunta": "João Palhinha: 3+ goals + assists",
    "evento": "1561777"
@@ -55224,16 +55930,8 @@
    "pregunta": "Clément Lenglet: 1+ goals + assists",
    "evento": "1561777"
   },
-  "7821386": {
-   "pregunta": "Clément Lenglet: 2+ goals + assists",
-   "evento": "1561777"
-  },
   "7821387": {
    "pregunta": "Clément Lenglet: 3+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821388": {
-   "pregunta": "Alessandro Circati: 1+ goals + assists",
    "evento": "1561777"
   },
   "7821391": {
@@ -55244,73 +55942,29 @@
    "pregunta": "Gianluca Prestianni: 2+ goals + assists",
    "evento": "1561777"
   },
-  "7821394": {
-   "pregunta": "Claudio Echeverri: 1+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821395": {
-   "pregunta": "Claudio Echeverri: 2+ goals + assists",
-   "evento": "1561777"
-  },
   "7821398": {
    "pregunta": "Ricardo Horta: 2+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821400": {
-   "pregunta": "Jovan Milošević: 1+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821403": {
-   "pregunta": "Diogo Travassos: 1+ goals + assists",
    "evento": "1561777"
   },
   "7821406": {
    "pregunta": "Jean Gorby: 1+ goals + assists",
    "evento": "1561777"
   },
-  "7821407": {
-   "pregunta": "Jean Gorby: 2+ goals + assists",
-   "evento": "1561777"
+  "7469397": {
+   "pregunta": "Mobile Rams vs. Florida A&M Rattlers (W)",
+   "evento": "1482412"
   },
-  "7821409": {
-   "pregunta": "Barcia: 1+ goals + assists",
-   "evento": "1561777"
+  "7469403": {
+   "pregunta": "Georgian Court Lions vs. Stony Brook Seawolves (W)",
+   "evento": "1482413"
   },
-  "7821412": {
-   "pregunta": "Pau Victor: 1+ goals + assists",
-   "evento": "1561777"
+  "7469374": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Florida Gators (W)",
+   "evento": "1482403"
   },
-  "7821413": {
-   "pregunta": "Pau Victor: 2+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821415": {
-   "pregunta": "Adrian Leon Barišić: 1+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821418": {
-   "pregunta": "Gabriel Vieira: 1+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821419": {
-   "pregunta": "Gabriel Vieira: 2+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821420": {
-   "pregunta": "Gabriel Vieira: 3+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821421": {
-   "pregunta": "Victor Gomez: 1+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821422": {
-   "pregunta": "Victor Gomez: 2+ goals + assists",
-   "evento": "1561777"
-  },
-  "7821424": {
-   "pregunta": "João Moutinho: 1+ goals + assists",
-   "evento": "1561777"
+  "7469393": {
+   "pregunta": "Cleveland State Vikings vs. Akron Zips (W)",
+   "evento": "1482410"
   }
  },
  "senales": [
@@ -57155,6 +57809,62 @@
    "precio": 0.9,
    "monto": 93.29,
    "pregunta": "Vangelis Pavlidis: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-15 01:32",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7805160",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 164.51,
+   "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez"
+  },
+  {
+   "t": "2026-12-15 01:32",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7805165",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 164.26,
+   "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit"
+  },
+  {
+   "t": "2026-12-15 01:32",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7821010",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-15 01:32",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7821016",
+   "lado": "SI",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-15 01:32",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7805160",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 66.18,
+   "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez"
+  },
+  {
+   "t": "2026-12-15 01:32",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7805165",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 66.11,
+   "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit"
   }
  ],
  "cementerio": [],
@@ -57162,5 +57872,5 @@
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2026-12-14T23:19:31.715839+00:00"
+ "actualizado": "2026-12-15T01:32:57.950386+00:00"
 }
