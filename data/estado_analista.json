@@ -316,24 +316,6 @@
     "mov_7d": null
    }
   ],
-  "6367369": [
-   {
-    "t": "2026-12-13T09:02:01.116179+00:00",
-    "prob": 0.985,
-    "precio0": 0.99,
-    "pregunta": "Israel x Iran ceasefire continues through December 15?",
-    "mov_24h": false,
-    "mov_7d": null
-   },
-   {
-    "t": "2026-12-14T18:45:36.920700+00:00",
-    "prob": 0.99,
-    "precio0": 0.996,
-    "pregunta": "Israel x Iran ceasefire continues through December 15?",
-    "mov_24h": true,
-    "mov_7d": null
-   }
-  ],
   "7485804": [
    {
     "t": "2026-12-13T09:02:01.116179+00:00",
@@ -395,24 +377,6 @@
     "precio0": 0.0015,
     "pregunta": "Bank of Japan increases interest rates by 50+ bps after the December 2026 meeting?",
     "mov_24h": true,
-    "mov_7d": null
-   }
-  ],
-  "6831497": [
-   {
-    "t": "2026-12-13T09:02:01.116179+00:00",
-    "prob": 0.93,
-    "precio0": 0.946,
-    "pregunta": "US x Iran Effective Ceasefire by December 31?",
-    "mov_24h": true,
-    "mov_7d": null
-   },
-   {
-    "t": "2026-12-14T18:45:36.920700+00:00",
-    "prob": 0.85,
-    "precio0": 0.924,
-    "pregunta": "US x Iran Effective Ceasefire by December 31?",
-    "mov_24h": false,
     "mov_7d": null
    }
   ],
@@ -617,6 +581,46 @@
    "mov_7d": null,
    "mercado_id": "7745881",
    "resultado": 1.0
+  },
+  {
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.985,
+   "precio0": 0.99,
+   "pregunta": "Israel x Iran ceasefire continues through December 15?",
+   "mov_24h": false,
+   "mov_7d": null,
+   "mercado_id": "6367369",
+   "resultado": 1.0
+  },
+  {
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.99,
+   "precio0": 0.996,
+   "pregunta": "Israel x Iran ceasefire continues through December 15?",
+   "mov_24h": true,
+   "mov_7d": null,
+   "mercado_id": "6367369",
+   "resultado": 1.0
+  },
+  {
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.93,
+   "precio0": 0.946,
+   "pregunta": "US x Iran Effective Ceasefire by December 31?",
+   "mov_24h": true,
+   "mov_7d": null,
+   "mercado_id": "6831497",
+   "resultado": 1.0
+  },
+  {
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.85,
+   "precio0": 0.924,
+   "pregunta": "US x Iran Effective Ceasefire by December 31?",
+   "mov_24h": false,
+   "mov_7d": null,
+   "mercado_id": "6831497",
+   "resultado": 1.0
   }
  ],
  "brier": [
@@ -649,6 +653,46 @@
    "resultado": 1.0,
    "b_analista": 0.0144,
    "b_mercado": 0.000784
+  },
+  {
+   "mercado_id": "6367369",
+   "pregunta": "Israel x Iran ceasefire continues through December 15?",
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.985,
+   "precio": 0.99,
+   "resultado": 1.0,
+   "b_analista": 0.000225,
+   "b_mercado": 0.0001
+  },
+  {
+   "mercado_id": "6367369",
+   "pregunta": "Israel x Iran ceasefire continues through December 15?",
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.99,
+   "precio": 0.996,
+   "resultado": 1.0,
+   "b_analista": 0.0001,
+   "b_mercado": 1.6e-05
+  },
+  {
+   "mercado_id": "6831497",
+   "pregunta": "US x Iran Effective Ceasefire by December 31?",
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.93,
+   "precio": 0.946,
+   "resultado": 1.0,
+   "b_analista": 0.0049,
+   "b_mercado": 0.002916
+  },
+  {
+   "mercado_id": "6831497",
+   "pregunta": "US x Iran Effective Ceasefire by December 31?",
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.85,
+   "precio": 0.924,
+   "resultado": 1.0,
+   "b_analista": 0.0225,
+   "b_mercado": 0.005776
   }
  ],
  "usados": [
@@ -659,37 +703,37 @@
   "2026-12-15-0206.json"
  ],
  "precios": {
-  "1105742": 0.14550000000000002,
-  "1105744": 0.842,
+  "1105742": 0.1355,
+  "1105744": 0.8445,
   "1105755": 0.0045000000000000005,
   "2176270": 0.0045000000000000005,
   "2696747": 0.0045000000000000005,
-  "3128768": 0.047,
+  "3128768": 0.057499999999999996,
   "3215012": 0.195,
   "3215013": 0.785,
-  "3215014": 0.0135,
+  "3215014": 0.015,
   "4713374": 0.0025,
   "4713375": 0.9964999999999999,
   "4713376": 0.0025,
   "6367369": 0.997,
   "679018": 0.4395,
-  "679022": 0.3165,
+  "679022": 0.3375,
   "679030": 0.10500000000000001,
-  "6831496": 0.9924999999999999,
+  "6831496": 0.9955,
   "6831497": 0.9955,
   "7393476": 0.0055,
   "7485804": 0.9764999999999999,
   "7488574": 0.9675,
-  "7745902": 0.985,
-  "7745904": 0.8,
+  "7745902": 0.9764999999999999,
+  "7745904": 0.81,
   "2853074": 0.006500000000000001,
   "667086": 0.9944999999999999,
-  "7796170": 0.982,
+  "7796170": 0.9864999999999999,
   "567621": 0.0035,
-  "7796173": 0.9875,
-  "5727013": 0.1615,
-  "5727014": 0.835,
+  "7796173": 0.988,
+  "5727013": 0.14150000000000001,
+  "5727014": 0.86,
   "666861": 0.006500000000000001
  },
- "actualizado": "2026-12-15T21:46:12.692551+00:00"
+ "actualizado": "2026-12-15T23:51:03.839523+00:00"
 }
