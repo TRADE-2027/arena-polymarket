@@ -70,7 +70,7 @@
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 892.2969223349048,
+   "efectivo": 732.8005404834045,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -90,19 +90,30 @@
      "monto": 188.21988854158428,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835032": {
+    "7836796": {
      "lado": "NO",
-     "acciones": 206.3560545830402,
-     "entrada": 0.9095,
-     "monto": 187.68083164327504,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "acciones": 200.35961095095274,
+     "entrada": 0.91429875,
+     "monto": 183.1885418429424,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Trincão: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836798": {
+     "lado": "NO",
+     "acciones": 199.78578620128076,
+     "entrada": 0.91429875,
+     "monto": 182.66389459159825,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -1198,6 +1209,19 @@
      "motivo": "resolucion",
      "t_abre": 1797290371,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 187.68083164327504,
+     "pnl": 18.67522293976515,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -1332,10 +1356,14 @@
     [
      1797355533,
      1332.91
+    ],
+    [
+     1797362390,
+     1297.33
     ]
    ],
    "muerto": null,
-   "n_entradas": 87,
+   "n_entradas": 89,
    "operados": [
     "7707364",
     "7707371",
@@ -1423,7 +1451,9 @@
     "7821368",
     "7821374",
     "7835031",
-    "7835032"
+    "7835032",
+    "7836796",
+    "7836798"
    ]
   },
   "caza-g0-cac5b6": {
@@ -1614,6 +1644,10 @@
     [
      1797355533,
      477.77
+    ],
+    [
+     1797362390,
+     477.77
     ]
    ],
    "muerto": null,
@@ -1626,7 +1660,7 @@
    ]
   },
   "caza-g1-0f844f": {
-   "efectivo": 463.60403631561513,
+   "efectivo": 450.1201054035291,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -1639,26 +1673,37 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835031": {
-     "lado": "SI",
-     "acciones": 97.28265194270594,
+    "7836796": {
+     "lado": "NO",
+     "acciones": 81.5761714308762,
      "entrada": 0.91429875,
-     "monto": 88.94540706790112,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 74.58499156903582,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
+     "pregunta": "Trincão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835032": {
+    "7836798": {
      "lado": "NO",
-     "acciones": 97.53574696104445,
-     "entrada": 0.9095,
-     "monto": 88.70876186106993,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "acciones": 81.4826309367888,
+     "entrada": 0.91429875,
+     "monto": 74.49946761221733,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836799": {
+     "lado": "NO",
+     "acciones": 25.78581566372516,
+     "entrada": 0.91429875,
+     "monto": 23.575939029074334,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -2689,6 +2734,32 @@
      "motivo": "resolucion",
      "t_abre": 1797298377,
      "t_cierra": 1797305886
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 88.70876186106993,
+     "pnl": 8.826985099974522,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835031",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 0.633625,
+     "monto": 88.94540706790112,
+     "pnl": -27.304686730704063,
+     "motivo": "cortar_perdida",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -2823,10 +2894,14 @@
     [
      1797355533,
      678.18
+    ],
+    [
+     1797362390,
+     659.78
     ]
    ],
    "muerto": null,
-   "n_entradas": 82,
+   "n_entradas": 85,
    "operados": [
     "7707364",
     "7707371",
@@ -2909,7 +2984,10 @@
     "7821368",
     "7821374",
     "7835031",
-    "7835032"
+    "7835032",
+    "7836796",
+    "7836798",
+    "7836799"
    ]
   }
  },
@@ -4067,7 +4145,7 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 753.858371458244,
+   "efectivo": 635.1693570134945,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -4080,17 +4158,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835039": {
-     "lado": "NO",
-     "acciones": 153.7970252274324,
-     "entrada": 0.9095,
-     "monto": 139.87839444434977,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "7835041": {
      "lado": "NO",
      "acciones": 152.57176943231585,
@@ -4098,8 +4165,30 @@
      "monto": 139.4961780772546,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Amir Sayoud: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836802": {
+     "lado": "NO",
+     "acciones": 149.21217282141922,
+     "entrada": 0.91429875,
+     "monto": 136.42450309540757,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836806": {
+     "lado": "SI",
+     "acciones": 149.60037006792126,
+     "entrada": 0.9095,
+     "monto": 136.0615365767744,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.9,
+     "pregunta": "Ivan Toney: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -5130,6 +5219,19 @@
      "motivo": "resolucion",
      "t_abre": 1797290371,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835039",
+     "pregunta": "Abdulrahman Al Dakheel: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 139.87839444434977,
+     "pnl": 13.918630783082648,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -5264,10 +5366,14 @@
     [
      1797355533,
      1066.53
+    ],
+    [
+     1797362390,
+     1040.19
     ]
    ],
    "muerto": null,
-   "n_entradas": 82,
+   "n_entradas": 84,
    "operados": [
     "7611715",
     "7707364",
@@ -5350,11 +5456,13 @@
     "7821384",
     "7826443",
     "7835039",
-    "7835041"
+    "7835041",
+    "7836802",
+    "7836806"
    ]
   },
   "azar1": {
-   "efectivo": 744.3793627147594,
+   "efectivo": 764.6584793853851,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -5367,26 +5475,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835033": {
+    "7836801": {
      "lado": "NO",
-     "acciones": 151.94300229716092,
-     "entrada": 0.9095,
-     "monto": 138.19216058926784,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 3+ goals + assists",
+     "acciones": 155.0745487678626,
+     "entrada": 0.91429875,
+     "monto": 141.78446609527083,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7835039": {
+    "7836802": {
      "lado": "NO",
-     "acciones": 151.52781950517755,
-     "entrada": 0.9095,
-     "monto": 137.81455183995897,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 3+ goals + assists",
+     "acciones": 154.66196255484536,
+     "entrada": 0.91429875,
+     "monto": 141.40723903644192,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -6339,6 +6447,32 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835033",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 138.19216058926784,
+     "pnl": 13.750841707893073,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835039",
+     "pregunta": "Abdulrahman Al Dakheel: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 137.81455183995897,
+     "pnl": 13.71326766521858,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -6473,10 +6607,14 @@
     [
      1797355533,
      1053.63
+    ],
+    [
+     1797362390,
+     1081.1
     ]
    ],
    "muerto": null,
-   "n_entradas": 76,
+   "n_entradas": 78,
    "operados": [
     "7733544",
     "7740424",
@@ -6553,11 +6691,13 @@
     "7826418",
     "7826443",
     "7835033",
-    "7835039"
+    "7835039",
+    "7836801",
+    "7836802"
    ]
   },
   "azar2": {
-   "efectivo": 637.5294341463575,
+   "efectivo": 536.5368496782706,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -6570,17 +6710,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835038": {
-     "lado": "NO",
-     "acciones": 130.8660210372913,
-     "entrada": 0.9095,
-     "monto": 119.02264613341643,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7835041": {
      "lado": "NO",
      "acciones": 129.8234498274602,
@@ -6588,8 +6717,30 @@
      "monto": 118.69741789793457,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Amir Sayoud: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836798": {
+     "lado": "NO",
+     "acciones": 126.96476618186787,
+     "entrada": 0.91429875,
+     "monto": 116.08372701412408,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836799": {
+     "lado": "NO",
+     "acciones": 126.62696792624301,
+     "entrada": 0.91429875,
+     "monto": 115.77487849125409,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -7399,6 +7550,19 @@
      "motivo": "resolucion",
      "t_abre": 1797313260,
      "t_cierra": 1797321156
+    },
+    {
+     "mercado_id": "7835038",
+     "pregunta": "Abdulrahman Al Dakheel: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 119.02264613341643,
+     "pnl": 11.84337490387486,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -7533,10 +7697,14 @@
     [
      1797355533,
      907.51
+    ],
+    [
+     1797362390,
+     885.13
     ]
    ],
    "muerto": null,
-   "n_entradas": 65,
+   "n_entradas": 67,
    "operados": [
     "7611715",
     "7707364",
@@ -7602,11 +7770,13 @@
     "7821036",
     "7821375",
     "7835038",
-    "7835041"
+    "7835041",
+    "7836798",
+    "7836799"
    ]
   },
   "azar3": {
-   "efectivo": 723.9258402351948,
+   "efectivo": 609.5321168284072,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -7626,19 +7796,30 @@
      "monto": 134.39657151832893,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835032": {
+    "7836804": {
      "lado": "NO",
-     "acciones": 147.37658103061588,
+     "acciones": 143.34428270974988,
+     "entrada": 0.91429875,
+     "monto": 131.05949850117094,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836815": {
+     "lado": "SI",
+     "acciones": 143.71721378365308,
      "entrada": 0.9095,
-     "monto": 134.03900044734513,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 130.71080593623248,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "pregunta": "Matheus Gonçalves: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -8578,6 +8759,19 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 134.03900044734513,
+     "pnl": 13.33758058327075,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -8712,10 +8906,14 @@
     [
      1797355533,
      1024.73
+    ],
+    [
+     1797362390,
+     999.29
     ]
    ],
    "muerto": null,
-   "n_entradas": 75,
+   "n_entradas": 77,
    "operados": [
     "7493018",
     "7707364",
@@ -8791,11 +8989,13 @@
     "7821375",
     "7821392",
     "7835031",
-    "7835032"
+    "7835032",
+    "7836804",
+    "7836815"
    ]
   },
   "azar4": {
-   "efectivo": 652.2489733176258,
+   "efectivo": 670.1092242013743,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -8808,26 +9008,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835038": {
+    "7836796": {
      "lado": "NO",
-     "acciones": 133.81944515305935,
-     "entrada": 0.9095,
-     "monto": 121.70878536670747,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 2+ goals + assists",
+     "acciones": 136.5774649686791,
+     "entrada": 0.91429875,
+     "monto": 124.87260549903209,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Trincão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835039": {
+    "7836804": {
      "lado": "NO",
-     "acciones": 133.45378480661142,
-     "entrada": 0.9095,
-     "monto": 121.3762172816131,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 3+ goals + assists",
+     "acciones": 136.2140914847473,
+     "entrada": 0.91429875,
+     "monto": 124.54037357689012,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -9663,6 +9863,32 @@
      "motivo": "resolucion",
      "t_abre": 1797290371,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835038",
+     "pregunta": "Abdulrahman Al Dakheel: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 121.70878536670747,
+     "pnl": 12.110659786351874,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835039",
+     "pregunta": "Abdulrahman Al Dakheel: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 121.3762172816131,
+     "pnl": 12.07756752499833,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -9797,10 +10023,14 @@
     [
      1797355533,
      927.96
+    ],
+    [
+     1797362390,
+     952.15
     ]
    ],
    "muerto": null,
-   "n_entradas": 67,
+   "n_entradas": 69,
    "operados": [
     "7707364",
     "7707371",
@@ -9868,11 +10098,13 @@
     "7821384",
     "7821387",
     "7835038",
-    "7835039"
+    "7835039",
+    "7836796",
+    "7836804"
    ]
   },
   "azar5": {
-   "efectivo": 719.932820249401,
+   "efectivo": 738.9825750986215,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -9885,26 +10117,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835035": {
+    "7836798": {
      "lado": "NO",
-     "acciones": 146.990525639794,
-     "entrada": 0.9095,
-     "monto": 133.68788306939263,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 2+ goals + assists",
+     "acciones": 149.90993364045065,
+     "entrada": 0.91429875,
+     "monto": 137.062464940047,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7835040": {
+    "7836799": {
      "lado": "NO",
-     "acciones": 145.8194952307138,
+     "acciones": 149.5110882315437,
      "entrada": 0.91429875,
-     "monto": 133.3225822150726,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 136.69780108124013,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Amir Sayoud: 1+ goals + assists",
+     "pregunta": "Merih Demiral: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -10883,6 +11115,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835035",
+     "pregunta": "Ahmed Al Nakhli: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 133.68788306939263,
+     "pnl": 13.30264257040136,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835040",
+     "pregunta": "Amir Sayoud: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 133.3225822150726,
+     "pnl": 12.496913015641212,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -11017,10 +11275,14 @@
     [
      1797355533,
      1019.33
+    ],
+    [
+     1797362390,
+     1045.09
     ]
    ],
    "muerto": null,
-   "n_entradas": 78,
+   "n_entradas": 80,
    "operados": [
     "7707364",
     "7707424",
@@ -11099,11 +11361,13 @@
     "7821016",
     "7821368",
     "7835035",
-    "7835040"
+    "7835040",
+    "7836798",
+    "7836799"
    ]
   },
   "azar6": {
-   "efectivo": 709.8235506635867,
+   "efectivo": 729.1797005736332,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -11116,26 +11380,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835033": {
+    "7836796": {
      "lado": "NO",
-     "acciones": 145.0275955316378,
-     "entrada": 0.9095,
-     "monto": 131.90259813602455,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 3+ goals + assists",
+     "acciones": 148.01661541458856,
+     "entrada": 0.91429875,
+     "monto": 135.33140645278905,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Trincão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835039": {
+    "7836798": {
      "lado": "NO",
-     "acciones": 144.63130902211026,
-     "entrada": 0.9095,
-     "monto": 131.54217555560928,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 3+ goals + assists",
+     "acciones": 147.62280730550322,
+     "entrada": 0.91429875,
+     "monto": 134.97134819091247,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -12101,6 +12365,32 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835033",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 131.90259813602455,
+     "pnl": 13.124997395613235,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835039",
+     "pregunta": "Abdulrahman Al Dakheel: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 131.54217555560928,
+     "pnl": 13.089133466500982,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -12235,10 +12525,14 @@
     [
      1797355533,
      1005.68
+    ],
+    [
+     1797362390,
+     1031.89
     ]
    ],
    "muerto": null,
-   "n_entradas": 77,
+   "n_entradas": 79,
    "operados": [
     "7707364",
     "7733544",
@@ -12316,11 +12610,13 @@
     "7821375",
     "7826443",
     "7835033",
-    "7835039"
+    "7835039",
+    "7836796",
+    "7836798"
    ]
   },
   "azar7": {
-   "efectivo": 651.3881218487727,
+   "efectivo": 547.1168198137216,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -12340,19 +12636,30 @@
      "monto": 122.50414694021156,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835033": {
+    "7836802": {
      "lado": "NO",
-     "acciones": 134.33558709240097,
-     "entrada": 0.9095,
-     "monto": 122.17821646053868,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 3+ goals + assists",
+     "acciones": 130.66009700790298,
+     "entrada": 0.91429875,
+     "monto": 119.46236336920444,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836803": {
+     "lado": "NO",
+     "acciones": 130.31246707736128,
+     "entrada": 0.91429875,
+     "monto": 119.14452575824757,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -13214,6 +13521,19 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835033",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 122.17821646053868,
+     "pnl": 12.157370631862292,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -13348,10 +13668,14 @@
     [
      1797355533,
      934.05
+    ],
+    [
+     1797362390,
+     910.89
     ]
    ],
    "muerto": null,
-   "n_entradas": 69,
+   "n_entradas": 71,
    "operados": [
     "7493018",
     "7707364",
@@ -13421,11 +13745,13 @@
     "7821374",
     "7826418",
     "7835031",
-    "7835033"
+    "7835033",
+    "7836802",
+    "7836803"
    ]
   },
   "azar8": {
-   "efectivo": 726.8983552464846,
+   "efectivo": 746.1131032682728,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -13438,26 +13764,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835037": {
+    "7836796": {
      "lado": "NO",
-     "acciones": 148.26363562754068,
-     "entrada": 0.9095,
-     "monto": 134.84577660324825,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "acciones": 151.20832911831837,
+     "entrada": 0.91429875,
+     "monto": 138.2495863024671,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Trincão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835040": {
+    "7836801": {
      "lado": "NO",
-     "acciones": 147.08246272455992,
+     "acciones": 150.8060292413671,
      "entrada": 0.91429875,
-     "monto": 134.47731181598672,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 137.8817640278454,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Amir Sayoud: 1+ goals + assists",
+     "pregunta": "Roger Ibañez: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -14384,6 +14710,32 @@
      "motivo": "resolucion",
      "t_abre": 1797290371,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835037",
+     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 134.84577660324825,
+     "pnl": 13.417859024292426,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835040",
+     "pregunta": "Amir Sayoud: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 134.47731181598672,
+     "pnl": 12.605150908573194,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -14518,10 +14870,14 @@
     [
      1797355533,
      1028.15
+    ],
+    [
+     1797362390,
+     1054.15
     ]
    ],
    "muerto": null,
-   "n_entradas": 74,
+   "n_entradas": 76,
    "operados": [
     "7493018",
     "7733544",
@@ -14596,11 +14952,13 @@
     "7821010",
     "7826443",
     "7835037",
-    "7835040"
+    "7835040",
+    "7836796",
+    "7836801"
    ]
   },
   "azar9": {
-   "efectivo": 597.174575422933,
+   "efectivo": 501.9469643631541,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -14620,19 +14978,30 @@
      "monto": 111.87907919391853,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835032": {
+    "7836802": {
      "lado": "NO",
-     "acciones": 122.68435120165663,
-     "entrada": 0.9095,
-     "monto": 111.58141741790669,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "acciones": 119.32764486549723,
+     "entrada": 0.91429875,
+     "monto": 109.10111654096805,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836805": {
+     "lado": "NO",
+     "acciones": 119.01016568213346,
+     "entrada": 0.91429875,
+     "monto": 108.81084572046753,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -15416,6 +15785,19 @@
      "motivo": "resolucion",
      "t_abre": 1797313260,
      "t_cierra": 1797321156
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 111.58141741790669,
+     "pnl": 11.102933783749933,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -15550,10 +15932,14 @@
     [
      1797355533,
      853.04
+    ],
+    [
+     1797362390,
+     831.89
     ]
    ],
    "muerto": null,
-   "n_entradas": 63,
+   "n_entradas": 65,
    "operados": [
     "7611715",
     "7707364",
@@ -15617,11 +16003,13 @@
     "7821374",
     "7821384",
     "7835031",
-    "7835032"
+    "7835032",
+    "7836802",
+    "7836805"
    ]
   },
   "azar10": {
-   "efectivo": 768.5041050027826,
+   "efectivo": 647.3233293240497,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -15641,19 +16029,30 @@
      "monto": 142.37040547442353,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835032": {
+    "7836804": {
      "lado": "NO",
-     "acciones": 156.12052719590025,
-     "entrada": 0.9095,
-     "monto": 141.99161948467128,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "acciones": 151.84899005436503,
+     "entrada": 0.91429875,
+     "monto": 138.8353417954684,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836807": {
+     "lado": "NO",
+     "acciones": 151.44498565612685,
+     "entrada": 0.91429875,
+     "monto": 138.4659610791647,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Ivan Toney: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -16684,6 +17083,19 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 141.99161948467128,
+     "pnl": 14.128907711228976,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -16818,10 +17230,14 @@
     [
      1797355533,
      1085.53
+    ],
+    [
+     1797362390,
+     1058.61
     ]
    ],
    "muerto": null,
-   "n_entradas": 82,
+   "n_entradas": 84,
    "operados": [
     "7493018",
     "7707364",
@@ -16904,11 +17320,13 @@
     "7821374",
     "7821392",
     "7835031",
-    "7835032"
+    "7835032",
+    "7836804",
+    "7836807"
    ]
   },
   "azar11": {
-   "efectivo": 687.5475496946758,
+   "efectivo": 578.4343802244372,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -16921,17 +17339,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835034": {
-     "lado": "NO",
-     "acciones": 141.38866142048215,
-     "entrada": 0.9095,
-     "monto": 128.5929875619285,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7835041": {
      "lado": "NO",
      "acciones": 140.2622594207488,
@@ -16939,8 +17346,30 @@
      "monto": 128.24160846056634,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Amir Sayoud: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836799": {
+     "lado": "NO",
+     "acciones": 137.17371549719093,
+     "entrada": 0.91429875,
+     "monto": 125.4177566119373,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836805": {
+     "lado": "NO",
+     "acciones": 136.808755648833,
+     "entrada": 0.91429875,
+     "monto": 125.08407427878345,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -17841,6 +18270,19 @@
      "motivo": "resolucion",
      "t_abre": 1797290371,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835034",
+     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 128.5929875619285,
+     "pnl": 12.795673858553641,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -17975,10 +18417,14 @@
     [
      1797355533,
      980.48
+    ],
+    [
+     1797362390,
+     956.3
     ]
    ],
    "muerto": null,
-   "n_entradas": 72,
+   "n_entradas": 74,
    "operados": [
     "7707371",
     "7707424",
@@ -18051,11 +18497,13 @@
     "7821384",
     "7826418",
     "7835034",
-    "7835041"
+    "7835041",
+    "7836799",
+    "7836805"
    ]
   },
   "azar12": {
-   "efectivo": 701.3033292068342,
+   "efectivo": 720.7118343373695,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -18068,26 +18516,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835034": {
+    "7836805": {
      "lado": "NO",
-     "acciones": 145.4198714633868,
-     "entrada": 0.9095,
-     "monto": 132.2593730959503,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "acciones": 148.4169761563719,
+     "entrada": 0.91429875,
+     "monto": 135.69745577855065,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835038": {
+    "7836812": {
      "lado": "NO",
-     "acciones": 145.02251306364982,
-     "entrada": 0.9095,
-     "monto": 131.8979756313895,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 2+ goals + assists",
+     "acciones": 148.02210286074504,
+     "entrada": 0.91429875,
+     "monto": 135.33642361795063,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Naif Masoud: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -19014,6 +19462,32 @@
      "motivo": "resolucion",
      "t_abre": 1797313260,
      "t_cierra": 1797321156
+    },
+    {
+     "mercado_id": "7835034",
+     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 132.2593730959503,
+     "pnl": 13.160498367436503,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835038",
+     "pregunta": "Abdulrahman Al Dakheel: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 131.8979756313895,
+     "pnl": 13.124537432260325,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -19148,10 +19622,14 @@
     [
      1797355533,
      1008.4
+    ],
+    [
+     1797362390,
+     1034.69
     ]
    ],
    "muerto": null,
-   "n_entradas": 74,
+   "n_entradas": 76,
    "operados": [
     "7707371",
     "7707424",
@@ -19226,11 +19704,13 @@
     "7820992",
     "7826443",
     "7835034",
-    "7835038"
+    "7835038",
+    "7836805",
+    "7836812"
    ]
   },
   "azar13": {
-   "efectivo": 693.5352932548606,
+   "efectivo": 711.9680487803762,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -19243,26 +19723,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835034": {
+    "7836796": {
      "lado": "NO",
-     "acciones": 142.22967408928045,
-     "entrada": 0.9095,
-     "monto": 129.35788858420057,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "acciones": 145.05452587248018,
+     "entrada": 0.91429875,
+     "monto": 132.6231716870513,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Trincão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835044": {
+    "7836801": {
      "lado": "NO",
-     "acciones": 141.09657198826304,
+     "acciones": 144.66859860081468,
      "entrada": 0.91429875,
-     "monto": 129.0044193981539,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 132.27031886497662,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Mohamed Amine Ben Hamida: 2+ goals + assists",
+     "pregunta": "Roger Ibañez: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -20189,6 +20669,32 @@
      "motivo": "resolucion",
      "t_abre": 1797313260,
      "t_cierra": 1797321156
+    },
+    {
+     "mercado_id": "7835034",
+     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 129.35788858420057,
+     "pnl": 12.871785505079885,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835044",
+     "pregunta": "Mohamed Amine Ben Hamida: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 129.0044193981539,
+     "pnl": 12.092152590109123,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -20323,10 +20829,14 @@
     [
      1797355533,
      986.31
+    ],
+    [
+     1797362390,
+     1011.24
     ]
    ],
    "muerto": null,
-   "n_entradas": 74,
+   "n_entradas": 76,
    "operados": [
     "7733542",
     "7733544",
@@ -20401,11 +20911,13 @@
     "7821387",
     "7821392",
     "7835034",
-    "7835044"
+    "7835044",
+    "7836796",
+    "7836801"
    ]
   },
   "azar14": {
-   "efectivo": 675.3617409774635,
+   "efectivo": 568.2868325594676,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -20425,19 +20937,30 @@
      "monto": 125.79799099505344,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835035": {
+    "7836803": {
      "lado": "NO",
-     "acciones": 137.9475503275227,
-     "entrada": 0.9095,
-     "monto": 125.46329702288189,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 2+ goals + assists",
+     "acciones": 134.17323508921697,
+     "entrada": 0.91429875,
+     "monto": 122.67442112552723,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836804": {
+     "lado": "NO",
+     "acciones": 133.81625821974626,
+     "entrada": 0.91429875,
+     "monto": 122.34803761999123,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -21364,6 +21887,19 @@
      "motivo": "resolucion",
      "t_abre": 1797290371,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835035",
+     "pregunta": "Ahmed Al Nakhli: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 125.46329702288189,
+     "pnl": 12.484253304640802,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -21498,10 +22034,14 @@
     [
      1797355533,
      959.17
+    ],
+    [
+     1797362390,
+     935.39
     ]
    ],
    "muerto": null,
-   "n_entradas": 74,
+   "n_entradas": 76,
    "operados": [
     "7707364",
     "7707371",
@@ -21576,11 +22116,13 @@
     "7821010",
     "7826418",
     "7835031",
-    "7835035"
+    "7835035",
+    "7836803",
+    "7836804"
    ]
   },
   "azar15": {
-   "efectivo": 664.3578879755744,
+   "efectivo": 682.6926820220392,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -21593,26 +22135,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835033": {
+    "7836804": {
      "lado": "NO",
-     "acciones": 137.3750000637491,
-     "entrada": 0.9095,
-     "monto": 124.94256255797981,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 3+ goals + assists",
+     "acciones": 140.2062998940034,
+     "entrada": 0.91429875,
+     "monto": 128.19044473521245,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7835034": {
+    "7836812": {
      "lado": "NO",
-     "acciones": 136.99962419771458,
-     "entrada": 0.9095,
-     "monto": 124.60115820782141,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "acciones": 139.8332716519479,
+     "entrada": 0.91429875,
+     "monto": 127.8493854797864,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Naif Masoud: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -22487,6 +23029,32 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835033",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 124.94256255797981,
+     "pnl": 12.432437505769286,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835034",
+     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 124.60115820782141,
+     "pnl": 12.398465989893168,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -22621,10 +23189,14 @@
     [
      1797355533,
      952.61
+    ],
+    [
+     1797362390,
+     977.45
     ]
    ],
    "muerto": null,
-   "n_entradas": 70,
+   "n_entradas": 72,
    "operados": [
     "7493018",
     "7707364",
@@ -22695,11 +23267,13 @@
     "7821374",
     "7821375",
     "7835033",
-    "7835034"
+    "7835034",
+    "7836804",
+    "7836812"
    ]
   },
   "azar16": {
-   "efectivo": 721.1043544456016,
+   "efectivo": 740.7418640190922,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -22712,26 +23286,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835032": {
+    "7836798": {
      "lado": "NO",
-     "acciones": 147.13570668279695,
-     "entrada": 0.9095,
-     "monto": 133.81992522800383,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "acciones": 150.16817475313022,
+     "entrada": 0.91429875,
+     "monto": 137.2985744665685,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7835034": {
+    "7836803": {
      "lado": "NO",
-     "acciones": 146.7336597798304,
-     "entrada": 0.9095,
-     "monto": 133.45426356975574,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "acciones": 149.7686422764641,
+     "entrada": 0.91429875,
+     "monto": 136.93328242256828,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -23645,6 +24219,32 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 133.81992522800383,
+     "pnl": 13.315781454793125,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835034",
+     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 133.45426356975574,
+     "pnl": 13.279396210074651,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -23779,10 +24379,14 @@
     [
      1797355533,
      1020.3
+    ],
+    [
+     1797362390,
+     1046.89
     ]
    ],
    "muerto": null,
-   "n_entradas": 73,
+   "n_entradas": 75,
    "operados": [
     "7611715",
     "7707371",
@@ -23856,11 +24460,13 @@
     "7821392",
     "7826418",
     "7835032",
-    "7835034"
+    "7835034",
+    "7836798",
+    "7836803"
    ]
   },
   "azar17": {
-   "efectivo": 716.7869219664458,
+   "efectivo": 603.451721731019,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -23880,19 +24486,30 @@
      "monto": 133.15295534021297,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835032": {
+    "7836798": {
      "lado": "NO",
-     "acciones": 146.01285650718117,
-     "entrada": 0.9095,
-     "monto": 132.79869299328126,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "acciones": 142.0178703838673,
+     "entrada": 0.91429875,
+     "monto": 129.84676136963188,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836801": {
+     "lado": "NO",
+     "acciones": 141.64002233731156,
+     "entrada": 0.91429875,
+     "monto": 129.50129537297605,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -24832,6 +25449,19 @@
      "motivo": "resolucion",
      "t_abre": 1797313260,
      "t_cierra": 1797321156
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 132.79869299328126,
+     "pnl": 13.214163513899905,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -24966,10 +25596,14 @@
     [
      1797355533,
      1015.25
+    ],
+    [
+     1797362390,
+     990.07
     ]
    ],
    "muerto": null,
-   "n_entradas": 75,
+   "n_entradas": 77,
    "operados": [
     "7611715",
     "7733542",
@@ -25045,11 +25679,13 @@
     "7821387",
     "7826443",
     "7835031",
-    "7835032"
+    "7835032",
+    "7836798",
+    "7836801"
    ]
   },
   "azar18": {
-   "efectivo": 700.1181179081109,
+   "efectivo": 718.6929922010995,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -25062,26 +25698,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835037": {
+    "7836799": {
      "lado": "NO",
-     "acciones": 143.32628202463133,
-     "entrada": 0.9095,
-     "monto": 130.3552535014022,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "acciones": 146.1729137556618,
+     "entrada": 0.91429875,
+     "monto": 133.6457123306594,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835040": {
+    "7836804": {
      "lado": "NO",
-     "acciones": 142.18444356980095,
+     "acciones": 145.78401093820185,
      "entrada": 0.91429875,
-     "monto": 129.99905902531455,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 133.29013897078428,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Amir Sayoud: 1+ goals + assists",
+     "pregunta": "Eduard Spertsyan: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -25995,6 +26631,32 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835037",
+     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 130.3552535014022,
+     "pnl": 12.971028523229137,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835040",
+     "pregunta": "Amir Sayoud: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 129.99905902531455,
+     "pnl": 12.185384544486396,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -26129,10 +26791,14 @@
     [
      1797355533,
      993.92
+    ],
+    [
+     1797362390,
+     1019.04
     ]
    ],
    "muerto": null,
-   "n_entradas": 73,
+   "n_entradas": 75,
    "operados": [
     "7707371",
     "7733542",
@@ -26206,11 +26872,13 @@
     "7820999",
     "7821368",
     "7835037",
-    "7835040"
+    "7835040",
+    "7836799",
+    "7836804"
    ]
   },
   "azar19": {
-   "efectivo": 779.5285769673847,
+   "efectivo": 656.6863697146713,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -26230,19 +26898,30 @@
      "monto": 144.3223544162483,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835032": {
+    "7836801": {
      "lado": "NO",
-     "acciones": 158.26099520146414,
-     "entrada": 0.9095,
-     "monto": 143.93837513573163,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "acciones": 153.9308937650841,
+     "entrada": 0.91429875,
+     "monto": 140.7388237557992,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836804": {
+     "lado": "NO",
+     "acciones": 153.5213503227235,
+     "entrada": 0.91429875,
+     "monto": 140.3643786983782,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -27234,6 +27913,19 @@
      "motivo": "resolucion",
      "t_abre": 1797290371,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 143.93837513573163,
+     "pnl": 14.322620065732508,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -27368,10 +28060,14 @@
     [
      1797355533,
      1100.41
+    ],
+    [
+     1797362390,
+     1073.13
     ]
    ],
    "muerto": null,
-   "n_entradas": 79,
+   "n_entradas": 81,
    "operados": [
     "7493018",
     "7611715",
@@ -27451,11 +28147,13 @@
     "7821374",
     "7826443",
     "7835031",
-    "7835032"
+    "7835032",
+    "7836801",
+    "7836804"
    ]
   },
   "azar20": {
-   "efectivo": 676.2720801643803,
+   "efectivo": 694.2452904962549,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -27468,26 +28166,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835039": {
+    "7836796": {
      "lado": "NO",
-     "acciones": 138.68376023877838,
-     "entrada": 0.9095,
-     "monto": 126.13287993716892,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 3+ goals + assists",
+     "acciones": 141.43818592329086,
+     "entrada": 0.91429875,
+     "monto": 129.31675659193243,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Trincão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835040": {
+    "7836804": {
      "lado": "NO",
-     "acciones": 137.5789073934789,
+     "acciones": 141.0618801660291,
      "entrada": 0.91429875,
-     "monto": 125.7882230562235,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 128.97270070845022,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Amir Sayoud: 1+ goals + assists",
+     "pregunta": "Eduard Spertsyan: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -28388,6 +29086,32 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835039",
+     "pregunta": "Abdulrahman Al Dakheel: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 126.13287993716892,
+     "pnl": 12.550880301609453,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835040",
+     "pregunta": "Amir Sayoud: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 125.7882230562235,
+     "pnl": 11.790684337255385,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -28522,10 +29246,14 @@
     [
      1797355533,
      961.72
+    ],
+    [
+     1797362390,
+     986.03
     ]
    ],
    "muerto": null,
-   "n_entradas": 72,
+   "n_entradas": 74,
    "operados": [
     "7611715",
     "7707364",
@@ -28598,11 +29326,13 @@
     "7821384",
     "7826418",
     "7835039",
-    "7835040"
+    "7835040",
+    "7836796",
+    "7836804"
    ]
   },
   "azar21": {
-   "efectivo": 662.782899663353,
+   "efectivo": 680.916842355015,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -28615,26 +29345,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835032": {
+    "7836796": {
      "lado": "NO",
-     "acciones": 135.8701042460533,
-     "entrada": 0.9095,
-     "monto": 123.57385981178548,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "acciones": 138.6703881616855,
+     "entrada": 0.91429875,
+     "monto": 126.78616255824386,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Trincão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835034": {
+    "7836798": {
      "lado": "NO",
-     "acciones": 135.49884049336248,
-     "entrada": 0.9095,
-     "monto": 123.23619542871317,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "acciones": 138.30144631556146,
+     "entrada": 0.91429875,
+     "monto": 126.44883948950996,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -29496,6 +30226,32 @@
      "motivo": "resolucion",
      "t_abre": 1797313260,
      "t_cierra": 1797321156
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 123.57385981178548,
+     "pnl": 12.29624443426782,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835034",
+     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 123.23619542871317,
+     "pnl": 12.262645064649305,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -29630,10 +30386,14 @@
     [
      1797355533,
      942.18
+    ],
+    [
+     1797362390,
+     966.74
     ]
    ],
    "muerto": null,
-   "n_entradas": 69,
+   "n_entradas": 71,
    "operados": [
     "7733542",
     "7733544",
@@ -29703,11 +30463,13 @@
     "7821387",
     "7826418",
     "7835032",
-    "7835034"
+    "7835034",
+    "7836796",
+    "7836798"
    ]
   },
   "azar22": {
-   "efectivo": 671.262736745238,
+   "efectivo": 564.8563702037886,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -29727,19 +30489,30 @@
      "monto": 125.01254811017806,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835032": {
+    "7836801": {
      "lado": "NO",
-     "acciones": 137.08624943524526,
-     "entrada": 0.9095,
-     "monto": 124.67994386135557,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "acciones": 133.33549982804192,
+     "entrada": 0.91429875,
+     "monto": 121.90848082340395,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836804": {
+     "lado": "NO",
+     "acciones": 132.98075180928632,
+     "entrada": 0.91429875,
+     "monto": 121.58413515329073,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -30588,6 +31361,19 @@
      "motivo": "resolucion",
      "t_abre": 1797313260,
      "t_cierra": 1797321156
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 124.67994386135557,
+     "pnl": 12.406305573889696,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -30722,10 +31508,14 @@
     [
      1797355533,
      953.18
+    ],
+    [
+     1797362390,
+     929.55
     ]
    ],
    "muerto": null,
-   "n_entradas": 68,
+   "n_entradas": 70,
    "operados": [
     "7707364",
     "7707371",
@@ -30794,11 +31584,13 @@
     "7821387",
     "7826418",
     "7835031",
-    "7835032"
+    "7835032",
+    "7836801",
+    "7836804"
    ]
   },
   "azar23": {
-   "efectivo": 708.1494688141587,
+   "efectivo": 595.2282827797742,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -30818,19 +31610,30 @@
      "monto": 132.00712998354206,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835040": {
+    "7836803": {
      "lado": "NO",
-     "acciones": 143.99660524706923,
+     "acciones": 140.6870675639213,
      "entrada": 0.91429875,
-     "monto": 131.65591618163884,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 128.63001001485878,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Amir Sayoud: 1+ goals + assists",
+     "pregunta": "Eduard Spertsyan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836804": {
+     "lado": "NO",
+     "acciones": 140.3127602073119,
+     "entrada": 0.91429875,
+     "monto": 128.287781266595,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -31770,6 +32573,19 @@
      "motivo": "resolucion",
      "t_abre": 1797313260,
      "t_cierra": 1797321156
+    },
+    {
+     "mercado_id": "7835040",
+     "pregunta": "Amir Sayoud: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 131.65591618163884,
+     "pnl": 12.340689065430382,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -31904,10 +32720,14 @@
     [
      1797355533,
      1006.55
+    ],
+    [
+     1797362390,
+     980.8
     ]
    ],
    "muerto": null,
-   "n_entradas": 75,
+   "n_entradas": 77,
    "operados": [
     "7707364",
     "7707424",
@@ -31983,11 +32803,13 @@
     "7820999",
     "7821368",
     "7835031",
-    "7835040"
+    "7835040",
+    "7836803",
+    "7836804"
    ]
   },
   "azar24": {
-   "efectivo": 706.6431437655641,
+   "efectivo": 725.9042563859828,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -32000,26 +32822,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835033": {
+    "7836799": {
      "lado": "NO",
-     "acciones": 144.3155205753777,
-     "entrada": 0.9095,
-     "monto": 131.254965963306,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 3+ goals + assists",
+     "acciones": 147.28986458788734,
+     "entrada": 0.91429875,
+     "monto": 134.66693908037468,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835034": {
+    "7836801": {
      "lado": "NO",
-     "acciones": 143.92117980381755,
-     "entrada": 0.9095,
-     "monto": 130.89631303157205,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "acciones": 146.89799004800327,
+     "entrada": 0.91429875,
+     "monto": 134.30864867840182,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -32959,6 +33781,32 @@
      "motivo": "resolucion",
      "t_abre": 1797290371,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835033",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 131.254965963306,
+     "pnl": 13.060554612071684,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835034",
+     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 130.89631303157205,
+     "pnl": 13.024866772245502,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -33093,10 +33941,14 @@
     [
      1797355533,
      1000.74
+    ],
+    [
+     1797362390,
+     1026.83
     ]
    ],
    "muerto": null,
-   "n_entradas": 75,
+   "n_entradas": 77,
    "operados": [
     "7707371",
     "7733542",
@@ -33172,11 +34024,13 @@
     "7821384",
     "7826443",
     "7835033",
-    "7835034"
+    "7835034",
+    "7836799",
+    "7836801"
    ]
   },
   "azar25": {
-   "efectivo": 734.8539933717649,
+   "efectivo": 618.8641557216604,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -33196,19 +34050,30 @@
      "monto": 136.27178176295538,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835037": {
+    "7836801": {
      "lado": "NO",
-     "acciones": 149.43289892209535,
-     "entrada": 0.9095,
-     "monto": 135.90922156964572,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "acciones": 145.34433869636626,
+     "entrada": 0.91429875,
+     "monto": 132.88814718966432,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836803": {
+     "lado": "NO",
+     "acciones": 144.9576403582915,
+     "entrada": 0.91429875,
+     "monto": 132.5345893825355,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -34226,6 +35091,19 @@
      "motivo": "resolucion",
      "t_abre": 1797313260,
      "t_cierra": 1797321156
+    },
+    {
+     "mercado_id": "7835037",
+     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 135.90922156964572,
+     "pnl": 13.523677352449624,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -34360,10 +35238,14 @@
     [
      1797355533,
      1039.03
+    ],
+    [
+     1797362390,
+     1013.26
     ]
    ],
    "muerto": null,
-   "n_entradas": 81,
+   "n_entradas": 83,
    "operados": [
     "7707364",
     "7707371",
@@ -34445,11 +35327,13 @@
     "7821368",
     "7821387",
     "7835031",
-    "7835037"
+    "7835037",
+    "7836801",
+    "7836803"
    ]
   },
   "azar26": {
-   "efectivo": 694.2436079977269,
+   "efectivo": 712.2283682105702,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -34462,26 +35346,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835044": {
+    "7836796": {
      "lado": "NO",
-     "acciones": 142.22282463680457,
+     "acciones": 145.7056199423955,
      "entrada": 0.91429875,
-     "monto": 130.03415078689963,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 133.21846618130726,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Mohamed Amine Ben Hamida: 2+ goals + assists",
+     "pregunta": "Trincão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835048": {
+    "7836798": {
      "lado": "NO",
-     "acciones": 141.8444312957454,
+     "acciones": 145.3179603913923,
      "entrada": 0.91429875,
-     "monto": 129.6881862281609,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 132.86402953839948,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Sultan Tanker: 3+ goals + assists",
+     "pregunta": "Merih Demiral: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -35395,6 +36279,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835044",
+     "pregunta": "Mohamed Amine Ben Hamida: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 130.03415078689963,
+     "pnl": 12.188673849904944,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835048",
+     "pregunta": "Sultan Tanker: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 129.6881862281609,
+     "pnl": 12.156245067584507,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -35529,10 +36439,14 @@
     [
      1797355533,
      991.5
+    ],
+    [
+     1797362390,
+     1015.78
     ]
    ],
    "muerto": null,
-   "n_entradas": 73,
+   "n_entradas": 75,
    "operados": [
     "7707424",
     "7733544",
@@ -35606,11 +36520,13 @@
     "7821384",
     "7821392",
     "7835044",
-    "7835048"
+    "7835048",
+    "7836796",
+    "7836798"
    ]
   },
   "azar27": {
-   "efectivo": 687.4407788588883,
+   "efectivo": 705.6714417541357,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -35623,26 +36539,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835037": {
+    "7836796": {
      "lado": "NO",
-     "acciones": 140.67029958886408,
-     "entrada": 0.9095,
-     "monto": 127.93963747607188,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "acciones": 143.4641803256462,
+     "entrada": 0.91429875,
+     "monto": 131.16912074151293,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Trincão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835045": {
+    "7836799": {
      "lado": "NO",
-     "acciones": 139.54962056716542,
+     "acciones": 143.08248427471796,
      "entrada": 0.91429875,
-     "monto": 127.59004364753363,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 130.82013651926928,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Mohamed Amine Ben Hamida: 3+ goals + assists",
+     "pregunta": "Merih Demiral: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -36517,6 +37433,32 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835037",
+     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 127.93963747607188,
+     "pnl": 12.730662112792203,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835045",
+     "pregunta": "Mohamed Amine Ben Hamida: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 127.59004364753363,
+     "pnl": 11.959576919631786,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -36651,10 +37593,14 @@
     [
      1797355533,
      975.5
+    ],
+    [
+     1797362390,
+     1000.16
     ]
    ],
    "muerto": null,
-   "n_entradas": 70,
+   "n_entradas": 72,
    "operados": [
     "7611715",
     "7707371",
@@ -36725,11 +37671,13 @@
     "7821375",
     "7826418",
     "7835037",
-    "7835045"
+    "7835045",
+    "7836796",
+    "7836799"
    ]
   },
   "azar28": {
-   "efectivo": 647.8360781988619,
+   "efectivo": 665.5699360540351,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -36742,26 +37690,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835035": {
+    "7836796": {
      "lado": "NO",
-     "acciones": 132.87243466226346,
-     "entrada": 0.9095,
-     "monto": 120.8474793253286,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 2+ goals + assists",
+     "acciones": 135.61093658423007,
+     "entrada": 0.91429875,
+     "monto": 123.98890980529085,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Trincão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835037": {
+    "7836798": {
      "lado": "NO",
-     "acciones": 132.50936201287075,
-     "entrada": 0.9095,
-     "monto": 120.51726475070595,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "acciones": 135.25013461373544,
+     "entrada": 0.91429875,
+     "monto": 123.65902901467005,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -37623,6 +38571,32 @@
      "motivo": "resolucion",
      "t_abre": 1797313260,
      "t_cierra": 1797321156
+    },
+    {
+     "mercado_id": "7835035",
+     "pregunta": "Ahmed Al Nakhli: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 120.8474793253286,
+     "pnl": 12.024955336934852,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835037",
+     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 120.51726475070595,
+     "pnl": 11.992097262164805,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -37757,10 +38731,14 @@
     [
      1797355533,
      921.39
+    ],
+    [
+     1797362390,
+     945.41
     ]
    ],
    "muerto": null,
-   "n_entradas": 69,
+   "n_entradas": 71,
    "operados": [
     "7707364",
     "7707371",
@@ -37830,11 +38808,13 @@
     "7820973",
     "7820999",
     "7835035",
-    "7835037"
+    "7835037",
+    "7836796",
+    "7836798"
    ]
   },
   "azar29": {
-   "efectivo": 707.1123456718749,
+   "efectivo": 725.8393061855105,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -37847,26 +38827,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835037": {
+    "7836796": {
      "lado": "NO",
-     "acciones": 144.49980019808868,
-     "entrada": 0.9095,
-     "monto": 131.42256828016164,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "acciones": 147.36973940645208,
+     "entrada": 0.91429875,
+     "monto": 134.7399685271449,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Trincão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835040": {
+    "7836799": {
      "lado": "NO",
-     "acciones": 143.34861266813434,
+     "acciones": 146.97765235426874,
      "entrada": 0.91429875,
-     "monto": 131.0634573767094,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 134.38148382544247,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Amir Sayoud: 1+ goals + assists",
+     "pregunta": "Merih Demiral: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -38754,6 +39734,32 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835037",
+     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 131.42256828016164,
+     "pnl": 13.077231917927037,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835040",
+     "pregunta": "Amir Sayoud: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 131.0634573767094,
+     "pnl": 12.285155291424928,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -38888,10 +39894,14 @@
     [
      1797355533,
      1002.05
+    ],
+    [
+     1797362390,
+     1027.39
     ]
    ],
    "muerto": null,
-   "n_entradas": 71,
+   "n_entradas": 73,
    "operados": [
     "7611715",
     "7733542",
@@ -38963,11 +39973,13 @@
     "7820999",
     "7821010",
     "7835037",
-    "7835040"
+    "7835040",
+    "7836796",
+    "7836799"
    ]
   },
   "azar30": {
-   "efectivo": 686.1612785692755,
+   "efectivo": 577.526862334344,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -38987,19 +39999,30 @@
      "monto": 127.63019382585819,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835034": {
+    "7836802": {
      "lado": "NO",
-     "acciones": 139.95670715279033,
-     "entrada": 0.9095,
-     "monto": 127.2906251554628,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "acciones": 136.1274203604139,
+     "entrada": 0.91429875,
+     "monto": 124.46113027625098,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836805": {
+     "lado": "NO",
+     "acciones": 135.76524425027486,
+     "entrada": 0.91429875,
+     "monto": 124.129993111471,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -39926,6 +40949,19 @@
      "motivo": "resolucion",
      "t_abre": 1797290371,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835034",
+     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 127.2906251554628,
+     "pnl": 12.666081997327524,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -40060,10 +41096,14 @@
     [
      1797355533,
      973.14
+    ],
+    [
+     1797362390,
+     949.01
     ]
    ],
    "muerto": null,
-   "n_entradas": 74,
+   "n_entradas": 76,
    "operados": [
     "7493018",
     "7611715",
@@ -40138,11 +41178,13 @@
     "7821375",
     "7826443",
     "7835031",
-    "7835034"
+    "7835034",
+    "7836802",
+    "7836805"
    ]
   },
   "azar31": {
-   "efectivo": 712.622094701434,
+   "efectivo": 731.5123677331253,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -40155,26 +41197,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835035": {
+    "7836801": {
      "lado": "NO",
-     "acciones": 145.75994202471998,
-     "entrada": 0.9095,
-     "monto": 132.5686672714828,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 2+ goals + assists",
+     "acciones": 148.65490915998282,
+     "entrada": 0.91429875,
+     "monto": 135.91499762633586,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7835040": {
+    "7836808": {
      "lado": "NO",
-     "acciones": 144.59871531440126,
+     "acciones": 148.25940282767968,
      "entrada": 0.91429875,
-     "monto": 132.20642466356293,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 135.553386681094,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Amir Sayoud: 1+ goals + assists",
+     "pregunta": "Ivan Toney: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -41101,6 +42143,32 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835035",
+     "pregunta": "Ahmed Al Nakhli: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 132.5686672714828,
+     "pnl": 13.191274753237167,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835040",
+     "pregunta": "Amir Sayoud: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 132.20642466356293,
+     "pnl": 12.392290650838333,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -41235,10 +42303,14 @@
     [
      1797355533,
      1010.79
+    ],
+    [
+     1797362390,
+     1036.34
     ]
    ],
    "muerto": null,
-   "n_entradas": 74,
+   "n_entradas": 76,
    "operados": [
     "7493018",
     "7707371",
@@ -41313,11 +42385,13 @@
     "7821016",
     "7821387",
     "7835035",
-    "7835040"
+    "7835040",
+    "7836801",
+    "7836808"
    ]
   },
   "azar32": {
-   "efectivo": 748.1443015897552,
+   "efectivo": 767.3634338555175,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -41330,26 +42404,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835043": {
+    "7836801": {
      "lado": "NO",
-     "acciones": 151.98419359258983,
+     "acciones": 155.70602823706437,
      "entrada": 0.91429875,
-     "monto": 138.9589582214629,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 142.36182698461266,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Mohamed Amine Ben Hamida: 1+ goals + assists",
+     "pregunta": "Roger Ibañez: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7835050": {
+    "7836802": {
      "lado": "NO",
-     "acciones": 151.57982947629168,
+     "acciones": 155.29176193066712,
      "entrada": 0.91429875,
-     "monto": 138.58924861538665,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 141.98306381850654,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Saud Al Rashed: 2+ goals + assists",
+     "pregunta": "Roger Ibañez: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -42302,6 +43376,32 @@
      "motivo": "resolucion",
      "t_abre": 1797290371,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835043",
+     "pregunta": "Mohamed Amine Ben Hamida: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 138.9589582214629,
+     "pnl": 13.02523537112694,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835050",
+     "pregunta": "Saud Al Rashed: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 138.58924861538665,
+     "pnl": 12.990580860905027,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -42436,10 +43536,14 @@
     [
      1797355533,
      1059.55
+    ],
+    [
+     1797362390,
+     1085.5
     ]
    ],
    "muerto": null,
-   "n_entradas": 76,
+   "n_entradas": 78,
    "operados": [
     "7611715",
     "7707371",
@@ -42516,11 +43620,13 @@
     "7826418",
     "7826443",
     "7835043",
-    "7835050"
+    "7835050",
+    "7836801",
+    "7836802"
    ]
   },
   "azar33": {
-   "efectivo": 660.6783569083779,
+   "efectivo": 555.884324657924,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -42540,19 +43646,30 @@
      "monto": 123.11828158577549,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835033": {
+    "7836796": {
      "lado": "NO",
-     "acciones": 135.00903481010045,
-     "entrada": 0.9095,
-     "monto": 122.79071715978634,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 3+ goals + assists",
+     "acciones": 131.31511885303655,
+     "entrada": 0.91429875,
+     "monto": 120.06124902343277,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Trincão: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836798": {
+     "lado": "NO",
+     "acciones": 130.96574619304843,
+     "entrada": 0.91429875,
+     "monto": 119.74181803712145,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -43427,6 +44544,19 @@
      "motivo": "resolucion",
      "t_abre": 1797290371,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835033",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 122.79071715978634,
+     "pnl": 12.218317650314106,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -43561,10 +44691,14 @@
     [
      1797355533,
      938.74
+    ],
+    [
+     1797362390,
+     915.46
     ]
    ],
    "muerto": null,
-   "n_entradas": 70,
+   "n_entradas": 72,
    "operados": [
     "7707364",
     "7707371",
@@ -43635,11 +44769,13 @@
     "7821374",
     "7826418",
     "7835031",
-    "7835033"
+    "7835033",
+    "7836796",
+    "7836798"
    ]
   },
   "azar34": {
-   "efectivo": 695.1527683777545,
+   "efectivo": 713.291938430961,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -43652,26 +44788,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835048": {
+    "7836798": {
      "lado": "NO",
-     "acciones": 143.44389199540694,
+     "acciones": 146.95658916573163,
      "entrada": 0.91429875,
-     "monto": 131.15057114653558,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 134.362225778492,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Sultan Tanker: 3+ goals + assists",
+     "pregunta": "Merih Demiral: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7835070": {
+    "7836801": {
      "lado": "NO",
-     "acciones": 143.0622499229387,
+     "acciones": 146.56560132740762,
      "entrada": 0.91429875,
-     "monto": 130.80163627673045,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 134.00474608664715,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Gastón Álvarez: 1+ goals + assists",
+     "pregunta": "Roger Ibañez: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -44624,6 +45760,32 @@
      "motivo": "resolucion",
      "t_abre": 1797290371,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835048",
+     "pregunta": "Sultan Tanker: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 131.15057114653558,
+     "pnl": 12.29332084887136,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835070",
+     "pregunta": "Gastón Álvarez: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 130.80163627673045,
+     "pnl": 12.260613646208242,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -44758,10 +45920,14 @@
     [
      1797355533,
      1000.02
+    ],
+    [
+     1797362390,
+     1024.5
     ]
    ],
    "muerto": null,
-   "n_entradas": 76,
+   "n_entradas": 78,
    "operados": [
     "7707364",
     "7707371",
@@ -44838,11 +46004,13 @@
     "7821016",
     "7826418",
     "7835048",
-    "7835070"
+    "7835070",
+    "7836798",
+    "7836801"
    ]
   },
   "azar35": {
-   "efectivo": 728.1536783886897,
+   "efectivo": 747.9766457541358,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -44855,26 +46023,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835032": {
+    "7836802": {
      "lado": "NO",
-     "acciones": 148.52526492474612,
-     "entrada": 0.9095,
-     "monto": 135.0837284490566,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "acciones": 151.58637180135952,
+     "entrada": 0.91429875,
+     "monto": 138.59523025501827,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835037": {
+    "7836803": {
      "lado": "NO",
-     "acciones": 148.11942106725195,
-     "entrada": 0.9095,
-     "monto": 134.71461346066565,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "acciones": 151.18306611655524,
+     "entrada": 0.91429875,
+     "monto": 138.2264883715338,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -45840,6 +47008,32 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 135.0837284490566,
+     "pnl": 13.441536475689531,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835037",
+     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 134.71461346066565,
+     "pnl": 13.404807606586303,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -45974,10 +47168,14 @@
     [
      1797355533,
      1029.93
+    ],
+    [
+     1797362390,
+     1056.78
     ]
    ],
    "muerto": null,
-   "n_entradas": 77,
+   "n_entradas": 79,
    "operados": [
     "7707371",
     "7733542",
@@ -46055,11 +47253,13 @@
     "7821022",
     "7821375",
     "7835032",
-    "7835037"
+    "7835037",
+    "7836802",
+    "7836803"
    ]
   },
   "azar36": {
-   "efectivo": 677.1277066399853,
+   "efectivo": 694.5916062448345,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -46072,26 +47272,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835040": {
-     "lado": "NO",
-     "acciones": 138.0303411972314,
-     "entrada": 0.91429875,
-     "monto": 126.20096841870217,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.905,
-     "pregunta": "Amir Sayoud: 1+ goals + assists",
+    "7836806": {
+     "lado": "SI",
+     "acciones": 142.15658679536438,
+     "entrada": 0.9095,
+     "monto": 129.2914156903839,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.9,
+     "pregunta": "Ivan Toney: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835047": {
+    "7836812": {
      "lado": "NO",
-     "acciones": 137.6631022388818,
+     "acciones": 141.02406695938282,
      "entrada": 0.91429875,
-     "monto": 125.86520229813185,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 128.93812814088002,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Sultan Tanker: 2+ goals + assists",
+     "pregunta": "Naif Masoud: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -46966,6 +48166,32 @@
      "motivo": "resolucion",
      "t_abre": 1797313260,
      "t_cierra": 1797321156
+    },
+    {
+     "mercado_id": "7835040",
+     "pregunta": "Amir Sayoud: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 126.20096841870217,
+     "pnl": 11.829372778529219,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835047",
+     "pregunta": "Sultan Tanker: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 125.86520229813185,
+     "pnl": 11.797899940749957,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -47100,10 +48326,14 @@
     [
      1797355533,
      962.28
+    ],
+    [
+     1797362390,
+     985.8
     ]
    ],
    "muerto": null,
-   "n_entradas": 70,
+   "n_entradas": 72,
    "operados": [
     "7493018",
     "7611715",
@@ -47174,11 +48404,13 @@
     "7820970",
     "7826418",
     "7835040",
-    "7835047"
+    "7835047",
+    "7836806",
+    "7836812"
    ]
   },
   "azar37": {
-   "efectivo": 700.7047953256599,
+   "efectivo": 590.1533086627985,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -47191,17 +48423,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835032": {
-     "lado": "NO",
-     "acciones": 143.25243041876496,
-     "entrada": 0.9095,
-     "monto": 130.28808546586671,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7835041": {
      "lado": "NO",
      "acciones": 142.11118031801968,
@@ -47209,8 +48430,30 @@
      "monto": 129.93207452579,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Amir Sayoud: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836798": {
+     "lado": "NO",
+     "acciones": 138.98192356532314,
+     "entrada": 0.91429875,
+     "monto": 127.0709989883705,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836803": {
+     "lado": "NO",
+     "acciones": 138.61215285841294,
+     "entrada": 0.91429875,
+     "monto": 126.73291809325589,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -48150,6 +49393,19 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 130.28808546586671,
+     "pnl": 12.964344952898244,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -48284,10 +49540,14 @@
     [
      1797355533,
      993.4
+    ],
+    [
+     1797362390,
+     968.91
     ]
    ],
    "muerto": null,
-   "n_entradas": 75,
+   "n_entradas": 77,
    "operados": [
     "7493018",
     "7707364",
@@ -48363,11 +49623,13 @@
     "7821387",
     "7826418",
     "7835032",
-    "7835041"
+    "7835041",
+    "7836798",
+    "7836803"
    ]
   },
   "azar38": {
-   "efectivo": 678.5833163299632,
+   "efectivo": 697.1160469811153,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -48380,26 +49642,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835032": {
+    "7836796": {
      "lado": "NO",
-     "acciones": 138.85805686889387,
-     "entrada": 0.9095,
-     "monto": 126.29140272225897,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "acciones": 141.71992251155012,
+     "entrada": 0.91429875,
+     "monto": 129.57434800240713,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Trincão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835034": {
+    "7836799": {
      "lado": "NO",
-     "acciones": 138.47862856440722,
-     "entrada": 0.9095,
-     "monto": 125.94631267932837,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "acciones": 141.34286717524427,
+     "entrada": 0.91429875,
+     "monto": 129.22960677974186,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -49300,6 +50562,32 @@
      "motivo": "resolucion",
      "t_abre": 1797313260,
      "t_cierra": 1797321156
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 126.29140272225897,
+     "pnl": 12.566654146634903,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835034",
+     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 125.94631267932837,
+     "pnl": 12.532315885078845,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -49434,10 +50722,14 @@
     [
      1797355533,
      962.9
+    ],
+    [
+     1797362390,
+     988.0
     ]
    ],
    "muerto": null,
-   "n_entradas": 72,
+   "n_entradas": 74,
    "operados": [
     "7707364",
     "7733544",
@@ -49510,11 +50802,13 @@
     "7821368",
     "7821384",
     "7835032",
-    "7835034"
+    "7835034",
+    "7836796",
+    "7836799"
    ]
   },
   "azar39": {
-   "efectivo": 671.6501438862126,
+   "efectivo": 564.8678760336204,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -49534,19 +50828,30 @@
      "monto": 125.4541793985241,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835032": {
+    "7836796": {
      "lado": "NO",
-     "acciones": 137.57053343607421,
-     "entrada": 0.9095,
-     "monto": 125.12040016010948,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "acciones": 133.80653357194598,
+     "entrada": 0.91429875,
+     "monto": 122.33914638666324,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Trincão: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836802": {
+     "lado": "NO",
+     "acciones": 133.45053233639788,
+     "entrada": 0.91429875,
+     "monto": 122.01365490200318,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -50473,6 +51778,19 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 125.12040016010948,
+     "pnl": 12.450133275964731,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -50607,10 +51925,14 @@
     [
      1797355533,
      956.55
+    ],
+    [
+     1797362390,
+     932.83
     ]
    ],
    "muerto": null,
-   "n_entradas": 74,
+   "n_entradas": 76,
    "operados": [
     "7733542",
     "7733544",
@@ -50685,11 +52007,13 @@
     "7821016",
     "7821387",
     "7835031",
-    "7835032"
+    "7835032",
+    "7836796",
+    "7836802"
    ]
   },
   "azar40": {
-   "efectivo": 720.9424621985214,
+   "efectivo": 739.447096440894,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -50702,26 +52026,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835044": {
+    "7836801": {
      "lado": "NO",
-     "acciones": 146.33396940937763,
+     "acciones": 149.9174396646546,
      "entrada": 0.91429875,
-     "monto": 133.79296531353222,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 137.06932768859414,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Mohamed Amine Ben Hamida: 2+ goals + assists",
+     "pregunta": "Roger Ibañez: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7835051": {
+    "7836802": {
      "lado": "NO",
-     "acciones": 145.94463809257476,
+     "acciones": 149.518574285468,
      "entrada": 0.91429875,
-     "monto": 133.4370001772435,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
+     "monto": 136.70464557098555,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
      "ultimo": 0.905,
-     "pregunta": "Saud Al Rashed: 3+ goals + assists",
+     "pregunta": "Roger Ibañez: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -51661,6 +52985,32 @@
      "motivo": "resolucion",
      "t_abre": 1797313260,
      "t_cierra": 1797321156
+    },
+    {
+     "mercado_id": "7835044",
+     "pregunta": "Mohamed Amine Ben Hamida: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 133.79296531353222,
+     "pnl": 12.541004095845409,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835051",
+     "pregunta": "Saud Al Rashed: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 133.4370001772435,
+     "pnl": 12.507637915331259,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -51795,10 +53145,14 @@
     [
      1797355533,
      1020.16
+    ],
+    [
+     1797362390,
+     1045.15
     ]
    ],
    "muerto": null,
-   "n_entradas": 75,
+   "n_entradas": 77,
    "operados": [
     "7493018",
     "7733542",
@@ -51874,11 +53228,13 @@
     "7821375",
     "7821384",
     "7835044",
-    "7835051"
+    "7835051",
+    "7836801",
+    "7836802"
    ]
   },
   "azar41": {
-   "efectivo": 730.7352643628752,
+   "efectivo": 750.6925048148298,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -51891,26 +53247,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835032": {
+    "7836802": {
      "lado": "NO",
-     "acciones": 149.531317418215,
-     "entrada": 0.9095,
-     "monto": 135.99873319186653,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "acciones": 152.61315904462032,
+     "entrada": 0.91429875,
+     "monto": 139.53402054804755,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835033": {
+    "7836803": {
      "lado": "NO",
-     "acciones": 149.12272453196132,
-     "entrada": 0.9095,
-     "monto": 135.6271179618188,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 3+ goals + assists",
+     "acciones": 152.20712152365306,
+     "entrada": 0.91429875,
+     "monto": 139.1627809501741,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -52889,6 +54245,32 @@
      "motivo": "resolucion",
      "t_abre": 1797313260,
      "t_cierra": 1797321156
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 135.99873319186653,
+     "pnl": 13.532584226348462,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835033",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 135.6271179618188,
+     "pnl": 13.495606570142513,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -53023,10 +54405,14 @@
     [
      1797355533,
      1036.91
+    ],
+    [
+     1797362390,
+     1063.94
     ]
    ],
    "muerto": null,
-   "n_entradas": 78,
+   "n_entradas": 80,
    "operados": [
     "7493018",
     "7707424",
@@ -53105,11 +54491,13 @@
     "7821368",
     "7826418",
     "7835032",
-    "7835033"
+    "7835033",
+    "7836802",
+    "7836803"
    ]
   },
   "azar42": {
-   "efectivo": 700.6749784417575,
+   "efectivo": 719.793430727097,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -53122,26 +54510,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835032": {
+    "7836801": {
      "lado": "NO",
-     "acciones": 143.24662591035158,
-     "entrada": 0.9095,
-     "monto": 130.28280626546476,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "acciones": 146.19893999542003,
+     "entrada": 0.91429875,
+     "monto": 133.66950808913754,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7835039": {
+    "7836803": {
      "lado": "NO",
-     "acciones": 142.8552058831802,
-     "entrada": 0.9095,
-     "monto": 129.92680975075237,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 3+ goals + assists",
+     "acciones": 145.80996793340782,
+     "entrada": 0.91429875,
+     "monto": 133.31387141905486,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -54068,6 +55456,32 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 130.28280626546476,
+     "pnl": 12.963819644886826,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835039",
+     "pregunta": "Abdulrahman Al Dakheel: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 129.92680975075237,
+     "pnl": 12.928396132427821,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -54202,10 +55616,14 @@
     [
      1797355533,
      993.33
+    ],
+    [
+     1797362390,
+     1019.22
     ]
    ],
    "muerto": null,
-   "n_entradas": 74,
+   "n_entradas": 76,
    "operados": [
     "7707371",
     "7733544",
@@ -54280,11 +55698,13 @@
     "7821010",
     "7826418",
     "7835032",
-    "7835039"
+    "7835039",
+    "7836801",
+    "7836803"
    ]
   },
   "azar43": {
-   "efectivo": 747.4237787090121,
+   "efectivo": 767.8622490248647,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -54297,26 +55717,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835034": {
+    "7836801": {
      "lado": "NO",
-     "acciones": 153.1369730048617,
-     "entrada": 0.9095,
-     "monto": 139.2780769479217,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "acciones": 156.29312722122654,
+     "entrada": 0.91429875,
+     "monto": 142.8986108519584,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7835035": {
+    "7836804": {
      "lado": "NO",
-     "acciones": 152.71852769940628,
-     "entrada": 0.9095,
-     "monto": 138.89750094261,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 2+ goals + assists",
+     "acciones": 155.87729889869914,
+     "entrada": 0.91429875,
+     "monto": 142.518419536457,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -55308,6 +56728,32 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835034",
+     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 139.2780769479217,
+     "pnl": 13.858896056939983,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835035",
+     "pregunta": "Ahmed Al Nakhli: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 138.89750094261,
+     "pnl": 13.821026756796272,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -55442,10 +56888,14 @@
     [
      1797355533,
      1061.91
+    ],
+    [
+     1797362390,
+     1089.59
     ]
    ],
    "muerto": null,
-   "n_entradas": 79,
+   "n_entradas": 81,
    "operados": [
     "7707424",
     "7733542",
@@ -55525,11 +56975,13 @@
     "7821375",
     "7826443",
     "7835034",
-    "7835035"
+    "7835035",
+    "7836801",
+    "7836804"
    ]
   },
   "azar44": {
-   "efectivo": 760.8329537358021,
+   "efectivo": 781.5137508598832,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -55542,26 +56994,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835032": {
+    "7836798": {
      "lado": "NO",
-     "acciones": 154.9526271764594,
-     "entrada": 0.9095,
-     "monto": 140.92941441698983,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "acciones": 158.14620203956102,
+     "entrada": 0.91429875,
+     "monto": 144.5928748420181,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7835033": {
+    "7836799": {
      "lado": "NO",
-     "acciones": 154.529220613448,
-     "entrada": 0.9095,
-     "monto": 140.54432614793095,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulaziz Al Dhuwayhi: 3+ goals + assists",
+     "acciones": 157.72544348749045,
+     "entrada": 0.91429875,
+     "monto": 144.20817582380818,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -56553,6 +58005,32 @@
      "motivo": "resolucion",
      "t_abre": 1797313260,
      "t_cierra": 1797321156
+    },
+    {
+     "mercado_id": "7835032",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 140.92941441698983,
+     "pnl": 14.023212759469573,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835033",
+     "pregunta": "Abdulaziz Al Dhuwayhi: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 140.54432614793095,
+     "pnl": 13.984894465517044,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -56687,10 +58165,14 @@
     [
      1797355533,
      1074.5
+    ],
+    [
+     1797362390,
+     1102.51
     ]
    ],
    "muerto": null,
-   "n_entradas": 79,
+   "n_entradas": 81,
    "operados": [
     "7611715",
     "7733542",
@@ -56770,11 +58252,13 @@
     "7821368",
     "7821374",
     "7835032",
-    "7835033"
+    "7835033",
+    "7836798",
+    "7836799"
    ]
   },
   "azar45": {
-   "efectivo": 655.9331369110818,
+   "efectivo": 673.3574902386855,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -56787,26 +58271,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835037": {
+    "7836798": {
      "lado": "NO",
-     "acciones": 134.4487041870124,
-     "entrada": 0.9095,
-     "monto": 122.28109645808777,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "acciones": 137.11901658281502,
+     "entrada": 0.91429875,
+     "monto": 125.36774546289706,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7835043": {
+    "7836827": {
      "lado": "NO",
-     "acciones": 133.37759079123995,
-     "entrada": 0.91429875,
-     "monto": 121.94696453844222,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.905,
-     "pregunta": "Mohamed Amine Ben Hamida: 1+ goals + assists",
+     "acciones": 137.4032373297127,
+     "entrada": 0.9099799875,
+     "monto": 125.03419618775149,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.9005,
+     "pregunta": "Abdoulaye Kanté: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -57655,6 +59139,32 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835037",
+     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 122.28109645808777,
+     "pnl": 12.167607728924622,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835043",
+     "pregunta": "Mohamed Amine Ben Hamida: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 121.94696453844222,
+     "pnl": 11.430626252797737,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -57789,10 +59299,14 @@
     [
      1797355533,
      932.35
+    ],
+    [
+     1797362390,
+     955.89
     ]
    ],
    "muerto": null,
-   "n_entradas": 68,
+   "n_entradas": 70,
    "operados": [
     "7493018",
     "7707364",
@@ -57861,11 +59375,13 @@
     "7821384",
     "7821387",
     "7835037",
-    "7835043"
+    "7835043",
+    "7836798",
+    "7836827"
    ]
   },
   "azar46": {
-   "efectivo": 683.086251722567,
+   "efectivo": 574.7070313396808,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -57878,17 +59394,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835053": {
-     "lado": "NO",
-     "acciones": 139.00301639289196,
-     "entrada": 0.91429875,
-     "monto": 127.09028413425064,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.905,
-     "pregunta": "Bonheur Mugisha: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7835059": {
      "lado": "NO",
      "acciones": 138.6331895671027,
@@ -57896,8 +59401,30 @@
      "monto": 126.75215192971505,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Aboubacar Diakité: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836799": {
+     "lado": "NO",
+     "acciones": 135.46543929789826,
+     "entrada": 0.91429875,
+     "monto": 123.85588181826925,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836803": {
+     "lado": "NO",
+     "acciones": 135.10502443266913,
+     "entrada": 0.91429875,
+     "monto": 123.52635495750884,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -58824,6 +60351,19 @@
      "motivo": "resolucion",
      "t_abre": 1797285634,
      "t_cierra": 1797328702
+    },
+    {
+     "mercado_id": "7835053",
+     "pregunta": "Bonheur Mugisha: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 127.09028413425064,
+     "pnl": 11.912732258641327,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -58958,10 +60498,14 @@
     [
      1797355533,
      969.06
+    ],
+    [
+     1797362390,
+     944.39
     ]
    ],
    "muerto": null,
-   "n_entradas": 74,
+   "n_entradas": 76,
    "operados": [
     "7707364",
     "7733542",
@@ -59036,11 +60580,13 @@
     "7821392",
     "7826443",
     "7835053",
-    "7835059"
+    "7835059",
+    "7836799",
+    "7836803"
    ]
   },
   "azar47": {
-   "efectivo": 660.0953386563918,
+   "efectivo": 555.3172213059315,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -59060,19 +60606,30 @@
      "monto": 123.09958381170635,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835034": {
+    "7836801": {
      "lado": "NO",
-     "acciones": 134.98853120659285,
-     "entrada": 0.9095,
-     "monto": 122.7720691323962,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "acciones": 131.29517623856412,
+     "entrada": 0.91429875,
+     "monto": 120.0430155159489,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Roger Ibañez: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836805": {
+     "lado": "NO",
+     "acciones": 130.94585663723615,
+     "entrada": 0.91429875,
+     "monto": 119.72363304110422,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -59882,6 +61439,19 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835034",
+     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 122.7720691323962,
+     "pnl": 12.216462074196656,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -60016,10 +61586,14 @@
     [
      1797355533,
      938.59
+    ],
+    [
+     1797362390,
+     915.32
     ]
    ],
    "muerto": null,
-   "n_entradas": 65,
+   "n_entradas": 67,
    "operados": [
     "7707364",
     "7707371",
@@ -60085,11 +61659,13 @@
     "7821368",
     "7821374",
     "7835031",
-    "7835034"
+    "7835034",
+    "7836801",
+    "7836805"
    ]
   },
   "azar48": {
-   "efectivo": 747.7462597359483,
+   "efectivo": 768.0892202089498,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -60102,26 +61678,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7835034": {
+    "7836796": {
      "lado": "NO",
-     "acciones": 152.4213574034798,
-     "entrada": 0.9095,
-     "monto": 138.62722455846486,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "acciones": 155.56276277667973,
+     "entrada": 0.91429875,
+     "monto": 142.23083955326481,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Trincão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7835037": {
+    "7836804": {
      "lado": "NO",
-     "acciones": 152.00486751077045,
-     "entrada": 0.9095,
-     "monto": 138.2484270010457,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "acciones": 155.14887763762565,
+     "entrada": 0.91429875,
+     "monto": 141.85242488798409,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Eduard Spertsyan: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -61113,6 +62689,32 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835034",
+     "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 138.62722455846486,
+     "pnl": 13.794132845014929,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
+    },
+    {
+     "mercado_id": "7835037",
+     "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 138.2484270010457,
+     "pnl": 13.75644050972474,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -61247,10 +62849,14 @@
     [
      1797355533,
      1056.95
+    ],
+    [
+     1797362390,
+     1084.5
     ]
    ],
    "muerto": null,
-   "n_entradas": 79,
+   "n_entradas": 81,
    "operados": [
     "7611715",
     "7707371",
@@ -61330,11 +62936,13 @@
     "7821375",
     "7826443",
     "7835034",
-    "7835037"
+    "7835037",
+    "7836796",
+    "7836804"
    ]
   },
   "azar49": {
-   "efectivo": 765.8622598549296,
+   "efectivo": 645.0042387355734,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -61354,19 +62962,30 @@
      "monto": 141.99121416103407,
      "t_abre": 1797355533,
      "event_id": "1565931",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7835039": {
+    "7836798": {
      "lado": "NO",
-     "acciones": 155.70471361752905,
-     "entrada": 0.9095,
-     "monto": 141.61343703514268,
-     "t_abre": 1797355533,
-     "event_id": "1565931",
-     "ultimo": 0.9,
-     "pregunta": "Abdulrahman Al Dakheel: 3+ goals + assists",
+     "acciones": 151.44455334728602,
+     "entrada": 0.91429875,
+     "monto": 138.46556581973192,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7836799": {
+     "lado": "NO",
+     "acciones": 151.04162497996785,
+     "entrada": 0.91429875,
+     "monto": 138.0971689171534,
+     "t_abre": 1797362390,
+     "event_id": "1566461",
+     "ultimo": 0.905,
+     "pregunta": "Merih Demiral: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -62358,6 +63977,19 @@
      "motivo": "resolucion",
      "t_abre": 1797349066,
      "t_cierra": 1797355533
+    },
+    {
+     "mercado_id": "7835039",
+     "pregunta": "Abdulrahman Al Dakheel: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 141.61343703514268,
+     "pnl": 14.09127658238637,
+     "motivo": "resolucion",
+     "t_abre": 1797355533,
+     "t_cierra": 1797362390
     }
    ],
    "curva": [
@@ -62492,10 +64124,14 @@
     [
      1797355533,
      1082.64
+    ],
+    [
+     1797362390,
+     1055.79
     ]
    ],
    "muerto": null,
-   "n_entradas": 79,
+   "n_entradas": 81,
    "operados": [
     "7493018",
     "7611715",
@@ -62575,7 +64211,9 @@
     "7821368",
     "7821387",
     "7835031",
-    "7835039"
+    "7835039",
+    "7836798",
+    "7836799"
    ]
   }
  },
@@ -63212,437 +64850,9 @@
    "pregunta": "Jean Gorby: 1+ goals + assists",
    "evento": "1561777"
   },
-  "7778780": {
-   "pregunta": "Limoges: Alice Tubello vs Jil Teichmann",
-   "evento": "1550870"
-  },
-  "7819081": {
-   "pregunta": "M25 Monastir: Minghui Zhang vs Samuel De Felipe Garcia",
-   "evento": "1561066"
-  },
   "7795997": {
    "pregunta": "Game Spread: Jie Cui (-1.5) vs Kasidit Samrej (+1.5)",
    "evento": "1549410"
-  },
-  "7820293": {
-   "pregunta": "Guanzate: Hugo Grenier vs Federico Iannaccone",
-   "evento": "1561470"
-  },
-  "7820607": {
-   "pregunta": "Set 2 Winner: Hugo Grenier vs Federico Iannaccone",
-   "evento": "1561470"
-  },
-  "7820614": {
-   "pregunta": "Hugo Grenier vs. Federico Iannaccone: Total Sets O/U 2.5",
-   "evento": "1561470"
-  },
-  "7820620": {
-   "pregunta": "Grenier vs. Iannaccone: Match O/U 21.5",
-   "evento": "1561470"
-  },
-  "7820626": {
-   "pregunta": "Grenier vs. Iannaccone: Match O/U 22.5",
-   "evento": "1561470"
-  },
-  "7820632": {
-   "pregunta": "Grenier vs. Iannaccone: Match O/U 23.5",
-   "evento": "1561470"
-  },
-  "7820643": {
-   "pregunta": "Set Handicap: Federico Iannaccone (-1.5) vs Hugo Grenier (+1.5)",
-   "evento": "1561470"
-  },
-  "7821863": {
-   "pregunta": "Game Spread: Hugo Grenier (-3.5) vs Federico Iannaccone (+3.5)",
-   "evento": "1561470"
-  },
-  "7820780": {
-   "pregunta": "M15 Santiago: Dillon Beckles vs Tadeo Meneo",
-   "evento": "1561619"
-  },
-  "7825737": {
-   "pregunta": "W15 Mogi das Cruzes: Valentina De Andrade Silva Barros vs Julia Tolentino Santos",
-   "evento": "1562516"
-  },
-  "7820292": {
-   "pregunta": "Guanzate: Oliver Bonding vs Kai Wehnelt",
-   "evento": "1561469"
-  },
-  "7821865": {
-   "pregunta": "Game Spread: Oliver Bonding (-1.5) vs Kai Wehnelt (+1.5)",
-   "evento": "1561469"
-  },
-  "7782278": {
-   "pregunta": "Blumenau: Vladyslav Orlov vs Fermin Tenti",
-   "evento": "1551802"
-  },
-  "7783461": {
-   "pregunta": "Set 2 Winner: Vladyslav Orlov vs Fermin Tenti",
-   "evento": "1551802"
-  },
-  "7783467": {
-   "pregunta": "Vladyslav Orlov vs. Fermin Tenti: Total Sets O/U 2.5",
-   "evento": "1551802"
-  },
-  "7783473": {
-   "pregunta": "Orlov vs. Tenti: Match O/U 21.5",
-   "evento": "1551802"
-  },
-  "7783479": {
-   "pregunta": "Orlov vs. Tenti: Match O/U 22.5",
-   "evento": "1551802"
-  },
-  "7783486": {
-   "pregunta": "Orlov vs. Tenti: Match O/U 23.5",
-   "evento": "1551802"
-  },
-  "7783492": {
-   "pregunta": "Set Handicap: Vladyslav Orlov (-1.5) vs Fermin Tenti (+1.5)",
-   "evento": "1551802"
-  },
-  "7792777": {
-   "pregunta": "Game Spread: Vladyslav Orlov (-5.5) vs Fermin Tenti (+5.5)",
-   "evento": "1551802"
-  },
-  "7821213": {
-   "pregunta": "W15 Mogi das Cruzes: Kauany Rodrigues vs ISABELA DE MATTOS SILVA",
-   "evento": "1561715"
-  },
-  "7827628": {
-   "pregunta": "W35 Lima: Isabella Barrera Aguirre vs Fernanda Rain",
-   "evento": "1563118"
-  },
-  "7768487": {
-   "pregunta": "Spread: El Gouna SC (-1.5)",
-   "evento": "1549539"
-  },
-  "7768488": {
-   "pregunta": "Spread: Abo Qir Semad SC (-1.5)",
-   "evento": "1549539"
-  },
-  "7768489": {
-   "pregunta": "Spread: El Gouna SC (-2.5)",
-   "evento": "1549539"
-  },
-  "7768490": {
-   "pregunta": "Spread: Abo Qir Semad SC (-2.5)",
-   "evento": "1549539"
-  },
-  "7768491": {
-   "pregunta": "Spread: El Gouna SC (-3.5)",
-   "evento": "1549539"
-  },
-  "7768492": {
-   "pregunta": "Spread: Abo Qir Semad SC (-3.5)",
-   "evento": "1549539"
-  },
-  "7768493": {
-   "pregunta": "Spread: El Gouna SC (-4.5)",
-   "evento": "1549539"
-  },
-  "7768494": {
-   "pregunta": "Spread: Abo Qir Semad SC (-4.5)",
-   "evento": "1549539"
-  },
-  "7768495": {
-   "pregunta": "Spread: El Gouna SC (-5.5)",
-   "evento": "1549539"
-  },
-  "7768496": {
-   "pregunta": "Spread: Abo Qir Semad SC (-5.5)",
-   "evento": "1549539"
-  },
-  "7768497": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: O/U 0.5",
-   "evento": "1549539"
-  },
-  "7768498": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: O/U 1.5",
-   "evento": "1549539"
-  },
-  "7768499": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: O/U 2.5",
-   "evento": "1549539"
-  },
-  "7768500": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: O/U 3.5",
-   "evento": "1549539"
-  },
-  "7768501": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: O/U 4.5",
-   "evento": "1549539"
-  },
-  "7768502": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: O/U 5.5",
-   "evento": "1549539"
-  },
-  "7768503": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: O/U 6.5",
-   "evento": "1549539"
-  },
-  "7768504": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: O/U 7.5",
-   "evento": "1549539"
-  },
-  "7768505": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: O/U 8.5",
-   "evento": "1549539"
-  },
-  "7768506": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: Both Teams to Score",
-   "evento": "1549539"
-  },
-  "7768507": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: 1st Half O/U 0.5",
-   "evento": "1549539"
-  },
-  "7768508": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: 1st Half O/U 1.5",
-   "evento": "1549539"
-  },
-  "7768509": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: 1st Half O/U 2.5",
-   "evento": "1549539"
-  },
-  "7768510": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: 1st Half O/U 3.5",
-   "evento": "1549539"
-  },
-  "7768511": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: 1st Half O/U 4.5",
-   "evento": "1549539"
-  },
-  "7768512": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: El Gouna SC O/U 0.5",
-   "evento": "1549539"
-  },
-  "7768513": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: El Gouna SC O/U 1.5",
-   "evento": "1549539"
-  },
-  "7768514": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: El Gouna SC O/U 2.5",
-   "evento": "1549539"
-  },
-  "7768515": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: El Gouna SC O/U 3.5",
-   "evento": "1549539"
-  },
-  "7768516": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: El Gouna SC O/U 4.5",
-   "evento": "1549539"
-  },
-  "7768517": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: El Gouna SC O/U 5.5",
-   "evento": "1549539"
-  },
-  "7768518": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: Abo Qir Semad SC O/U 0.5",
-   "evento": "1549539"
-  },
-  "7768519": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: Abo Qir Semad SC O/U 1.5",
-   "evento": "1549539"
-  },
-  "7768520": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: Abo Qir Semad SC O/U 2.5",
-   "evento": "1549539"
-  },
-  "7768521": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: Abo Qir Semad SC O/U 3.5",
-   "evento": "1549539"
-  },
-  "7768522": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: Abo Qir Semad SC O/U 4.5",
-   "evento": "1549539"
-  },
-  "7768523": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: Abo Qir Semad SC O/U 5.5",
-   "evento": "1549539"
-  },
-  "7746501": {
-   "pregunta": "Exact Score: El Gouna SC 0 - 0 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746502": {
-   "pregunta": "Exact Score: El Gouna SC 0 - 1 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746503": {
-   "pregunta": "Exact Score: El Gouna SC 1 - 0 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746504": {
-   "pregunta": "Exact Score: El Gouna SC 0 - 2 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746505": {
-   "pregunta": "Exact Score: El Gouna SC 1 - 1 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746506": {
-   "pregunta": "Exact Score: El Gouna SC 2 - 0 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746507": {
-   "pregunta": "Exact Score: El Gouna SC 0 - 3 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746508": {
-   "pregunta": "Exact Score: El Gouna SC 1 - 2 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746509": {
-   "pregunta": "Exact Score: El Gouna SC 2 - 1 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746510": {
-   "pregunta": "Exact Score: El Gouna SC 3 - 0 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746511": {
-   "pregunta": "Exact Score: El Gouna SC 0 - 4 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746512": {
-   "pregunta": "Exact Score: El Gouna SC 1 - 3 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746513": {
-   "pregunta": "Exact Score: El Gouna SC 2 - 2 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746514": {
-   "pregunta": "Exact Score: El Gouna SC 3 - 1 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746515": {
-   "pregunta": "Exact Score: El Gouna SC 4 - 0 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746516": {
-   "pregunta": "Exact Score: El Gouna SC 0 - 5 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746517": {
-   "pregunta": "Exact Score: El Gouna SC 1 - 4 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746518": {
-   "pregunta": "Exact Score: El Gouna SC 2 - 3 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746519": {
-   "pregunta": "Exact Score: El Gouna SC 3 - 2 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746520": {
-   "pregunta": "Exact Score: El Gouna SC 4 - 1 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746521": {
-   "pregunta": "Exact Score: El Gouna SC 5 - 0 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746522": {
-   "pregunta": "Exact Score: El Gouna SC 1 - 5 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746523": {
-   "pregunta": "Exact Score: El Gouna SC 2 - 4 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746524": {
-   "pregunta": "Exact Score: El Gouna SC 3 - 3 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746525": {
-   "pregunta": "Exact Score: El Gouna SC 4 - 2 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746526": {
-   "pregunta": "Exact Score: El Gouna SC 5 - 1 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746527": {
-   "pregunta": "Exact Score: El Gouna SC 2 - 5 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746528": {
-   "pregunta": "Exact Score: El Gouna SC 3 - 4 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746529": {
-   "pregunta": "Exact Score: El Gouna SC 4 - 3 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746530": {
-   "pregunta": "Exact Score: El Gouna SC 5 - 2 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746531": {
-   "pregunta": "Exact Score: El Gouna SC 3 - 5 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746532": {
-   "pregunta": "Exact Score: El Gouna SC 4 - 4 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746533": {
-   "pregunta": "Exact Score: El Gouna SC 5 - 3 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746534": {
-   "pregunta": "Exact Score: El Gouna SC 4 - 5 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746535": {
-   "pregunta": "Exact Score: El Gouna SC 5 - 4 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746536": {
-   "pregunta": "Exact Score: El Gouna SC 5 - 5 Abo Qir Semad SC?",
-   "evento": "1545322"
-  },
-  "7746537": {
-   "pregunta": "Exact Score: Any Other Score?",
-   "evento": "1545322"
-  },
-  "7746498": {
-   "pregunta": "El Gouna SC leading at halftime?",
-   "evento": "1545321"
-  },
-  "7746499": {
-   "pregunta": "El Gouna SC vs. Abo Qir Semad SC: Draw at halftime?",
-   "evento": "1545321"
-  },
-  "7746500": {
-   "pregunta": "Abo Qir Semad SC leading at halftime?",
-   "evento": "1545321"
-  },
-  "7745119": {
-   "pregunta": "Will El Gouna SC win on 2026-12-15?",
-   "evento": "1545092"
-  },
-  "7745120": {
-   "pregunta": "Will El Gouna SC vs. Abo Qir Semad SC end in a draw?",
-   "evento": "1545092"
-  },
-  "7745121": {
-   "pregunta": "Will Abo Qir Semad SC win on 2026-12-15?",
-   "evento": "1545092"
-  },
-  "7794259": {
-   "pregunta": "Limoges (Doubles): Bagaric/Moratelli vs Jacquemot/Ponchet",
-   "evento": "1554711"
-  },
-  "7820781": {
-   "pregunta": "M15 Santiago: Simon Ignacio Flores Leyton vs Giovanni Branchetti",
-   "evento": "1561618"
-  },
-  "7827306": {
-   "pregunta": "M25 Lima: Valentino Grippo vs Andre Souza",
-   "evento": "1563027"
   },
   "7766414": {
    "pregunta": "Guanzate (Doubles): Rincon/Quilez vs Hrazdil/Pecak",
@@ -63700,20 +64910,12 @@
    "pregunta": "Mohamed Amine Ben Hamida: 3+ goals + assists",
    "evento": "1565931"
   },
-  "7835046": {
-   "pregunta": "Sultan Tanker: 1+ goals + assists",
-   "evento": "1565931"
-  },
   "7835047": {
    "pregunta": "Sultan Tanker: 2+ goals + assists",
    "evento": "1565931"
   },
   "7835048": {
    "pregunta": "Sultan Tanker: 3+ goals + assists",
-   "evento": "1565931"
-  },
-  "7835049": {
-   "pregunta": "Saud Al Rashed: 1+ goals + assists",
    "evento": "1565931"
   },
   "7835050": {
@@ -63724,28 +64926,8 @@
    "pregunta": "Saud Al Rashed: 3+ goals + assists",
    "evento": "1565931"
   },
-  "7835052": {
-   "pregunta": "Bonheur Mugisha: 1+ goals + assists",
-   "evento": "1565931"
-  },
   "7835053": {
    "pregunta": "Bonheur Mugisha: 2+ goals + assists",
-   "evento": "1565931"
-  },
-  "7835054": {
-   "pregunta": "Bonheur Mugisha: 3+ goals + assists",
-   "evento": "1565931"
-  },
-  "7835055": {
-   "pregunta": "Aboubacar Bah: 1+ goals + assists",
-   "evento": "1565931"
-  },
-  "7835057": {
-   "pregunta": "Aboubacar Bah: 3+ goals + assists",
-   "evento": "1565931"
-  },
-  "7835058": {
-   "pregunta": "Aboubacar Diakité: 1+ goals + assists",
    "evento": "1565931"
   },
   "7835059": {
@@ -63762,18 +64944,6 @@
   },
   "7835063": {
    "pregunta": "Eyad Sidi Mohamed: 3+ goals + assists",
-   "evento": "1565931"
-  },
-  "7835064": {
-   "pregunta": "Mohammed Al Qahtani: 1+ goals + assists",
-   "evento": "1565931"
-  },
-  "7835065": {
-   "pregunta": "Mohammed Al Qahtani: 2+ goals + assists",
-   "evento": "1565931"
-  },
-  "7835066": {
-   "pregunta": "Mohammed Al Qahtani: 3+ goals + assists",
    "evento": "1565931"
   },
   "7835067": {
@@ -63796,32 +64966,12 @@
    "pregunta": "Gastón Álvarez: 2+ goals + assists",
    "evento": "1565931"
   },
-  "7835072": {
-   "pregunta": "Gastón Álvarez: 3+ goals + assists",
-   "evento": "1565931"
-  },
-  "7835073": {
-   "pregunta": "Mateo Retegui: 1+ goals + assists",
-   "evento": "1565931"
-  },
   "7835074": {
    "pregunta": "Mateo Retegui: 2+ goals + assists",
    "evento": "1565931"
   },
   "7835075": {
    "pregunta": "Mateo Retegui: 3+ goals + assists",
-   "evento": "1565931"
-  },
-  "7835079": {
-   "pregunta": "Julián Quiñones: 1+ goals + assists",
-   "evento": "1565931"
-  },
-  "7835080": {
-   "pregunta": "Julián Quiñones: 2+ goals + assists",
-   "evento": "1565931"
-  },
-  "7835081": {
-   "pregunta": "Julián Quiñones: 3+ goals + assists",
    "evento": "1565931"
   },
   "7835082": {
@@ -63836,22 +64986,6 @@
    "pregunta": "Julian Weigl: 3+ goals + assists",
    "evento": "1565931"
   },
-  "7835085": {
-   "pregunta": "Yasir Al Shahrani: 1+ goals + assists",
-   "evento": "1565931"
-  },
-  "7835086": {
-   "pregunta": "Yasir Al Shahrani: 2+ goals + assists",
-   "evento": "1565931"
-  },
-  "7835087": {
-   "pregunta": "Yasir Al Shahrani: 3+ goals + assists",
-   "evento": "1565931"
-  },
-  "7835088": {
-   "pregunta": "Nacho: 1+ goals + assists",
-   "evento": "1565931"
-  },
   "7835089": {
    "pregunta": "Nacho: 2+ goals + assists",
    "evento": "1565931"
@@ -63860,25 +64994,681 @@
    "pregunta": "Nacho: 3+ goals + assists",
    "evento": "1565931"
   },
-  "7746779": {
-   "pregunta": "Al Qadisiyah Saudi Club to score first vs. Al Hazem SC?",
-   "evento": "1545343"
+  "7826767": {
+   "pregunta": "M25 Punta Cana: Joaquin Bianchi vs Isaac Guerrero Hernandez",
+   "evento": "1562844"
   },
-  "7826548": {
-   "pregunta": "W50 Punta Cana: Kallista Liu vs Dune Vaissaud",
-   "evento": "1562729"
+  "7836851": {
+   "pregunta": "W35 Lima: Angela Portoman vs Anais Gabriel",
+   "evento": "1566462"
   },
-  "7827629": {
-   "pregunta": "W35 Lima: Maria Sofia Madrid Rocca vs Gabriela Ce",
-   "evento": "1563119"
+  "7820783": {
+   "pregunta": "M15 Santiago: Carlos Marcelo Silva Sovero vs Benjamin perez",
+   "evento": "1561621"
   },
-  "7826545": {
-   "pregunta": "W50 Punta Cana: Yara Bartashevich vs Ana Avramovic",
-   "evento": "1562728"
+  "7766424": {
+   "pregunta": "Guanzate (Doubles): Hopper/Whitehouse vs Pawlak/Uzhylovsky",
+   "evento": "1549365"
   },
-  "7827626": {
-   "pregunta": "W35 Lima: Sydney-Nicole Clarke vs Camila Rodero",
-   "evento": "1563116"
+  "7495124": {
+   "pregunta": "Allen Yellow Jackets vs. Presbyterian Blue Hose",
+   "evento": "1488084"
+  },
+  "7821215": {
+   "pregunta": "W15 Mogi das Cruzes: Ana Victoria Gobbi Monllau vs Julia Farias Lima",
+   "evento": "1561717"
+  },
+  "7836791": {
+   "pregunta": "Galeno: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836792": {
+   "pregunta": "Galeno: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836793": {
+   "pregunta": "Galeno: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836794": {
+   "pregunta": "Trincão: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836795": {
+   "pregunta": "Trincão: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836796": {
+   "pregunta": "Trincão: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836797": {
+   "pregunta": "Merih Demiral: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836798": {
+   "pregunta": "Merih Demiral: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836799": {
+   "pregunta": "Merih Demiral: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836800": {
+   "pregunta": "Roger Ibañez: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836801": {
+   "pregunta": "Roger Ibañez: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836802": {
+   "pregunta": "Roger Ibañez: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836803": {
+   "pregunta": "Eduard Spertsyan: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836804": {
+   "pregunta": "Eduard Spertsyan: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836805": {
+   "pregunta": "Eduard Spertsyan: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836806": {
+   "pregunta": "Ivan Toney: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836807": {
+   "pregunta": "Ivan Toney: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836808": {
+   "pregunta": "Ivan Toney: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836809": {
+   "pregunta": "Zakaria Siraj: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836810": {
+   "pregunta": "Zakaria Siraj: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836811": {
+   "pregunta": "Zakaria Siraj: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836812": {
+   "pregunta": "Naif Masoud: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836813": {
+   "pregunta": "Naif Masoud: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836814": {
+   "pregunta": "Naif Masoud: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836815": {
+   "pregunta": "Matheus Gonçalves: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836816": {
+   "pregunta": "Matheus Gonçalves: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836817": {
+   "pregunta": "Matheus Gonçalves: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836818": {
+   "pregunta": "Saeed Ba Attia: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836819": {
+   "pregunta": "Saeed Ba Attia: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836820": {
+   "pregunta": "Saeed Ba Attia: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836821": {
+   "pregunta": "Pedro Henrique: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836822": {
+   "pregunta": "Pedro Henrique: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836823": {
+   "pregunta": "Pedro Henrique: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836824": {
+   "pregunta": "Yasser Al Shammari: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836825": {
+   "pregunta": "Yasser Al Shammari: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836826": {
+   "pregunta": "Yasser Al Shammari: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836827": {
+   "pregunta": "Abdoulaye Kanté: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836828": {
+   "pregunta": "Abdoulaye Kanté: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836829": {
+   "pregunta": "Abdoulaye Kanté: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836830": {
+   "pregunta": "Radi Al Otaibi: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836831": {
+   "pregunta": "Radi Al Otaibi: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836832": {
+   "pregunta": "Radi Al Otaibi: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836833": {
+   "pregunta": "Khalid Al Ghannam: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836834": {
+   "pregunta": "Khalid Al Ghannam: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836835": {
+   "pregunta": "Khalid Al Ghannam: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836836": {
+   "pregunta": "Abdullah Khateeb: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836837": {
+   "pregunta": "Abdullah Khateeb: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836838": {
+   "pregunta": "Abdullah Khateeb: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836839": {
+   "pregunta": "Jack Hendry: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836840": {
+   "pregunta": "Jack Hendry: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836841": {
+   "pregunta": "Jack Hendry: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836842": {
+   "pregunta": "Bersant Celina: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836843": {
+   "pregunta": "Bersant Celina: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836844": {
+   "pregunta": "Bersant Celina: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836845": {
+   "pregunta": "Álvaro Medrán: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836846": {
+   "pregunta": "Álvaro Medrán: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836847": {
+   "pregunta": "Álvaro Medrán: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836848": {
+   "pregunta": "Ondrej Duda: 1+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836849": {
+   "pregunta": "Ondrej Duda: 2+ goals + assists",
+   "evento": "1566461"
+  },
+  "7836850": {
+   "pregunta": "Ondrej Duda: 3+ goals + assists",
+   "evento": "1566461"
+  },
+  "7757351": {
+   "pregunta": "Spread: Al Ahli Saudi Club (-1.5)",
+   "evento": "1547037"
+  },
+  "7757352": {
+   "pregunta": "Spread: Al Ettifaq Saudi Club (-1.5)",
+   "evento": "1547037"
+  },
+  "7757353": {
+   "pregunta": "Spread: Al Ahli Saudi Club (-2.5)",
+   "evento": "1547037"
+  },
+  "7757354": {
+   "pregunta": "Spread: Al Ettifaq Saudi Club (-2.5)",
+   "evento": "1547037"
+  },
+  "7757355": {
+   "pregunta": "Spread: Al Ahli Saudi Club (-3.5)",
+   "evento": "1547037"
+  },
+  "7757356": {
+   "pregunta": "Spread: Al Ettifaq Saudi Club (-3.5)",
+   "evento": "1547037"
+  },
+  "7757357": {
+   "pregunta": "Spread: Al Ahli Saudi Club (-4.5)",
+   "evento": "1547037"
+  },
+  "7757368": {
+   "pregunta": "Spread: Al Ettifaq Saudi Club (-4.5)",
+   "evento": "1547037"
+  },
+  "7757369": {
+   "pregunta": "Spread: Al Ahli Saudi Club (-5.5)",
+   "evento": "1547037"
+  },
+  "7757377": {
+   "pregunta": "Spread: Al Ettifaq Saudi Club (-5.5)",
+   "evento": "1547037"
+  },
+  "7757381": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: O/U 0.5",
+   "evento": "1547037"
+  },
+  "7757385": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: O/U 1.5",
+   "evento": "1547037"
+  },
+  "7757386": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: O/U 2.5",
+   "evento": "1547037"
+  },
+  "7757387": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: O/U 3.5",
+   "evento": "1547037"
+  },
+  "7757388": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: O/U 4.5",
+   "evento": "1547037"
+  },
+  "7757389": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: O/U 5.5",
+   "evento": "1547037"
+  },
+  "7757390": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: O/U 6.5",
+   "evento": "1547037"
+  },
+  "7757391": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: O/U 7.5",
+   "evento": "1547037"
+  },
+  "7757392": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: O/U 8.5",
+   "evento": "1547037"
+  },
+  "7757393": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Both Teams to Score",
+   "evento": "1547037"
+  },
+  "7757394": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Both Teams to Score in First Half",
+   "evento": "1547037"
+  },
+  "7757395": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: 1st Half O/U 0.5",
+   "evento": "1547037"
+  },
+  "7757396": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: 1st Half O/U 1.5",
+   "evento": "1547037"
+  },
+  "7757397": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: 1st Half O/U 2.5",
+   "evento": "1547037"
+  },
+  "7757398": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: 1st Half O/U 3.5",
+   "evento": "1547037"
+  },
+  "7757399": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: 1st Half O/U 4.5",
+   "evento": "1547037"
+  },
+  "7757400": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ahli Saudi Club O/U 0.5",
+   "evento": "1547037"
+  },
+  "7757401": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ahli Saudi Club O/U 1.5",
+   "evento": "1547037"
+  },
+  "7757402": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ahli Saudi Club O/U 2.5",
+   "evento": "1547037"
+  },
+  "7757403": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ahli Saudi Club O/U 3.5",
+   "evento": "1547037"
+  },
+  "7757404": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ahli Saudi Club O/U 4.5",
+   "evento": "1547037"
+  },
+  "7757405": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ahli Saudi Club O/U 5.5",
+   "evento": "1547037"
+  },
+  "7757406": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ettifaq Saudi Club O/U 0.5",
+   "evento": "1547037"
+  },
+  "7757407": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ettifaq Saudi Club O/U 1.5",
+   "evento": "1547037"
+  },
+  "7757408": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ettifaq Saudi Club O/U 2.5",
+   "evento": "1547037"
+  },
+  "7757409": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ettifaq Saudi Club O/U 3.5",
+   "evento": "1547037"
+  },
+  "7757410": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ettifaq Saudi Club O/U 4.5",
+   "evento": "1547037"
+  },
+  "7757411": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ettifaq Saudi Club O/U 5.5",
+   "evento": "1547037"
+  },
+  "7757412": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ahli Saudi Club 1st Half O/U 0.5",
+   "evento": "1547037"
+  },
+  "7757413": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ahli Saudi Club 1st Half O/U 1.5",
+   "evento": "1547037"
+  },
+  "7757414": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ahli Saudi Club 1st Half O/U 2.5",
+   "evento": "1547037"
+  },
+  "7757415": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ahli Saudi Club 1st Half O/U 3.5",
+   "evento": "1547037"
+  },
+  "7757416": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ettifaq Saudi Club 1st Half O/U 0.5",
+   "evento": "1547037"
+  },
+  "7757417": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ettifaq Saudi Club 1st Half O/U 1.5",
+   "evento": "1547037"
+  },
+  "7757418": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ettifaq Saudi Club 1st Half O/U 2.5",
+   "evento": "1547037"
+  },
+  "7757419": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Al Ettifaq Saudi Club 1st Half O/U 3.5",
+   "evento": "1547037"
+  },
+  "7750252": {
+   "pregunta": "Al Ahli Saudi Club to score first vs. Al Ettifaq Saudi Club?",
+   "evento": "1545924"
+  },
+  "7750253": {
+   "pregunta": "Al Ettifaq Saudi Club to score first vs. Al Ahli Saudi Club?",
+   "evento": "1545924"
+  },
+  "7750254": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Neither team to score first?",
+   "evento": "1545924"
+  },
+  "7750215": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 0 - 0 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750216": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 0 - 1 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750217": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 1 - 0 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750218": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 0 - 2 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750219": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 1 - 1 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750220": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 2 - 0 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750221": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 0 - 3 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750222": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 1 - 2 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750223": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 2 - 1 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750224": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 3 - 0 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750225": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 0 - 4 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750226": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 1 - 3 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750227": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 2 - 2 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750228": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 3 - 1 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750229": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 4 - 0 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750230": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 0 - 5 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750231": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 1 - 4 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750232": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 2 - 3 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750233": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 3 - 2 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750234": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 4 - 1 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750235": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 5 - 0 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750236": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 1 - 5 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750237": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 2 - 4 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750238": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 3 - 3 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750239": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 4 - 2 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750240": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 5 - 1 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750241": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 2 - 5 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750242": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 3 - 4 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750243": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 4 - 3 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750244": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 5 - 2 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750245": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 3 - 5 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750246": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 4 - 4 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750247": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 5 - 3 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750248": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 4 - 5 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750249": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 5 - 4 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750250": {
+   "pregunta": "Exact Score: Al Ahli Saudi Club 5 - 5 Al Ettifaq Saudi Club?",
+   "evento": "1545923"
+  },
+  "7750251": {
+   "pregunta": "Exact Score: Any Other Score?",
+   "evento": "1545923"
+  },
+  "7750212": {
+   "pregunta": "Al Ahli Saudi Club leading at halftime?",
+   "evento": "1545922"
+  },
+  "7750213": {
+   "pregunta": "Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: Draw at halftime?",
+   "evento": "1545922"
+  },
+  "7750214": {
+   "pregunta": "Al Ettifaq Saudi Club leading at halftime?",
+   "evento": "1545922"
+  },
+  "7748752": {
+   "pregunta": "Will Al Ahli Saudi Club win on 2026-12-15?",
+   "evento": "1545738"
+  },
+  "7748753": {
+   "pregunta": "Will Al Ahli Saudi Club vs. Al Ettifaq Saudi Club end in a draw?",
+   "evento": "1545738"
+  },
+  "7748754": {
+   "pregunta": "Will Al Ettifaq Saudi Club win on 2026-12-15?",
+   "evento": "1545738"
+  },
+  "7826770": {
+   "pregunta": "M25 Punta Cana: Antoni Fabre vs Adam Lynch",
+   "evento": "1562847"
+  },
+  "7821214": {
+   "pregunta": "W15 Mogi das Cruzes: Bianca Bernardes vs Isadora Sigrist",
+   "evento": "1561716"
+  },
+  "7827630": {
+   "pregunta": "W35 Lima: Luna Maria Cinalli vs Judith Hernandez Miranda",
+   "evento": "1563120"
+  },
+  "7495137": {
+   "pregunta": "Le Tourneau Yellow Jackets vs. UT Arlington Mavericks",
+   "evento": "1488087"
+  },
+  "7495299": {
+   "pregunta": "Stonehill Skyhawks vs. LSU Tigers (W)",
+   "evento": "1488112"
+  },
+  "7495114": {
+   "pregunta": "Bryan College Lions vs. Samford Bulldogs",
+   "evento": "1488079"
+  },
+  "7806201": {
+   "pregunta": "Game Spread: Luis Carlos Alvarez (-5.5) vs Keshav Chopra (+5.5)",
+   "evento": "1552266"
+  },
+  "7495335": {
+   "pregunta": "Georgian Court Lions vs. Monmouth Hawks (W)",
+   "evento": "1488125"
+  },
+  "7495319": {
+   "pregunta": "Canisius Golden Griffins vs. Wright State Raiders (W)",
+   "evento": "1488119"
+  },
+  "7495334": {
+   "pregunta": "Western Carolina Catamounts vs. Clemson Tigers (W)",
+   "evento": "1488124"
+  },
+  "7495070": {
+   "pregunta": "Regis College Pride vs. Stonehill Skyhawks",
+   "evento": "1488054"
   }
  },
  "senales": [
@@ -66179,6 +67969,64 @@
    "precio": 0.9,
    "monto": 88.71,
    "pregunta": "Abdulaziz Al Dhuwayhi: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-15 19:19",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7836796",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 183.19,
+   "pregunta": "Trincão: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-15 19:19",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7836798",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 182.66,
+   "pregunta": "Merih Demiral: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-15 19:19",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7835031",
+   "lado": "SI",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-15 19:19",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7836796",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 74.58,
+   "pregunta": "Trincão: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-15 19:19",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7836798",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 74.5,
+   "pregunta": "Merih Demiral: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-15 19:19",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7836799",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 23.58,
+   "pregunta": "Merih Demiral: 3+ goals + assists"
   }
  ],
  "cementerio": [],
@@ -66186,5 +68034,5 @@
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2026-12-15T17:25:33.012790+00:00"
+ "actualizado": "2026-12-15T19:19:50.846790+00:00"
 }

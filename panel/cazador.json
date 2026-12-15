@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T17:25:33.012790+00:00",
+ "actualizado": "2026-12-15T19:19:50.846790+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,34 +18,21 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 1332.91,
-   "abiertas": 3,
-   "cerradas": 84,
-   "ganadas": 84,
+   "valor": 1297.33,
+   "abiertas": 4,
+   "cerradas": 85,
+   "ganadas": 85,
    "perdidas": 0,
    "suerte": {
-    "pnl": 832.91,
+    "pnl": 797.33,
     "percentil": 1.0,
     "color": "verde",
-    "n_cerradas": 84,
+    "n_cerradas": 85,
     "le_gano_a": 50,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g0-1ca35c",
-     "fase": "en vivo",
-     "mercado": "Samuel Dahl: 2+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 167.79,
-     "pnl": 16.7,
-     "motivo": "resolucion",
-     "abre": "2026-12-14 23:19",
-     "cierra": "2026-12-15 01:32"
-    },
     {
      "bot": "caza-g0-1ca35c",
      "fase": "en vivo",
@@ -162,6 +149,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-14 23:19",
      "cierra": "2026-12-15 09:58"
+    },
+    {
+     "bot": "caza-g0-1ca35c",
+     "fase": "en vivo",
+     "mercado": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 187.68,
+     "pnl": 18.68,
+     "motivo": "resolucion",
+     "abre": "2026-12-15 17:25",
+     "cierra": "2026-12-15 19:19"
     }
    ]
   },
@@ -181,47 +181,21 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 678.18,
-   "abiertas": 3,
-   "cerradas": 79,
-   "ganadas": 68,
-   "perdidas": 11,
+   "valor": 659.78,
+   "abiertas": 4,
+   "cerradas": 81,
+   "ganadas": 69,
+   "perdidas": 12,
    "suerte": {
-    "pnl": 178.18,
+    "pnl": 159.78,
     "percentil": 0.0,
     "color": "rojo",
-    "n_cerradas": 79,
+    "n_cerradas": 81,
     "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Gustavo Varela: 1+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9143,
-     "salida": 1.0,
-     "monto": 92.07,
-     "pnl": 8.63,
-     "motivo": "resolucion",
-     "abre": "2026-12-14 22:00",
-     "cierra": "2026-12-14 23:19"
-    },
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Jan Ziółkowski: 2+ goals",
-     "lado": "NO",
-     "entrada": 0.9335,
-     "salida": 1.0,
-     "monto": 91.83,
-     "pnl": 6.54,
-     "motivo": "resolucion",
-     "abre": "2026-12-14 22:00",
-     "cierra": "2026-12-14 23:19"
-    },
     {
      "bot": "caza-g1-0f844f",
      "fase": "en vivo",
@@ -325,6 +299,32 @@
      "motivo": "resolucion",
      "abre": "2026-12-15 01:32",
      "cierra": "2026-12-15 03:38"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Abdulaziz Al Dhuwayhi: 2+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 88.71,
+     "pnl": 8.83,
+     "motivo": "resolucion",
+     "abre": "2026-12-15 17:25",
+     "cierra": "2026-12-15 19:19"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Abdulaziz Al Dhuwayhi: 1+ goals + assists",
+     "lado": "SI",
+     "entrada": 0.9143,
+     "salida": 0.6336,
+     "monto": 88.95,
+     "pnl": -27.3,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-15 17:25",
+     "cierra": "2026-12-15 19:19"
     }
    ]
   },
@@ -402,6 +402,64 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-15 19:19",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7836799",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 23.58,
+   "pregunta": "Merih Demiral: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-15 19:19",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7836798",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 74.5,
+   "pregunta": "Merih Demiral: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-15 19:19",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7836796",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 74.58,
+   "pregunta": "Trincão: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-15 19:19",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7835031",
+   "lado": "SI",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-15 19:19",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7836798",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 182.66,
+   "pregunta": "Merih Demiral: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-15 19:19",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7836796",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 183.19,
+   "pregunta": "Trincão: 3+ goals + assists"
+  },
   {
    "t": "2026-12-15 17:25",
    "bot": "caza-g1-0f844f",
@@ -857,66 +915,6 @@
    "precio": 0.9,
    "monto": 164.51,
    "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez"
-  },
-  {
-   "t": "2026-12-14 23:19",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7821374",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 93.29,
-   "pregunta": "Vangelis Pavlidis: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-14 23:19",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7821368",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 93.55,
-   "pregunta": "Samuel Dahl: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-14 23:19",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7821016",
-   "lado": "SI",
-   "precio": 0.905,
-   "monto": 93.55,
-   "pregunta": "Andrea Carboni: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-14 23:19",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7821010",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 93.8,
-   "pregunta": "Matteo Pessina: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-14 23:19",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7779975",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 93.8,
-   "pregunta": "Bachir Belloumi: 2+ goals"
-  },
-  {
-   "t": "2026-12-14 23:19",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7779964",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 94.06,
-   "pregunta": "Bachir Belloumi: Anytime Goalscorer"
   }
  ],
  "radar": {
