@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T03:38:06.760105+00:00",
+ "actualizado": "2026-12-15T05:41:00.582837+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,47 +18,21 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 1197.55,
+   "valor": 1174.71,
    "abiertas": 5,
-   "cerradas": 78,
-   "ganadas": 78,
+   "cerradas": 80,
+   "ganadas": 80,
    "perdidas": 0,
    "suerte": {
-    "pnl": 697.55,
+    "pnl": 674.71,
     "percentil": 1.0,
     "color": "verde",
-    "n_cerradas": 78,
+    "n_cerradas": 80,
     "le_gano_a": 50,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g0-1ca35c",
-     "fase": "en vivo",
-     "mercado": "Davide Zappacosta: 1+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9143,
-     "salida": 1.0,
-     "monto": 158.44,
-     "pnl": 14.85,
-     "motivo": "resolucion",
-     "abre": "2026-12-14 20:19",
-     "cierra": "2026-12-14 22:00"
-    },
-    {
-     "bot": "caza-g0-1ca35c",
-     "fase": "en vivo",
-     "mercado": "Mario Pašalić: 1+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9143,
-     "salida": 1.0,
-     "monto": 157.99,
-     "pnl": 14.81,
-     "motivo": "resolucion",
-     "abre": "2026-12-14 20:19",
-     "cierra": "2026-12-14 22:00"
-    },
     {
      "bot": "caza-g0-1ca35c",
      "fase": "en vivo",
@@ -162,6 +136,32 @@
      "motivo": "resolucion",
      "abre": "2026-12-15 01:32",
      "cierra": "2026-12-15 03:38"
+    },
+    {
+     "bot": "caza-g0-1ca35c",
+     "fase": "en vivo",
+     "mercado": "P.J. Washington: Points O/U 14.5",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 169.11,
+     "pnl": 16.83,
+     "motivo": "resolucion",
+     "abre": "2026-12-15 03:38",
+     "cierra": "2026-12-15 05:41"
+    },
+    {
+     "bot": "caza-g0-1ca35c",
+     "fase": "en vivo",
+     "mercado": "Kel'el Ware: Points O/U 13.5",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 168.61,
+     "pnl": 16.78,
+     "motivo": "resolucion",
+     "abre": "2026-12-15 03:38",
+     "cierra": "2026-12-15 05:41"
     }
    ]
   },
@@ -181,13 +181,13 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 712.01,
+   "valor": 680.01,
    "abiertas": 1,
    "cerradas": 79,
    "ganadas": 68,
    "perdidas": 11,
    "suerte": {
-    "pnl": 212.01,
+    "pnl": 180.01,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 79,
@@ -344,13 +344,13 @@
     "min_horas_desde_fin": 0.2291,
     "horas_max_desde_fin": 21.3501
    },
-   "valor": 502.23,
+   "valor": 477.77,
    "abiertas": 1,
    "cerradas": 3,
    "ganadas": 3,
    "perdidas": 0,
    "suerte": {
-    "pnl": 2.23,
+    "pnl": -22.23,
     "percentil": 0.0,
     "color": "gris",
     "n_cerradas": 3,
@@ -402,6 +402,186 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Walker Kessler: Steals O/U 0.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Michael Porter Jr.: Steals O/U 0.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Matisse Thybulle: Steals O/U 2.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Collin Sexton: Steals O/U 0.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Michael Porter Jr.: 3-Pointers Made O/U 2.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Matisse Thybulle: 3-Pointers Made O/U 0.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Jeremiah Fears: 3-Pointers Made O/U 1.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Jake LaRavia: 3-Pointers Made O/U 1.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Collin Sexton: 3-Pointers Made O/U 2.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Austin Reaves: 3-Pointers Made O/U 0.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Walker Kessler: Assists O/U 1.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Collin Sexton: Assists O/U 3.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Austin Reaves: Assists O/U 9.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Walker Kessler: Rebounds O/U 9.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Matisse Thybulle: Rebounds O/U 1.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Jeremiah Fears: Points O/U 13.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Michael Porter Jr.: Rebounds O/U 1.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Jalen Green: Rebounds O/U 5.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Austin Reaves: Rebounds O/U 1.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Jeremiah Fears: Assists O/U 4.5",
+   "monto": 29.76
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7809893",
+   "lado": "NO",
+   "precio": 0.91,
+   "monto": 165.39,
+   "pregunta": "Walker Kessler: Rebounds O/U 11.5"
+  },
+  {
+   "t": "2026-12-15 05:41",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7809884",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 165.87,
+   "pregunta": "Jeremiah Fears: Points O/U 14.5"
+  },
   {
    "t": "2026-12-15 03:38",
    "bot": "radar",
@@ -737,573 +917,353 @@
    "precio": 0.905,
    "monto": 168.27,
    "pregunta": "Matteo Pessina: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-14 23:19",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7779975",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 168.27,
-   "pregunta": "Bachir Belloumi: 2+ goals"
-  },
-  {
-   "t": "2026-12-14 23:19",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7779964",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 168.77,
-   "pregunta": "Bachir Belloumi: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-14 22:00",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7820955",
-   "lado": "NO",
-   "precio": 0.925,
-   "monto": 91.83,
-   "pregunta": "Jan Ziółkowski: 2+ goals"
-  },
-  {
-   "t": "2026-12-14 22:00",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7779549",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 92.07,
-   "pregunta": "Gustavo Varela: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-14 22:00",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7820955",
-   "lado": "NO",
-   "precio": 0.925,
-   "monto": 164.47,
-   "pregunta": "Jan Ziółkowski: 2+ goals"
-  },
-  {
-   "t": "2026-12-14 22:00",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7779549",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 164.94,
-   "pregunta": "Gustavo Varela: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-14 20:19",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7818976",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 88.46,
-   "pregunta": "Mario Pašalić: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-14 20:19",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7818973",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 88.69,
-   "pregunta": "Davide Zappacosta: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-14 20:19",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7794742",
-   "lado": "SI",
-   "precio": 0.905,
-   "monto": 88.81,
-   "pregunta": "W15 Antalya: Stefanie Auer vs Astrid Joha-Bilic"
-  },
-  {
-   "t": "2026-12-14 20:19",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7818976",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 157.99,
-   "pregunta": "Mario Pašalić: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-14 20:19",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7818973",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 158.44,
-   "pregunta": "Davide Zappacosta: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-14 20:19",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7794742",
-   "lado": "SI",
-   "precio": 0.905,
-   "monto": 158.67,
-   "pregunta": "W15 Antalya: Stefanie Auer vs Astrid Joha-Bilic"
-  },
-  {
-   "t": "2026-12-14 18:18",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7817830",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 87.67,
-   "pregunta": "M15 Antalya: Amir Asylkozhaev vs Evan Galea"
-  },
-  {
-   "t": "2026-12-14 18:18",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7817830",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 156.48,
-   "pregunta": "M15 Antalya: Amir Asylkozhaev vs Evan Galea"
-  },
-  {
-   "t": "2026-12-14 16:37",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7798803",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 63.46,
-   "pregunta": "W15 Monastir: Elizaveta Anikina vs Leire De Ezcurra"
-  },
-  {
-   "t": "2026-12-14 16:37",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7798802",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 80.02,
-   "pregunta": "W15 Monastir: Manon Favier vs Stella Horacek"
-  },
-  {
-   "t": "2026-12-14 16:37",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7798801",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 80.13,
-   "pregunta": "W15 Monastir: Jogaile Juknaite vs Victoria Kapcia"
-  },
-  {
-   "t": "2026-12-14 16:37",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7773024",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 80.24,
-   "pregunta": "M15 Antalya: Federico Pugliese vs Erkut Aydin"
-  },
-  {
-   "t": "2026-12-14 16:37",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7773018",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 80.35,
-   "pregunta": "M15 Antalya: Miroslav Morozov vs Florent Limani"
-  },
-  {
-   "t": "2026-12-14 16:37",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7773016",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 80.46,
-   "pregunta": "M15 Antalya: Darsh Sachin Patel vs Francesco Giuseppe Colasanto"
-  },
-  {
-   "t": "2026-12-14 16:37",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7773015",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 80.57,
-   "pregunta": "M15 Antalya: Fiete Julien Lorenz vs Romeo Spinolo"
-  },
-  {
-   "t": "2026-12-14 16:37",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7798801",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 36.56,
-   "pregunta": "W15 Monastir: Jogaile Juknaite vs Victoria Kapcia"
   }
  ],
  "radar": {
-  "valor": 543.53,
+  "valor": 595.27,
   "abiertas": 20,
-  "cerradas": 20,
-  "ganadas": 20,
+  "cerradas": 40,
+  "ganadas": 40,
   "perdidas": 0,
-  "pnl": 43.53,
+  "pnl": 95.27,
   "peor": 0.13,
   "abiertas_detalle": [
    {
     "tipo": "propuesto",
-    "clave": "7826418",
-    "titulo": "Nicolas Claxton: Points O/U 4.5",
-    "monto": 27.17638113539407,
-    "pago_esperado": 29.8806,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "clave": "7809937",
+    "titulo": "Jeremiah Fears: Assists O/U 4.5",
+    "monto": 29.763719491393502,
+    "pago_esperado": 32.7254,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
     "legs": [
      {
-      "mercado_id": "7826418",
+      "mercado_id": "7809937",
       "lado": "SI",
       "precio": 0.9,
-      "acciones": 29.88057299108749,
+      "acciones": 32.72536502627103,
       "pago": null
      }
     ]
    },
    {
     "tipo": "propuesto",
-    "clave": "7826443",
-    "titulo": "Nicolas Claxton: Rebounds O/U 5.5",
-    "monto": 27.17638113539407,
-    "pago_esperado": 29.8806,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "clave": "7809983",
+    "titulo": "Austin Reaves: Rebounds O/U 1.5",
+    "monto": 29.763719491393502,
+    "pago_esperado": 31.0889,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
     "legs": [
      {
-      "mercado_id": "7826443",
+      "mercado_id": "7809983",
       "lado": "SI",
-      "precio": 0.9,
-      "acciones": 29.88057299108749,
+      "precio": 0.95,
+      "acciones": 31.088883135023895,
       "pago": null
      }
     ]
    },
    {
     "tipo": "propuesto",
-    "clave": "7807150",
-    "titulo": "Cooper Flagg: Points O/U 34.5",
-    "monto": 27.17638113539407,
-    "pago_esperado": 29.8806,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "clave": "7809993",
+    "titulo": "Jalen Green: Rebounds O/U 5.5",
+    "monto": 29.763719491393495,
+    "pago_esperado": 32.7254,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
     "legs": [
      {
-      "mercado_id": "7807150",
+      "mercado_id": "7809993",
       "lado": "SI",
       "precio": 0.9,
-      "acciones": 29.88057299108749,
+      "acciones": 32.72536502627102,
       "pago": null
      }
     ]
    },
    {
     "tipo": "propuesto",
-    "clave": "7807160",
-    "titulo": "Cooper Flagg: Rebounds O/U 6.5",
-    "monto": 27.17638113539407,
-    "pago_esperado": 29.8806,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "clave": "7809994",
+    "titulo": "Michael Porter Jr.: Rebounds O/U 1.5",
+    "monto": 29.763719491393495,
+    "pago_esperado": 32.5536,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
     "legs": [
      {
-      "mercado_id": "7807160",
-      "lado": "SI",
-      "precio": 0.9,
-      "acciones": 29.88057299108749,
-      "pago": null
-     }
-    ]
-   },
-   {
-    "tipo": "propuesto",
-    "clave": "7807164",
-    "titulo": "P.J. Washington: Rebounds O/U 6.5",
-    "monto": 27.17638113539407,
-    "pago_esperado": 29.8806,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
-    "legs": [
-     {
-      "mercado_id": "7807164",
-      "lado": "SI",
-      "precio": 0.9,
-      "acciones": 29.88057299108749,
-      "pago": null
-     }
-    ]
-   },
-   {
-    "tipo": "propuesto",
-    "clave": "7807166",
-    "titulo": "Daniel Gafford: Points O/U 14.5",
-    "monto": 27.17638113539407,
-    "pago_esperado": 29.8806,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
-    "legs": [
-     {
-      "mercado_id": "7807166",
-      "lado": "SI",
-      "precio": 0.9,
-      "acciones": 29.88057299108749,
-      "pago": null
-     }
-    ]
-   },
-   {
-    "tipo": "propuesto",
-    "clave": "7807234",
-    "titulo": "Brayden Burries: Rebounds O/U 5.5",
-    "monto": 27.17638113539407,
-    "pago_esperado": 29.8806,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
-    "legs": [
-     {
-      "mercado_id": "7807234",
-      "lado": "SI",
-      "precio": 0.9,
-      "acciones": 29.88057299108749,
-      "pago": null
-     }
-    ]
-   },
-   {
-    "tipo": "propuesto",
-    "clave": "7807242",
-    "titulo": "Cooper Flagg: Rebounds O/U 5.5",
-    "monto": 27.176381135394067,
-    "pago_esperado": 29.7237,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
-    "legs": [
-     {
-      "mercado_id": "7807242",
+      "mercado_id": "7809994",
       "lado": "SI",
       "precio": 0.905,
-      "acciones": 29.72374307128175,
+      "acciones": 32.55360405052888,
       "pago": null
      }
     ]
    },
    {
     "tipo": "propuesto",
-    "clave": "7807338",
-    "titulo": "Brayden Burries: Points O/U 19.5",
-    "monto": 27.176381135394067,
-    "pago_esperado": 29.8806,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "clave": "7810079",
+    "titulo": "Jeremiah Fears: Points O/U 13.5",
+    "monto": 29.763719491393495,
+    "pago_esperado": 32.7254,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
     "legs": [
      {
-      "mercado_id": "7807338",
+      "mercado_id": "7810079",
       "lado": "SI",
       "precio": 0.9,
-      "acciones": 29.880572991087483,
+      "acciones": 32.72536502627102,
       "pago": null
      }
     ]
    },
    {
     "tipo": "propuesto",
-    "clave": "7807366",
-    "titulo": "Kel'el Ware: Rebounds O/U 7.5",
-    "monto": 27.176381135394067,
-    "pago_esperado": 29.7237,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "clave": "7810154",
+    "titulo": "Matisse Thybulle: Rebounds O/U 1.5",
+    "monto": 29.763719491393502,
+    "pago_esperado": 32.5536,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
     "legs": [
      {
-      "mercado_id": "7807366",
+      "mercado_id": "7810154",
       "lado": "SI",
       "precio": 0.905,
-      "acciones": 29.72374307128175,
+      "acciones": 32.55360405052889,
       "pago": null
      }
     ]
    },
    {
     "tipo": "propuesto",
-    "clave": "7807370",
-    "titulo": "Naji Marshall: Rebounds O/U 1.5",
-    "monto": 27.176381135394067,
-    "pago_esperado": 29.4152,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "clave": "7810167",
+    "titulo": "Walker Kessler: Rebounds O/U 9.5",
+    "monto": 29.763719491393502,
+    "pago_esperado": 32.5536,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
     "legs": [
      {
-      "mercado_id": "7807370",
-      "lado": "SI",
-      "precio": 0.915,
-      "acciones": 29.41520949940571,
-      "pago": null
-     }
-    ]
-   },
-   {
-    "tipo": "propuesto",
-    "clave": "7807375",
-    "titulo": "P.J. Washington: Rebounds O/U 5.5",
-    "monto": 27.176381135394067,
-    "pago_esperado": 29.4152,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
-    "legs": [
-     {
-      "mercado_id": "7807375",
-      "lado": "SI",
-      "precio": 0.915,
-      "acciones": 29.41520949940571,
-      "pago": null
-     }
-    ]
-   },
-   {
-    "tipo": "propuesto",
-    "clave": "7807379",
-    "titulo": "Ryan Rollins: Rebounds O/U 1.5",
-    "monto": 27.17638113539406,
-    "pago_esperado": 29.4152,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
-    "legs": [
-     {
-      "mercado_id": "7807379",
-      "lado": "SI",
-      "precio": 0.915,
-      "acciones": 29.4152094994057,
-      "pago": null
-     }
-    ]
-   },
-   {
-    "tipo": "propuesto",
-    "clave": "7807384",
-    "titulo": "Tyler Herro: Rebounds O/U 1.5",
-    "monto": 27.176381135394067,
-    "pago_esperado": 29.7237,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
-    "legs": [
-     {
-      "mercado_id": "7807384",
+      "mercado_id": "7810167",
       "lado": "SI",
       "precio": 0.905,
-      "acciones": 29.72374307128175,
+      "acciones": 32.55360405052889,
       "pago": null
      }
     ]
    },
    {
     "tipo": "propuesto",
-    "clave": "7807390",
-    "titulo": "Brayden Burries: Assists O/U 3.5",
-    "monto": 27.176381135394067,
-    "pago_esperado": 29.8806,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "clave": "7810312",
+    "titulo": "Austin Reaves: Assists O/U 9.5",
+    "monto": 29.763719491393502,
+    "pago_esperado": 30.9346,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
     "legs": [
      {
-      "mercado_id": "7807390",
+      "mercado_id": "7810312",
+      "lado": "SI",
+      "precio": 0.955,
+      "acciones": 30.934634058812115,
+      "pago": null
+     }
+    ]
+   },
+   {
+    "tipo": "propuesto",
+    "clave": "7810315",
+    "titulo": "Collin Sexton: Assists O/U 3.5",
+    "monto": 29.763719491393502,
+    "pago_esperado": 32.7254,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
+    "legs": [
+     {
+      "mercado_id": "7810315",
       "lado": "SI",
       "precio": 0.9,
-      "acciones": 29.880572991087483,
+      "acciones": 32.72536502627103,
       "pago": null
      }
     ]
    },
    {
     "tipo": "propuesto",
-    "clave": "7807401",
-    "titulo": "Naji Marshall: Assists O/U 1.5",
-    "monto": 27.176381135394067,
-    "pago_esperado": 29.7237,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "clave": "7810330",
+    "titulo": "Walker Kessler: Assists O/U 1.5",
+    "monto": 29.763719491393502,
+    "pago_esperado": 31.0889,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
     "legs": [
      {
-      "mercado_id": "7807401",
+      "mercado_id": "7810330",
       "lado": "SI",
-      "precio": 0.905,
-      "acciones": 29.72374307128175,
+      "precio": 0.95,
+      "acciones": 31.088883135023895,
       "pago": null
      }
     ]
    },
    {
     "tipo": "propuesto",
-    "clave": "7807466",
-    "titulo": "Ryan Rollins: Assists O/U 3.5",
-    "monto": 27.176381135394067,
-    "pago_esperado": 29.8806,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "clave": "7810335",
+    "titulo": "Austin Reaves: 3-Pointers Made O/U 0.5",
+    "monto": 29.763719491393502,
+    "pago_esperado": 30.9346,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
     "legs": [
      {
-      "mercado_id": "7807466",
+      "mercado_id": "7810335",
       "lado": "SI",
-      "precio": 0.9,
-      "acciones": 29.880572991087483,
+      "precio": 0.955,
+      "acciones": 30.934634058812115,
       "pago": null
      }
     ]
    },
    {
     "tipo": "propuesto",
-    "clave": "7807496",
-    "titulo": "Brayden Burries: 3-Pointers Made O/U 2.5",
-    "monto": 27.176381135394067,
-    "pago_esperado": 29.7237,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "clave": "7810344",
+    "titulo": "Collin Sexton: 3-Pointers Made O/U 2.5",
+    "monto": 29.763719491393502,
+    "pago_esperado": 32.7254,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
     "legs": [
      {
-      "mercado_id": "7807496",
-      "lado": "SI",
-      "precio": 0.905,
-      "acciones": 29.72374307128175,
-      "pago": null
-     }
-    ]
-   },
-   {
-    "tipo": "propuesto",
-    "clave": "7807502",
-    "titulo": "Cooper Flagg: 3-Pointers Made O/U 1.5",
-    "monto": 27.176381135394067,
-    "pago_esperado": 29.8806,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
-    "legs": [
-     {
-      "mercado_id": "7807502",
+      "mercado_id": "7810344",
       "lado": "SI",
       "precio": 0.9,
-      "acciones": 29.880572991087483,
+      "acciones": 32.72536502627103,
       "pago": null
      }
     ]
    },
    {
     "tipo": "propuesto",
-    "clave": "7807526",
-    "titulo": "Kel'el Ware: 3-Pointers Made O/U 1.5",
-    "monto": 27.176381135393967,
-    "pago_esperado": 29.7237,
-    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "clave": "7810347",
+    "titulo": "Jake LaRavia: 3-Pointers Made O/U 1.5",
+    "monto": 29.763719491393502,
+    "pago_esperado": 30.782,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
     "legs": [
      {
-      "mercado_id": "7807526",
+      "mercado_id": "7810347",
       "lado": "SI",
-      "precio": 0.905,
-      "acciones": 29.723743071281643,
+      "precio": 0.96,
+      "acciones": 30.781987642611075,
+      "pago": null
+     }
+    ]
+   },
+   {
+    "tipo": "propuesto",
+    "clave": "7810355",
+    "titulo": "Jeremiah Fears: 3-Pointers Made O/U 1.5",
+    "monto": 29.763719491393502,
+    "pago_esperado": 32.7254,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
+    "legs": [
+     {
+      "mercado_id": "7810355",
+      "lado": "SI",
+      "precio": 0.9,
+      "acciones": 32.72536502627103,
+      "pago": null
+     }
+    ]
+   },
+   {
+    "tipo": "propuesto",
+    "clave": "7810358",
+    "titulo": "Matisse Thybulle: 3-Pointers Made O/U 0.5",
+    "monto": 29.763719491393502,
+    "pago_esperado": 32.7254,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
+    "legs": [
+     {
+      "mercado_id": "7810358",
+      "lado": "SI",
+      "precio": 0.9,
+      "acciones": 32.72536502627103,
+      "pago": null
+     }
+    ]
+   },
+   {
+    "tipo": "propuesto",
+    "clave": "7810419",
+    "titulo": "Michael Porter Jr.: 3-Pointers Made O/U 2.5",
+    "monto": 29.763719491393502,
+    "pago_esperado": 32.7254,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
+    "legs": [
+     {
+      "mercado_id": "7810419",
+      "lado": "SI",
+      "precio": 0.9,
+      "acciones": 32.72536502627103,
+      "pago": null
+     }
+    ]
+   },
+   {
+    "tipo": "propuesto",
+    "clave": "7810459",
+    "titulo": "Collin Sexton: Steals O/U 0.5",
+    "monto": 29.763719491393505,
+    "pago_esperado": 32.7254,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
+    "legs": [
+     {
+      "mercado_id": "7810459",
+      "lado": "SI",
+      "precio": 0.9,
+      "acciones": 32.725365026271035,
+      "pago": null
+     }
+    ]
+   },
+   {
+    "tipo": "propuesto",
+    "clave": "7810487",
+    "titulo": "Matisse Thybulle: Steals O/U 2.5",
+    "monto": 29.763719491393505,
+    "pago_esperado": 30.9346,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
+    "legs": [
+     {
+      "mercado_id": "7810487",
+      "lado": "SI",
+      "precio": 0.955,
+      "acciones": 30.93463405881212,
+      "pago": null
+     }
+    ]
+   },
+   {
+    "tipo": "propuesto",
+    "clave": "7810489",
+    "titulo": "Michael Porter Jr.: Steals O/U 0.5",
+    "monto": 29.763719491393505,
+    "pago_esperado": 32.7254,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
+    "legs": [
+     {
+      "mercado_id": "7810489",
+      "lado": "SI",
+      "precio": 0.9,
+      "acciones": 32.725365026271035,
+      "pago": null
+     }
+    ]
+   },
+   {
+    "tipo": "propuesto",
+    "clave": "7810495",
+    "titulo": "Walker Kessler: Steals O/U 0.5",
+    "monto": 29.763719491393505,
+    "pago_esperado": 32.7254,
+    "abre": "2026-12-15T05:41:00.582837+00:00",
+    "legs": [
+     {
+      "mercado_id": "7810495",
+      "lado": "SI",
+      "precio": 0.9,
+      "acciones": 32.725365026271035,
       "pago": null
      }
     ]
@@ -1312,183 +1272,183 @@
   "cerradas_detalle": [
    {
     "tipo": "propuesto",
-    "titulo": "Spread: Arkansas Razorbacks (-11.5)",
-    "monto": 25.0,
-    "cobro": 25.13,
-    "pnl": 0.12513605418205387,
-    "abre": "2026-12-13T23:58:42.744755+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Cooper Flagg: Points O/U 34.5",
+    "monto": 27.18,
+    "cobro": 29.88,
+    "pnl": 2.70419185569342,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Tari Eason: Points O/U 8.5",
-    "monto": 25.0,
-    "cobro": 27.06,
-    "pnl": 2.059535036009475,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Cooper Flagg: Rebounds O/U 6.5",
+    "monto": 27.18,
+    "cobro": 29.88,
+    "pnl": 2.70419185569342,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Amen Thompson: Rebounds O/U 6.5",
-    "monto": 25.0,
-    "cobro": 27.34,
-    "pnl": 2.3433601434979536,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "P.J. Washington: Rebounds O/U 6.5",
+    "monto": 27.18,
+    "cobro": 29.88,
+    "pnl": 2.70419185569342,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Kevin Durant: Points O/U 24.5",
-    "monto": 25.0,
-    "cobro": 27.34,
-    "pnl": 2.3433601434979536,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Daniel Gafford: Points O/U 14.5",
+    "monto": 27.18,
+    "cobro": 29.88,
+    "pnl": 2.70419185569342,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Alperen Sengün: Rebounds O/U 7.5",
-    "monto": 25.0,
-    "cobro": 27.49,
-    "pnl": 2.4876305662451905,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Brayden Burries: Rebounds O/U 5.5",
+    "monto": 27.18,
+    "cobro": 29.88,
+    "pnl": 2.70419185569342,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Kevin Durant: Assists O/U 5.5",
-    "monto": 25.0,
-    "cobro": 27.2,
-    "pnl": 2.200670224514333,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Cooper Flagg: Rebounds O/U 5.5",
+    "monto": 27.18,
+    "cobro": 29.72,
+    "pnl": 2.5473619358876824,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Fred VanVleet: 3-Pointers Made O/U 0.5",
-    "monto": 25.0,
-    "cobro": 27.34,
-    "pnl": 2.3433601434979536,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Brayden Burries: Points O/U 19.5",
+    "monto": 27.18,
+    "cobro": 29.88,
+    "pnl": 2.7041918556934164,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Tre Jones: Points O/U 9.5",
-    "monto": 25.0,
-    "cobro": 27.2,
-    "pnl": 2.200670224514333,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Kel'el Ware: Rebounds O/U 7.5",
+    "monto": 27.18,
+    "cobro": 29.72,
+    "pnl": 2.5473619358876824,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Jalen Smith: Rebounds O/U 9.5",
-    "monto": 25.0,
-    "cobro": 27.34,
-    "pnl": 2.3433601434979536,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Naji Marshall: Rebounds O/U 1.5",
+    "monto": 27.18,
+    "cobro": 29.42,
+    "pnl": 2.238828364011642,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Matas Buzelis: Rebounds O/U 7.5",
-    "monto": 25.0,
-    "cobro": 27.34,
-    "pnl": 2.3433601434979536,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "P.J. Washington: Rebounds O/U 5.5",
+    "monto": 27.18,
+    "cobro": 29.42,
+    "pnl": 2.238828364011642,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Tari Eason: Rebounds O/U 3.5",
-    "monto": 25.0,
-    "cobro": 27.34,
-    "pnl": 2.3433601434979536,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Ryan Rollins: Rebounds O/U 1.5",
+    "monto": 27.18,
+    "cobro": 29.42,
+    "pnl": 2.238828364011642,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Buddy Hield: 3-Pointers Made O/U 3.5",
-    "monto": 25.0,
-    "cobro": 27.34,
-    "pnl": 2.3433601434979536,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Tyler Herro: Rebounds O/U 1.5",
+    "monto": 27.18,
+    "cobro": 29.72,
+    "pnl": 2.5473619358876824,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Josh Giddey: 3-Pointers Made O/U 0.5",
-    "monto": 25.0,
-    "cobro": 26.78,
-    "pnl": 1.7818285293428389,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Brayden Burries: Assists O/U 3.5",
+    "monto": 27.18,
+    "cobro": 29.88,
+    "pnl": 2.7041918556934164,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Matas Buzelis: 3-Pointers Made O/U 2.5",
-    "monto": 25.0,
-    "cobro": 26.92,
-    "pnl": 1.9199293621053535,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Naji Marshall: Assists O/U 1.5",
+    "monto": 27.18,
+    "cobro": 29.72,
+    "pnl": 2.5473619358876824,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Buddy Hield: Rebounds O/U 1.5",
-    "monto": 25.0,
-    "cobro": 27.34,
-    "pnl": 2.3433601434979536,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Ryan Rollins: Assists O/U 3.5",
+    "monto": 27.18,
+    "cobro": 29.88,
+    "pnl": 2.7041918556934164,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Jalen Smith: Assists O/U 3.5",
-    "monto": 25.0,
-    "cobro": 27.34,
-    "pnl": 2.3433601434979536,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Brayden Burries: 3-Pointers Made O/U 2.5",
+    "monto": 27.18,
+    "cobro": 29.72,
+    "pnl": 2.5473619358876824,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Matas Buzelis: Assists O/U 1.5",
-    "monto": 25.0,
-    "cobro": 27.34,
-    "pnl": 2.3433601434979536,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Cooper Flagg: 3-Pointers Made O/U 1.5",
+    "monto": 27.18,
+    "cobro": 29.88,
+    "pnl": 2.7041918556934164,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Nicolas Claxton: Points O/U 14.5",
-    "monto": 25.0,
-    "cobro": 27.34,
-    "pnl": 2.3433601434979536,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Kel'el Ware: 3-Pointers Made O/U 1.5",
+    "monto": 27.18,
+    "cobro": 29.72,
+    "pnl": 2.5473619358876753,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Isaac Okoro: Assists O/U 1.5",
-    "monto": 25.0,
-    "cobro": 27.49,
-    "pnl": 2.4876305662451905,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Nicolas Claxton: Points O/U 4.5",
+    "monto": 27.18,
+    "cobro": 29.88,
+    "pnl": 2.70419185569342,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    },
    {
     "tipo": "propuesto",
-    "titulo": "Isaac Okoro: 3-Pointers Made O/U 2.5",
-    "monto": 25.0,
-    "cobro": 27.49,
-    "pnl": 2.4876305662451905,
-    "abre": "2026-12-14T01:33:42.452313+00:00",
-    "cierra": "2026-12-14T03:37:19.429049+00:00"
+    "titulo": "Nicolas Claxton: Rebounds O/U 5.5",
+    "monto": 27.18,
+    "cobro": 29.88,
+    "pnl": 2.70419185569342,
+    "abre": "2026-12-15T03:38:06.760105+00:00",
+    "cierra": "2026-12-15T05:41:00.582837+00:00"
    }
   ]
  },
