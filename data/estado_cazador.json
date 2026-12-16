@@ -70,7 +70,7 @@
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 1105.957235663798,
+   "efectivo": 658.3843141797495,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -90,7 +90,7 @@
      "monto": 217.0005509599034,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -101,7 +101,7 @@
      "monto": 216.37906698794788,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -112,8 +112,30 @@
      "monto": 25.269467238880168,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 246.41678706586427,
+     "entrada": 0.9095,
+     "monto": 224.11606783640354,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 245.69197762247938,
+     "entrada": 0.9095,
+     "monto": 223.456853647645,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -1626,10 +1648,14 @@
     [
      1797449872,
      1628.47
+    ],
+    [
+     1797453557,
+     1587.06
     ]
    ],
    "muerto": null,
-   "n_entradas": 103,
+   "n_entradas": 105,
    "operados": [
     "7707364",
     "7707371",
@@ -1714,6 +1740,8 @@
     "7817830",
     "7818973",
     "7818976",
+    "7820156",
+    "7820158",
     "7820955",
     "7821010",
     "7821016",
@@ -2012,6 +2040,10 @@
     [
      1797449872,
      477.74
+    ],
+    [
+     1797453557,
+     477.74
     ]
    ],
    "muerto": null,
@@ -2024,7 +2056,7 @@
    ]
   },
   "caza-g1-0f844f": {
-   "efectivo": 509.61014988454156,
+   "efectivo": 384.73423861749626,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -2037,17 +2069,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7864302": {
-     "lado": "NO",
-     "acciones": 100.57801944564397,
-     "entrada": 0.91429875,
-     "monto": 91.95835745662798,
-     "t_abre": 1797446494,
-     "event_id": "1571872",
-     "ultimo": 0.905,
-     "pregunta": "Ali Al Hussien: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864304": {
      "lado": "NO",
      "acciones": 100.31042489524499,
@@ -2055,7 +2076,7 @@
      "monto": 91.71369609369138,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -2066,8 +2087,41 @@
      "monto": 9.926897207076621,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 89.58501597540187,
+     "entrada": 0.9095,
+     "monto": 81.477572029628,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 89.47951507351802,
+     "entrada": 0.9095,
+     "monto": 81.38161895936463,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820159": {
+     "lado": "NO",
+     "acciones": 28.30727635986673,
+     "entrada": 0.9095,
+     "monto": 25.74546784929879,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -3332,6 +3386,19 @@
      "motivo": "resolucion",
      "t_abre": 1797442283,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7864302",
+     "pregunta": "Ali Al Hussien: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 0.633625,
+     "monto": 91.95835745662798,
+     "pnl": -28.22960988538182,
+     "motivo": "cortar_perdida",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -3554,10 +3621,14 @@
     [
      1797449872,
      739.96
+    ],
+    [
+     1797453557,
+     720.7
     ]
    ],
    "muerto": null,
-   "n_entradas": 101,
+   "n_entradas": 104,
    "operados": [
     "7707364",
     "7707371",
@@ -3637,6 +3708,9 @@
     "7817830",
     "7818973",
     "7818976",
+    "7820156",
+    "7820158",
+    "7820159",
     "7820955",
     "7821010",
     "7821016",
@@ -4817,7 +4891,7 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 788.6217540264665,
+   "efectivo": 972.5091996867459,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -4830,17 +4904,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7862899": {
-     "lado": "NO",
-     "acciones": 181.79378172831423,
-     "entrada": 0.91429875,
-     "monto": 166.21382739197054,
-     "t_abre": 1797446494,
-     "event_id": "1571542",
-     "ultimo": 0.65,
-     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864310": {
      "lado": "NO",
      "acciones": 181.54413432657734,
@@ -4848,19 +4911,19 @@
      "monto": 165.98557508462176,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7864315": {
+    "7866823": {
      "lado": "NO",
-     "acciones": 181.0611240101042,
-     "entrada": 0.91429875,
-     "monto": 165.54395935603327,
-     "t_abre": 1797446494,
-     "event_id": "1571872",
-     "ultimo": 0.905,
-     "pregunta": "Lázaro: 2+ goals + assists",
+     "acciones": 196.77565704028484,
+     "entrada": 0.9095,
+     "monto": 178.96746007813906,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Pablo Marín: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -6125,6 +6188,32 @@
      "motivo": "resolucion",
      "t_abre": 1797446494,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7862899",
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 166.21382739197054,
+     "pnl": 15.57995433634369,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
+    },
+    {
+     "mercado_id": "7864315",
+     "pregunta": "Lázaro: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 165.54395935603327,
+     "pnl": 15.517164654070939,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -6347,10 +6436,14 @@
     [
      1797449872,
      1271.09
+    ],
+    [
+     1797453557,
+     1366.38
     ]
    ],
    "muerto": null,
-   "n_entradas": 101,
+   "n_entradas": 102,
    "operados": [
     "7611715",
     "7707364",
@@ -6452,11 +6545,12 @@
     "7862975",
     "7862981",
     "7864310",
-    "7864315"
+    "7864315",
+    "7866823"
    ]
   },
   "azar1": {
-   "efectivo": 940.7890351339697,
+   "efectivo": 605.3655604362061,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -6476,7 +6570,7 @@
      "monto": 163.94854895037685,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -6487,7 +6581,7 @@
      "monto": 163.51235286611563,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -6498,8 +6592,30 @@
      "monto": 17.44917987438845,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 184.65221131023182,
+     "entrada": 0.9095,
+     "monto": 167.94118618665584,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7866823": {
+     "lado": "NO",
+     "acciones": 184.1476509193048,
+     "entrada": 0.9095,
+     "monto": 167.4822885111077,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Pablo Marín: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -7921,10 +8037,14 @@
     [
      1797449872,
      1318.29
+    ],
+    [
+     1797453557,
+     1280.45
     ]
    ],
    "muerto": null,
-   "n_entradas": 96,
+   "n_entradas": 98,
    "operados": [
     "7733544",
     "7740424",
@@ -7996,6 +8116,7 @@
     "7817830",
     "7818976",
     "7819081",
+    "7820156",
     "7820964",
     "7821036",
     "7821374",
@@ -8021,11 +8142,12 @@
     "7862976",
     "7864302",
     "7864305",
-    "7864307"
+    "7864307",
+    "7866823"
    ]
   },
   "azar2": {
-   "efectivo": 764.6472080962303,
+   "efectivo": 762.846963909816,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -8045,19 +8167,8 @@
      "monto": 129.44539600864866,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7864314": {
-     "lado": "SI",
-     "acciones": 141.94722140889604,
-     "entrada": 0.9095,
-     "monto": 129.10099787139094,
-     "t_abre": 1797446494,
-     "event_id": "1571872",
-     "ultimo": 0.9,
-     "pregunta": "Lázaro: 1+ goals + assists",
      "categoria": "deportes"
     },
     "7864302": {
@@ -8067,8 +8178,19 @@
      "monto": 23.693608668183572,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 158.05108916471718,
+     "entrada": 0.9095,
+     "monto": 143.74746559531027,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -9060,6 +9182,19 @@
      "motivo": "resolucion",
      "t_abre": 1797446494,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7864314",
+     "pregunta": "Lázaro: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 129.10099787139094,
+     "pnl": 12.846223537505097,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -9282,10 +9417,14 @@
     [
      1797449872,
      1078.66
+    ],
+    [
+     1797453557,
+     1097.49
     ]
    ],
    "muerto": null,
-   "n_entradas": 80,
+   "n_entradas": 81,
    "operados": [
     "7611715",
     "7707364",
@@ -9347,6 +9486,7 @@
     "7816433",
     "7818977",
     "7818978",
+    "7820158",
     "7820907",
     "7820979",
     "7821036",
@@ -9370,7 +9510,7 @@
    ]
   },
   "azar3": {
-   "efectivo": 737.7600486487278,
+   "efectivo": 909.9031073463132,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -9383,17 +9523,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7862899": {
-     "lado": "NO",
-     "acciones": 170.2430047363944,
-     "entrada": 0.91429875,
-     "monto": 155.65296642672948,
-     "t_abre": 1797446494,
-     "event_id": "1571542",
-     "ultimo": 0.65,
-     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864304": {
      "lado": "NO",
      "acciones": 170.01653328387377,
@@ -9401,19 +9530,19 @@
      "monto": 155.4459038607792,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7864315": {
+    "7820156": {
      "lado": "NO",
-     "acciones": 169.56419292128516,
-     "entrada": 0.91429875,
-     "monto": 155.03232963268988,
-     "t_abre": 1797446494,
-     "event_id": "1571872",
-     "ultimo": 0.905,
-     "pregunta": "Lázaro: 2+ goals + assists",
+     "acciones": 184.34759643770653,
+     "entrada": 0.9095,
+     "monto": 167.66413896009408,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -10548,6 +10677,32 @@
      "motivo": "resolucion",
      "t_abre": 1797442283,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7862899",
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 155.65296642672948,
+     "pnl": 14.59003830966492,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
+    },
+    {
+     "mercado_id": "7864315",
+     "pregunta": "Lázaro: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 155.03232963268988,
+     "pnl": 14.531863288595275,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -10770,10 +10925,14 @@
     [
      1797449872,
      1190.84
+    ],
+    [
+     1797453557,
+     1280.08
     ]
    ],
    "muerto": null,
-   "n_entradas": 91,
+   "n_entradas": 92,
    "operados": [
     "7493018",
     "7707364",
@@ -10842,6 +11001,7 @@
     "7818973",
     "7818978",
     "7819081",
+    "7820156",
     "7820970",
     "7820979",
     "7820987",
@@ -10869,7 +11029,7 @@
    ]
   },
   "azar4": {
-   "efectivo": 794.2357696987159,
+   "efectivo": 650.7858198093917,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -10889,7 +11049,7 @@
      "monto": 136.07833888633127,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -10900,7 +11060,7 @@
      "monto": 135.71629336073812,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -10911,8 +11071,19 @@
      "monto": 21.0527282097637,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7866823": {
+     "lado": "NO",
+     "acciones": 157.72396909216516,
+     "entrada": 0.9095,
+     "monto": 143.44994988932422,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Pablo Marín: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -12165,10 +12336,14 @@
     [
      1797449872,
      1119.23
+    ],
+    [
+     1797453557,
+     1095.21
     ]
    ],
    "muerto": null,
-   "n_entradas": 83,
+   "n_entradas": 84,
    "operados": [
     "7707364",
     "7707371",
@@ -12252,11 +12427,12 @@
     "7862975",
     "7864302",
     "7864304",
-    "7864305"
+    "7864305",
+    "7866823"
    ]
   },
   "azar5": {
-   "efectivo": 874.9478165422313,
+   "efectivo": 718.5185350812147,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -12276,7 +12452,7 @@
      "monto": 152.6888639005342,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -12287,7 +12463,7 @@
      "monto": 152.2826249617323,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -12298,8 +12474,19 @@
      "monto": 16.341755441768385,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 171.99481194174444,
+     "entrada": 0.9095,
+     "monto": 156.42928146101656,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -13695,10 +13882,14 @@
     [
      1797449872,
      1228.1
+    ],
+    [
+     1797453557,
+     1194.31
     ]
    ],
    "muerto": null,
-   "n_entradas": 94,
+   "n_entradas": 95,
    "operados": [
     "7707364",
     "7707424",
@@ -13774,6 +13965,7 @@
     "7809963",
     "7818973",
     "7819004",
+    "7820156",
     "7821007",
     "7821010",
     "7821016",
@@ -13817,7 +14009,7 @@
      "monto": 139.4182048847921,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -13828,7 +14020,7 @@
      "monto": 139.04727342223993,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -13839,7 +14031,7 @@
      "monto": 38.30988739432763,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 1+ goals + assists",
      "categoria": "deportes"
     }
@@ -15223,6 +15415,10 @@
     [
      1797449872,
      1210.53
+    ],
+    [
+     1797453557,
+     1122.18
     ]
    ],
    "muerto": null,
@@ -15324,7 +15520,7 @@
    ]
   },
   "azar7": {
-   "efectivo": 791.2222555660629,
+   "efectivo": 492.8821855254687,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -15344,7 +15540,7 @@
      "monto": 134.7113928128005,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -15355,7 +15551,7 @@
      "monto": 134.35298413869816,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -15366,8 +15562,30 @@
      "monto": 24.616765486337385,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 164.23762142790926,
+     "entrada": 0.9095,
+     "monto": 149.37411668868347,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820159": {
+     "lado": "NO",
+     "acciones": 163.78884370743356,
+     "entrada": 0.9095,
+     "monto": 148.96595335191083,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -16646,10 +16864,14 @@
     [
      1797449872,
      1122.38
+    ],
+    [
+     1797453557,
+     1138.89
     ]
    ],
    "muerto": null,
-   "n_entradas": 85,
+   "n_entradas": 87,
    "operados": [
     "7493018",
     "7707364",
@@ -16713,6 +16935,8 @@
     "7815257",
     "7815259",
     "7818977",
+    "7820156",
+    "7820159",
     "7820888",
     "7820955",
     "7820970",
@@ -16739,7 +16963,7 @@
    ]
   },
   "azar8": {
-   "efectivo": 860.2889109825612,
+   "efectivo": 1014.643788389068,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -16752,28 +16976,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7864314": {
-     "lado": "SI",
-     "acciones": 158.99087115569571,
-     "entrada": 0.9095,
-     "monto": 144.60219731610525,
-     "t_abre": 1797446494,
-     "event_id": "1571872",
-     "ultimo": 0.9,
-     "pregunta": "Lázaro: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7864315": {
-     "lado": "NO",
-     "acciones": 157.72423751329546,
-     "entrada": 0.91429875,
-     "monto": 144.20707320310916,
-     "t_abre": 1797446494,
-     "event_id": "1571872",
-     "ultimo": 0.905,
-     "pregunta": "Lázaro: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864304": {
      "lado": "NO",
      "acciones": 29.754035347169765,
@@ -16781,8 +16983,19 @@
      "monto": 27.204077325373134,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 178.51592222373216,
+     "entrada": 0.9095,
+     "monto": 162.3602312624844,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -17878,6 +18091,32 @@
      "motivo": "resolucion",
      "t_abre": 1797442283,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7864314",
+     "pregunta": "Lázaro: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 144.60219731610525,
+     "pnl": 14.388673839590467,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
+    },
+    {
+     "mercado_id": "7864315",
+     "pregunta": "Lázaro: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 144.20707320310916,
+     "pnl": 13.517164310186303,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -18100,10 +18339,14 @@
     [
      1797449872,
      1207.73
+    ],
+    [
+     1797453557,
+     1239.59
     ]
    ],
    "muerto": null,
-   "n_entradas": 88,
+   "n_entradas": 89,
    "operados": [
     "7493018",
     "7733544",
@@ -18171,6 +18414,7 @@
     "7809911",
     "7818973",
     "7818989",
+    "7820158",
     "7820955",
     "7820964",
     "7820987",
@@ -18196,7 +18440,7 @@
    ]
   },
   "azar9": {
-   "efectivo": 608.6967601869576,
+   "efectivo": 615.7412143576224,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -18209,17 +18453,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7862973": {
-     "lado": "NO",
-     "acciones": 139.73746464010145,
-     "entrada": 0.91429875,
-     "monto": 127.76178924861395,
-     "t_abre": 1797442283,
-     "event_id": "1571598",
-     "ultimo": 0.65,
-     "pregunta": "Josh Brownhill: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864304": {
      "lado": "NO",
      "acciones": 136.45874999850724,
@@ -18227,7 +18460,7 @@
      "monto": 124.76406455019767,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -18238,7 +18471,7 @@
      "monto": 124.43212140851256,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -18249,8 +18482,19 @@
      "monto": 10.019011009622233,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 145.8966580202712,
+     "entrada": 0.9095,
+     "monto": 132.69301046943664,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -19229,6 +19473,19 @@
      "motivo": "resolucion",
      "t_abre": 1797446494,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7862973",
+     "pregunta": "Josh Brownhill: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 127.76178924861395,
+     "pnl": 11.9756753914875,
+     "motivo": "resolucion",
+     "t_abre": 1797442283,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -19451,10 +19708,14 @@
     [
      1797449872,
      990.78
+    ],
+    [
+     1797453557,
+     1013.09
     ]
    ],
    "muerto": null,
-   "n_entradas": 80,
+   "n_entradas": 81,
    "operados": [
     "7611715",
     "7707364",
@@ -19514,6 +19775,7 @@
     "7815257",
     "7818976",
     "7818977",
+    "7820156",
     "7820888",
     "7820970",
     "7821036",
@@ -19559,7 +19821,7 @@
      "monto": 160.35510411034696,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -19570,7 +19832,7 @@
      "monto": 159.92846862651967,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -19581,7 +19843,7 @@
      "monto": 17.08955059445077,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -21017,6 +21279,10 @@
     [
      1797449872,
      1289.48
+    ],
+    [
+     1797453557,
+     1201.83
     ]
    ],
    "muerto": null,
@@ -21122,7 +21388,7 @@
    ]
   },
   "azar11": {
-   "efectivo": 847.3591260504072,
+   "efectivo": 714.788852026953,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -21142,7 +21408,7 @@
      "monto": 150.66713429667945,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -21153,19 +21419,19 @@
      "monto": 150.26627430476233,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7864315": {
+    "7820159": {
      "lado": "NO",
-     "acciones": 13.013020464896279,
-     "entrada": 0.91429875,
-     "monto": 11.897788344779087,
-     "t_abre": 1797449872,
-     "event_id": "1571872",
-     "ultimo": 0.905,
-     "pregunta": "Lázaro: 2+ goals + assists",
+     "acciones": 160.06959262050634,
+     "entrada": 0.9095,
+     "monto": 145.5832944883505,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -22287,6 +22553,19 @@
      "motivo": "resolucion",
      "t_abre": 1797446494,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7864315",
+     "pregunta": "Lázaro: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 11.897788344779087,
+     "pnl": 1.1152321201171915,
+     "motivo": "resolucion",
+     "t_abre": 1797449872,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -22509,10 +22788,14 @@
     [
      1797449872,
      1195.72
+    ],
+    [
+     1797453557,
+     1111.5
     ]
    ],
    "muerto": null,
-   "n_entradas": 90,
+   "n_entradas": 91,
    "operados": [
     "7707371",
     "7707424",
@@ -22576,6 +22859,7 @@
     "7809940",
     "7818973",
     "7818977",
+    "7820159",
     "7820907",
     "7820955",
     "7820970",
@@ -22607,7 +22891,7 @@
    ]
   },
   "azar12": {
-   "efectivo": 877.9334955924535,
+   "efectivo": 711.5266211349058,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -22627,7 +22911,7 @@
      "monto": 154.98580013031992,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -22638,7 +22922,7 @@
      "monto": 154.573450038991,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -22649,8 +22933,19 @@
      "monto": 16.533349849484978,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820159": {
+     "lado": "NO",
+     "acciones": 182.9652275509045,
+     "entrada": 0.9095,
+     "monto": 166.40687445754764,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -24020,10 +24315,14 @@
     [
      1797449872,
      1246.36
+    ],
+    [
+     1797453557,
+     1270.49
     ]
    ],
    "muerto": null,
-   "n_entradas": 92,
+   "n_entradas": 93,
    "operados": [
     "7707371",
     "7707424",
@@ -24096,6 +24395,7 @@
     "7816434",
     "7818973",
     "7818991",
+    "7820159",
     "7820955",
     "7820992",
     "7826443",
@@ -24120,7 +24420,7 @@
    ]
   },
   "azar13": {
-   "efectivo": 863.8040330785078,
+   "efectivo": 538.0283358129041,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -24140,7 +24440,7 @@
      "monto": 146.06999954624337,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -24151,7 +24451,7 @@
      "monto": 145.6813705389236,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -24162,8 +24462,30 @@
      "monto": 26.348768843821404,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 179.34106414415325,
+     "entrada": 0.9095,
+     "monto": 163.1106978391074,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7866823": {
+     "lado": "NO",
+     "acciones": 178.85101641176064,
+     "entrada": 0.9095,
+     "monto": 162.6649994264963,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Pablo Marín: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -25533,10 +25855,14 @@
     [
      1797449872,
      1215.71
+    ],
+    [
+     1797453557,
+     1243.62
     ]
    ],
    "muerto": null,
-   "n_entradas": 92,
+   "n_entradas": 94,
    "operados": [
     "7733542",
     "7733544",
@@ -25608,6 +25934,7 @@
     "7817830",
     "7818976",
     "7818977",
+    "7820156",
     "7820970",
     "7820979",
     "7820999",
@@ -25629,11 +25956,12 @@
     "7862971",
     "7864304",
     "7864305",
-    "7864312"
+    "7864312",
+    "7866823"
    ]
   },
   "azar14": {
-   "efectivo": 675.9767728591289,
+   "efectivo": 676.0045287295386,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -25646,17 +25974,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7862899": {
-     "lado": "NO",
-     "acciones": 145.87370924636912,
-     "entrada": 0.91429875,
-     "monto": 133.37215002181873,
-     "t_abre": 1797446494,
-     "event_id": "1571542",
-     "ultimo": 0.65,
-     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864302": {
      "lado": "NO",
      "acciones": 149.46656075035892,
@@ -25664,7 +25981,7 @@
      "monto": 136.65708966085222,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -25675,7 +25992,7 @@
      "monto": 136.29350433009924,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -25686,8 +26003,19 @@
      "monto": 11.578697431990975,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820159": {
+     "lado": "NO",
+     "acciones": 160.3583874392077,
+     "entrada": 0.9095,
+     "monto": 145.8459533759594,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -26783,6 +27111,19 @@
      "motivo": "resolucion",
      "t_abre": 1797442283,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7862899",
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 133.37215002181873,
+     "pnl": 12.501559224550391,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -27005,10 +27346,14 @@
     [
      1797449872,
      1087.53
+    ],
+    [
+     1797453557,
+     1113.51
     ]
    ],
    "muerto": null,
-   "n_entradas": 89,
+   "n_entradas": 90,
    "operados": [
     "7707364",
     "7707371",
@@ -27079,6 +27424,7 @@
     "7815259",
     "7818973",
     "7818978",
+    "7820159",
     "7820964",
     "7820970",
     "7820992",
@@ -27102,7 +27448,7 @@
    ]
   },
   "azar15": {
-   "efectivo": 686.1215348362643,
+   "efectivo": 560.4006822307545,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -27115,17 +27461,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7862899": {
-     "lado": "NO",
-     "acciones": 160.56329515109584,
-     "entrada": 0.91429875,
-     "monto": 146.802820052528,
-     "t_abre": 1797446494,
-     "event_id": "1571542",
-     "ultimo": 0.65,
-     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864302": {
      "lado": "NO",
      "acciones": 160.13062344917296,
@@ -27133,7 +27468,7 @@
      "monto": 146.40722885629953,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -27144,8 +27479,30 @@
      "monto": 146.0177026278364,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 157.60077911647386,
+     "entrada": 0.9095,
+     "monto": 143.33790860643296,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820159": {
+     "lado": "NO",
+     "acciones": 157.17013650376333,
+     "entrada": 0.9095,
+     "monto": 142.94623915017274,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -28228,6 +28585,19 @@
      "motivo": "resolucion",
      "t_abre": 1797442283,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7862899",
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 146.802820052528,
+     "pnl": 13.760475098567838,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -28450,10 +28820,14 @@
     [
      1797449872,
      1121.22
+    ],
+    [
+     1797453557,
+     1092.87
     ]
    ],
    "muerto": null,
-   "n_entradas": 87,
+   "n_entradas": 89,
    "operados": [
     "7493018",
     "7707364",
@@ -28520,6 +28894,8 @@
     "7816434",
     "7818973",
     "7818977",
+    "7820156",
+    "7820159",
     "7820973",
     "7820987",
     "7821010",
@@ -28565,7 +28941,7 @@
      "monto": 147.3361534279582,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -28576,7 +28952,7 @@
      "monto": 146.9441557335179,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -28587,7 +28963,7 @@
      "monto": 27.475133414806805,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -29919,6 +30295,10 @@
     [
      1797449872,
      1229.67
+    ],
+    [
+     1797453557,
+     1150.3
     ]
    ],
    "muerto": null,
@@ -30016,7 +30396,7 @@
    ]
   },
   "azar17": {
-   "efectivo": 738.5252096327984,
+   "efectivo": 589.6286071150197,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -30029,17 +30409,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7862899": {
-     "lado": "NO",
-     "acciones": 171.07589791370123,
-     "entrada": 0.91429875,
-     "monto": 156.41447961762464,
-     "t_abre": 1797446494,
-     "event_id": "1571542",
-     "ultimo": 0.65,
-     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864305": {
      "lado": "NO",
      "acciones": 170.38676086346,
@@ -30047,7 +30416,7 @@
      "monto": 155.78440247401042,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -30058,8 +30427,30 @@
      "monto": 155.36992764771182,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 176.1463768043508,
+     "entrada": 0.9095,
+     "monto": 160.20512970355705,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820159": {
+     "lado": "NO",
+     "acciones": 175.66505852437916,
+     "entrada": 0.9095,
+     "monto": 159.76737072792284,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -31220,6 +31611,19 @@
      "motivo": "resolucion",
      "t_abre": 1797446494,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7862899",
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 156.41447961762464,
+     "pnl": 14.66141829607659,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -31442,10 +31846,14 @@
     [
      1797449872,
      1192.93
+    ],
+    [
+     1797453557,
+     1221.47
     ]
    ],
    "muerto": null,
-   "n_entradas": 93,
+   "n_entradas": 95,
    "operados": [
     "7611715",
     "7733542",
@@ -31515,6 +31923,8 @@
     "7815256",
     "7815257",
     "7816433",
+    "7820156",
+    "7820159",
     "7820955",
     "7820970",
     "7820987",
@@ -31543,7 +31953,7 @@
    ]
   },
   "azar18": {
-   "efectivo": 702.0819551813478,
+   "efectivo": 550.9860454841884,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -31556,17 +31966,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7862973": {
-     "lado": "NO",
-     "acciones": 151.2534020524161,
-     "entrada": 0.91429875,
-     "monto": 138.2907964297715,
-     "t_abre": 1797446494,
-     "event_id": "1571598",
-     "ultimo": 0.65,
-     "pregunta": "Josh Brownhill: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864306": {
      "lado": "NO",
      "acciones": 155.00560690732118,
@@ -31574,7 +31973,7 @@
      "monto": 141.72143263835514,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -31585,7 +31984,7 @@
      "monto": 141.34437328425597,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -31596,8 +31995,30 @@
      "monto": 12.26554899925577,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Hugo Moura: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820159": {
+     "lado": "NO",
+     "acciones": 166.44472797555824,
+     "entrada": 0.9095,
+     "monto": 151.38148009377022,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7866823": {
+     "lado": "NO",
+     "acciones": 165.9899193576749,
+     "entrada": 0.9095,
+     "monto": 150.9678316558053,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Pablo Marín: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -32680,6 +33101,19 @@
      "motivo": "resolucion",
      "t_abre": 1797442283,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7862973",
+     "pregunta": "Josh Brownhill: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 138.2907964297715,
+     "pnl": 12.962605622644617,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -32902,10 +33336,14 @@
     [
      1797449872,
      1128.82
+    ],
+    [
+     1797453557,
+     1154.19
     ]
    ],
    "muerto": null,
-   "n_entradas": 88,
+   "n_entradas": 90,
    "operados": [
     "7707371",
     "7733542",
@@ -32974,6 +33412,7 @@
     "7817830",
     "7818976",
     "7818991",
+    "7820159",
     "7820907",
     "7820955",
     "7820970",
@@ -32994,11 +33433,12 @@
     "7862973",
     "7864306",
     "7864312",
-    "7864317"
+    "7864317",
+    "7866823"
    ]
   },
   "azar19": {
-   "efectivo": 598.6285278559664,
+   "efectivo": 950.5097094833459,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -33011,28 +33451,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7862973": {
-     "lado": "NO",
-     "acciones": 176.17495343942556,
-     "entrada": 0.91429875,
-     "monto": 161.076539710975,
-     "t_abre": 1797442283,
-     "event_id": "1571598",
-     "ultimo": 0.65,
-     "pregunta": "Josh Brownhill: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7862977": {
-     "lado": "NO",
-     "acciones": 175.70622818795397,
-     "entrada": 0.91429875,
-     "monto": 160.64798479946109,
-     "t_abre": 1797442283,
-     "event_id": "1571598",
-     "ultimo": 0.65,
-     "pregunta": "Daniel Podence: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864302": {
      "lado": "NO",
      "acciones": 169.2848014807824,
@@ -33040,7 +33458,7 @@
      "monto": 154.7768823878775,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -33051,7 +33469,7 @@
      "monto": 154.365088136181,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -34187,6 +34605,32 @@
      "motivo": "resolucion",
      "t_abre": 1797439034,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7862973",
+     "pregunta": "Josh Brownhill: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 161.076539710975,
+     "pnl": 15.098413728450566,
+     "motivo": "resolucion",
+     "t_abre": 1797442283,
+     "t_cierra": 1797453557
+    },
+    {
+     "mercado_id": "7862977",
+     "pregunta": "Daniel Podence: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 160.64798479946109,
+     "pnl": 15.058243388492883,
+     "motivo": "resolucion",
+     "t_abre": 1797442283,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -34409,6 +34853,10 @@
     [
      1797449872,
      1168.91
+    ],
+    [
+     1797453557,
+     1205.85
     ]
    ],
    "muerto": null,
@@ -34509,7 +34957,7 @@
    ]
   },
   "azar20": {
-   "efectivo": 822.5103200261342,
+   "efectivo": 525.7111554184476,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -34529,7 +34977,7 @@
      "monto": 138.97835496403698,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -34540,7 +34988,7 @@
      "monto": 138.60859375162934,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -34551,8 +34999,30 @@
      "monto": 25.597890836326314,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820159": {
+     "lado": "NO",
+     "acciones": 163.38934568971675,
+     "entrada": 0.9095,
+     "monto": 148.6026099047974,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7866823": {
+     "lado": "NO",
+     "acciones": 162.94288587453462,
+     "entrada": 0.9095,
+     "monto": 148.19655470288924,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Pablo Marín: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -35870,10 +36340,14 @@
     [
      1797449872,
      1158.7
+    ],
+    [
+     1797453557,
+     1133.01
     ]
    ],
    "muerto": null,
-   "n_entradas": 88,
+   "n_entradas": 90,
    "operados": [
     "7611715",
     "7707364",
@@ -35940,6 +36414,7 @@
     "7816434",
     "7818978",
     "7819081",
+    "7820159",
     "7820979",
     "7820992",
     "7820996",
@@ -35962,7 +36437,8 @@
     "7862971",
     "7864305",
     "7864306",
-    "7864310"
+    "7864310",
+    "7866823"
    ]
   },
   "azar21": {
@@ -35986,7 +36462,7 @@
      "monto": 137.64213202888584,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -35997,7 +36473,7 @@
      "monto": 137.27592592700364,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -36008,7 +36484,7 @@
      "monto": 25.338679359369905,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 1+ goals + assists",
      "categoria": "deportes"
     }
@@ -37301,6 +37777,10 @@
     [
      1797449872,
      1147.51
+    ],
+    [
+     1797453557,
+     1125.13
     ]
    ],
    "muerto": null,
@@ -37415,7 +37895,7 @@
      "monto": 140.96829907671523,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -37426,7 +37906,7 @@
      "monto": 140.59324348484884,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.9,
+     "ultimo": 0.995,
      "pregunta": "Fashon Sakala: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -37437,7 +37917,7 @@
      "monto": 14.852946356247742,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -38691,6 +39171,10 @@
     [
      1797449872,
      1132.93
+    ],
+    [
+     1797453557,
+     1162.96
     ]
    ],
    "muerto": null,
@@ -38782,7 +39266,7 @@
    ]
   },
   "azar23": {
-   "efectivo": 859.724566703878,
+   "efectivo": 551.6849691820231,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -38802,7 +39286,7 @@
      "monto": 150.65047523798782,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -38813,7 +39297,7 @@
      "monto": 150.24965956861107,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -38824,8 +39308,30 @@
      "monto": 15.841835783886893,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 169.57725724109432,
+     "entrada": 0.9095,
+     "monto": 154.23051546077528,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 169.11388901713,
+     "entrada": 0.9095,
+     "monto": 153.80908206107972,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -40182,10 +40688,14 @@
     [
      1797449872,
      1210.63
+    ],
+    [
+     1797453557,
+     1175.91
     ]
    ],
    "muerto": null,
-   "n_entradas": 91,
+   "n_entradas": 93,
    "operados": [
     "7707364",
     "7707424",
@@ -40256,6 +40766,8 @@
     "7817832",
     "7818976",
     "7818989",
+    "7820156",
+    "7820158",
     "7820884",
     "7820955",
     "7820970",
@@ -40281,7 +40793,7 @@
    ]
   },
   "azar24": {
-   "efectivo": 700.5985882672194,
+   "efectivo": 556.8502366240825,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -40294,17 +40806,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7862862": {
-     "lado": "NO",
-     "acciones": 161.26715006912906,
-     "entrada": 0.9095,
-     "monto": 146.67247298787288,
-     "t_abre": 1797439034,
-     "event_id": "1571542",
-     "ultimo": 0.65,
-     "pregunta": "Ali Alamine Ali: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864304": {
      "lado": "NO",
      "acciones": 150.46848886870617,
@@ -40312,7 +40813,7 @@
      "monto": 137.57315128704698,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -40323,7 +40824,7 @@
      "monto": 137.20712871304397,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -40334,8 +40835,30 @@
      "monto": 21.85047960608614,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 167.91247817648707,
+     "entrada": 0.9095,
+     "monto": 152.716398901515,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820159": {
+     "lado": "NO",
+     "acciones": 167.45365894530045,
+     "entrada": 0.9095,
+     "monto": 152.29910281075075,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -41444,6 +41967,19 @@
      "motivo": "resolucion",
      "t_abre": 1797442283,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7862862",
+     "pregunta": "Ali Alamine Ali: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 146.67247298787288,
+     "pnl": 14.59467708125618,
+     "motivo": "resolucion",
+     "t_abre": 1797439034,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -41666,10 +42202,14 @@
     [
      1797449872,
      1133.69
+    ],
+    [
+     1797453557,
+     1164.37
     ]
    ],
    "muerto": null,
-   "n_entradas": 90,
+   "n_entradas": 92,
    "operados": [
     "7707371",
     "7733542",
@@ -41738,6 +42278,8 @@
     "7817830",
     "7818973",
     "7818977",
+    "7820158",
+    "7820159",
     "7820955",
     "7820970",
     "7820987",
@@ -41764,7 +42306,7 @@
    ]
   },
   "azar25": {
-   "efectivo": 889.1933779648282,
+   "efectivo": 881.6548699905053,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -41784,19 +42326,8 @@
      "monto": 144.15636505191296,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7864314": {
-     "lado": "SI",
-     "acciones": 158.07897459835783,
-     "entrada": 0.9095,
-     "monto": 143.77282739720644,
-     "t_abre": 1797446494,
-     "event_id": "1571872",
-     "ultimo": 0.9,
-     "pregunta": "Lázaro: 1+ goals + assists",
      "categoria": "deportes"
     },
     "7864307": {
@@ -41806,8 +42337,19 @@
      "monto": 38.35903721225458,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 182.0972870507758,
+     "entrada": 0.9095,
+     "monto": 165.6174825726806,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -43020,6 +43562,19 @@
      "motivo": "resolucion",
      "t_abre": 1797446494,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7864314",
+     "pregunta": "Lázaro: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 143.77282739720644,
+     "pnl": 14.30614720115139,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -43242,10 +43797,14 @@
     [
      1797449872,
      1246.89
+    ],
+    [
+     1797453557,
+     1264.46
     ]
    ],
    "muerto": null,
-   "n_entradas": 97,
+   "n_entradas": 98,
    "operados": [
     "7707364",
     "7707371",
@@ -43321,6 +43880,7 @@
     "7809911",
     "7818976",
     "7818989",
+    "7820156",
     "7820907",
     "7820911",
     "7820955",
@@ -43347,7 +43907,7 @@
    ]
   },
   "azar26": {
-   "efectivo": 843.8880197791354,
+   "efectivo": 697.3617943440119,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -43367,7 +43927,7 @@
      "monto": 137.4065076826602,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -43378,7 +43938,7 @@
      "monto": 137.04092847511677,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -43389,8 +43949,19 @@
      "monto": 37.757105256952855,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 161.10635012108145,
+     "entrada": 0.9095,
+     "monto": 146.52622543512356,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -44721,10 +45292,14 @@
     [
      1797449872,
      1193.06
+    ],
+    [
+     1797453557,
+     1118.7
     ]
    ],
    "muerto": null,
-   "n_entradas": 89,
+   "n_entradas": 90,
    "operados": [
     "7707424",
     "7733544",
@@ -44795,6 +45370,7 @@
     "7809957",
     "7817832",
     "7818976",
+    "7820158",
     "7820970",
     "7820987",
     "7821010",
@@ -44818,7 +45394,7 @@
    ]
   },
   "azar27": {
-   "efectivo": 833.9227924149085,
+   "efectivo": 519.6450975672728,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -44838,7 +45414,7 @@
      "monto": 140.82245098967033,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -44849,7 +45425,7 @@
      "monto": 140.44778343639817,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -44860,8 +45436,30 @@
      "monto": 25.603283491419006,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 173.0113593611435,
+     "entrada": 0.9095,
+     "monto": 157.35383133896,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7866823": {
+     "lado": "NO",
+     "acciones": 172.53860748617444,
+     "entrada": 0.9095,
+     "monto": 156.92386350867565,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Pablo Marín: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -46153,10 +46751,14 @@
     [
      1797449872,
      1172.8
+    ],
+    [
+     1797453557,
+     1199.73
     ]
    ],
    "muerto": null,
-   "n_entradas": 86,
+   "n_entradas": 88,
    "operados": [
     "7611715",
     "7707371",
@@ -46219,6 +46821,7 @@
     "7818973",
     "7818997",
     "7819081",
+    "7820156",
     "7820888",
     "7820996",
     "7821010",
@@ -46243,11 +46846,12 @@
     "7862974",
     "7864304",
     "7864305",
-    "7864310"
+    "7864310",
+    "7866823"
    ]
   },
   "azar28": {
-   "efectivo": 650.4023621971941,
+   "efectivo": 658.9345812486713,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -46260,17 +46864,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7862973": {
-     "lado": "NO",
-     "acciones": 150.93589160678204,
-     "entrada": 0.91429875,
-     "monto": 138.00049702621632,
-     "t_abre": 1797442283,
-     "event_id": "1571598",
-     "ultimo": 0.65,
-     "pregunta": "Josh Brownhill: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864302": {
      "lado": "NO",
      "acciones": 139.8799525331551,
@@ -46278,7 +46871,7 @@
      "monto": 127.89206575112304,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -46289,7 +46882,7 @@
      "monto": 127.55180035294863,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -46300,8 +46893,19 @@
      "monto": 21.103053015173487,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7866823": {
+     "lado": "NO",
+     "acciones": 156.57358169907084,
+     "entrada": 0.9095,
+     "monto": 142.40367255530492,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Pablo Marín: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -47345,6 +47949,19 @@
      "motivo": "resolucion",
      "t_abre": 1797442283,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7862973",
+     "pregunta": "Josh Brownhill: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 138.00049702621632,
+     "pnl": 12.935394580565713,
+     "motivo": "resolucion",
+     "t_abre": 1797442283,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -47567,10 +48184,14 @@
     [
      1797449872,
      1056.92
+    ],
+    [
+     1797453557,
+     1087.23
     ]
    ],
    "muerto": null,
-   "n_entradas": 85,
+   "n_entradas": 86,
    "operados": [
     "7707364",
     "7707371",
@@ -47656,11 +48277,12 @@
     "7862973",
     "7864302",
     "7864304",
-    "7864305"
+    "7864305",
+    "7866823"
    ]
   },
   "azar29": {
-   "efectivo": 858.2119133969261,
+   "efectivo": 704.9059492265689,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -47680,7 +48302,7 @@
      "monto": 144.71522856718923,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -47691,7 +48313,7 @@
      "monto": 144.3302040187068,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -47702,8 +48324,19 @@
      "monto": 26.405208319069743,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820159": {
+     "lado": "NO",
+     "acciones": 168.56070826867204,
+     "entrada": 0.9095,
+     "monto": 153.3059641703572,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -49008,10 +49641,14 @@
     [
      1797449872,
      1205.58
+    ],
+    [
+     1797453557,
+     1170.46
     ]
    ],
    "muerto": null,
-   "n_entradas": 87,
+   "n_entradas": 88,
    "operados": [
     "7611715",
     "7733542",
@@ -49079,6 +49716,7 @@
     "7808335",
     "7809911",
     "7809937",
+    "7820159",
     "7820884",
     "7820888",
     "7820973",
@@ -49103,7 +49741,7 @@
    ]
   },
   "azar30": {
-   "efectivo": 689.034466830439,
+   "efectivo": 561.2670149751478,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -49116,17 +49754,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7862973": {
-     "lado": "NO",
-     "acciones": 159.4258661757059,
-     "entrada": 0.91429875,
-     "monto": 145.76287016211518,
-     "t_abre": 1797442283,
-     "event_id": "1571598",
-     "ultimo": 0.65,
-     "pregunta": "Josh Brownhill: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864302": {
      "lado": "NO",
      "acciones": 153.59942777660973,
@@ -49134,7 +49761,7 @@
      "monto": 140.43576481686955,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -49145,19 +49772,30 @@
      "monto": 140.06212606803325,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7864314": {
-     "lado": "SI",
-     "acciones": 12.744718974514509,
+    "7820156": {
+     "lado": "NO",
+     "acciones": 165.11730980970347,
      "entrada": 0.9095,
-     "monto": 11.591321907320946,
-     "t_abre": 1797449872,
-     "event_id": "1571872",
+     "monto": 150.1741932719253,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
      "ultimo": 0.9,
-     "pregunta": "Lázaro: 1+ goals + assists",
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 164.6661283491877,
+     "entrada": 0.9095,
+     "monto": 149.76384373358619,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -50266,6 +50904,32 @@
      "motivo": "resolucion",
      "t_abre": 1797442283,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7862973",
+     "pregunta": "Josh Brownhill: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 145.76287016211518,
+     "pnl": 13.662996013590714,
+     "motivo": "resolucion",
+     "t_abre": 1797442283,
+     "t_cierra": 1797453557
+    },
+    {
+     "mercado_id": "7864314",
+     "pregunta": "Lázaro: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11.591321907320946,
+     "pnl": 1.1533970671935627,
+     "motivo": "resolucion",
+     "t_abre": 1797449872,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -50488,10 +51152,14 @@
     [
      1797449872,
      1116.43
+    ],
+    [
+     1797453557,
+     1144.99
     ]
    ],
    "muerto": null,
-   "n_entradas": 90,
+   "n_entradas": 92,
    "operados": [
     "7493018",
     "7611715",
@@ -50559,6 +51227,8 @@
     "7816435",
     "7818976",
     "7818977",
+    "7820156",
+    "7820158",
     "7820955",
     "7820999",
     "7821007",
@@ -50586,7 +51256,7 @@
    ]
   },
   "azar31": {
-   "efectivo": 856.1180216756361,
+   "efectivo": 548.1853758671851,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -50606,7 +51276,7 @@
      "monto": 149.61505096654074,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -50617,7 +51287,7 @@
      "monto": 149.21699011271826,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -50628,8 +51298,30 @@
      "monto": 16.182509065586544,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 169.5183798163664,
+     "entrada": 0.9095,
+     "monto": 154.17696644298525,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820159": {
+     "lado": "NO",
+     "acciones": 169.05517247439874,
+     "entrada": 0.9095,
+     "monto": 153.75567936546565,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -51960,10 +52652,14 @@
     [
      1797449872,
      1204.02
+    ],
+    [
+     1797453557,
+     1175.51
     ]
    ],
    "muerto": null,
-   "n_entradas": 89,
+   "n_entradas": 91,
    "operados": [
     "7493018",
     "7707371",
@@ -52035,6 +52731,8 @@
     "7809952",
     "7818976",
     "7818977",
+    "7820156",
+    "7820159",
     "7820987",
     "7821010",
     "7821016",
@@ -52057,7 +52755,7 @@
    ]
   },
   "azar32": {
-   "efectivo": 930.9532242903299,
+   "efectivo": 771.766693038697,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -52077,7 +52775,7 @@
      "monto": 162.36394727644577,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -52088,7 +52786,7 @@
      "monto": 161.93196713096367,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -52099,8 +52797,19 @@
      "monto": 17.337715387226865,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 175.0264224866772,
+     "entrada": 0.9095,
+     "monto": 159.1865312516329,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -53496,10 +54205,14 @@
     [
      1797449872,
      1305.76
+    ],
+    [
+     1797453557,
+     1215.36
     ]
    ],
    "muerto": null,
-   "n_entradas": 94,
+   "n_entradas": 95,
    "operados": [
     "7611715",
     "7707371",
@@ -53566,6 +54279,7 @@
     "7817830",
     "7818973",
     "7818977",
+    "7820158",
     "7820898",
     "7820955",
     "7820964",
@@ -53618,7 +54332,7 @@
      "monto": 135.4058043937978,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Lázaro: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -53629,7 +54343,7 @@
      "monto": 135.0455481912213,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Hugo Moura: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -53640,7 +54354,7 @@
      "monto": 24.706580696650178,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -54933,6 +55647,10 @@
     [
      1797449872,
      1128.03
+    ],
+    [
+     1797453557,
+     1147.76
     ]
    ],
    "muerto": null,
@@ -55047,7 +55765,7 @@
      "monto": 144.18375740916653,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -55058,7 +55776,7 @@
      "monto": 143.80014687526065,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -55069,7 +55787,7 @@
      "monto": 26.88727701176208,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Hugo Moura: 1+ goals + assists",
      "categoria": "deportes"
     }
@@ -56440,6 +57158,10 @@
     [
      1797449872,
      1203.36
+    ],
+    [
+     1797453557,
+     1179.95
     ]
    ],
    "muerto": null,
@@ -56540,7 +57262,7 @@
    ]
   },
   "azar35": {
-   "efectivo": 732.5837705719176,
+   "efectivo": 899.411221705225,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -56553,17 +57275,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7862977": {
-     "lado": "NO",
-     "acciones": 166.82745113330736,
-     "entrada": 0.91429875,
-     "monto": 152.53013003686902,
-     "t_abre": 1797442283,
-     "event_id": "1571598",
-     "ultimo": 0.65,
-     "pregunta": "Daniel Podence: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864305": {
      "lado": "NO",
      "acciones": 162.8090077753399,
@@ -56571,7 +57282,7 @@
      "monto": 148.85607229773356,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -56582,7 +57293,7 @@
      "monto": 148.4600307574427,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -56593,7 +57304,7 @@
      "monto": 11.886038623445415,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -57742,6 +58453,19 @@
      "motivo": "resolucion",
      "t_abre": 1797442283,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7862977",
+     "pregunta": "Daniel Podence: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 152.53013003686902,
+     "pnl": 14.297321096438338,
+     "motivo": "resolucion",
+     "t_abre": 1797442283,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -57964,6 +58688,10 @@
     [
      1797449872,
      1181.84
+    ],
+    [
+     1797453557,
+     1214.65
     ]
    ],
    "muerto": null,
@@ -58085,7 +58813,7 @@
      "monto": 144.01995827311748,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -58096,7 +58824,7 @@
      "monto": 143.63678353777283,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -58107,7 +58835,7 @@
      "monto": 15.184811419669188,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
      "categoria": "deportes"
     }
@@ -59400,6 +60128,10 @@
     [
      1797449872,
      1157.5
+    ],
+    [
+     1797453557,
+     1132.96
     ]
    ],
    "muerto": null,
@@ -59494,7 +60226,7 @@
    ]
   },
   "azar37": {
-   "efectivo": 686.2391669541314,
+   "efectivo": 705.6176009456044,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -59507,17 +60239,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7862973": {
-     "lado": "NO",
-     "acciones": 158.6937804872463,
-     "entrada": 0.91429875,
-     "monto": 145.0935251322637,
-     "t_abre": 1797442283,
-     "event_id": "1571598",
-     "ultimo": 0.65,
-     "pregunta": "Josh Brownhill: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864309": {
      "lado": "NO",
      "acciones": 158.69434365177239,
@@ -59525,19 +60246,30 @@
      "monto": 145.09404003288594,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7864314": {
-     "lado": "SI",
-     "acciones": 159.10721014970073,
+    "7820156": {
+     "lado": "NO",
+     "acciones": 164.28303069453332,
      "entrada": 0.9095,
-     "monto": 144.7080076311528,
-     "t_abre": 1797446494,
-     "event_id": "1571872",
+     "monto": 149.41541641667806,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
      "ultimo": 0.9,
-     "pregunta": "Lázaro: 1+ goals + assists",
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 163.83412889367347,
+     "entrada": 0.9095,
+     "monto": 149.007140228796,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -60633,6 +61365,32 @@
      "motivo": "resolucion",
      "t_abre": 1797442283,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7862973",
+     "pregunta": "Josh Brownhill: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 145.0935251322637,
+     "pnl": 13.600255354982608,
+     "motivo": "resolucion",
+     "t_abre": 1797442283,
+     "t_cierra": 1797453557
+    },
+    {
+     "mercado_id": "7864314",
+     "pregunta": "Lázaro: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 144.7080076311528,
+     "pnl": 14.399202518547924,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -60855,10 +61613,14 @@
     [
      1797449872,
      1111.33
+    ],
+    [
+     1797453557,
+     1139.2
     ]
    ],
    "muerto": null,
-   "n_entradas": 88,
+   "n_entradas": 90,
    "operados": [
     "7493018",
     "7707364",
@@ -60925,6 +61687,8 @@
     "7816435",
     "7818989",
     "7819017",
+    "7820156",
+    "7820158",
     "7820911",
     "7820954",
     "7820979",
@@ -60951,7 +61715,7 @@
    ]
   },
   "azar38": {
-   "efectivo": 803.9136334131465,
+   "efectivo": 796.6764225656123,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -60971,19 +61735,8 @@
      "monto": 130.44085471501677,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7864314": {
-     "lado": "SI",
-     "acciones": 143.03882143294643,
-     "entrada": 0.9095,
-     "monto": 130.09380809326478,
-     "t_abre": 1797446494,
-     "event_id": "1571872",
-     "ultimo": 0.9,
-     "pregunta": "Lázaro: 1+ goals + assists",
      "categoria": "deportes"
     },
     "7864302": {
@@ -60993,8 +61746,19 @@
      "monto": 35.60936944475094,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820159": {
+     "lado": "NO",
+     "acciones": 165.2292823314796,
+     "entrada": 0.9095,
+     "monto": 150.27603228048068,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -62064,6 +62828,19 @@
      "motivo": "resolucion",
      "t_abre": 1797442283,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7864314",
+     "pregunta": "Lázaro: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 130.09380809326478,
+     "pnl": 12.945013339681651,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -62286,10 +63063,14 @@
     [
      1797449872,
      1131.69
+    ],
+    [
+     1797453557,
+     1147.33
     ]
    ],
    "muerto": null,
-   "n_entradas": 86,
+   "n_entradas": 87,
    "operados": [
     "7707364",
     "7733544",
@@ -62356,6 +63137,7 @@
     "7817830",
     "7818991",
     "7819004",
+    "7820159",
     "7820955",
     "7820964",
     "7820992",
@@ -62380,7 +63162,7 @@
    ]
   },
   "azar39": {
-   "efectivo": 835.9881529544384,
+   "efectivo": 833.3976080103341,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -62400,19 +63182,8 @@
      "monto": 141.43821113799598,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7864315": {
-     "lado": "NO",
-     "acciones": 154.2842591807643,
-     "entrada": 0.91429875,
-     "monto": 141.06190531364885,
-     "t_abre": 1797446494,
-     "event_id": "1571872",
-     "ultimo": 0.905,
-     "pregunta": "Lázaro: 2+ goals + assists",
      "categoria": "deportes"
     },
     "7864309": {
@@ -62422,8 +63193,19 @@
      "monto": 25.717882938835658,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 172.48466643745869,
+     "entrada": 0.9095,
+     "monto": 156.87480412486866,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -63571,6 +64353,19 @@
      "motivo": "resolucion",
      "t_abre": 1797442283,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7864315",
+     "pregunta": "Lázaro: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 141.06190531364885,
+     "pnl": 13.222353867115459,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -63793,10 +64588,14 @@
     [
      1797449872,
      1177.94
+    ],
+    [
+     1797453557,
+     1197.71
     ]
    ],
    "muerto": null,
-   "n_entradas": 92,
+   "n_entradas": 93,
    "operados": [
     "7733542",
     "7733544",
@@ -63869,6 +64668,7 @@
     "7818976",
     "7818977",
     "7819081",
+    "7820156",
     "7820964",
     "7820999",
     "7821016",
@@ -63893,7 +64693,7 @@
    ]
   },
   "azar40": {
-   "efectivo": 863.9572141448109,
+   "efectivo": 695.4628205167969,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -63913,19 +64713,8 @@
      "monto": 139.62112210195673,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7864314": {
-     "lado": "SI",
-     "acciones": 153.10571826780776,
-     "entrada": 0.9095,
-     "monto": 139.24965076457116,
-     "t_abre": 1797446494,
-     "event_id": "1571872",
-     "ultimo": 0.9,
-     "pregunta": "Lázaro: 1+ goals + assists",
      "categoria": "deportes"
     },
     "7864306": {
@@ -63935,8 +64724,30 @@
      "monto": 38.47851094630391,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 177.04238462346785,
+     "entrada": 0.9095,
+     "monto": 161.02004881504402,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 176.5586180107507,
+     "entrada": 0.9095,
+     "monto": 160.58006308077776,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -65058,6 +65869,19 @@
      "motivo": "resolucion",
      "t_abre": 1797442283,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7864314",
+     "pregunta": "Lázaro: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 139.24965076457116,
+     "pnl": 13.856067503236602,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -65280,10 +66104,14 @@
     [
      1797449872,
      1212.72
+    ],
+    [
+     1797453557,
+     1227.68
     ]
    ],
    "muerto": null,
-   "n_entradas": 90,
+   "n_entradas": 92,
    "operados": [
     "7493018",
     "7733542",
@@ -65352,6 +66180,8 @@
     "7809937",
     "7818976",
     "7818997",
+    "7820156",
+    "7820158",
     "7820884",
     "7820925",
     "7820973",
@@ -65378,7 +66208,7 @@
    ]
   },
   "azar41": {
-   "efectivo": 912.1990897616745,
+   "efectivo": 570.4986874064027,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -65398,7 +66228,7 @@
      "monto": 159.33715739862077,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -65409,7 +66239,7 @@
      "monto": 158.9132302301307,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -65420,8 +66250,30 @@
      "monto": 17.008476328451877,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 188.10768971178865,
+     "entrada": 0.9095,
+     "monto": 171.08394379287176,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 187.59368725937335,
+     "entrada": 0.9095,
+     "monto": 170.61645856240006,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -66843,10 +67695,14 @@
     [
      1797449872,
      1281.4
+    ],
+    [
+     1797453557,
+     1304.41
     ]
    ],
    "muerto": null,
-   "n_entradas": 96,
+   "n_entradas": 98,
    "operados": [
     "7493018",
     "7707424",
@@ -66921,6 +67777,8 @@
     "7809893",
     "7818977",
     "7818989",
+    "7820156",
+    "7820158",
     "7820911",
     "7820955",
     "7820996",
@@ -66947,7 +67805,7 @@
    ]
   },
   "azar42": {
-   "efectivo": 709.8366188959828,
+   "efectivo": 573.8814123421374,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -66960,17 +67818,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7862899": {
-     "lado": "NO",
-     "acciones": 156.09271146440028,
-     "entrada": 0.91429875,
-     "monto": 142.71537097601185,
-     "t_abre": 1797446494,
-     "event_id": "1571542",
-     "ultimo": 0.65,
-     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864307": {
      "lado": "NO",
      "acciones": 157.24182331057673,
@@ -66978,7 +67825,7 @@
      "monto": 143.76600250058118,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -66989,7 +67836,7 @@
      "monto": 143.38350343156156,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -67000,8 +67847,30 @@
      "monto": 11.686931093730948,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 160.7737619414087,
+     "entrada": 0.9095,
+     "monto": 146.2237364857112,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 160.33444918365524,
+     "entrada": 0.9095,
+     "monto": 145.82418153253442,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -68110,6 +68979,19 @@
      "motivo": "resolucion",
      "t_abre": 1797446494,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7862899",
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 142.71537097601185,
+     "pnl": 13.377340488388427,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -68332,10 +69214,14 @@
     [
      1797449872,
      1142.22
+    ],
+    [
+     1797453557,
+     1114.87
     ]
    ],
    "muerto": null,
-   "n_entradas": 90,
+   "n_entradas": 92,
    "operados": [
     "7707371",
     "7733544",
@@ -68404,6 +69290,8 @@
     "7818973",
     "7818977",
     "7819081",
+    "7820156",
+    "7820158",
     "7820911",
     "7820955",
     "7820970",
@@ -68430,7 +69318,7 @@
    ]
   },
   "azar43": {
-   "efectivo": 908.25054380599,
+   "efectivo": 751.8346962606429,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -68450,7 +69338,7 @@
      "monto": 153.47765245553865,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -68461,7 +69349,7 @@
      "monto": 153.06931489200844,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -68472,8 +69360,19 @@
      "monto": 28.00402850159412,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820159": {
+     "lado": "NO",
+     "acciones": 171.98004128130518,
+     "entrada": 0.9095,
+     "monto": 156.41584754534705,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -69882,10 +70781,14 @@
     [
      1797449872,
      1278.58
+    ],
+    [
+     1797453557,
+     1194.21
     ]
    ],
    "muerto": null,
-   "n_entradas": 95,
+   "n_entradas": 96,
    "operados": [
     "7707424",
     "7733542",
@@ -69959,6 +70862,7 @@
     "7818991",
     "7818998",
     "7819081",
+    "7820159",
     "7820884",
     "7820955",
     "7820992",
@@ -69985,7 +70889,7 @@
    ]
   },
   "azar44": {
-   "efectivo": 775.3307050269779,
+   "efectivo": 619.2108777859482,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -69998,17 +70902,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7862899": {
-     "lado": "NO",
-     "acciones": 178.857282178387,
-     "entrada": 0.91429875,
-     "monto": 163.52898952409652,
-     "t_abre": 1797446494,
-     "event_id": "1571542",
-     "ultimo": 0.65,
-     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7864302": {
      "lado": "NO",
      "acciones": 178.37531346562108,
@@ -70016,7 +70909,7 @@
      "monto": 163.08832613247552,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -70027,8 +70920,30 @@
      "monto": 162.65441872857878,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820156": {
+     "lado": "NO",
+     "acciones": 184.40648511061764,
+     "entrada": 0.9095,
+     "monto": 167.71769820810673,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 183.9025961641669,
+     "entrada": 0.9095,
+     "monto": 167.2594112113098,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -71215,6 +72130,19 @@
      "motivo": "resolucion",
      "t_abre": 1797442283,
      "t_cierra": 1797449872
+    },
+    {
+     "mercado_id": "7862899",
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 163.52898952409652,
+     "pnl": 15.328292654290493,
+     "motivo": "resolucion",
+     "t_abre": 1797446494,
+     "t_cierra": 1797453557
     }
    ],
    "curva": [
@@ -71437,10 +72365,14 @@
     [
      1797449872,
      1249.12
+    ],
+    [
+     1797453557,
+     1278.75
     ]
    ],
    "muerto": null,
-   "n_entradas": 95,
+   "n_entradas": 97,
    "operados": [
     "7611715",
     "7733542",
@@ -71514,6 +72446,8 @@
     "7817831",
     "7818976",
     "7818977",
+    "7820156",
+    "7820158",
     "7820955",
     "7820964",
     "7820996",
@@ -71540,7 +72474,7 @@
    ]
   },
   "azar45": {
-   "efectivo": 797.95448375635,
+   "efectivo": 512.5802046697702,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -71560,7 +72494,7 @@
      "monto": 134.7697733988363,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -71571,7 +72505,7 @@
      "monto": 134.4112093992786,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -71582,8 +72516,30 @@
      "monto": 24.833362476255502,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 157.09989210469402,
+     "entrada": 0.9095,
+     "monto": 142.8823518692192,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820159": {
+     "lado": "NO",
+     "acciones": 156.6706181609243,
+     "entrada": 0.9095,
+     "monto": 142.49192721736065,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -72849,10 +73805,14 @@
     [
      1797449872,
      1123.66
+    ],
+    [
+     1797453557,
+     1089.39
     ]
    ],
    "muerto": null,
-   "n_entradas": 84,
+   "n_entradas": 86,
    "operados": [
     "7493018",
     "7707364",
@@ -72915,6 +73875,8 @@
     "7815259",
     "7818976",
     "7818977",
+    "7820158",
+    "7820159",
     "7820960",
     "7820964",
     "7821016",
@@ -72941,7 +73903,7 @@
    ]
   },
   "azar46": {
-   "efectivo": 807.6338558068709,
+   "efectivo": 516.4160525042915,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -72961,7 +73923,7 @@
      "monto": 136.1987005310601,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -72972,7 +73934,7 @@
      "monto": 135.8363347752577,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -72983,8 +73945,30 @@
      "monto": 25.39822970092621,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 160.3167798592004,
+     "entrada": 0.9095,
+     "monto": 145.80811128194276,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820159": {
+     "lado": "NO",
+     "acciones": 159.87871580059004,
+     "entrada": 0.9095,
+     "monto": 145.40969202063664,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -74302,10 +75286,14 @@
     [
      1797449872,
      1136.72
+    ],
+    [
+     1797453557,
+     1111.7
     ]
    ],
    "muerto": null,
-   "n_entradas": 88,
+   "n_entradas": 90,
    "operados": [
     "7707364",
     "7733542",
@@ -74371,6 +75359,8 @@
     "7816434",
     "7818991",
     "7818998",
+    "7820158",
+    "7820159",
     "7820884",
     "7820898",
     "7820996",
@@ -74398,7 +75388,7 @@
    ]
   },
   "azar47": {
-   "efectivo": 790.1755314482284,
+   "efectivo": 655.1262959460079,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -74418,7 +75408,7 @@
      "monto": 133.69378193553172,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Ali Al Hussien: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -74429,7 +75419,7 @@
      "monto": 133.33808068325658,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -74440,8 +75430,19 @@
      "monto": 24.39419954571656,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7866823": {
+     "lado": "NO",
+     "acciones": 148.48733974955533,
+     "entrada": 0.9095,
+     "monto": 135.04923550222057,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Pablo Marín: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -75655,10 +76656,14 @@
     [
      1797449872,
      1113.77
+    ],
+    [
+     1797453557,
+     1031.08
     ]
    ],
    "muerto": null,
-   "n_entradas": 80,
+   "n_entradas": 81,
    "operados": [
     "7707364",
     "7707371",
@@ -75739,11 +76744,12 @@
     "7862981",
     "7864302",
     "7864306",
-    "7864307"
+    "7864307",
+    "7866823"
    ]
   },
   "azar48": {
-   "efectivo": 909.1505721719568,
+   "efectivo": 747.0803033556394,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -75763,7 +76769,7 @@
      "monto": 152.82658061608203,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Ali Al Hussien: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -75774,7 +76780,7 @@
      "monto": 152.41997527274384,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -75785,8 +76791,19 @@
      "monto": 28.212737771454613,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7820158": {
+     "lado": "NO",
+     "acciones": 178.19710699979916,
+     "entrada": 0.9095,
+     "monto": 162.07026881631734,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -77195,10 +78212,14 @@
     [
      1797449872,
      1274.4
+    ],
+    [
+     1797453557,
+     1237.38
     ]
    ],
    "muerto": null,
-   "n_entradas": 95,
+   "n_entradas": 96,
    "operados": [
     "7611715",
     "7707371",
@@ -77272,6 +78293,7 @@
     "7815259",
     "7817830",
     "7819004",
+    "7820158",
     "7820925",
     "7820964",
     "7820987",
@@ -77298,7 +78320,7 @@
    ]
   },
   "azar49": {
-   "efectivo": 917.3413874624498,
+   "efectivo": 754.0322592922704,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -77318,7 +78340,7 @@
      "monto": 148.18900482969315,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -77329,7 +78351,7 @@
      "monto": 147.79473806703436,
      "t_abre": 1797446494,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.995,
      "pregunta": "Rayan Enad: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -77340,8 +78362,19 @@
      "monto": 40.7199625959484,
      "t_abre": 1797449872,
      "event_id": "1571872",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Yago Souza: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7866823": {
+     "lado": "NO",
+     "acciones": 179.55923932949906,
+     "entrada": 0.9095,
+     "monto": 163.3091281701794,
+     "t_abre": 1797453557,
+     "event_id": "1561408",
+     "ultimo": 0.9,
+     "pregunta": "Pablo Marín: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -78737,10 +79770,14 @@
     [
      1797449872,
      1286.68
+    ],
+    [
+     1797453557,
+     1246.83
     ]
    ],
    "muerto": null,
-   "n_entradas": 94,
+   "n_entradas": 95,
    "operados": [
     "7493018",
     "7611715",
@@ -78835,7 +79872,8 @@
     "7862968",
     "7864306",
     "7864307",
-    "7864310"
+    "7864310",
+    "7866823"
    ]
   }
  },
@@ -79527,26 +80565,6 @@
    "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
    "evento": "1543523"
   },
-  "7839328": {
-   "pregunta": "Guanzate (Doubles): Gulin/Sheyngezikht vs Hrazdil/Pecak",
-   "evento": "1566822"
-  },
-  "7842926": {
-   "pregunta": "Joan Mascaró: 1+ goals + assists",
-   "evento": "1566942"
-  },
-  "7800596": {
-   "pregunta": "Cucho Hernández: 1+ goals + assists",
-   "evento": "1555980"
-  },
-  "7842002": {
-   "pregunta": "Marc Bartra: 1+ goals + assists",
-   "evento": "1555980"
-  },
-  "7842055": {
-   "pregunta": "Nelson Deossa: 1+ goals + assists",
-   "evento": "1555980"
-  },
   "7844174": {
    "pregunta": "Ruben Lendinez: 1+ goals + assists",
    "evento": "1556716"
@@ -79567,72 +80585,12 @@
    "pregunta": "La Paz 2 (Doubles): Brown/Cooper vs Basel/Fernandez",
    "evento": "1550397"
   },
-  "7862846": {
-   "pregunta": "Lukáš Haraslín: 2+ goals + assists",
-   "evento": "1571542"
-  },
-  "7862848": {
-   "pregunta": "Abdulaziz Al Suwailm: 1+ goals + assists",
-   "evento": "1571542"
-  },
-  "7862851": {
-   "pregunta": "Abdulaziz Al Fawaz: 1+ goals + assists",
-   "evento": "1571542"
-  },
-  "7862853": {
-   "pregunta": "Abdulaziz Al Fawaz: 3+ goals + assists",
-   "evento": "1571542"
-  },
-  "7862855": {
-   "pregunta": "Muntathir Al Shaqaq: 2+ goals + assists",
-   "evento": "1571542"
-  },
-  "7862856": {
-   "pregunta": "Muntathir Al Shaqaq: 3+ goals + assists",
-   "evento": "1571542"
-  },
-  "7862857": {
-   "pregunta": "Houssam Essadak: 1+ goals + assists",
-   "evento": "1571542"
-  },
-  "7862858": {
-   "pregunta": "Houssam Essadak: 2+ goals + assists",
-   "evento": "1571542"
-  },
-  "7862861": {
-   "pregunta": "Ali Alamine Ali: 2+ goals + assists",
-   "evento": "1571542"
-  },
   "7862862": {
    "pregunta": "Ali Alamine Ali: 3+ goals + assists",
    "evento": "1571542"
   },
-  "7862866": {
-   "pregunta": "Ali Al Hassan: 1+ goals + assists",
-   "evento": "1571542"
-  },
-  "7862868": {
-   "pregunta": "Ali Al Hassan: 3+ goals + assists",
-   "evento": "1571542"
-  },
-  "7862879": {
-   "pregunta": "Seydouba Cissé: 2+ goals + assists",
-   "evento": "1571542"
-  },
-  "7862897": {
-   "pregunta": "Sultan Al Shehri: 2+ goals + assists",
-   "evento": "1571542"
-  },
   "7862899": {
    "pregunta": "Ramzi Sawlan: 1+ goals + assists",
-   "evento": "1571542"
-  },
-  "7862901": {
-   "pregunta": "Ramzi Sawlan: 3+ goals + assists",
-   "evento": "1571542"
-  },
-  "7862902": {
-   "pregunta": "Mansour Camara: 1+ goals + assists",
    "evento": "1571542"
   },
   "7861182": {
@@ -79643,97 +80601,17 @@
    "pregunta": "Rodriguinho: Anytime Goalscorer",
    "evento": "1571434"
   },
-  "7862967": {
-   "pregunta": "Yannick Carrasco: 2+ goals + assists",
-   "evento": "1571598"
-  },
-  "7862968": {
-   "pregunta": "Yannick Carrasco: 3+ goals + assists",
-   "evento": "1571598"
-  },
-  "7862970": {
-   "pregunta": "Roger Martínez: 2+ goals + assists",
-   "evento": "1571598"
-  },
-  "7862971": {
-   "pregunta": "Roger Martínez: 3+ goals + assists",
-   "evento": "1571598"
-  },
   "7862973": {
    "pregunta": "Josh Brownhill: 2+ goals + assists",
-   "evento": "1571598"
-  },
-  "7862974": {
-   "pregunta": "Josh Brownhill: 3+ goals + assists",
-   "evento": "1571598"
-  },
-  "7862975": {
-   "pregunta": "Daniel Podence: 1+ goals + assists",
-   "evento": "1571598"
-  },
-  "7862976": {
-   "pregunta": "Daniel Podence: 2+ goals + assists",
    "evento": "1571598"
   },
   "7862977": {
    "pregunta": "Daniel Podence: 3+ goals + assists",
    "evento": "1571598"
   },
-  "7862981": {
-   "pregunta": "Dhari Al Anazi: 1+ goals + assists",
-   "evento": "1571598"
-  },
-  "7862982": {
-   "pregunta": "Dhari Al Anazi: 2+ goals + assists",
-   "evento": "1571598"
-  },
-  "7862983": {
-   "pregunta": "Dhari Al Anazi: 3+ goals + assists",
-   "evento": "1571598"
-  },
-  "7862986": {
-   "pregunta": "Yacine Adli: 3+ goals + assists",
-   "evento": "1571598"
-  },
-  "7862987": {
-   "pregunta": "Abdullah Hawsawi: 1+ goals + assists",
-   "evento": "1571598"
-  },
-  "7862991": {
-   "pregunta": "Ricardo Mathias: 2+ goals + assists",
-   "evento": "1571598"
-  },
-  "7862992": {
-   "pregunta": "Ricardo Mathias: 3+ goals + assists",
-   "evento": "1571598"
-  },
-  "7862993": {
-   "pregunta": "Mohammed Al Shuwayrikh: 1+ goals + assists",
-   "evento": "1571598"
-  },
-  "7863003": {
-   "pregunta": "Giorgos Masouras: 2+ goals + assists",
-   "evento": "1571598"
-  },
-  "7863005": {
-   "pregunta": "Haroune Camara: 1+ goals + assists",
-   "evento": "1571598"
-  },
-  "7863011": {
-   "pregunta": "Abdulmalik Al Oyayri: 1+ goals + assists",
-   "evento": "1571598"
-  },
-  "7863013": {
-   "pregunta": "Abdulmalik Al Oyayri: 3+ goals + assists",
-   "evento": "1571598"
-  },
   "7807044": {
    "pregunta": "International League T20: 1st Place vs 2nd Place",
    "evento": "1558261"
-  },
-  "7525944": {
-   "pregunta": "Appalachian State Mountaineers vs. Marshall Thundering Herd (W)",
-   "evento": "1493500"
   },
   "7864302": {
    "pregunta": "Ali Al Hussien: 1+ goals + assists",
@@ -79807,20 +80685,12 @@
    "pregunta": "Fashon Sakala: 3+ goals + assists",
    "evento": "1571872"
   },
-  "7864323": {
-   "pregunta": "Alfa Semedo: 1+ goals + assists",
-   "evento": "1571872"
-  },
   "7864324": {
    "pregunta": "Alfa Semedo: 2+ goals + assists",
    "evento": "1571872"
   },
   "7864325": {
    "pregunta": "Alfa Semedo: 3+ goals + assists",
-   "evento": "1571872"
-  },
-  "7864326": {
-   "pregunta": "Ziyad Al Sahafi: 1+ goals + assists",
    "evento": "1571872"
   },
   "7864327": {
@@ -79853,10 +80723,6 @@
   },
   "7864334": {
    "pregunta": "Omar Colley: 3+ goals + assists",
-   "evento": "1571872"
-  },
-  "7864335": {
-   "pregunta": "Cristiano Ronaldo: 1+ goals + assists",
    "evento": "1571872"
   },
   "7864336": {
@@ -79907,20 +80773,8 @@
    "pregunta": "João Félix: 1+ goals + assists",
    "evento": "1571872"
   },
-  "7864348": {
-   "pregunta": "João Félix: 2+ goals + assists",
-   "evento": "1571872"
-  },
   "7864349": {
    "pregunta": "João Félix: 3+ goals + assists",
-   "evento": "1571872"
-  },
-  "7864350": {
-   "pregunta": "Ângelo: 1+ goals + assists",
-   "evento": "1571872"
-  },
-  "7864351": {
-   "pregunta": "Ângelo: 2+ goals + assists",
    "evento": "1571872"
   },
   "7864352": {
@@ -79947,16 +80801,8 @@
    "pregunta": "Samu Costa: 2+ goals + assists",
    "evento": "1571872"
   },
-  "7864358": {
-   "pregunta": "Samu Costa: 3+ goals + assists",
-   "evento": "1571872"
-  },
   "7864359": {
    "pregunta": "Nawaf Bu Washl: 1+ goals + assists",
-   "evento": "1571872"
-  },
-  "7864360": {
-   "pregunta": "Nawaf Bu Washl: 2+ goals + assists",
    "evento": "1571872"
   },
   "7864361": {
@@ -79971,81 +80817,13 @@
    "pregunta": "Nader Al Sharari: 2+ goals + assists",
    "evento": "1571872"
   },
-  "7864364": {
-   "pregunta": "Nader Al Sharari: 3+ goals + assists",
-   "evento": "1571872"
-  },
-  "7525989": {
-   "pregunta": "Kennesaw State Owls vs. USC Upstate Spartans (W)",
-   "evento": "1493515"
-  },
-  "7525927": {
-   "pregunta": "Winthrop Eagles vs. Charlotte 49ers (W)",
-   "evento": "1493495"
-  },
-  "7525916": {
-   "pregunta": "Tennessee Tech Golden Eagles vs. Gardner-Webb Runnin' Bulldogs (W)",
-   "evento": "1493493"
-  },
-  "7782272": {
-   "pregunta": "Blumenau: Oriol Roca Batalla vs Nicolas Oliveira",
-   "evento": "1551796"
-  },
-  "7783511": {
-   "pregunta": "Set 2 Winner: Oriol Roca Batalla vs Nicolas Oliveira",
-   "evento": "1551796"
-  },
-  "7783517": {
-   "pregunta": "Oriol Roca Batalla vs. Nicolas Oliveira: Total Sets O/U 2.5",
-   "evento": "1551796"
-  },
-  "7783523": {
-   "pregunta": "Batalla vs. Oliveira: Match O/U 21.5",
-   "evento": "1551796"
-  },
-  "7783530": {
-   "pregunta": "Batalla vs. Oliveira: Match O/U 22.5",
-   "evento": "1551796"
-  },
-  "7783536": {
-   "pregunta": "Batalla vs. Oliveira: Match O/U 23.5",
-   "evento": "1551796"
-  },
-  "7783542": {
-   "pregunta": "Set Handicap: Oriol Roca Batalla (-1.5) vs Nicolas Oliveira (+1.5)",
-   "evento": "1551796"
-  },
-  "7801034": {
-   "pregunta": "Game Spread: Oriol Roca Batalla (-5.5) vs Nicolas Oliveira (+5.5)",
-   "evento": "1551796"
-  },
   "7525978": {
    "pregunta": "North Florida Ospreys vs. Texas Tech Red Raiders (W)",
    "evento": "1493513"
   },
-  "7766415": {
-   "pregunta": "Guanzate (Doubles): Charlton/Jones vs Colombo/Rottoli",
-   "evento": "1549356"
-  },
-  "7766426": {
-   "pregunta": "Guanzate (Doubles): Perego/Sciahbasi vs Bianchi/Ozdemir",
-   "evento": "1549367"
-  },
-  "7850533": {
-   "pregunta": "W35 Lima: Micaela Pestana Gonzales vs Marie Vogt",
-   "evento": "1568553"
-  },
-  "7849950": {
-   "pregunta": "M25 Lima: Nicolas Esteban Rico Arias vs Noah Lopez",
-   "evento": "1568498"
-  },
   "7525645": {
    "pregunta": "College of Biblical Studies Ambassadors vs. Rice Owls",
    "evento": "1493440"
-  },
-  "7775798": {
-   "pregunta": "La Paz 2 (Doubles): Alves/Silva vs Chepelev/Chopra",
-   "evento": "1550384"
   },
   "7525990": {
    "pregunta": "Little Rock Trojans vs. Texas Longhorns (W)",
@@ -80066,6 +80844,842 @@
   "7525923": {
    "pregunta": "Northwestern Wildcats vs. Loyola Chicago Ramblers (W)",
    "evento": "1493494"
+  },
+  "7849948": {
+   "pregunta": "M25 Lima: Rodrigo Varillas vs Jaden Weekes",
+   "evento": "1568496"
+  },
+  "7775851": {
+   "pregunta": "La Paz 2 (Doubles): Matta/Urrea vs Alvarez/Magadan",
+   "evento": "1550400"
+  },
+  "7795881": {
+   "pregunta": "Spread: El Masry SC (-1.5)",
+   "evento": "1554850"
+  },
+  "7795882": {
+   "pregunta": "Spread: Ghazl El Mahalla SC (-1.5)",
+   "evento": "1554850"
+  },
+  "7795883": {
+   "pregunta": "Spread: El Masry SC (-2.5)",
+   "evento": "1554850"
+  },
+  "7795884": {
+   "pregunta": "Spread: Ghazl El Mahalla SC (-2.5)",
+   "evento": "1554850"
+  },
+  "7795885": {
+   "pregunta": "Spread: El Masry SC (-3.5)",
+   "evento": "1554850"
+  },
+  "7795886": {
+   "pregunta": "Spread: Ghazl El Mahalla SC (-3.5)",
+   "evento": "1554850"
+  },
+  "7795887": {
+   "pregunta": "Spread: El Masry SC (-4.5)",
+   "evento": "1554850"
+  },
+  "7795888": {
+   "pregunta": "Spread: Ghazl El Mahalla SC (-4.5)",
+   "evento": "1554850"
+  },
+  "7795889": {
+   "pregunta": "Spread: El Masry SC (-5.5)",
+   "evento": "1554850"
+  },
+  "7795890": {
+   "pregunta": "Spread: Ghazl El Mahalla SC (-5.5)",
+   "evento": "1554850"
+  },
+  "7795891": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: O/U 0.5",
+   "evento": "1554850"
+  },
+  "7795892": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: O/U 1.5",
+   "evento": "1554850"
+  },
+  "7795893": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: O/U 2.5",
+   "evento": "1554850"
+  },
+  "7795894": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: O/U 3.5",
+   "evento": "1554850"
+  },
+  "7795895": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: O/U 4.5",
+   "evento": "1554850"
+  },
+  "7795896": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: O/U 5.5",
+   "evento": "1554850"
+  },
+  "7795897": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: O/U 6.5",
+   "evento": "1554850"
+  },
+  "7795898": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: O/U 7.5",
+   "evento": "1554850"
+  },
+  "7795899": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: O/U 8.5",
+   "evento": "1554850"
+  },
+  "7795900": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: Both Teams to Score",
+   "evento": "1554850"
+  },
+  "7795901": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: 1st Half O/U 0.5",
+   "evento": "1554850"
+  },
+  "7795902": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: 1st Half O/U 1.5",
+   "evento": "1554850"
+  },
+  "7795903": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: 1st Half O/U 2.5",
+   "evento": "1554850"
+  },
+  "7795904": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: 1st Half O/U 3.5",
+   "evento": "1554850"
+  },
+  "7795905": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: 1st Half O/U 4.5",
+   "evento": "1554850"
+  },
+  "7795906": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: El Masry SC O/U 0.5",
+   "evento": "1554850"
+  },
+  "7795907": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: El Masry SC O/U 1.5",
+   "evento": "1554850"
+  },
+  "7795908": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: El Masry SC O/U 2.5",
+   "evento": "1554850"
+  },
+  "7795909": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: El Masry SC O/U 3.5",
+   "evento": "1554850"
+  },
+  "7795910": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: El Masry SC O/U 4.5",
+   "evento": "1554850"
+  },
+  "7795911": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: El Masry SC O/U 5.5",
+   "evento": "1554850"
+  },
+  "7795912": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: Ghazl El Mahalla SC O/U 0.5",
+   "evento": "1554850"
+  },
+  "7795913": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: Ghazl El Mahalla SC O/U 1.5",
+   "evento": "1554850"
+  },
+  "7795914": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: Ghazl El Mahalla SC O/U 2.5",
+   "evento": "1554850"
+  },
+  "7795915": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: Ghazl El Mahalla SC O/U 3.5",
+   "evento": "1554850"
+  },
+  "7795916": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: Ghazl El Mahalla SC O/U 4.5",
+   "evento": "1554850"
+  },
+  "7795917": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: Ghazl El Mahalla SC O/U 5.5",
+   "evento": "1554850"
+  },
+  "7778944": {
+   "pregunta": "Exact Score: El Masry SC 0 - 0 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778946": {
+   "pregunta": "Exact Score: El Masry SC 0 - 1 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778948": {
+   "pregunta": "Exact Score: El Masry SC 1 - 0 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778951": {
+   "pregunta": "Exact Score: El Masry SC 0 - 2 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778953": {
+   "pregunta": "Exact Score: El Masry SC 1 - 1 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778955": {
+   "pregunta": "Exact Score: El Masry SC 2 - 0 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778957": {
+   "pregunta": "Exact Score: El Masry SC 0 - 3 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778959": {
+   "pregunta": "Exact Score: El Masry SC 1 - 2 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778961": {
+   "pregunta": "Exact Score: El Masry SC 2 - 1 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778963": {
+   "pregunta": "Exact Score: El Masry SC 3 - 0 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778965": {
+   "pregunta": "Exact Score: El Masry SC 0 - 4 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778967": {
+   "pregunta": "Exact Score: El Masry SC 1 - 3 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778969": {
+   "pregunta": "Exact Score: El Masry SC 2 - 2 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778971": {
+   "pregunta": "Exact Score: El Masry SC 3 - 1 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778973": {
+   "pregunta": "Exact Score: El Masry SC 4 - 0 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778975": {
+   "pregunta": "Exact Score: El Masry SC 0 - 5 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778976": {
+   "pregunta": "Exact Score: El Masry SC 1 - 4 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778979": {
+   "pregunta": "Exact Score: El Masry SC 2 - 3 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778981": {
+   "pregunta": "Exact Score: El Masry SC 3 - 2 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778983": {
+   "pregunta": "Exact Score: El Masry SC 4 - 1 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778985": {
+   "pregunta": "Exact Score: El Masry SC 5 - 0 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778987": {
+   "pregunta": "Exact Score: El Masry SC 1 - 5 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778989": {
+   "pregunta": "Exact Score: El Masry SC 2 - 4 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778991": {
+   "pregunta": "Exact Score: El Masry SC 3 - 3 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778993": {
+   "pregunta": "Exact Score: El Masry SC 4 - 2 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778995": {
+   "pregunta": "Exact Score: El Masry SC 5 - 1 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778997": {
+   "pregunta": "Exact Score: El Masry SC 2 - 5 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7778999": {
+   "pregunta": "Exact Score: El Masry SC 3 - 4 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7779001": {
+   "pregunta": "Exact Score: El Masry SC 4 - 3 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7779003": {
+   "pregunta": "Exact Score: El Masry SC 5 - 2 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7779005": {
+   "pregunta": "Exact Score: El Masry SC 3 - 5 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7779007": {
+   "pregunta": "Exact Score: El Masry SC 4 - 4 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7779009": {
+   "pregunta": "Exact Score: El Masry SC 5 - 3 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7779011": {
+   "pregunta": "Exact Score: El Masry SC 4 - 5 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7779013": {
+   "pregunta": "Exact Score: El Masry SC 5 - 4 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7779015": {
+   "pregunta": "Exact Score: El Masry SC 5 - 5 Ghazl El Mahalla SC?",
+   "evento": "1550906"
+  },
+  "7779017": {
+   "pregunta": "Exact Score: Any Other Score?",
+   "evento": "1550906"
+  },
+  "7778939": {
+   "pregunta": "El Masry SC leading at halftime?",
+   "evento": "1550905"
+  },
+  "7778941": {
+   "pregunta": "El Masry SC vs. Ghazl El Mahalla SC: Draw at halftime?",
+   "evento": "1550905"
+  },
+  "7778943": {
+   "pregunta": "Ghazl El Mahalla SC leading at halftime?",
+   "evento": "1550905"
+  },
+  "7777012": {
+   "pregunta": "Will El Masry SC win on 2026-12-16?",
+   "evento": "1550628"
+  },
+  "7777014": {
+   "pregunta": "Will El Masry SC vs. Ghazl El Mahalla SC end in a draw?",
+   "evento": "1550628"
+  },
+  "7777016": {
+   "pregunta": "Will Ghazl El Mahalla SC win on 2026-12-16?",
+   "evento": "1550628"
+  },
+  "7820156": {
+   "pregunta": "Mikel Oyarzabal: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7820158": {
+   "pregunta": "Mikel Oyarzabal: 2+ goals + assists",
+   "evento": "1561408"
+  },
+  "7820159": {
+   "pregunta": "Mikel Oyarzabal: 3+ goals + assists",
+   "evento": "1561408"
+  },
+  "7820162": {
+   "pregunta": "Luka Sučić: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7820164": {
+   "pregunta": "Luka Sučić: 2+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866712": {
+   "pregunta": "Sergi Casals: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866718": {
+   "pregunta": "Marc Canteras: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866724": {
+   "pregunta": "Xavi Jaime: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866729": {
+   "pregunta": "Alya Camara: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866731": {
+   "pregunta": "Alya Camara: 2+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866735": {
+   "pregunta": "Andy Alarcón: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866741": {
+   "pregunta": "Sandro Toscano: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866747": {
+   "pregunta": "Pol Fernández: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866753": {
+   "pregunta": "Lluís Recasens: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866759": {
+   "pregunta": "Alberto Benito: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866763": {
+   "pregunta": "Alberto Benito: 3+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866765": {
+   "pregunta": "Ricardo Vaz: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866767": {
+   "pregunta": "Ricardo Vaz: 2+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866769": {
+   "pregunta": "Ricardo Vaz: 3+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866771": {
+   "pregunta": "Dani Díaz: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866773": {
+   "pregunta": "Dani Díaz: 2+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866777": {
+   "pregunta": "Yangel Herrera: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866779": {
+   "pregunta": "Yangel Herrera: 2+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866783": {
+   "pregunta": "Igor Zubeldía: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866785": {
+   "pregunta": "Igor Zubeldía: 2+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866789": {
+   "pregunta": "Sergio Gómez: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866791": {
+   "pregunta": "Sergio Gómez: 2+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866795": {
+   "pregunta": "Jon Pacheco: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866797": {
+   "pregunta": "Jon Pacheco: 2+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866801": {
+   "pregunta": "Beñat Turrientes: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866803": {
+   "pregunta": "Beñat Turrientes: 2+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866805": {
+   "pregunta": "Beñat Turrientes: 3+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866807": {
+   "pregunta": "Jon Aramburu: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866809": {
+   "pregunta": "Jon Aramburu: 2+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866813": {
+   "pregunta": "Orri Óskarsson: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866815": {
+   "pregunta": "Orri Óskarsson: 2+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866819": {
+   "pregunta": "Pablo Marín: 1+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866821": {
+   "pregunta": "Pablo Marín: 2+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866823": {
+   "pregunta": "Pablo Marín: 3+ goals + assists",
+   "evento": "1561408"
+  },
+  "7866874": {
+   "pregunta": "Ilias Kostis: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866875": {
+   "pregunta": "Ilias Kostis: 2+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866876": {
+   "pregunta": "Ilias Kostis: 3+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866877": {
+   "pregunta": "Francisco Castillo: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866878": {
+   "pregunta": "Francisco Castillo: 2+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866879": {
+   "pregunta": "Francisco Castillo: 3+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866880": {
+   "pregunta": "Varo: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866881": {
+   "pregunta": "Varo: 2+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866882": {
+   "pregunta": "Varo: 3+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866883": {
+   "pregunta": "Antonio Gala: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866884": {
+   "pregunta": "Antonio Gala: 2+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866885": {
+   "pregunta": "Antonio Gala: 3+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866886": {
+   "pregunta": "Jari Vlak: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866887": {
+   "pregunta": "Jari Vlak: 2+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866888": {
+   "pregunta": "Jari Vlak: 3+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866889": {
+   "pregunta": "Martín Conde: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866890": {
+   "pregunta": "Martín Conde: 2+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866891": {
+   "pregunta": "Martín Conde: 3+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866892": {
+   "pregunta": "Raúl: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866893": {
+   "pregunta": "Raúl: 2+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866894": {
+   "pregunta": "Raúl: 3+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866895": {
+   "pregunta": "Hamza Bellari: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866896": {
+   "pregunta": "Hamza Bellari: 2+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866897": {
+   "pregunta": "Hamza Bellari: 3+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866898": {
+   "pregunta": "Axel Pérez: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866899": {
+   "pregunta": "Axel Pérez: 2+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866900": {
+   "pregunta": "Axel Pérez: 3+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866901": {
+   "pregunta": "Federico Ceccherini: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866902": {
+   "pregunta": "Federico Ceccherini: 2+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866903": {
+   "pregunta": "Federico Ceccherini: 3+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866904": {
+   "pregunta": "Pepe Sánchez: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866905": {
+   "pregunta": "Pepe Sánchez: 2+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866907": {
+   "pregunta": "Scott Belem: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866910": {
+   "pregunta": "Fabio Moreno: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866911": {
+   "pregunta": "Fabio Moreno: 2+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866912": {
+   "pregunta": "Fabio Moreno: 3+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866913": {
+   "pregunta": "Antonio Velilla: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866916": {
+   "pregunta": "Agustín Albarracín: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866919": {
+   "pregunta": "Javier Villar: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866920": {
+   "pregunta": "Javier Villar: 2+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866921": {
+   "pregunta": "Javier Villar: 3+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866922": {
+   "pregunta": "Agus: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866925": {
+   "pregunta": "Rober González: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866928": {
+   "pregunta": "Soberón: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866929": {
+   "pregunta": "Soberón: 2+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866930": {
+   "pregunta": "Soberón: 3+ goals + assists",
+   "evento": "1572483"
+  },
+  "7866931": {
+   "pregunta": "José Corpas: 1+ goals + assists",
+   "evento": "1572483"
+  },
+  "7820155": {
+   "pregunta": "Lucas Boyé: 1+ goals + assists",
+   "evento": "1561407"
+  },
+  "7820157": {
+   "pregunta": "Lucas Boyé: 2+ goals + assists",
+   "evento": "1561407"
+  },
+  "7820160": {
+   "pregunta": "Lucas Boyé: 3+ goals + assists",
+   "evento": "1561407"
+  },
+  "7820161": {
+   "pregunta": "Toni Martínez: 1+ goals + assists",
+   "evento": "1561407"
+  },
+  "7820163": {
+   "pregunta": "Toni Martínez: 2+ goals + assists",
+   "evento": "1561407"
+  },
+  "7820165": {
+   "pregunta": "Toni Martínez: 3+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866723": {
+   "pregunta": "Holmes Junior: 1+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866726": {
+   "pregunta": "Holmes Junior: 2+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866727": {
+   "pregunta": "Holmes Junior: 3+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866730": {
+   "pregunta": "Lancinet Kourouma: 1+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866732": {
+   "pregunta": "Lancinet Kourouma: 2+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866734": {
+   "pregunta": "Lancinet Kourouma: 3+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866764": {
+   "pregunta": "Abel Ruiz: 3+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866772": {
+   "pregunta": "Carlos Benavidez: 1+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866774": {
+   "pregunta": "Carlos Benavidez: 2+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866776": {
+   "pregunta": "Carlos Benavidez: 3+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866778": {
+   "pregunta": "Miguel Rodríguez: 1+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866780": {
+   "pregunta": "Miguel Rodríguez: 2+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866782": {
+   "pregunta": "Miguel Rodríguez: 3+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866784": {
+   "pregunta": "Ville Koski: 1+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866786": {
+   "pregunta": "Ville Koski: 2+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866788": {
+   "pregunta": "Ville Koski: 3+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866790": {
+   "pregunta": "Hugo Novoa: 1+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866792": {
+   "pregunta": "Hugo Novoa: 2+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866794": {
+   "pregunta": "Hugo Novoa: 3+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866796": {
+   "pregunta": "Pablo Ibáñez: 1+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866798": {
+   "pregunta": "Pablo Ibáñez: 2+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866800": {
+   "pregunta": "Pablo Ibáñez: 3+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866802": {
+   "pregunta": "Abderrahman Rebbach: 1+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866804": {
+   "pregunta": "Abderrahman Rebbach: 2+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866806": {
+   "pregunta": "Abderrahman Rebbach: 3+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866808": {
+   "pregunta": "Xanet Olaiz: 1+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866810": {
+   "pregunta": "Xanet Olaiz: 2+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866812": {
+   "pregunta": "Xanet Olaiz: 3+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866814": {
+   "pregunta": "Aleñà: 1+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866816": {
+   "pregunta": "Aleñà: 2+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866818": {
+   "pregunta": "Aleñà: 3+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866820": {
+   "pregunta": "Jonny Otto: 1+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866822": {
+   "pregunta": "Jonny Otto: 2+ goals + assists",
+   "evento": "1561407"
+  },
+  "7866824": {
+   "pregunta": "Jonny Otto: 3+ goals + assists",
+   "evento": "1561407"
+  },
+  "7849702": {
+   "pregunta": "W50 Punta Cana: Maria Herazo vs Ksenia Efremova",
+   "evento": "1568371"
   }
  },
  "senales": [
@@ -82748,6 +84362,64 @@
    "precio": 0.905,
    "monto": 9.93,
    "pregunta": "Ali Al Hussien: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-16 20:39",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7820156",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 224.12,
+   "pregunta": "Mikel Oyarzabal: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-16 20:39",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7820158",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 223.46,
+   "pregunta": "Mikel Oyarzabal: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-16 20:39",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7864302",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-16 20:39",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7820156",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 81.48,
+   "pregunta": "Mikel Oyarzabal: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-16 20:39",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7820158",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 81.38,
+   "pregunta": "Mikel Oyarzabal: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-16 20:39",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7820159",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 25.75,
+   "pregunta": "Mikel Oyarzabal: 3+ goals + assists"
   }
  ],
  "cementerio": [],
@@ -82755,5 +84427,5 @@
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2026-12-16T19:37:52.084304+00:00"
+ "actualizado": "2026-12-16T20:39:17.516374+00:00"
 }

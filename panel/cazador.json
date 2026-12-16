@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T19:37:52.084304+00:00",
+ "actualizado": "2026-12-16T20:39:17.516374+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 1628.47,
-   "abiertas": 4,
+   "valor": 1587.06,
+   "abiertas": 6,
    "cerradas": 99,
    "ganadas": 99,
    "perdidas": 0,
    "suerte": {
-    "pnl": 1128.47,
+    "pnl": 1087.06,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 99,
@@ -181,34 +181,21 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 739.96,
-   "abiertas": 4,
-   "cerradas": 97,
+   "valor": 720.7,
+   "abiertas": 6,
+   "cerradas": 98,
    "ganadas": 83,
-   "perdidas": 14,
+   "perdidas": 15,
    "suerte": {
-    "pnl": 239.96,
+    "pnl": 220.7,
     "percentil": 0.0,
     "color": "rojo",
-    "n_cerradas": 97,
+    "n_cerradas": 98,
     "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Raphinha: 1+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 85.67,
-     "pnl": 8.52,
-     "motivo": "resolucion",
-     "abre": "2026-12-15 23:15",
-     "cierra": "2026-12-16 01:07"
-    },
     {
      "bot": "caza-g1-0f844f",
      "fase": "en vivo",
@@ -325,6 +312,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-16 17:31",
      "cierra": "2026-12-16 19:37"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Ali Al Hussien: 1+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9143,
+     "salida": 0.6336,
+     "monto": 91.96,
+     "pnl": -28.23,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-16 18:41",
+     "cierra": "2026-12-16 20:39"
     }
    ]
   },
@@ -402,6 +402,64 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-16 20:39",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7820159",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 25.75,
+   "pregunta": "Mikel Oyarzabal: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-16 20:39",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7820158",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 81.38,
+   "pregunta": "Mikel Oyarzabal: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-16 20:39",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7820156",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 81.48,
+   "pregunta": "Mikel Oyarzabal: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-16 20:39",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7864302",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-16 20:39",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7820158",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 223.46,
+   "pregunta": "Mikel Oyarzabal: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-16 20:39",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7820156",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 224.12,
+   "pregunta": "Mikel Oyarzabal: 1+ goals + assists"
+  },
   {
    "t": "2026-12-16 19:37",
    "bot": "caza-g1-0f844f",
@@ -910,54 +968,6 @@
    "accion": "COMPRAR",
    "tipo": "propuesto",
    "pregunta": "Walker Kessler: Assists O/U 1.5",
-   "monto": 29.76
-  },
-  {
-   "t": "2026-12-15 05:41",
-   "bot": "radar",
-   "accion": "COMPRAR",
-   "tipo": "propuesto",
-   "pregunta": "Collin Sexton: Assists O/U 3.5",
-   "monto": 29.76
-  },
-  {
-   "t": "2026-12-15 05:41",
-   "bot": "radar",
-   "accion": "COMPRAR",
-   "tipo": "propuesto",
-   "pregunta": "Austin Reaves: Assists O/U 9.5",
-   "monto": 29.76
-  },
-  {
-   "t": "2026-12-15 05:41",
-   "bot": "radar",
-   "accion": "COMPRAR",
-   "tipo": "propuesto",
-   "pregunta": "Walker Kessler: Rebounds O/U 9.5",
-   "monto": 29.76
-  },
-  {
-   "t": "2026-12-15 05:41",
-   "bot": "radar",
-   "accion": "COMPRAR",
-   "tipo": "propuesto",
-   "pregunta": "Matisse Thybulle: Rebounds O/U 1.5",
-   "monto": 29.76
-  },
-  {
-   "t": "2026-12-15 05:41",
-   "bot": "radar",
-   "accion": "COMPRAR",
-   "tipo": "propuesto",
-   "pregunta": "Jeremiah Fears: Points O/U 13.5",
-   "monto": 29.76
-  },
-  {
-   "t": "2026-12-15 05:41",
-   "bot": "radar",
-   "accion": "COMPRAR",
-   "tipo": "propuesto",
-   "pregunta": "Michael Porter Jr.: Rebounds O/U 1.5",
    "monto": 29.76
   }
  ],
