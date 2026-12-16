@@ -380,24 +380,6 @@
     "mov_7d": null
    }
   ],
-  "7745902": [
-   {
-    "t": "2026-12-13T09:02:01.116179+00:00",
-    "prob": 0.97,
-    "precio0": 0.9735,
-    "pregunta": "US x Iran effective ceasefire continues through December 13, 2026?",
-    "mov_24h": true,
-    "mov_7d": null
-   },
-   {
-    "t": "2026-12-14T18:45:36.920700+00:00",
-    "prob": 0.88,
-    "precio0": 0.9225,
-    "pregunta": "US x Iran effective ceasefire continues through December 13, 2026?",
-    "mov_24h": false,
-    "mov_7d": null
-   }
-  ],
   "7488574": [
    {
     "t": "2026-12-13T09:02:01.116179+00:00",
@@ -478,24 +460,6 @@
     "prob": 0.985,
     "precio0": 0.989,
     "pregunta": "Will Zelenskyy and Putin not meet before 2027?",
-    "mov_24h": false,
-    "mov_7d": null
-   }
-  ],
-  "7796173": [
-   {
-    "t": "2026-12-14T02:06:30.059324+00:00",
-    "prob": 0.98,
-    "precio0": 0.987,
-    "pregunta": "Israel x Iran ceasefire continues through December 16?",
-    "mov_24h": false,
-    "mov_7d": null
-   },
-   {
-    "t": "2026-12-15T02:06:59.623808+00:00",
-    "prob": 0.985,
-    "precio0": 0.9895,
-    "pregunta": "Israel x Iran ceasefire continues through December 16?",
     "mov_24h": false,
     "mov_7d": null
    }
@@ -621,6 +585,46 @@
    "mov_7d": null,
    "mercado_id": "6831496",
    "resultado": 1.0
+  },
+  {
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.97,
+   "precio0": 0.9735,
+   "pregunta": "US x Iran effective ceasefire continues through December 13, 2026?",
+   "mov_24h": true,
+   "mov_7d": null,
+   "mercado_id": "7745902",
+   "resultado": 1.0
+  },
+  {
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.88,
+   "precio0": 0.9225,
+   "pregunta": "US x Iran effective ceasefire continues through December 13, 2026?",
+   "mov_24h": false,
+   "mov_7d": null,
+   "mercado_id": "7745902",
+   "resultado": 1.0
+  },
+  {
+   "t": "2026-12-14T02:06:30.059324+00:00",
+   "prob": 0.98,
+   "precio0": 0.987,
+   "pregunta": "Israel x Iran ceasefire continues through December 16?",
+   "mov_24h": false,
+   "mov_7d": null,
+   "mercado_id": "7796173",
+   "resultado": 1.0
+  },
+  {
+   "t": "2026-12-15T02:06:59.623808+00:00",
+   "prob": 0.985,
+   "precio0": 0.9895,
+   "pregunta": "Israel x Iran ceasefire continues through December 16?",
+   "mov_24h": false,
+   "mov_7d": null,
+   "mercado_id": "7796173",
+   "resultado": 1.0
   }
  ],
  "brier": [
@@ -703,6 +707,46 @@
    "resultado": 1.0,
    "b_analista": 0.0144,
    "b_mercado": 0.012996
+  },
+  {
+   "mercado_id": "7745902",
+   "pregunta": "US x Iran effective ceasefire continues through December 13, 2026?",
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.97,
+   "precio": 0.9735,
+   "resultado": 1.0,
+   "b_analista": 0.0009,
+   "b_mercado": 0.000702
+  },
+  {
+   "mercado_id": "7745902",
+   "pregunta": "US x Iran effective ceasefire continues through December 13, 2026?",
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.88,
+   "precio": 0.9225,
+   "resultado": 1.0,
+   "b_analista": 0.0144,
+   "b_mercado": 0.006006
+  },
+  {
+   "mercado_id": "7796173",
+   "pregunta": "Israel x Iran ceasefire continues through December 16?",
+   "t": "2026-12-14T02:06:30.059324+00:00",
+   "prob": 0.98,
+   "precio": 0.987,
+   "resultado": 1.0,
+   "b_analista": 0.0004,
+   "b_mercado": 0.000169
+  },
+  {
+   "mercado_id": "7796173",
+   "pregunta": "Israel x Iran ceasefire continues through December 16?",
+   "t": "2026-12-15T02:06:59.623808+00:00",
+   "prob": 0.985,
+   "precio": 0.9895,
+   "resultado": 1.0,
+   "b_analista": 0.000225,
+   "b_mercado": 0.00011
   }
  ],
  "usados": [
@@ -714,23 +758,23 @@
  ],
  "precios": {
   "1105742": 0.1535,
-  "1105744": 0.844,
+  "1105744": 0.8425,
   "1105755": 0.0045000000000000005,
-  "2176270": 0.0045000000000000005,
-  "2696747": 0.007,
-  "3128768": 0.041,
+  "2176270": 0.0035,
+  "2696747": 0.0075,
+  "3128768": 0.044,
   "3215012": 0.20500000000000002,
   "3215013": 0.785,
   "3215014": 0.0125,
-  "4713374": 0.0025,
+  "4713374": 0.0015,
   "4713375": 0.9964999999999999,
   "4713376": 0.0015,
-  "679018": 0.4395,
+  "679018": 0.4455,
   "679022": 0.3535,
   "679030": 0.095,
   "7393476": 0.0025,
-  "7485804": 0.9835,
-  "7488574": 0.9695,
+  "7485804": 0.984,
+  "7488574": 0.9875,
   "7745902": 0.9995,
   "7745904": 0.845,
   "2853074": 0.007,
@@ -738,9 +782,9 @@
   "7796170": 0.9955,
   "567621": 0.004,
   "7796173": 0.9995,
-  "5727013": 0.2275,
+  "5727013": 0.23049999999999998,
   "5727014": 0.77,
   "666861": 0.0055
  },
- "actualizado": "2026-12-16T22:13:27.531266+00:00"
+ "actualizado": "2026-12-16T23:04:13.240209+00:00"
 }
