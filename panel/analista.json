@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T22:07:48.014367+00:00",
+ "actualizado": "2026-12-17T23:02:39.605936+00:00",
  "inicio": "2026-12-13T10:56:18.274798+00:00",
  "valor": 500.0,
  "azar_valores": [
@@ -36,10 +36,30 @@
  },
  "mercados_medidos": 34,
  "brier": {
-  "n": 16,
-  "analista": 0.0766,
-  "mercado": 0.089,
+  "n": 18,
+  "analista": 0.0681,
+  "mercado": 0.0791,
   "ultimos": [
+   {
+    "mercado_id": "7796170",
+    "pregunta": "Israel x Iran ceasefire continues through December 17?",
+    "t": "2026-12-14T18:45:36.920700+00:00",
+    "prob": 0.975,
+    "precio": 0.987,
+    "resultado": 1.0,
+    "b_analista": 0.000625,
+    "b_mercado": 0.000169
+   },
+   {
+    "mercado_id": "7796170",
+    "pregunta": "Israel x Iran ceasefire continues through December 17?",
+    "t": "2026-12-13T15:35:02.270417+00:00",
+    "prob": 0.975,
+    "precio": 0.9825,
+    "resultado": 1.0,
+    "b_analista": 0.000625,
+    "b_mercado": 0.000306
+   },
    {
     "mercado_id": "5727014",
     "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
@@ -169,26 +189,6 @@
     "resultado": 1.0,
     "b_analista": 0.000225,
     "b_mercado": 0.0001
-   },
-   {
-    "mercado_id": "7745881",
-    "pregunta": "Russia x Ukraine prisoner exchange by December 20, 2026?",
-    "t": "2026-12-15T02:06:59.623808+00:00",
-    "prob": 0.88,
-    "precio": 0.972,
-    "resultado": 1.0,
-    "b_analista": 0.0144,
-    "b_mercado": 0.000784
-   },
-   {
-    "mercado_id": "6992421",
-    "pregunta": "Russia x Ukraine prisoner exchange by December 31, 2026?",
-    "t": "2026-12-15T02:06:59.623808+00:00",
-    "prob": 0.97,
-    "precio": 0.997,
-    "resultado": 1.0,
-    "b_analista": 0.0009,
-    "b_mercado": 9e-06
    }
   ]
  },
