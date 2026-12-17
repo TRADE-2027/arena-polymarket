@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T19:39:32.091115+00:00",
+ "actualizado": "2026-12-17T20:36:16.382741+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 2544.28,
+   "valor": 2353.35,
    "abiertas": 4,
    "cerradas": 139,
    "ganadas": 138,
    "perdidas": 1,
    "suerte": {
-    "pnl": 2044.28,
+    "pnl": 1853.35,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 139,
@@ -181,47 +181,21 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 971.11,
-   "abiertas": 4,
-   "cerradas": 136,
+   "valor": 898.78,
+   "abiertas": 2,
+   "cerradas": 138,
    "ganadas": 119,
-   "perdidas": 17,
+   "perdidas": 19,
    "suerte": {
-    "pnl": 471.11,
+    "pnl": 398.78,
     "percentil": 0.0,
     "color": "rojo",
-    "n_cerradas": 136,
+    "n_cerradas": 138,
     "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Lee Kangin: 1+ goals + assists",
-     "lado": "SI",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 120.15,
-     "pnl": 11.96,
-     "motivo": "resolucion",
-     "abre": "2026-12-17 06:53",
-     "cierra": "2026-12-17 07:56"
-    },
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Lee Kangin: 3+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 119.82,
-     "pnl": 11.92,
-     "motivo": "resolucion",
-     "abre": "2026-12-17 06:53",
-     "cierra": "2026-12-17 07:56"
-    },
     {
      "bot": "caza-g1-0f844f",
      "fase": "en vivo",
@@ -325,6 +299,32 @@
      "motivo": "resolucion",
      "abre": "2026-12-17 18:41",
      "cierra": "2026-12-17 19:39"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Salem Al Dawsari: 1+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 0.6336,
+     "monto": 123.91,
+     "pnl": -37.59,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-17 18:41",
+     "cierra": "2026-12-17 20:36"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Kalidou Koulibaly: 1+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9143,
+     "salida": 0.6336,
+     "monto": 123.57,
+     "pnl": -37.93,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-17 18:41",
+     "cierra": "2026-12-17 20:36"
     }
    ]
   },
@@ -344,13 +344,13 @@
     "min_horas_desde_fin": 0.2291,
     "horas_max_desde_fin": 21.3501
    },
-   "valor": 476.54,
+   "valor": 426.22,
    "abiertas": 2,
    "cerradas": 3,
    "ganadas": 3,
    "perdidas": 0,
    "suerte": {
-    "pnl": -23.46,
+    "pnl": -73.78,
     "percentil": 0.0,
     "color": "gris",
     "n_cerradas": 3,
@@ -402,6 +402,22 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-17 20:36",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7881517",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-17 20:36",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7881514",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
   {
    "t": "2026-12-17 19:39",
    "bot": "caza-g1-0f844f",
@@ -936,26 +952,6 @@
    "lado": "NO",
    "precio": 0.905,
    "monto": 111.12,
-   "pregunta": "Alexandre Sarr: Points O/U 7.5"
-  },
-  {
-   "t": "2026-12-17 03:38",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7859348",
-   "lado": "NO",
-   "precio": 0.9005,
-   "monto": 111.42,
-   "pregunta": "Alexandre Sarr: Points O/U 8.5"
-  },
-  {
-   "t": "2026-12-17 03:38",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7864988",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 293.05,
    "pregunta": "Alexandre Sarr: Points O/U 7.5"
   }
  ],
