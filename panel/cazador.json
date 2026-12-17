@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T16:40:31.850268+00:00",
+ "actualizado": "2026-12-17T17:32:03.431450+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,34 +18,21 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 2412.92,
-   "abiertas": 2,
-   "cerradas": 135,
-   "ganadas": 134,
+   "valor": 2443.23,
+   "abiertas": 3,
+   "cerradas": 136,
+   "ganadas": 135,
    "perdidas": 1,
    "suerte": {
-    "pnl": 1912.92,
+    "pnl": 1943.23,
     "percentil": 1.0,
     "color": "verde",
-    "n_cerradas": 135,
+    "n_cerradas": 136,
     "le_gano_a": 50,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g0-1ca35c",
-     "fase": "en vivo",
-     "mercado": "Ante Budimir: 2+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 319.15,
-     "pnl": 31.76,
-     "motivo": "resolucion",
-     "abre": "2026-12-17 04:43",
-     "cierra": "2026-12-17 05:42"
-    },
     {
      "bot": "caza-g0-1ca35c",
      "fase": "en vivo",
@@ -162,6 +149,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-17 13:55",
      "cierra": "2026-12-17 14:46"
+    },
+    {
+     "bot": "caza-g0-1ca35c",
+     "fase": "en vivo",
+     "mercado": "Dani Ramírez: Anytime Goalscorer",
+     "lado": "SI",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 340.24,
+     "pnl": 33.86,
+     "motivo": "resolucion",
+     "abre": "2026-12-17 16:40",
+     "cierra": "2026-12-17 17:32"
     }
    ]
   },
@@ -181,34 +181,21 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 924.4,
-   "abiertas": 2,
-   "cerradas": 132,
-   "ganadas": 115,
+   "valor": 935.18,
+   "abiertas": 3,
+   "cerradas": 133,
+   "ganadas": 116,
    "perdidas": 17,
    "suerte": {
-    "pnl": 424.4,
+    "pnl": 435.18,
     "percentil": 0.0,
     "color": "rojo",
-    "n_cerradas": 132,
+    "n_cerradas": 133,
     "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Ante Budimir: 2+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 114.07,
-     "pnl": 11.35,
-     "motivo": "resolucion",
-     "abre": "2026-12-17 04:43",
-     "cierra": "2026-12-17 05:42"
-    },
     {
      "bot": "caza-g1-0f844f",
      "fase": "en vivo",
@@ -325,6 +312,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-17 13:55",
      "cierra": "2026-12-17 14:46"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Dani Ramírez: Anytime Goalscorer",
+     "lado": "SI",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 121.08,
+     "pnl": 12.05,
+     "motivo": "resolucion",
+     "abre": "2026-12-17 16:40",
+     "cierra": "2026-12-17 17:32"
     }
    ]
   },
@@ -402,6 +402,46 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-17 17:32",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7880738",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 122.33,
+   "pregunta": "Mohammed Al Khaibari: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-17 17:32",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7880736",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 122.65,
+   "pregunta": "Awad Dahal: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-17 17:32",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7880738",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 344.02,
+   "pregunta": "Mohammed Al Khaibari: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-17 17:32",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7880736",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 345.01,
+   "pregunta": "Awad Dahal: 2+ goals + assists"
+  },
   {
    "t": "2026-12-17 16:40",
    "bot": "caza-g1-0f844f",
@@ -910,38 +950,6 @@
    "accion": "COMPRAR",
    "tipo": "propuesto",
    "pregunta": "Jarrett Allen: Blocks O/U 0.5",
-   "monto": 32.17
-  },
-  {
-   "t": "2026-12-17 02:44",
-   "bot": "radar",
-   "accion": "COMPRAR",
-   "tipo": "propuesto",
-   "pregunta": "Goga Bitadze: Blocks O/U 0.5",
-   "monto": 32.17
-  },
-  {
-   "t": "2026-12-17 02:44",
-   "bot": "radar",
-   "accion": "COMPRAR",
-   "tipo": "propuesto",
-   "pregunta": "Evan Mobley: Blocks O/U 0.5",
-   "monto": 32.17
-  },
-  {
-   "t": "2026-12-17 02:44",
-   "bot": "radar",
-   "accion": "COMPRAR",
-   "tipo": "propuesto",
-   "pregunta": "James Harden: Steals O/U 2.5",
-   "monto": 32.17
-  },
-  {
-   "t": "2026-12-17 02:44",
-   "bot": "radar",
-   "accion": "COMPRAR",
-   "tipo": "propuesto",
-   "pregunta": "Sam Merrill: Assists O/U 1.5",
    "monto": 32.17
   }
  ],
