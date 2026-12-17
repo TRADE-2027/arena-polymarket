@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T05:42:23.787702+00:00",
+ "actualizado": "2026-12-17T06:53:53.610193+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,34 +18,21 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 2361.74,
-   "abiertas": 2,
-   "cerradas": 128,
-   "ganadas": 128,
+   "valor": 2387.02,
+   "abiertas": 4,
+   "cerradas": 129,
+   "ganadas": 129,
    "perdidas": 0,
    "suerte": {
-    "pnl": 1861.74,
+    "pnl": 1887.02,
     "percentil": 1.0,
     "color": "verde",
-    "n_cerradas": 128,
+    "n_cerradas": 129,
     "le_gano_a": 50,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g0-1ca35c",
-     "fase": "en vivo",
-     "mercado": "Exact Margin: Magic by 6-10",
-     "lado": "NO",
-     "entrada": 0.9143,
-     "salida": 1.0,
-     "monto": 283.11,
-     "pnl": 26.54,
-     "motivo": "resolucion",
-     "abre": "2026-12-17 02:44",
-     "cierra": "2026-12-17 03:38"
-    },
     {
      "bot": "caza-g0-1ca35c",
      "fase": "en vivo",
@@ -162,6 +149,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-17 04:43",
      "cierra": "2026-12-17 05:42"
+    },
+    {
+     "bot": "caza-g0-1ca35c",
+     "fase": "en vivo",
+     "mercado": "South Alabama vs. Fresno State: 2H Moneyline",
+     "lado": "NO",
+     "entrada": 0.91,
+     "salida": 1.0,
+     "monto": 319.61,
+     "pnl": 31.62,
+     "motivo": "resolucion",
+     "abre": "2026-12-17 04:43",
+     "cierra": "2026-12-17 06:53"
     }
    ]
   },
@@ -181,34 +181,21 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 906.1,
-   "abiertas": 2,
-   "cerradas": 125,
-   "ganadas": 109,
+   "valor": 915.14,
+   "abiertas": 4,
+   "cerradas": 126,
+   "ganadas": 110,
    "perdidas": 16,
    "suerte": {
-    "pnl": 406.1,
+    "pnl": 415.14,
     "percentil": 0.0,
     "color": "rojo",
-    "n_cerradas": 125,
+    "n_cerradas": 126,
     "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Franco Mastantuono: 1+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 0.6336,
-     "monto": 106.21,
-     "pnl": -32.21,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-16 23:30",
-     "cierra": "2026-12-17 00:54"
-    },
     {
      "bot": "caza-g1-0f844f",
      "fase": "en vivo",
@@ -325,6 +312,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-17 04:43",
      "cierra": "2026-12-17 05:42"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "South Alabama vs. Fresno State: 2H Moneyline",
+     "lado": "NO",
+     "entrada": 0.91,
+     "salida": 1.0,
+     "monto": 114.23,
+     "pnl": 11.3,
+     "motivo": "resolucion",
+     "abre": "2026-12-17 04:43",
+     "cierra": "2026-12-17 06:53"
     }
    ]
   },
@@ -402,6 +402,74 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-17 06:53",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Spread: Oregon Ducks (-15.5)",
+   "monto": 38.28
+  },
+  {
+   "t": "2026-12-17 06:53",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7848897",
+   "lado": "NO",
+   "precio": 0.948,
+   "monto": 119.82,
+   "pregunta": "Spread: Oregon Ducks (-15.5)"
+  },
+  {
+   "t": "2026-12-17 06:53",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7822857",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 119.82,
+   "pregunta": "Lee Kangin: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-17 06:53",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7822853",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 120.15,
+   "pregunta": "Lee Kangin: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-17 06:53",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7848897",
+   "lado": "NO",
+   "precio": 0.948,
+   "monto": 336.46,
+   "pregunta": "Spread: Oregon Ducks (-15.5)"
+  },
+  {
+   "t": "2026-12-17 06:53",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7822857",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 336.46,
+   "pregunta": "Lee Kangin: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-17 06:53",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7822853",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 337.45,
+   "pregunta": "Lee Kangin: 1+ goals + assists"
+  },
   {
    "t": "2026-12-17 04:43",
    "bot": "caza-g1-0f844f",
@@ -857,79 +925,11 @@
    "tipo": "propuesto",
    "pregunta": "Wendell Carter Jr.: Rebounds O/U 7.5",
    "monto": 32.17
-  },
-  {
-   "t": "2026-12-17 02:44",
-   "bot": "radar",
-   "accion": "COMPRAR",
-   "tipo": "propuesto",
-   "pregunta": "Evan Mobley: Rebounds O/U 11.5",
-   "monto": 32.17
-  },
-  {
-   "t": "2026-12-17 02:44",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7861708",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 92.41,
-   "pregunta": "Exact Margin: Magic by 6-10"
-  },
-  {
-   "t": "2026-12-17 02:44",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7857874",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 29.28,
-   "pregunta": "Jarrett Allen: Rebounds O/U 7.5"
-  },
-  {
-   "t": "2026-12-17 02:44",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7857866",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 92.55,
-   "pregunta": "Evan Mobley: Rebounds O/U 11.5"
-  },
-  {
-   "t": "2026-12-17 02:44",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7857834",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 92.66,
-   "pregunta": "Jarrett Allen: Points O/U 14.5"
-  },
-  {
-   "t": "2026-12-17 02:44",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7861708",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 283.11,
-   "pregunta": "Exact Margin: Magic by 6-10"
-  },
-  {
-   "t": "2026-12-17 02:44",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7857866",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 283.11,
-   "pregunta": "Evan Mobley: Rebounds O/U 11.5"
   }
  ],
  "radar": {
   "valor": 765.65,
-  "abiertas": 1,
+  "abiertas": 2,
   "cerradas": 98,
   "ganadas": 98,
   "perdidas": 0,
@@ -1005,6 +1005,23 @@
       "lado": "SI",
       "precio": 0.009,
       "acciones": 51.33487987530306,
+      "pago": null
+     }
+    ]
+   },
+   {
+    "tipo": "propuesto",
+    "clave": "7848897",
+    "titulo": "Spread: Oregon Ducks (-15.5)",
+    "monto": 38.28245736925417,
+    "pago_esperado": 40.0668,
+    "abre": "2026-12-17T06:53:53.610193+00:00",
+    "legs": [
+     {
+      "mercado_id": "7848897",
+      "lado": "NO",
+      "precio": 0.948,
+      "acciones": 40.06684219999959,
       "pago": null
      }
     ]
