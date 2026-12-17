@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T13:36:19.823570+00:00",
+ "actualizado": "2026-12-17T14:24:48.308725+00:00",
  "inicio": "2026-12-13T10:56:18.274798+00:00",
  "valor": 500.0,
  "azar_valores": [
@@ -36,10 +36,30 @@
  },
  "mercados_medidos": 34,
  "brier": {
-  "n": 14,
-  "analista": 0.0103,
-  "mercado": 0.0127,
+  "n": 16,
+  "analista": 0.0766,
+  "mercado": 0.089,
   "ultimos": [
+   {
+    "mercado_id": "5727014",
+    "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+    "t": "2026-12-14T18:45:36.920700+00:00",
+    "prob": 0.73,
+    "precio": 0.79,
+    "resultado": 0.0,
+    "b_analista": 0.5329,
+    "b_mercado": 0.6241
+   },
+   {
+    "mercado_id": "5727013",
+    "pregunta": "No change in Bank of England’s interest rates after December 2026 meeting?",
+    "t": "2026-12-14T18:45:36.920700+00:00",
+    "prob": 0.26,
+    "precio": 0.211,
+    "resultado": 1.0,
+    "b_analista": 0.5476,
+    "b_mercado": 0.622521
+   },
    {
     "mercado_id": "7393476",
     "pregunta": "Iran full airspace closure by December 15, 2026?",
@@ -169,16 +189,6 @@
     "resultado": 1.0,
     "b_analista": 0.0009,
     "b_mercado": 9e-06
-   },
-   {
-    "mercado_id": "7687067",
-    "pregunta": "Israel x Iran ceasefire continues through December 13?",
-    "t": "2026-12-13T09:02:01.116179+00:00",
-    "prob": 0.99,
-    "precio": 0.992,
-    "resultado": 1.0,
-    "b_analista": 0.0001,
-    "b_mercado": 6.4e-05
    }
   ]
  },

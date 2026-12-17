@@ -465,26 +465,6 @@
     "mov_24h": false,
     "mov_7d": null
    }
-  ],
-  "5727014": [
-   {
-    "t": "2026-12-14T18:45:36.920700+00:00",
-    "prob": 0.73,
-    "precio0": 0.79,
-    "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-    "mov_24h": false,
-    "mov_7d": null
-   }
-  ],
-  "5727013": [
-   {
-    "t": "2026-12-14T18:45:36.920700+00:00",
-    "prob": 0.26,
-    "precio0": 0.211,
-    "pregunta": "No change in Bank of England’s interest rates after December 2026 meeting?",
-    "mov_24h": false,
-    "mov_7d": null
-   }
   ]
  },
  "historial": [
@@ -626,6 +606,26 @@
    "mov_24h": true,
    "mov_7d": null,
    "mercado_id": "7393476",
+   "resultado": 0.0
+  },
+  {
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.26,
+   "precio0": 0.211,
+   "pregunta": "No change in Bank of England’s interest rates after December 2026 meeting?",
+   "mov_24h": false,
+   "mov_7d": null,
+   "mercado_id": "5727013",
+   "resultado": 1.0
+  },
+  {
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.73,
+   "precio0": 0.79,
+   "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+   "mov_24h": false,
+   "mov_7d": null,
+   "mercado_id": "5727014",
    "resultado": 0.0
   }
  ],
@@ -769,6 +769,26 @@
    "resultado": 0.0,
    "b_analista": 0.0484,
    "b_mercado": 0.058081
+  },
+  {
+   "mercado_id": "5727013",
+   "pregunta": "No change in Bank of England’s interest rates after December 2026 meeting?",
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.26,
+   "precio": 0.211,
+   "resultado": 1.0,
+   "b_analista": 0.5476,
+   "b_mercado": 0.622521
+  },
+  {
+   "mercado_id": "5727014",
+   "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.73,
+   "precio": 0.79,
+   "resultado": 0.0,
+   "b_analista": 0.5329,
+   "b_mercado": 0.6241
   }
  ],
  "usados": [
@@ -779,31 +799,31 @@
   "2026-12-15-0206.json"
  ],
  "precios": {
-  "1105742": 0.1465,
-  "1105744": 0.8454999999999999,
+  "1105742": 0.146,
+  "1105744": 0.848,
   "1105755": 0.0075,
   "2176270": 0.0045000000000000005,
-  "2696747": 0.007,
-  "3128768": 0.034,
+  "2696747": 0.008,
+  "3128768": 0.033,
   "3215012": 0.185,
   "3215013": 0.795,
   "3215014": 0.0125,
-  "4713374": 0.0025,
+  "4713374": 0.002,
   "4713375": 0.9964999999999999,
-  "4713376": 0.0025,
+  "4713376": 0.0015,
   "679018": 0.4555,
   "679022": 0.3455,
   "679030": 0.095,
-  "7485804": 0.9944999999999999,
-  "7488574": 0.9824999999999999,
+  "7485804": 0.9955,
+  "7488574": 0.986,
   "7745904": 0.905,
   "2853074": 0.009000000000000001,
-  "667086": 0.996,
+  "667086": 0.9955,
   "7796170": 0.997,
   "567621": 0.0035,
   "5727013": 0.9995,
   "5727014": 0.0005,
-  "666861": 0.0045000000000000005
+  "666861": 0.0035
  },
- "actualizado": "2026-12-17T13:36:19.823570+00:00"
+ "actualizado": "2026-12-17T14:24:48.308725+00:00"
 }
