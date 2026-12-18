@@ -70,7 +70,7 @@
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 2236.524330222268,
+   "efectivo": 1748.425258364252,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -83,37 +83,48 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7820577": {
+    "7869131": {
      "lado": "NO",
-     "acciones": 616.8661320887788,
-     "entrada": 0.9095,
-     "monto": 561.0397471347443,
-     "t_abre": 1797626001,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "acciones": 622.0762299225389,
+     "entrada": 0.938255,
+     "monto": 583.6661331059718,
+     "t_abre": 1797633134,
+     "event_id": "1573052",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7869114": {
+    "7869132": {
      "lado": "NO",
-     "acciones": 612.7260121447856,
-     "entrada": 0.91429875,
-     "monto": 560.2146269964624,
-     "t_abre": 1797629633,
+     "acciones": 620.5349822013036,
+     "entrada": 0.938255,
+     "monto": 582.2200497252841,
+     "t_abre": 1797633134,
      "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7869126": {
+    "7907448": {
      "lado": "NO",
-     "acciones": 610.9711806751707,
+     "acciones": 636.796059410204,
      "entrada": 0.91429875,
-     "monto": 558.6101867773327,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 582.2218411236753,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7907466": {
+     "lado": "NO",
+     "acciones": 634.972291947047,
+     "entrada": 0.91429875,
+     "monto": 580.5543728118201,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
+     "ultimo": 0.905,
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -2405,6 +2416,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 561.0397471347443,
+     "pnl": 55.82638495403455,
+     "motivo": "resolucion",
+     "t_abre": 1797626001,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869114",
+     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 560.2146269964624,
+     "pnl": 52.51138514832326,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869126",
+     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 558.6101867773327,
+     "pnl": 52.36099389783794,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -2827,10 +2877,14 @@
     [
      1797629633,
      3967.42
+    ],
+    [
+     1797633134,
+     4123.27
     ]
    ],
    "muerto": null,
-   "n_entradas": 180,
+   "n_entradas": 184,
    "operados": [
     "7707364",
     "7707371",
@@ -2977,6 +3031,8 @@
     "7869017",
     "7869114",
     "7869126",
+    "7869131",
+    "7869132",
     "7875202",
     "7875216",
     "7875720",
@@ -3011,7 +3067,9 @@
     "7899166",
     "7902818",
     "7902821",
-    "7905642"
+    "7905642",
+    "7907448",
+    "7907466"
    ]
   },
   "caza-g0-cac5b6": {
@@ -3527,6 +3585,10 @@
     [
      1797629633,
      426.68
+    ],
+    [
+     1797633134,
+     426.68
     ]
    ],
    "muerto": null,
@@ -3542,7 +3604,7 @@
    ]
   },
   "caza-g1-0f844f": {
-   "efectivo": 1099.1897062136966,
+   "efectivo": 595.328635501663,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -3555,15 +3617,48 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7820577": {
+    "7869131": {
      "lado": "NO",
-     "acciones": 188.25040134552046,
-     "entrada": 0.9095,
-     "monto": 171.21374002375086,
-     "t_abre": 1797626001,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "acciones": 184.85607358835105,
+     "entrada": 0.938255,
+     "monto": 173.44213532463831,
+     "t_abre": 1797633134,
+     "event_id": "1573052",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7869132": {
+     "lado": "NO",
+     "acciones": 184.43060485142703,
+     "entrada": 0.938255,
+     "monto": 173.04293715487566,
+     "t_abre": 1797633134,
+     "event_id": "1573052",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7907448": {
+     "lado": "NO",
+     "acciones": 189.26351649988177,
+     "entrada": 0.91429875,
+     "monto": 173.04339655644628,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
+     "ultimo": 0.905,
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7907466": {
+     "lado": "NO",
+     "acciones": 188.75996825063345,
+     "entrada": 0.91429875,
+     "monto": 172.58300302159387,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
+     "ultimo": 0.905,
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -5868,6 +5963,19 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 171.21374002375086,
+     "pnl": 17.0366613217696,
+     "motivo": "resolucion",
+     "t_abre": 1797626001,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -6290,10 +6398,14 @@
     [
      1797629633,
      1307.19
+    ],
+    [
+     1797633134,
+     1319.45
     ]
    ],
    "muerto": null,
-   "n_entradas": 179,
+   "n_entradas": 183,
    "operados": [
     "7707364",
     "7707371",
@@ -6435,6 +6547,8 @@
     "7868822",
     "7868909",
     "7869017",
+    "7869131",
+    "7869132",
     "7875720",
     "7876611",
     "7876692",
@@ -6473,7 +6587,9 @@
     "7899166",
     "7902818",
     "7902821",
-    "7905642"
+    "7905642",
+    "7907448",
+    "7907466"
    ]
   }
  },
@@ -7631,7 +7747,7 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 1746.273519471063,
+   "efectivo": 3003.6876573442955,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -7642,39 +7758,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 421.3654188957833,
-     "entrada": 0.9095,
-     "monto": 383.2318484857149,
-     "t_abre": 1797626001,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7869127": {
-     "lado": "NO",
-     "acciones": 418.5811911218242,
-     "entrada": 0.91429875,
-     "monto": 382.708259816195,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7869128": {
-     "lado": "NO",
-     "acciones": 417.46752785562484,
-     "entrada": 0.91429875,
-     "monto": 381.690038883988,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -9849,6 +9932,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 383.2318484857149,
+     "pnl": 38.13357041006839,
+     "motivo": "resolucion",
+     "t_abre": 1797626001,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869127",
+     "pregunta": "Luis Díaz: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 382.708259816195,
+     "pnl": 35.87293130562921,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 381.690038883988,
+     "pnl": 35.77748897163684,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -10271,6 +10393,10 @@
     [
      1797629633,
      2918.13
+    ],
+    [
+     1797633134,
+     3039.69
     ]
    ],
    "muerto": null,
@@ -10450,7 +10576,7 @@
    ]
   },
   "azar1": {
-   "efectivo": 1466.393446844059,
+   "efectivo": 1856.443644052383,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -10474,37 +10600,26 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7820577": {
+    "7869131": {
      "lado": "NO",
-     "acciones": 355.2144999345656,
-     "entrada": 0.9095,
-     "monto": 323.0675876904874,
-     "t_abre": 1797629633,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "acciones": 357.2301465887059,
+     "entrada": 0.938255,
+     "monto": 335.17297118758626,
+     "t_abre": 1797633134,
+     "event_id": "1573052",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7869114": {
+    "7907466": {
      "lado": "NO",
-     "acciones": 352.8673731128569,
+     "acciones": 366.1683344835443,
      "entrada": 0.91429875,
-     "monto": 322.6261981528687,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 334.7872505078865,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7869127": {
-     "lado": "NO",
-     "acciones": 351.92854585637446,
-     "entrada": 0.91429875,
-     "monto": 321.76782956580087,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 3+ goals + assists",
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -12549,6 +12664,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 323.0675876904874,
+     "pnl": 32.14691224407818,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869114",
+     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 322.6261981528687,
+     "pnl": 30.2411749599882,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869127",
+     "pregunta": "Luis Díaz: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 321.76782956580087,
+     "pnl": 30.16071629057359,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -12971,10 +13125,14 @@
     [
      1797629633,
      2460.01
+    ],
+    [
+     1797633134,
+     2556.13
     ]
    ],
    "muerto": null,
-   "n_entradas": 162,
+   "n_entradas": 164,
    "operados": [
     "7552648",
     "7733544",
@@ -13108,6 +13266,7 @@
     "7868989",
     "7869114",
     "7869127",
+    "7869131",
     "7870354",
     "7870356",
     "7872276",
@@ -13137,11 +13296,12 @@
     "7902821",
     "7902823",
     "7905685",
-    "7905709"
+    "7905709",
+    "7907466"
    ]
   },
   "azar2": {
-   "efectivo": 1384.8032326185637,
+   "efectivo": 1162.4581928562548,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -13165,26 +13325,37 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7869128": {
+    "7869112": {
      "lado": "NO",
-     "acciones": 274.87918313353197,
-     "entrada": 0.91429875,
-     "monto": 251.32169354000936,
-     "t_abre": 1797629633,
+     "acciones": 258.6413138796328,
+     "entrada": 0.995495,
+     "monto": 257.476134760605,
+     "t_abre": 1797633134,
      "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
+     "ultimo": 0.99,
+     "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869130": {
+    "7907448": {
      "lado": "NO",
-     "acciones": 274.14784867467046,
+     "acciones": 281.40718485158084,
      "entrada": 0.91429875,
-     "monto": 250.65303535844035,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 257.2902373508193,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Michael Olise: 3+ goals + assists",
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7907466": {
+     "lado": "NO",
+     "acciones": 280.65848220736063,
+     "entrada": 0.91429875,
+     "monto": 256.6056994590871,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
+     "ultimo": 0.905,
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -15008,6 +15179,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 251.32169354000936,
+     "pnl": 23.557489593522604,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869130",
+     "pregunta": "Michael Olise: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 250.65303535844035,
+     "pnl": 23.494813316230108,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -15430,10 +15627,14 @@
     [
      1797629633,
      1916.31
+    ],
+    [
+     1797633134,
+     1961.82
     ]
    ],
    "muerto": null,
-   "n_entradas": 144,
+   "n_entradas": 147,
    "operados": [
     "7611715",
     "7707364",
@@ -15545,6 +15746,7 @@
     "7868978",
     "7868979",
     "7868987",
+    "7869112",
     "7869128",
     "7869130",
     "7870412",
@@ -15578,11 +15780,13 @@
     "7902818",
     "7902827",
     "7902836",
-    "7905709"
+    "7905709",
+    "7907448",
+    "7907466"
    ]
   },
   "azar3": {
-   "efectivo": 1445.168040259518,
+   "efectivo": 2159.2875969839283,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -15606,37 +15810,15 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7820577": {
+    "7869132": {
      "lado": "NO",
-     "acciones": 349.9620805114231,
-     "entrada": 0.9095,
-     "monto": 318.2905122251393,
-     "t_abre": 1797629633,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7869114": {
-     "lado": "NO",
-     "acciones": 347.6496597462217,
-     "entrada": 0.91429875,
-     "monto": 317.85564934389583,
-     "t_abre": 1797629633,
+     "acciones": 351.94792257808655,
+     "entrada": 0.938255,
+     "monto": 330.21689809850255,
+     "t_abre": 1797633134,
      "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7869139": {
-     "lado": "NO",
-     "acciones": 346.72471456526773,
-     "entrada": 0.91429875,
-     "monto": 317.0099731211311,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: 3+ goals + assists",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -17655,6 +17837,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 318.2905122251393,
+     "pnl": 31.671568286283787,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869114",
+     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 317.85564934389583,
+     "pnl": 29.794010402325853,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869139",
+     "pregunta": "Niclas Füllkrug: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 317.0099731211311,
+     "pnl": 29.71474144413662,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -18077,10 +18298,14 @@
     [
      1797629633,
      2423.63
+    ],
+    [
+     1797633134,
+     2521.69
     ]
    ],
    "muerto": null,
-   "n_entradas": 160,
+   "n_entradas": 161,
    "operados": [
     "7493018",
     "7552648",
@@ -18207,6 +18432,7 @@
     "7868909",
     "7869017",
     "7869114",
+    "7869132",
     "7869139",
     "7870356",
     "7872280",
@@ -18245,7 +18471,7 @@
    ]
   },
   "azar4": {
-   "efectivo": 1321.4708789272722,
+   "efectivo": 1646.1678692716446,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -18269,37 +18495,26 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7820577": {
+    "7869112": {
      "lado": "NO",
-     "acciones": 293.25227061906935,
-     "entrada": 0.9095,
-     "monto": 266.71294012804356,
-     "t_abre": 1797622956,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "acciones": 299.12904834580064,
+     "entrada": 0.995495,
+     "monto": 297.7814719830028,
+     "t_abre": 1797633134,
+     "event_id": "1573052",
+     "ultimo": 0.99,
+     "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869114": {
+    "7907466": {
      "lado": "NO",
-     "acciones": 313.8137942405742,
+     "acciones": 325.4586908010324,
      "entrada": 0.91429875,
-     "monto": 286.9195598069142,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 297.56647417602045,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7869126": {
-     "lado": "NO",
-     "acciones": 312.9788716437521,
-     "entrada": 0.91429875,
-     "monto": 286.156191120293,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -20214,6 +20429,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 266.71294012804356,
+     "pnl": 26.539330491025794,
+     "motivo": "resolucion",
+     "t_abre": 1797622956,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869114",
+     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 286.9195598069142,
+     "pnl": 26.894234433660017,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869126",
+     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 286.156191120293,
+     "pnl": 26.8226805234591,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -20636,10 +20890,14 @@
     [
      1797629633,
      2187.75
+    ],
+    [
+     1797633134,
+     2271.95
     ]
    ],
    "muerto": null,
-   "n_entradas": 152,
+   "n_entradas": 154,
    "operados": [
     "7707364",
     "7707371",
@@ -20761,6 +21019,7 @@
     "7868909",
     "7868978",
     "7869017",
+    "7869112",
     "7869114",
     "7869126",
     "7870348",
@@ -20792,11 +21051,12 @@
     "7899166",
     "7902818",
     "7902827",
-    "7905642"
+    "7905642",
+    "7907466"
    ]
   },
   "azar5": {
-   "efectivo": 1753.2272145599366,
+   "efectivo": 2112.9795531166387,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -20809,26 +21069,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7869133": {
+    "7869132": {
      "lado": "NO",
-     "acciones": 337.46872547877445,
+     "acciones": 344.5015641465043,
      "entrada": 0.938255,
-     "monto": 316.6317190240875,
-     "t_abre": 1797629633,
+     "monto": 323.23031506827834,
+     "t_abre": 1797633134,
      "event_id": "1573052",
      "ultimo": 0.9299999999999999,
-     "pregunta": "Aleksandar Pavlovic: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7869134": {
-     "lado": "NO",
-     "acciones": 345.5139281462063,
-     "entrada": 0.91429875,
-     "monto": 315.90295261166625,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Lennart Karl: 1+ goals + assists",
+     "pregunta": "Aleksandar Pavlovic: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -22873,6 +23122,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869133",
+     "pregunta": "Aleksandar Pavlovic: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.938255,
+     "salida": 1.0,
+     "monto": 316.6317190240875,
+     "pnl": 20.837006454686957,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869134",
+     "pregunta": "Lennart Karl: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 315.90295261166625,
+     "pnl": 29.610975534540046,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -23295,10 +23570,14 @@
     [
      1797629633,
      2414.73
+    ],
+    [
+     1797633134,
+     2468.34
     ]
    ],
    "muerto": null,
-   "n_entradas": 160,
+   "n_entradas": 161,
    "operados": [
     "7552648",
     "7707364",
@@ -23425,6 +23704,7 @@
     "7868594",
     "7868880",
     "7869017",
+    "7869132",
     "7869133",
     "7869134",
     "7870348",
@@ -23463,7 +23743,7 @@
    ]
   },
   "azar6": {
-   "efectivo": 1539.2649516741549,
+   "efectivo": 1934.51255366294,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -23476,28 +23756,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 372.1862828437977,
-     "entrada": 0.9095,
-     "monto": 338.503424246434,
-     "t_abre": 1797626001,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7869130": {
-     "lado": "NO",
-     "acciones": 369.72701272026484,
-     "entrada": 0.91429875,
-     "monto": 338.0409455713723,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "7869131": {
      "lado": "NO",
      "acciones": 359.32829030210195,
@@ -23507,6 +23765,17 @@
      "event_id": "1573052",
      "ultimo": 0.9299999999999999,
      "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7869132": {
+     "lado": "NO",
+     "acciones": 369.47918590924365,
+     "entrada": 0.938255,
+     "monto": 346.6656935752774,
+     "t_abre": 1797633134,
+     "event_id": "1573052",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -25590,6 +25859,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 338.503424246434,
+     "pnl": 33.68285859736369,
+     "motivo": "resolucion",
+     "t_abre": 1797626001,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869130",
+     "pregunta": "Michael Olise: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 338.0409455713723,
+     "pnl": 31.686067148892562,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -26012,10 +26307,14 @@
     [
      1797629633,
      2578.01
+    ],
+    [
+     1797633134,
+     2647.3
     ]
    ],
    "muerto": null,
-   "n_entradas": 164,
+   "n_entradas": 165,
    "operados": [
     "7707364",
     "7733544",
@@ -26147,6 +26446,7 @@
     "7869019",
     "7869130",
     "7869131",
+    "7869132",
     "7870369",
     "7870404",
     "7872276",
@@ -26184,7 +26484,7 @@
    ]
   },
   "azar7": {
-   "efectivo": 1640.7361102074922,
+   "efectivo": 1681.3110654262214,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -26197,26 +26497,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7869137": {
+    "7869112": {
      "lado": "NO",
-     "acciones": 325.5398653999888,
-     "entrada": 0.91429875,
-     "monto": 297.640692010378,
-     "t_abre": 1797629633,
+     "acciones": 306.30933032986286,
+     "entrada": 0.995495,
+     "monto": 304.9294067967268,
+     "t_abre": 1797633134,
      "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: 1+ goals + assists",
+     "ultimo": 0.99,
+     "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869138": {
+    "7907448": {
      "lado": "NO",
-     "acciones": 324.6737448062567,
+     "acciones": 333.2709884934104,
      "entrada": 0.91429875,
-     "monto": 296.84879903417954,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 304.70924819078954,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: 2+ goals + assists",
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -28183,6 +28483,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869137",
+     "pregunta": "Niclas Füllkrug: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 297.640692010378,
+     "pnl": 27.89917338961078,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869138",
+     "pregunta": "Niclas Füllkrug: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 296.84879903417954,
+     "pnl": 27.82494577207717,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -28605,10 +28931,14 @@
     [
      1797629633,
      2269.49
+    ],
+    [
+     1797633134,
+     2326.48
     ]
    ],
    "muerto": null,
-   "n_entradas": 154,
+   "n_entradas": 156,
    "operados": [
     "7493018",
     "7552648",
@@ -28727,6 +29057,7 @@
     "7868880",
     "7868909",
     "7868989",
+    "7869112",
     "7869137",
     "7869138",
     "7870348",
@@ -28763,11 +29094,12 @@
     "7902830",
     "7902834",
     "7905642",
-    "7905685"
+    "7905685",
+    "7907448"
    ]
   },
   "azar8": {
-   "efectivo": 1674.2033721343257,
+   "efectivo": 2004.722817124707,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -28800,17 +29132,6 @@
      "event_id": "1573052",
      "ultimo": 0.99,
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7869126": {
-     "lado": "NO",
-     "acciones": 330.51944499038143,
-     "entrada": 0.91429875,
-     "monto": 302.1935154053995,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -30816,6 +31137,19 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869126",
+     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 302.1935154053995,
+     "pnl": 28.325929584981907,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -31238,6 +31572,10 @@
     [
      1797629633,
      2308.95
+    ],
+    [
+     1797633134,
+     2340.34
     ]
    ],
    "muerto": null,
@@ -31404,7 +31742,7 @@
    ]
   },
   "azar9": {
-   "efectivo": 1226.1915750133592,
+   "efectivo": 1542.2679083350054,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -31415,17 +31753,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 298.14114627409407,
-     "entrada": 0.9095,
-     "monto": 271.1593725362886,
-     "t_abre": 1797626001,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
      "categoria": "deportes"
     },
     "7869112": {
@@ -31439,15 +31766,15 @@
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869128": {
+    "7869131": {
      "lado": "NO",
-     "acciones": 295.74346889256685,
-     "entrada": 0.91429875,
-     "monto": 270.3978839291378,
-     "t_abre": 1797629633,
+     "acciones": 296.0903825132984,
+     "entrada": 0.938255,
+     "monto": 277.80828184501473,
+     "t_abre": 1797633134,
      "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -33336,6 +33663,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 271.1593725362886,
+     "pnl": 26.981773737805497,
+     "motivo": "resolucion",
+     "t_abre": 1797626001,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 270.3978839291378,
+     "pnl": 25.345584963429076,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -33758,10 +34111,14 @@
     [
      1797629633,
      2066.01
+    ],
+    [
+     1797633134,
+     2121.47
     ]
    ],
    "muerto": null,
-   "n_entradas": 149,
+   "n_entradas": 150,
    "operados": [
     "7611715",
     "7707364",
@@ -33875,6 +34232,7 @@
     "7868909",
     "7869112",
     "7869128",
+    "7869131",
     "7870354",
     "7870404",
     "7872270",
@@ -33915,7 +34273,7 @@
    ]
   },
   "azar10": {
-   "efectivo": 1661.2187355856495,
+   "efectivo": 2089.4704816058106,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -33928,37 +34286,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7820577": {
+    "7869131": {
      "lado": "NO",
-     "acciones": 388.86076398574335,
-     "entrada": 0.9095,
-     "monto": 353.66886484503357,
-     "t_abre": 1797622956,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "acciones": 401.09221142985456,
+     "entrada": 0.938255,
+     "monto": 376.32677283511816,
+     "t_abre": 1797633134,
+     "event_id": "1573052",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7869114": {
+    "7907466": {
      "lado": "NO",
-     "acciones": 396.3329585699311,
+     "acciones": 411.1278637485372,
      "entrada": 0.91429875,
-     "monto": 362.36672860428985,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 375.8936919154579,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7869128": {
-     "lado": "NO",
-     "acciones": 395.27848821506285,
-     "entrada": 0.91429875,
-     "monto": 361.4026276769217,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -36133,6 +36480,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 353.66886484503357,
+     "pnl": 35.19189914070978,
+     "motivo": "resolucion",
+     "t_abre": 1797622956,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869114",
+     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 362.36672860428985,
+     "pnl": 33.966229965641276,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 361.4026276769217,
+     "pnl": 33.875860538141126,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -36555,10 +36941,14 @@
     [
      1797629633,
      2763.03
+    ],
+    [
+     1797633134,
+     2869.98
     ]
    ],
    "muerto": null,
-   "n_entradas": 171,
+   "n_entradas": 173,
    "operados": [
     "7493018",
     "7707364",
@@ -36688,6 +37078,7 @@
     "7869017",
     "7869114",
     "7869128",
+    "7869131",
     "7870346",
     "7870354",
     "7872277",
@@ -36730,11 +37121,12 @@
     "7902825",
     "7902830",
     "7905642",
-    "7905722"
+    "7905722",
+    "7907466"
    ]
   },
   "azar11": {
-   "efectivo": 1434.5085273540237,
+   "efectivo": 1472.1493176802649,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -36745,17 +37137,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 348.3539851323764,
-     "entrada": 0.9095,
-     "monto": 316.8279494778963,
-     "t_abre": 1797626001,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
      "categoria": "deportes"
     },
     "7869112": {
@@ -36769,15 +37150,37 @@
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869128": {
+    "7869131": {
      "lado": "NO",
-     "acciones": 345.55249167414416,
-     "entrada": 0.91429875,
-     "monto": 315.9382111970554,
-     "t_abre": 1797629633,
+     "acciones": 345.95783237866874,
+     "entrada": 0.938255,
+     "monto": 324.5966660184478,
+     "t_abre": 1797633134,
      "event_id": "1573052",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7869132": {
+     "lado": "NO",
+     "acciones": 7.94504958224854,
+     "entrada": 0.938255,
+     "monto": 7.454482495792604,
+     "t_abre": 1797633134,
+     "event_id": "1573052",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7907466": {
+     "lado": "NO",
+     "acciones": 354.6045950145278,
+     "entrada": 0.91429875,
+     "monto": 324.214537966039,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -38718,6 +39121,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 316.8279494778963,
+     "pnl": 31.526035654480097,
+     "motivo": "resolucion",
+     "t_abre": 1797626001,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 315.9382111970554,
+     "pnl": 29.614280477088755,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -39140,10 +39569,14 @@
     [
      1797629633,
      2413.96
+    ],
+    [
+     1797633134,
+     2475.41
     ]
    ],
    "muerto": null,
-   "n_entradas": 153,
+   "n_entradas": 156,
    "operados": [
     "7707371",
     "7707424",
@@ -39267,6 +39700,8 @@
     "7868989",
     "7869112",
     "7869128",
+    "7869131",
+    "7869132",
     "7870340",
     "7870348",
     "7872288",
@@ -39297,11 +39732,12 @@
     "7902821",
     "7902830",
     "7905642",
-    "7905685"
+    "7905685",
+    "7907466"
    ]
   },
   "azar12": {
-   "efectivo": 1842.7033393710476,
+   "efectivo": 2222.439028648304,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -39314,26 +39750,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7869128": {
+    "7869112": {
      "lado": "NO",
-     "acciones": 365.65186822691663,
-     "entrada": 0.91429875,
-     "monto": 334.3150460550346,
-     "t_abre": 1797629633,
+     "acciones": 342.8283817122521,
+     "entrada": 0.995495,
+     "monto": 341.2839398526384,
+     "t_abre": 1797633134,
      "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7869133": {
-     "lado": "NO",
-     "acciones": 355.36776090297803,
-     "entrada": 0.938255,
-     "monto": 333.4255785060236,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.9299999999999999,
-     "pregunta": "Aleksandar Pavlovic: 3+ goals + assists",
+     "ultimo": 0.99,
+     "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -41378,6 +41803,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 334.3150460550346,
+     "pnl": 31.336822171882034,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869133",
+     "pregunta": "Aleksandar Pavlovic: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.938255,
+     "salida": 1.0,
+     "monto": 333.4255785060236,
+     "pnl": 21.942182396954422,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -41800,10 +42251,14 @@
     [
      1797629633,
      2549.59
+    ],
+    [
+     1797633134,
+     2607.32
     ]
    ],
    "muerto": null,
-   "n_entradas": 160,
+   "n_entradas": 161,
    "operados": [
     "7707371",
     "7707424",
@@ -41926,6 +42381,7 @@
     "7868909",
     "7868975",
     "7868987",
+    "7869112",
     "7869128",
     "7869133",
     "7870346",
@@ -41968,7 +42424,7 @@
    ]
   },
   "azar13": {
-   "efectivo": 1409.8227857534225,
+   "efectivo": 2430.50189581398,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -41979,39 +42435,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 342.03439250036564,
-     "entrada": 0.9095,
-     "monto": 311.08027997908255,
-     "t_abre": 1797626001,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7869114": {
-     "lado": "NO",
-     "acciones": 339.7743549829435,
-     "entrada": 0.91429875,
-     "monto": 310.65526804296155,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7869128": {
-     "lado": "NO",
-     "acciones": 338.8703625772481,
-     "entrada": 0.91429875,
-     "monto": 309.82874891642473,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -44030,6 +44453,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 311.08027997908255,
+     "pnl": 30.954112521283093,
+     "motivo": "resolucion",
+     "t_abre": 1797626001,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869114",
+     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 310.65526804296155,
+     "pnl": 29.11908693998197,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 309.82874891642473,
+     "pnl": 29.041613660823373,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -44452,6 +44914,10 @@
     [
      1797629633,
      2368.73
+    ],
+    [
+     1797633134,
+     2467.4
     ]
    ],
    "muerto": null,
@@ -44619,7 +45085,7 @@
    ]
   },
   "azar14": {
-   "efectivo": 1424.740529289036,
+   "efectivo": 1780.1526806477714,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -44630,17 +45096,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 334.64398292889985,
-     "entrada": 0.9095,
-     "monto": 304.3587024738344,
-     "t_abre": 1797622956,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
      "categoria": "deportes"
     },
     "7869112": {
@@ -44654,15 +45109,15 @@
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869128": {
+    "7907466": {
      "lado": "NO",
-     "acciones": 340.5818588629076,
+     "acciones": 349.7912366533063,
      "entrada": 0.91429875,
-     "monto": 311.39356783103284,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 319.81369043307217,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -46629,6 +47084,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 304.3587024738344,
+     "pnl": 30.285280455065447,
+     "motivo": "resolucion",
+     "t_abre": 1797622956,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 311.39356783103284,
+     "pnl": 29.18829103187477,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -47051,10 +47532,14 @@
     [
      1797629633,
      2379.24
+    ],
+    [
+     1797633134,
+     2441.81
     ]
    ],
    "muerto": null,
-   "n_entradas": 155,
+   "n_entradas": 156,
    "operados": [
     "7707364",
     "7707371",
@@ -47210,11 +47695,12 @@
     "7902825",
     "7902834",
     "7905688",
-    "7905727"
+    "7905727",
+    "7907466"
    ]
   },
   "azar15": {
-   "efectivo": 1417.9925619969524,
+   "efectivo": 1786.2893511003988,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -47227,37 +47713,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7820577": {
+    "7869131": {
      "lado": "NO",
-     "acciones": 334.42051810693596,
-     "entrada": 0.9095,
-     "monto": 304.15546121825827,
-     "t_abre": 1797622956,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "acciones": 344.939571121005,
+     "entrada": 0.938255,
+     "monto": 323.6412773021385,
+     "t_abre": 1797633134,
+     "event_id": "1573052",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7869128": {
+    "7907448": {
      "lado": "NO",
-     "acciones": 340.84661046613195,
+     "acciones": 353.57023885295945,
      "entrada": 0.91429875,
-     "monto": 311.6356298909214,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 323.2688274204623,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7869130": {
-     "lado": "NO",
-     "acciones": 339.9397652529791,
-     "entrada": 0.91429875,
-     "monto": 310.8065024460922,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 3+ goals + assists",
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -49211,6 +49686,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 304.15546121825827,
+     "pnl": 30.26505688867769,
+     "motivo": "resolucion",
+     "t_abre": 1797622956,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 311.6356298909214,
+     "pnl": 29.210980575210556,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869130",
+     "pregunta": "Michael Olise: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 310.8065024460922,
+     "pnl": 29.133262806886876,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -49633,10 +50147,14 @@
     [
      1797629633,
      2376.2
+    ],
+    [
+     1797633134,
+     2468.19
     ]
    ],
    "muerto": null,
-   "n_entradas": 154,
+   "n_entradas": 156,
    "operados": [
     "7493018",
     "7707364",
@@ -49759,6 +50277,7 @@
     "7869017",
     "7869128",
     "7869130",
+    "7869131",
     "7870367",
     "7870404",
     "7872259",
@@ -49791,11 +50310,12 @@
     "7902821",
     "7902825",
     "7905642",
-    "7905685"
+    "7905685",
+    "7907448"
    ]
   },
   "azar16": {
-   "efectivo": 1410.6987795060559,
+   "efectivo": 2107.927217376529,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -49808,37 +50328,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7820577": {
+    "7907448": {
      "lado": "NO",
-     "acciones": 341.684403418523,
-     "entrada": 0.9095,
-     "monto": 310.7619649091467,
-     "t_abre": 1797629633,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7869126": {
-     "lado": "NO",
-     "acciones": 339.426678500281,
+     "acciones": 352.62681389366657,
      "entrada": 0.91429875,
-     "monto": 310.33738786945884,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 322.406255159462,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7869127": {
-     "lado": "NO",
-     "acciones": 338.52361111113083,
-     "entrada": 0.91429875,
-     "monto": 309.51171448439305,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 3+ goals + assists",
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -51714,6 +52212,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 310.7619649091467,
+     "pnl": 30.92243850937632,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869126",
+     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 310.33738786945884,
+     "pnl": 29.089290630822177,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869127",
+     "pregunta": "Luis Díaz: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 309.51171448439305,
+     "pnl": 29.01189662673778,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -52136,10 +52673,14 @@
     [
      1797629633,
      2366.31
+    ],
+    [
+     1797633134,
+     2461.6
     ]
    ],
    "muerto": null,
-   "n_entradas": 148,
+   "n_entradas": 149,
    "operados": [
     "7611715",
     "7707371",
@@ -52288,11 +52829,12 @@
     "7899167",
     "7902821",
     "7902834",
-    "7905642"
+    "7905642",
+    "7907448"
    ]
   },
   "azar17": {
-   "efectivo": 1859.4656432579459,
+   "efectivo": 1886.5213428930242,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -52327,15 +52869,15 @@
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869114": {
+    "7869131": {
      "lado": "NO",
-     "acciones": 366.4571978570358,
-     "entrada": 0.91429875,
-     "monto": 335.05135792919054,
-     "t_abre": 1797629633,
+     "acciones": 361.7369459496164,
+     "entrada": 0.938255,
+     "monto": 339.40149822195735,
+     "t_abre": 1797633134,
      "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -54445,6 +54987,19 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869114",
+     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 335.05135792919054,
+     "pnl": 31.40583992784525,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -54867,10 +55422,14 @@
     [
      1797629633,
      2560.0
+    ],
+    [
+     1797633134,
+     2591.83
     ]
    ],
    "muerto": null,
-   "n_entradas": 166,
+   "n_entradas": 167,
    "operados": [
     "7611715",
     "7733542",
@@ -55003,6 +55562,7 @@
     "7868989",
     "7869112",
     "7869114",
+    "7869131",
     "7870348",
     "7870356",
     "7872270",
@@ -55041,7 +55601,7 @@
    ]
   },
   "azar18": {
-   "efectivo": 1547.249519539767,
+   "efectivo": 1958.361906610538,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -55054,37 +55614,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7820577": {
+    "7869112": {
      "lado": "NO",
-     "acciones": 374.3013082324187,
-     "entrada": 0.9095,
-     "monto": 340.4270398373848,
-     "t_abre": 1797629633,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "acciones": 354.78117339489864,
+     "entrada": 0.995495,
+     "monto": 353.1828842087546,
+     "t_abre": 1797633134,
+     "event_id": "1573052",
+     "ultimo": 0.99,
+     "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869114": {
+    "7869132": {
      "lado": "NO",
-     "acciones": 371.8280627987025,
-     "entrada": 0.91429875,
-     "monto": 339.96193303177523,
-     "t_abre": 1797629633,
+     "acciones": 375.8817049845179,
+     "entrada": 0.938255,
+     "monto": 352.67288911024883,
+     "t_abre": 1797633134,
      "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7869128": {
-     "lado": "NO",
-     "acciones": 370.8387893586533,
-     "entrada": 0.91429875,
-     "monto": 339.05744156213,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -57090,6 +57639,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 340.4270398373848,
+     "pnl": 33.87426839503388,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869114",
+     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 339.96193303177523,
+     "pnl": 31.86612976692726,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 339.05744156213,
+     "pnl": 31.781347796523278,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -57512,10 +58100,14 @@
     [
      1797629633,
      2592.19
+    ],
+    [
+     1797633134,
+     2695.12
     ]
    ],
    "muerto": null,
-   "n_entradas": 158,
+   "n_entradas": 160,
    "operados": [
     "7552648",
     "7707371",
@@ -57639,8 +58231,10 @@
     "7868972",
     "7868978",
     "7868995",
+    "7869112",
     "7869114",
     "7869128",
+    "7869132",
     "7870374",
     "7870781",
     "7872281",
@@ -57678,7 +58272,7 @@
    ]
   },
   "azar19": {
-   "efectivo": 1506.3478669474844,
+   "efectivo": 1892.8818099416467,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -57689,17 +58283,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 364.6007647173392,
-     "entrada": 0.9095,
-     "monto": 331.60439551042,
-     "t_abre": 1797629633,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
      "categoria": "deportes"
     },
     "7869112": {
@@ -57713,15 +58296,15 @@
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869126": {
+    "7907448": {
      "lado": "NO",
-     "acciones": 361.6686132254193,
+     "acciones": 371.5803340522957,
      "entrada": 0.91429875,
-     "monto": 330.67316098623434,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 339.73543494859643,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -59688,6 +60271,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 331.60439551042,
+     "pnl": 32.99636920691921,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869126",
+     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 330.67316098623434,
+     "pnl": 30.995452239184942,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -60110,10 +60719,14 @@
     [
      1797629633,
      2526.55
+    ],
+    [
+     1797633134,
+     2593.91
     ]
    ],
    "muerto": null,
-   "n_entradas": 155,
+   "n_entradas": 156,
    "operados": [
     "7493018",
     "7611715",
@@ -60269,11 +60882,12 @@
     "7902818",
     "7902823",
     "7905688",
-    "7905716"
+    "7905716",
+    "7907448"
    ]
   },
   "azar20": {
-   "efectivo": 1359.579839254194,
+   "efectivo": 1698.0148417330333,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -60297,37 +60911,26 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7820577": {
+    "7869112": {
      "lado": "NO",
-     "acciones": 306.10413980766845,
-     "entrada": 0.9095,
-     "monto": 278.40171515507444,
-     "t_abre": 1797622956,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "acciones": 308.5247700812817,
+     "entrada": 0.995495,
+     "monto": 307.13486599206556,
+     "t_abre": 1797633134,
+     "event_id": "1573052",
+     "ultimo": 0.99,
+     "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869126": {
+    "7907466": {
      "lado": "NO",
-     "acciones": 323.6199280914825,
+     "acciones": 335.68143350044915,
      "entrada": 0.91429875,
-     "monto": 295.88529572913234,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 306.9131150476688,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7869130": {
-     "lado": "NO",
-     "acciones": 322.75891561942274,
-     "entrada": 0.91429875,
-     "monto": 295.0980731021937,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 3+ goals + assists",
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -62281,6 +62884,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 278.40171515507444,
+     "pnl": 27.702424652594004,
+     "motivo": "resolucion",
+     "t_abre": 1797622956,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869126",
+     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 295.88529572913234,
+     "pnl": 27.73463236235017,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869130",
+     "pregunta": "Michael Olise: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 295.0980731021937,
+     "pnl": 27.660842517229014,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -62703,10 +63345,14 @@
     [
      1797629633,
      2256.11
+    ],
+    [
+     1797633134,
+     2343.31
     ]
    ],
    "muerto": null,
-   "n_entradas": 155,
+   "n_entradas": 157,
    "operados": [
     "7611715",
     "7707364",
@@ -62827,6 +63473,7 @@
     "7868891",
     "7868895",
     "7868987",
+    "7869112",
     "7869126",
     "7869130",
     "7870367",
@@ -62862,11 +63509,12 @@
     "7899171",
     "7902818",
     "7902827",
-    "7905642"
+    "7905642",
+    "7907466"
    ]
   },
   "azar21": {
-   "efectivo": 1322.4021645938365,
+   "efectivo": 1963.278645631912,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -62890,37 +63538,15 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7820577": {
+    "7869131": {
      "lado": "NO",
-     "acciones": 311.4082623548143,
-     "entrada": 0.9095,
-     "monto": 283.22581461170364,
-     "t_abre": 1797622956,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7869126": {
-     "lado": "NO",
-     "acciones": 317.15929346703825,
-     "entrada": 0.91429875,
-     "monto": 289.9783455677963,
-     "t_abre": 1797629633,
+     "acciones": 320.5132701081929,
+     "entrada": 0.938255,
+     "monto": 300.72317824536253,
+     "t_abre": 1797633134,
      "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7906929": {
-     "lado": "NO",
-     "acciones": 313.03210346158573,
-     "entrada": 0.92388875,
-     "monto": 289.20683877699514,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.915,
-     "pregunta": "Kim Minjae: Anytime Goalscorer",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -64900,6 +65526,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 283.22581461170364,
+     "pnl": 28.182447743110686,
+     "motivo": "resolucion",
+     "t_abre": 1797622956,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869126",
+     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 289.9783455677963,
+     "pnl": 27.18094789924197,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7906929",
+     "pregunta": "Kim Minjae: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.92388875,
+     "salida": 1.0,
+     "monto": 289.20683877699514,
+     "pnl": 23.825264684590593,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -65322,10 +65987,14 @@
     [
      1797629633,
      2211.23
+    ],
+    [
+     1797633134,
+     2296.46
     ]
    ],
    "muerto": null,
-   "n_entradas": 157,
+   "n_entradas": 158,
    "operados": [
     "7733542",
     "7733544",
@@ -65449,6 +66118,7 @@
     "7868987",
     "7869017",
     "7869126",
+    "7869131",
     "7870348",
     "7870354",
     "7872281",
@@ -65487,7 +66157,7 @@
    ]
   },
   "azar22": {
-   "efectivo": 1591.031778062543,
+   "efectivo": 1324.0968187617807,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -65511,17 +66181,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7869126": {
-     "lado": "NO",
-     "acciones": 314.8358860305774,
-     "entrada": 0.91429875,
-     "monto": 287.8540570528994,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7869131": {
      "lado": "NO",
      "acciones": 305.9809988476778,
@@ -65531,6 +66190,28 @@
      "event_id": "1573052",
      "ultimo": 0.9299999999999999,
      "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7869132": {
+     "lado": "NO",
+     "acciones": 310.20660276337446,
+     "entrada": 0.938255,
+     "monto": 291.0528960757499,
+     "t_abre": 1797633134,
+     "event_id": "1573052",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7907448": {
+     "lado": "NO",
+     "acciones": 317.9682234669901,
+     "entrada": 0.91429875,
+     "monto": 290.7179492555897,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
+     "ultimo": 0.905,
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -67458,6 +68139,19 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869126",
+     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 287.8540570528994,
+     "pnl": 26.981828977677992,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -67880,10 +68574,14 @@
     [
      1797629633,
      2195.27
+    ],
+    [
+     1797633134,
+     2219.66
     ]
    ],
    "muerto": null,
-   "n_entradas": 152,
+   "n_entradas": 154,
    "operados": [
     "7552648",
     "7707364",
@@ -68004,6 +68702,7 @@
     "7869017",
     "7869126",
     "7869131",
+    "7869132",
     "7870340",
     "7870369",
     "7872270",
@@ -68036,11 +68735,12 @@
     "7902840",
     "7902855",
     "7905716",
-    "7905721"
+    "7905721",
+    "7907448"
    ]
   },
   "azar23": {
-   "efectivo": 1727.7624123478115,
+   "efectivo": 1449.3919409513828,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -68064,26 +68764,37 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7869134": {
+    "7869131": {
      "lado": "NO",
-     "acciones": 341.81999642597344,
-     "entrada": 0.91429875,
-     "monto": 312.525595457272,
-     "t_abre": 1797629633,
+     "acciones": 340.7559340741927,
+     "entrada": 0.938255,
+     "monto": 319.71595892478166,
+     "t_abre": 1797633134,
      "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Lennart Karl: 1+ goals + assists",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7906929": {
+    "7907448": {
      "lado": "NO",
-     "acciones": 337.3718969946393,
-     "entrada": 0.92388875,
-     "monto": 311.69410019950607,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.915,
-     "pregunta": "Kim Minjae: Anytime Goalscorer",
+     "acciones": 349.281923815319,
+     "entrada": 0.91429875,
+     "monto": 319.34802634194136,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
+     "ultimo": 0.905,
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7907466": {
+     "lado": "NO",
+     "acciones": 348.3526358865945,
+     "entrada": 0.91429875,
+     "monto": 318.49837955031853,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
+     "ultimo": 0.905,
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -70128,6 +70839,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869134",
+     "pregunta": "Lennart Karl: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 312.525595457272,
+     "pnl": 29.29440096870144,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7906929",
+     "pregunta": "Kim Minjae: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.92388875,
+     "salida": 1.0,
+     "monto": 311.69410019950607,
+     "pnl": 25.677796795133247,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -70550,10 +71287,14 @@
     [
      1797629633,
      2383.16
+    ],
+    [
+     1797633134,
+     2435.01
     ]
    ],
    "muerto": null,
-   "n_entradas": 161,
+   "n_entradas": 164,
    "operados": [
     "7707364",
     "7707424",
@@ -70680,6 +71421,7 @@
     "7868992",
     "7869017",
     "7869019",
+    "7869131",
     "7869134",
     "7870354",
     "7870781",
@@ -70715,11 +71457,13 @@
     "7902827",
     "7902846",
     "7905716",
-    "7906929"
+    "7906929",
+    "7907448",
+    "7907466"
    ]
   },
   "azar24": {
-   "efectivo": 1566.6050258023333,
+   "efectivo": 1968.0191423739548,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -70730,17 +71474,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 378.6365894199328,
-     "entrada": 0.9095,
-     "monto": 344.36997807742887,
-     "t_abre": 1797626001,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
      "categoria": "deportes"
     },
     "7869112": {
@@ -70754,15 +71487,15 @@
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869114": {
+    "7907448": {
      "lado": "NO",
-     "acciones": 375.5915605884002,
+     "acciones": 385.8848471976056,
      "entrada": 0.91429875,
-     "monto": 343.40289435652363,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 352.81403343671184,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -72807,6 +73540,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 344.36997807742887,
+     "pnl": 34.26661134250395,
+     "motivo": "resolucion",
+     "t_abre": 1797626001,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869114",
+     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 343.40289435652363,
+     "pnl": 32.188666231876596,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -73229,10 +73988,14 @@
     [
      1797629633,
      2623.81
+    ],
+    [
+     1797633134,
+     2693.77
     ]
    ],
    "muerto": null,
-   "n_entradas": 161,
+   "n_entradas": 162,
    "operados": [
     "7707371",
     "7733542",
@@ -73394,11 +74157,12 @@
     "7902821",
     "7902823",
     "7902825",
-    "7905642"
+    "7905642",
+    "7907448"
    ]
   },
   "azar25": {
-   "efectivo": 1539.649729986676,
+   "efectivo": 1578.4392717136145,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -73409,17 +74173,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 360.91041890684915,
-     "entrada": 0.9095,
-     "monto": 328.2480259957793,
-     "t_abre": 1797622956,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
      "categoria": "deportes"
     },
     "7869112": {
@@ -73433,15 +74186,26 @@
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869127": {
+    "7869132": {
      "lado": "NO",
-     "acciones": 367.3143627997084,
-     "entrada": 0.91429875,
-     "monto": 335.83506276481995,
-     "t_abre": 1797629633,
+     "acciones": 367.6144401798345,
+     "entrada": 0.938255,
+     "monto": 344.9160865709306,
+     "t_abre": 1797633134,
      "event_id": "1573052",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7907448": {
+     "lado": "NO",
+     "acciones": 376.8124515194718,
+     "entrada": 0.91429875,
+     "monto": 344.5191534086887,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 3+ goals + assists",
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -75525,6 +76289,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 328.2480259957793,
+     "pnl": 32.662392911069844,
+     "motivo": "resolucion",
+     "t_abre": 1797622956,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869127",
+     "pregunta": "Luis Díaz: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 335.83506276481995,
+     "pnl": 31.479300034888468,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -75947,10 +76737,14 @@
     [
      1797629633,
      2565.99
+    ],
+    [
+     1797633134,
+     2630.43
     ]
    ],
    "muerto": null,
-   "n_entradas": 164,
+   "n_entradas": 166,
    "operados": [
     "7707364",
     "7707371",
@@ -76081,6 +76875,7 @@
     "7868883",
     "7869112",
     "7869127",
+    "7869132",
     "7870367",
     "7870374",
     "7872281",
@@ -76115,11 +76910,12 @@
     "7902823",
     "7902834",
     "7905721",
-    "7905727"
+    "7905727",
+    "7907448"
    ]
   },
   "azar26": {
-   "efectivo": 1364.7934739025843,
+   "efectivo": 2339.263194452229,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -76141,39 +76937,6 @@
      "event_id": "1493464",
      "ultimo": 0.0004999999999999449,
      "pregunta": "Spread: Oregon Ducks (-15.5)",
-     "categoria": "deportes"
-    },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 322.2791336019379,
-     "entrada": 0.9095,
-     "monto": 293.11287201096246,
-     "t_abre": 1797622956,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7869138": {
-     "lado": "NO",
-     "acciones": 328.2309259858327,
-     "entrada": 0.91429875,
-     "monto": 300.10112534018936,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7906929": {
-     "lado": "NO",
-     "acciones": 323.9596609618742,
-     "entrada": 0.92388875,
-     "monto": 299.30268621648975,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.915,
-     "pregunta": "Kim Minjae: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -78166,6 +78929,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 293.11287201096246,
+     "pnl": 29.16626159097541,
+     "motivo": "resolucion",
+     "t_abre": 1797622956,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869138",
+     "pregunta": "Niclas Füllkrug: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 300.10112534018936,
+     "pnl": 28.129800645643343,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7906929",
+     "pregunta": "Kim Minjae: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.92388875,
+     "salida": 1.0,
+     "monto": 299.30268621648975,
+     "pnl": 24.656974745384446,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -78588,6 +79390,10 @@
     [
      1797629633,
      2288.42
+    ],
+    [
+     1797633134,
+     2379.37
     ]
    ],
    "muerto": null,
@@ -78754,7 +79560,7 @@
    ]
   },
   "azar27": {
-   "efectivo": 1620.5427111699992,
+   "efectivo": 1347.9424526677176,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -78789,15 +79595,26 @@
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869129": {
+    "7869131": {
      "lado": "NO",
-     "acciones": 320.2265040877423,
-     "entrada": 0.91429875,
-     "monto": 292.7826924042927,
-     "t_abre": 1797629633,
+     "acciones": 316.1017392432649,
+     "entrada": 0.938255,
+     "monto": 296.5840373536895,
+     "t_abre": 1797633134,
      "event_id": "1573052",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7907466": {
+     "lado": "NO",
+     "acciones": 324.0108610411363,
+     "entrada": 0.91429875,
+     "monto": 296.24272523633465,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Michael Olise: 2+ goals + assists",
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -80777,6 +81594,19 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869129",
+     "pregunta": "Michael Olise: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 292.7826924042927,
+     "pnl": 27.44381168344961,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -81199,10 +82029,14 @@
     [
      1797629633,
      2237.04
+    ],
+    [
+     1797633134,
+     2261.84
     ]
    ],
    "muerto": null,
-   "n_entradas": 156,
+   "n_entradas": 158,
    "operados": [
     "7552648",
     "7611715",
@@ -81327,6 +82161,7 @@
     "7868989",
     "7869112",
     "7869129",
+    "7869131",
     "7870346",
     "7870374",
     "7872259",
@@ -81359,11 +82194,12 @@
     "7902825",
     "7902833",
     "7905685",
-    "7905709"
+    "7905709",
+    "7907466"
    ]
   },
   "azar28": {
-   "efectivo": 1431.9746036032388,
+   "efectivo": 2466.619602407906,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -81374,39 +82210,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 346.71442780748174,
-     "entrada": 0.9095,
-     "monto": 315.3367720909046,
-     "t_abre": 1797626001,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7869129": {
-     "lado": "NO",
-     "acciones": 344.4234663373553,
-     "entrada": 0.91429875,
-     "monto": 314.90594474291106,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7869130": {
-     "lado": "NO",
-     "acciones": 343.5071046598299,
-     "entrada": 0.91429875,
-     "monto": 314.0681164066017,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -83425,6 +84228,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 315.3367720909046,
+     "pnl": 31.377655716577124,
+     "motivo": "resolucion",
+     "t_abre": 1797626001,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869129",
+     "pregunta": "Michael Olise: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 314.90594474291106,
+     "pnl": 29.517521594444247,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869130",
+     "pregunta": "Michael Olise: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 314.0681164066017,
+     "pnl": 29.438988253228217,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -83847,6 +84689,10 @@
     [
      1797629633,
      2401.14
+    ],
+    [
+     1797633134,
+     2501.17
     ]
    ],
    "muerto": null,
@@ -84014,7 +84860,7 @@
    ]
   },
   "azar29": {
-   "efectivo": 1740.9842087618752,
+   "efectivo": 1448.4606721154926,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -84038,15 +84884,26 @@
      "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7906933": {
+    "7869112": {
      "lado": "NO",
-     "acciones": 343.1533438284558,
-     "entrada": 0.91429875,
-     "monto": 313.74467332067735,
-     "t_abre": 1797629633,
+     "acciones": 319.39208245975016,
+     "entrada": 0.995495,
+     "monto": 317.953221128269,
+     "t_abre": 1797633134,
      "event_id": "1573052",
+     "ultimo": 0.99,
+     "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7907448": {
+     "lado": "NO",
+     "acciones": 347.50529774493225,
+     "entrada": 0.91429875,
+     "monto": 317.7236593465694,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Tom Bischof: Anytime Goalscorer",
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -85987,6 +86844,19 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7906933",
+     "pregunta": "Tom Bischof: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 313.74467332067735,
+     "pnl": 29.408670507778425,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -86409,10 +87279,14 @@
     [
      1797629633,
      2398.24
+    ],
+    [
+     1797633134,
+     2425.85
     ]
    ],
    "muerto": null,
-   "n_entradas": 152,
+   "n_entradas": 154,
    "operados": [
     "7552648",
     "7611715",
@@ -86532,6 +87406,7 @@
     "7868945",
     "7868978",
     "7869019",
+    "7869112",
     "7869131",
     "7870346",
     "7871609",
@@ -86565,11 +87440,12 @@
     "7902844",
     "7905726",
     "7905727",
-    "7906933"
+    "7906933",
+    "7907448"
    ]
   },
   "azar30": {
-   "efectivo": 1753.9464076574031,
+   "efectivo": 2099.8620646524478,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -86591,17 +87467,6 @@
      "event_id": "1573052",
      "ultimo": 0.99,
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7869114": {
-     "lado": "NO",
-     "acciones": 345.9156569950444,
-     "entrada": 0.91429875,
-     "monto": 316.27025279599786,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -88555,6 +89420,19 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869114",
+     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 316.27025279599786,
+     "pnl": 29.64540419904654,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -88977,6 +89855,10 @@
     [
      1797629633,
      2416.5
+    ],
+    [
+     1797633134,
+     2449.36
     ]
    ],
    "muerto": null,
@@ -89138,7 +90020,7 @@
    ]
   },
   "azar31": {
-   "efectivo": 1598.1094729699535,
+   "efectivo": 2367.853666212854,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -89151,17 +90033,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 386.4259323283935,
-     "entrada": 0.9095,
-     "monto": 351.4543854526739,
-     "t_abre": 1797629633,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
-     "categoria": "deportes"
-    },
     "7869112": {
      "lado": "NO",
      "acciones": 352.5625066817639,
@@ -89171,17 +90042,6 @@
      "event_id": "1573052",
      "ultimo": 0.99,
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7869126": {
-     "lado": "NO",
-     "acciones": 383.318260914507,
-     "entrada": 0.91429875,
-     "monto": 350.4674068063076,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -91226,6 +92086,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 351.4543854526739,
+     "pnl": 34.97154687571964,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869126",
+     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 350.4674068063076,
+     "pnl": 32.85085410819937,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -91648,6 +92534,10 @@
     [
      1797629633,
      2677.79
+    ],
+    [
+     1797633134,
+     2752.85
     ]
    ],
    "muerto": null,
@@ -91817,7 +92707,7 @@
    ]
   },
   "azar32": {
-   "efectivo": 1459.8156715087584,
+   "efectivo": 2515.5724951707684,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -91839,39 +92729,6 @@
      "event_id": "1493464",
      "ultimo": 0.0004999999999999449,
      "pregunta": "Spread: Oregon Ducks (-15.5)",
-     "categoria": "deportes"
-    },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 353.7891000707624,
-     "entrada": 0.9095,
-     "monto": 321.7711865143584,
-     "t_abre": 1797626001,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7869126": {
-     "lado": "NO",
-     "acciones": 351.4513917673085,
-     "entrada": 0.91429875,
-     "monto": 321.3315681786105,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7869129": {
-     "lado": "NO",
-     "acciones": 350.51633182393914,
-     "entrada": 0.91429875,
-     "monto": 320.4766440412128,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -93890,6 +94747,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 321.7711865143584,
+     "pnl": 32.01791355640398,
+     "motivo": "resolucion",
+     "t_abre": 1797626001,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869126",
+     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 321.3315681786105,
+     "pnl": 30.11982358869801,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869129",
+     "pregunta": "Michael Olise: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 320.4766440412128,
+     "pnl": 30.039687782726332,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -94312,6 +95208,10 @@
     [
      1797629633,
      2450.14
+    ],
+    [
+     1797633134,
+     2552.2
     ]
    ],
    "muerto": null,
@@ -94480,7 +95380,7 @@
    ]
   },
   "azar33": {
-   "efectivo": 1587.949884286008,
+   "efectivo": 1921.2237576547354,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -94504,26 +95404,15 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7869114": {
+    "7869132": {
      "lado": "NO",
-     "acciones": 314.21632037163,
-     "entrada": 0.91429875,
-     "monto": 287.28758894538083,
-     "t_abre": 1797629633,
+     "acciones": 313.69166573053775,
+     "entrada": 0.938255,
+     "monto": 294.3227738300057,
+     "t_abre": 1797633134,
      "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7869127": {
-     "lado": "NO",
-     "acciones": 313.3803268271031,
-     "entrada": 0.91429875,
-     "monto": 286.52324109261184,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 3+ goals + assists",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -96503,6 +97392,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869114",
+     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 287.28758894538083,
+     "pnl": 26.928731426249158,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869127",
+     "pregunta": "Luis Díaz: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 286.52324109261184,
+     "pnl": 26.85708573449125,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -96925,10 +97840,14 @@
     [
      1797629633,
      2190.55
+    ],
+    [
+     1797633134,
+     2247.58
     ]
    ],
    "muerto": null,
-   "n_entradas": 156,
+   "n_entradas": 157,
    "operados": [
     "7707364",
     "7707371",
@@ -97054,6 +97973,7 @@
     "7869017",
     "7869114",
     "7869127",
+    "7869132",
     "7870346",
     "7870348",
     "7872270",
@@ -97089,7 +98009,7 @@
    ]
   },
   "azar34": {
-   "efectivo": 1640.9991339923022,
+   "efectivo": 1967.1876463235724,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -97122,17 +98042,6 @@
      "event_id": "1573052",
      "ultimo": 0.99,
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7869128": {
-     "lado": "NO",
-     "acciones": 326.18851233127015,
-     "entrada": 0.91429875,
-     "monto": 298.2337490888399,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -99164,6 +100073,19 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 298.2337490888399,
+     "pnl": 27.95476324243026,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -99586,6 +100508,10 @@
     [
      1797629633,
      2278.69
+    ],
+    [
+     1797633134,
+     2309.68
     ]
    ],
    "muerto": null,
@@ -99754,7 +100680,7 @@
    ]
   },
   "azar35": {
-   "efectivo": 1863.0441478070215,
+   "efectivo": 1551.3201952346842,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -99767,17 +100693,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7869128": {
-     "lado": "NO",
-     "acciones": 367.49034926309406,
-     "entrada": 0.91429875,
-     "monto": 335.9959669683103,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7869131": {
      "lado": "NO",
      "acciones": 357.1545339132104,
@@ -99787,6 +100702,28 @@
      "event_id": "1573052",
      "ultimo": 0.9299999999999999,
      "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7869112": {
+     "lado": "NO",
+     "acciones": 341.267201880328,
+     "entrada": 0.995495,
+     "monto": 339.7297931358571,
+     "t_abre": 1797633134,
+     "event_id": "1573052",
+     "ultimo": 0.99,
+     "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "7907466": {
+     "lado": "NO",
+     "acciones": 371.30588738043707,
+     "entrada": 0.91429875,
+     "monto": 339.4845086995744,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
+     "ultimo": 0.905,
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -101844,6 +102781,19 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 335.9959669683103,
+     "pnl": 31.494382294783748,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -102266,10 +103216,14 @@
     [
      1797629633,
      2562.41
+    ],
+    [
+     1797633134,
+     2591.99
     ]
    ],
    "muerto": null,
-   "n_entradas": 161,
+   "n_entradas": 163,
    "operados": [
     "7707371",
     "7733542",
@@ -102395,6 +103349,7 @@
     "7868978",
     "7868994",
     "7869017",
+    "7869112",
     "7869128",
     "7869131",
     "7870367",
@@ -102431,11 +103386,12 @@
     "7899181",
     "7902838",
     "7902842",
-    "7905642"
+    "7905642",
+    "7907466"
    ]
   },
   "azar36": {
-   "efectivo": 1606.7871762206862,
+   "efectivo": 1944.126654011013,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -102459,26 +103415,15 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7869126": {
+    "7869131": {
      "lado": "NO",
-     "acciones": 318.0494419077672,
-     "entrada": 0.91429875,
-     "monto": 290.7922071744692,
-     "t_abre": 1797629633,
+     "acciones": 317.518387010312,
+     "entrada": 0.938255,
+     "monto": 297.91321420436026,
+     "t_abre": 1797633134,
      "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7869127": {
-     "lado": "NO",
-     "acciones": 317.20325008691975,
-     "entrada": 0.91429875,
-     "monto": 290.01853505040816,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 3+ goals + assists",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -104458,6 +105403,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869126",
+     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 290.7922071744692,
+     "pnl": 27.25723473329799,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869127",
+     "pregunta": "Luis Díaz: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 290.01853505040816,
+     "pnl": 27.18471503651159,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -104880,10 +105851,14 @@
     [
      1797629633,
      2217.27
+    ],
+    [
+     1797633134,
+     2275.0
     ]
    ],
    "muerto": null,
-   "n_entradas": 156,
+   "n_entradas": 157,
    "operados": [
     "7493018",
     "7552648",
@@ -105008,6 +105983,7 @@
     "7868995",
     "7869126",
     "7869127",
+    "7869131",
     "7870340",
     "7870781",
     "7872270",
@@ -105044,7 +106020,7 @@
    ]
   },
   "azar37": {
-   "efectivo": 1617.2086562825489,
+   "efectivo": 2414.2804140285057,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -105057,37 +106033,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7820577": {
+    "7907466": {
      "lado": "NO",
-     "acciones": 390.613711711191,
-     "entrada": 0.9095,
-     "monto": 355.2631708013282,
-     "t_abre": 1797626001,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7869126": {
-     "lado": "NO",
-     "acciones": 388.0326799125076,
+     "acciones": 403.12307862404873,
      "entrada": 0.91429875,
-     "monto": 354.77779420315585,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 368.5749268821195,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7869128": {
-     "lado": "NO",
-     "acciones": 387.000293004378,
-     "entrada": 0.91429875,
-     "monto": 353.8338841435366,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -107119,6 +108073,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 355.2631708013282,
+     "pnl": 35.35054090986279,
+     "motivo": "resolucion",
+     "t_abre": 1797626001,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869126",
+     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 354.77779420315585,
+     "pnl": 33.254885709351754,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 353.8338841435366,
+     "pnl": 33.16640886084144,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -107541,10 +108534,14 @@
     [
      1797629633,
      2705.16
+    ],
+    [
+     1797633134,
+     2814.1
     ]
    ],
    "muerto": null,
-   "n_entradas": 160,
+   "n_entradas": 161,
    "operados": [
     "7493018",
     "7707364",
@@ -107705,11 +108702,12 @@
     "7902825",
     "7902827",
     "7905716",
-    "7905726"
+    "7905726",
+    "7907466"
    ]
   },
   "azar38": {
-   "efectivo": 1295.1715232370298,
+   "efectivo": 1925.457202086201,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -107733,37 +108731,15 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7820577": {
+    "7907448": {
      "lado": "NO",
-     "acciones": 304.78736686706674,
-     "entrada": 0.9095,
-     "monto": 277.20411016559717,
-     "t_abre": 1797622956,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7869114": {
-     "lado": "NO",
-     "acciones": 310.64404031668334,
+     "acciones": 322.61148710620296,
      "entrada": 0.91429875,
-     "monto": 284.0214577564932,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 294.9632793968425,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7869130": {
-     "lado": "NO",
-     "acciones": 309.8175510622635,
-     "entrada": 0.91429875,
-     "monto": 283.2657996642887,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 3+ goals + assists",
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -109717,6 +110693,45 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 277.20411016559717,
+     "pnl": 27.583256701469566,
+     "motivo": "resolucion",
+     "t_abre": 1797622956,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869114",
+     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 284.0214577564932,
+     "pnl": 26.622582560190153,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869130",
+     "pregunta": "Michael Olise: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 283.2657996642887,
+     "pnl": 26.551751397974783,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -110139,10 +111154,14 @@
     [
      1797629633,
      2165.65
+    ],
+    [
+     1797633134,
+     2252.07
     ]
    ],
    "muerto": null,
-   "n_entradas": 155,
+   "n_entradas": 156,
    "operados": [
     "7707364",
     "7733544",
@@ -110298,11 +111317,12 @@
     "7902823",
     "7902834",
     "7905721",
-    "7905727"
+    "7905727",
+    "7907448"
    ]
   },
   "azar39": {
-   "efectivo": 1470.802048917355,
+   "efectivo": 1849.296501854452,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -110315,28 +111335,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 356.41062161245446,
-     "entrada": 0.9095,
-     "monto": 324.1554603565273,
-     "t_abre": 1797626001,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7869128": {
-     "lado": "NO",
-     "acciones": 354.05559125844997,
-     "entrada": 0.91429875,
-     "monto": 323.7125845181117,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7869131": {
      "lado": "NO",
      "acciones": 344.0976339347291,
@@ -110346,6 +111344,17 @@
      "event_id": "1573052",
      "ultimo": 0.9299999999999999,
      "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7869112": {
+     "lado": "NO",
+     "acciones": 333.4740605767053,
+     "entrada": 0.995495,
+     "monto": 331.9717599338073,
+     "t_abre": 1797633134,
+     "event_id": "1573052",
+     "ultimo": 0.99,
+     "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -112429,6 +113438,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 324.1554603565273,
+     "pnl": 32.255161255927135,
+     "motivo": "resolucion",
+     "t_abre": 1797626001,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 323.7125845181117,
+     "pnl": 30.34300674033824,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -112851,10 +113886,14 @@
     [
      1797629633,
      2468.73
+    ],
+    [
+     1797633134,
+     2536.18
     ]
    ],
    "muerto": null,
-   "n_entradas": 164,
+   "n_entradas": 165,
    "operados": [
     "7733542",
     "7733544",
@@ -112980,6 +114019,7 @@
     "7868988",
     "7869017",
     "7869019",
+    "7869112",
     "7869128",
     "7869131",
     "7870354",
@@ -113023,7 +114063,7 @@
    ]
   },
   "azar40": {
-   "efectivo": 1528.7201227637709,
+   "efectivo": 1909.374115907796,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -113047,17 +114087,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 358.41084188180196,
-     "entrada": 0.9095,
-     "monto": 325.97466069149885,
-     "t_abre": 1797622956,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
-     "categoria": "deportes"
-    },
     "7869112": {
      "lado": "NO",
      "acciones": 335.5028746536884,
@@ -113069,15 +114098,15 @@
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869126": {
+    "7907466": {
      "lado": "NO",
-     "acciones": 364.7704336302352,
+     "acciones": 374.63387363048645,
      "entrada": 0.91429875,
-     "monto": 333.509151505082,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 342.52728236801175,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -115148,6 +116177,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 325.97466069149885,
+     "pnl": 32.4361811903031,
+     "motivo": "resolucion",
+     "t_abre": 1797622956,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869126",
+     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 333.509151505082,
+     "pnl": 31.261282125153173,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -115570,10 +116625,14 @@
     [
      1797629633,
      2548.22
+    ],
+    [
+     1797633134,
+     2615.23
     ]
    ],
    "muerto": null,
-   "n_entradas": 164,
+   "n_entradas": 165,
    "operados": [
     "7493018",
     "7552648",
@@ -115738,11 +116797,12 @@
     "7902821",
     "7902838",
     "7905642",
-    "7905688"
+    "7905688",
+    "7907466"
    ]
   },
   "azar41": {
-   "efectivo": 1608.5553766162418,
+   "efectivo": 1289.3493263768096,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -115753,17 +116813,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 389.1927159516207,
-     "entrada": 0.9095,
-     "monto": 353.970775157999,
-     "t_abre": 1797626001,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
      "categoria": "deportes"
     },
     "7869112": {
@@ -115777,15 +116826,48 @@
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869127": {
+    "7869131": {
      "lado": "NO",
-     "acciones": 386.0627938199252,
-     "entrada": 0.91429875,
-     "monto": 352.97672981106535,
-     "t_abre": 1797629633,
+     "acciones": 386.5156540035678,
+     "entrada": 0.938255,
+     "monto": 362.6502449471175,
+     "t_abre": 1797633134,
      "event_id": "1573052",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7869132": {
+     "lado": "NO",
+     "acciones": 8.876474957249458,
+     "entrada": 0.938255,
+     "monto": 8.32839701101409,
+     "t_abre": 1797633134,
+     "event_id": "1573052",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7907448": {
+     "lado": "NO",
+     "acciones": 396.17610623912975,
+     "entrada": 0.91429875,
+     "monto": 362.22331871430356,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 3+ goals + assists",
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7907466": {
+     "lado": "NO",
+     "acciones": 395.1220532003825,
+     "entrada": 0.91429875,
+     "monto": 361.25959933854324,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
+     "ultimo": 0.905,
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -117908,6 +118990,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 353.970775157999,
+     "pnl": 35.221940793621684,
+     "motivo": "resolucion",
+     "t_abre": 1797626001,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869127",
+     "pregunta": "Luis Díaz: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 352.97672981106535,
+     "pnl": 33.086064008859864,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -118330,10 +119438,14 @@
     [
      1797629633,
      2696.96
+    ],
+    [
+     1797633134,
+     2761.93
     ]
    ],
    "muerto": null,
-   "n_entradas": 167,
+   "n_entradas": 171,
    "operados": [
     "7493018",
     "7707424",
@@ -118465,6 +119577,8 @@
     "7869017",
     "7869112",
     "7869127",
+    "7869131",
+    "7869132",
     "7870348",
     "7870367",
     "7872270",
@@ -118501,11 +119615,13 @@
     "7902830",
     "7902854",
     "7905642",
-    "7905709"
+    "7905709",
+    "7907448",
+    "7907466"
    ]
   },
   "azar42": {
-   "efectivo": 1581.3682414830564,
+   "efectivo": 2343.1238603848083,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -118516,28 +119632,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 382.14033085748713,
-     "entrada": 0.9095,
-     "monto": 347.5566309148845,
-     "t_abre": 1797629633,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7869128": {
-     "lado": "NO",
-     "acciones": 379.6152880442645,
-     "entrada": 0.91429875,
-     "monto": 347.081783339761,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
      "categoria": "deportes"
     },
     "7869132": {
@@ -120567,6 +121661,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 347.5566309148845,
+     "pnl": 34.58369994260261,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 347.081783339761,
+     "pnl": 32.533504704503514,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -120989,6 +122109,10 @@
     [
      1797629633,
      2646.95
+    ],
+    [
+     1797633134,
+     2721.23
     ]
    ],
    "muerto": null,
@@ -121156,7 +122280,7 @@
    ]
   },
   "azar43": {
-   "efectivo": 1535.4251221772172,
+   "efectivo": 1921.7240558545157,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -121167,17 +122291,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 372.26166662009166,
-     "entrada": 0.9095,
-     "monto": 338.5719857909734,
-     "t_abre": 1797626001,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
      "categoria": "deportes"
     },
     "7869131": {
@@ -121191,15 +122304,15 @@
      "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7869133": {
+    "7907448": {
      "lado": "NO",
-     "acciones": 359.5304192417059,
-     "entrada": 0.938255,
-     "monto": 337.33121350562675,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.9299999999999999,
-     "pregunta": "Aleksandar Pavlovic: 3+ goals + assists",
+     "acciones": 377.877747491724,
+     "entrada": 0.91429875,
+     "monto": 345.4931521844989,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
+     "ultimo": 0.905,
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -123192,6 +124305,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 338.5719857909734,
+     "pnl": 33.68968082911829,
+     "motivo": "resolucion",
+     "t_abre": 1797626001,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869133",
+     "pregunta": "Aleksandar Pavlovic: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.938255,
+     "salida": 1.0,
+     "monto": 337.33121350562675,
+     "pnl": 22.199205736079136,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -123614,10 +124753,14 @@
     [
      1797629633,
      2578.99
+    ],
+    [
+     1797633134,
+     2637.87
     ]
    ],
    "muerto": null,
-   "n_entradas": 157,
+   "n_entradas": 158,
    "operados": [
     "7552648",
     "7707424",
@@ -123775,11 +124918,12 @@
     "7899168",
     "7902818",
     "7902827",
-    "7905685"
+    "7905685",
+    "7907448"
    ]
   },
   "azar44": {
-   "efectivo": 1932.9851106766016,
+   "efectivo": 2694.1703163651896,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -123790,28 +124934,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7869127": {
-     "lado": "NO",
-     "acciones": 381.0995733013424,
-     "entrada": 0.91429875,
-     "monto": 348.43886349495074,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7869129": {
-     "lado": "NO",
-     "acciones": 380.0856323872453,
-     "entrada": 0.91429875,
-     "monto": 347.5118185846179,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -125882,6 +127004,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869127",
+     "pregunta": "Luis Díaz: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 348.43886349495074,
+     "pnl": 32.66070980639165,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869129",
+     "pregunta": "Michael Olise: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 347.5118185846179,
+     "pnl": 32.5738138026274,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -126304,6 +127452,10 @@
     [
      1797629633,
      2656.83
+    ],
+    [
+     1797633134,
+     2729.14
     ]
    ],
    "muerto": null,
@@ -126474,7 +127626,7 @@
    ]
   },
   "azar45": {
-   "efectivo": 1726.5305583376346,
+   "efectivo": 2067.56761605513,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -126485,17 +127637,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7869129": {
-     "lado": "NO",
-     "acciones": 341.0370577174957,
-     "entrada": 0.91429875,
-     "monto": 311.8097555747842,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 2+ goals + assists",
      "categoria": "deportes"
     },
     "7869132": {
@@ -128486,6 +129627,19 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869129",
+     "pregunta": "Michael Olise: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 311.8097555747842,
+     "pnl": 29.227302142711494,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -128908,6 +130062,10 @@
     [
      1797629633,
      2377.96
+    ],
+    [
+     1797633134,
+     2410.36
     ]
    ],
    "muerto": null,
@@ -129071,7 +130229,7 @@
    ]
   },
   "azar46": {
-   "efectivo": 1761.4425773557857,
+   "efectivo": 1480.2770963524326,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -129084,26 +130242,37 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7869128": {
+    "7869131": {
      "lado": "NO",
-     "acciones": 347.79786044748073,
-     "entrada": 0.91429875,
-     "monto": 317.9911490598061,
-     "t_abre": 1797629633,
+     "acciones": 347.2171338912347,
+     "entrada": 0.938255,
+     "monto": 325.7782119591204,
+     "t_abre": 1797633134,
      "event_id": "1573052",
-     "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7869130": {
+    "7869132": {
      "lado": "NO",
-     "acciones": 346.8725209686451,
-     "entrada": 0.91429875,
-     "monto": 317.145112330981,
-     "t_abre": 1797629633,
+     "acciones": 346.4179714264729,
+     "entrada": 0.938255,
+     "monto": 325.0283937807453,
+     "t_abre": 1797633134,
      "event_id": "1573052",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7907466": {
+     "lado": "NO",
+     "acciones": 355.4956809025641,
+     "entrada": 0.91429875,
+     "monto": 325.02925667961324,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Michael Olise: 3+ goals + assists",
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -131031,6 +132200,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 317.9911490598061,
+     "pnl": 29.806711387674625,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869130",
+     "pregunta": "Michael Olise: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 317.145112330981,
+     "pnl": 29.727408637664098,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -131453,10 +132648,14 @@
     [
      1797629633,
      2424.67
+    ],
+    [
+     1797633134,
+     2481.63
     ]
    ],
    "muerto": null,
-   "n_entradas": 151,
+   "n_entradas": 154,
    "operados": [
     "7707364",
     "7733542",
@@ -131578,6 +132777,8 @@
     "7868883",
     "7869128",
     "7869130",
+    "7869131",
+    "7869132",
     "7870346",
     "7870356",
     "7872283",
@@ -131608,11 +132809,12 @@
     "7899166",
     "7902818",
     "7902823",
-    "7905685"
+    "7905685",
+    "7907466"
    ]
   },
   "azar47": {
-   "efectivo": 1338.6967612946653,
+   "efectivo": 1380.7449259087334,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -131636,17 +132838,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 324.877350086117,
-     "entrada": 0.9095,
-     "monto": 295.4759499033234,
-     "t_abre": 1797629633,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
-     "categoria": "deportes"
-    },
     "7869112": {
      "lado": "NO",
      "acciones": 296.40757342639233,
@@ -131658,15 +132849,26 @@
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869126": {
+    "7869131": {
      "lado": "NO",
-     "acciones": 322.2646577965533,
-     "entrada": 0.91429875,
-     "monto": 294.64617379256646,
-     "t_abre": 1797629633,
+     "acciones": 322.64268135761006,
+     "entrada": 0.938255,
+     "monto": 302.7211089971844,
+     "t_abre": 1797633134,
      "event_id": "1573052",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Aleksandar Pavlovic: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7907448": {
+     "lado": "NO",
+     "acciones": 330.7154628303033,
+     "entrada": 0.91429875,
+     "monto": 302.37273427141776,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -133594,6 +134796,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 295.4759499033234,
+     "pnl": 29.401400182793623,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869126",
+     "pregunta": "Luis Díaz: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 294.64617379256646,
+     "pnl": 27.61848400398685,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -134016,10 +135244,14 @@
     [
      1797629633,
      2251.28
+    ],
+    [
+     1797633134,
+     2308.64
     ]
    ],
    "muerto": null,
-   "n_entradas": 153,
+   "n_entradas": 155,
    "operados": [
     "7707364",
     "7707371",
@@ -134137,6 +135369,7 @@
     "7869017",
     "7869112",
     "7869126",
+    "7869131",
     "7870346",
     "7870354",
     "7872276",
@@ -134173,11 +135406,12 @@
     "7902825",
     "7902827",
     "7905688",
-    "7905709"
+    "7905709",
+    "7907448"
    ]
   },
   "azar48": {
-   "efectivo": 1739.5051085726902,
+   "efectivo": 1764.8472614052496,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -134212,15 +135446,15 @@
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869128": {
+    "7907448": {
      "lado": "NO",
-     "acciones": 343.24798249326113,
+     "acciones": 347.7045436852036,
      "entrada": 0.91429875,
-     "monto": 313.8312013336106,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 317.90582966070207,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Michael Olise: 1+ goals + assists",
+     "pregunta": "Jamil Siebert: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -136304,6 +137538,19 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7869128",
+     "pregunta": "Michael Olise: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 313.8312013336106,
+     "pnl": 29.416781159650554,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -136726,10 +137973,14 @@
     [
      1797629633,
      2397.86
+    ],
+    [
+     1797633134,
+     2427.24
     ]
    ],
    "muerto": null,
-   "n_entradas": 164,
+   "n_entradas": 165,
    "operados": [
     "7611715",
     "7707371",
@@ -136894,11 +138145,12 @@
     "7902833",
     "7902834",
     "7905642",
-    "7905709"
+    "7905709",
+    "7907448"
    ]
   },
   "azar49": {
-   "efectivo": 1567.1074265576772,
+   "efectivo": 1968.9990624312875,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -136909,17 +138161,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7820577": {
-     "lado": "NO",
-     "acciones": 379.0870127419413,
-     "entrada": 0.9095,
-     "monto": 344.7796380887956,
-     "t_abre": 1797626001,
-     "event_id": "1525495",
-     "ultimo": 0.9,
-     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
      "categoria": "deportes"
     },
     "7869112": {
@@ -136933,15 +138174,15 @@
      "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "7869114": {
+    "7907466": {
      "lado": "NO",
-     "acciones": 376.0383615663453,
+     "acciones": 386.34389299414033,
      "entrada": 0.91429875,
-     "monto": 343.8114039321576,
-     "t_abre": 1797629633,
-     "event_id": "1573052",
+     "monto": 353.2337384346763,
+     "t_abre": 1797633134,
+     "event_id": "1573104",
      "ultimo": 0.905,
-     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -138999,6 +140240,32 @@
      "motivo": "resolucion",
      "t_abre": 1797622956,
      "t_cierra": 1797626001
+    },
+    {
+     "mercado_id": "7820577",
+     "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 344.7796380887956,
+     "pnl": 34.3073746531457,
+     "motivo": "resolucion",
+     "t_abre": 1797626001,
+     "t_cierra": 1797633134
+    },
+    {
+     "mercado_id": "7869114",
+     "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 343.8114039321576,
+     "pnl": 32.22695763418773,
+     "motivo": "resolucion",
+     "t_abre": 1797629633,
+     "t_cierra": 1797633134
     }
    ],
    "curva": [
@@ -139421,10 +140688,14 @@
     [
      1797629633,
      2626.93
+    ],
+    [
+     1797633134,
+     2696.97
     ]
    ],
    "muerto": null,
-   "n_entradas": 162,
+   "n_entradas": 163,
    "operados": [
     "7493018",
     "7611715",
@@ -139587,7 +140858,8 @@
     "7902821",
     "7902823",
     "7905642",
-    "7905716"
+    "7905716",
+    "7907466"
    ]
   }
  },
@@ -140681,281 +141953,9 @@
    "pregunta": "Spread: Oregon Ducks (-15.5)",
    "evento": "1493464"
   },
-  "7884583": {
-   "pregunta": "Sofyan Amrabat: 1+ goals + assists",
-   "evento": "1567668"
-  },
-  "7884334": {
-   "pregunta": "Behruz Karimov: 1+ goals + assists",
-   "evento": "1578535"
-  },
-  "7884352": {
-   "pregunta": "Daniel Correia: 1+ goals + assists",
-   "evento": "1578535"
-  },
-  "7884570": {
-   "pregunta": "Éderson: 3+ goals + assists",
-   "evento": "1567669"
-  },
-  "7886009": {
-   "pregunta": "Diego Iturralde: 1+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886051": {
-   "pregunta": "Dani Vivian: 1+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886053": {
-   "pregunta": "Dani Vivian: 2+ goals + assists",
-   "evento": "1567674"
-  },
-  "7885643": {
-   "pregunta": "Melih Kabasakal: 1+ goals + assists",
-   "evento": "1578548"
-  },
-  "7885111": {
-   "pregunta": "Birger Meling: 1+ goals + assists",
-   "evento": "1578546"
-  },
-  "7885963": {
-   "pregunta": "Ahmed Ankrah: 2+ goals + assists",
-   "evento": "1578552"
-  },
-  "7886177": {
-   "pregunta": "Dieguito: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886198": {
-   "pregunta": "Thiago Pinar: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7884076": {
-   "pregunta": "Jovan Milošević: 1+ goals + assists",
-   "evento": "1578533"
-  },
-  "7884179": {
-   "pregunta": "Fernando Madeiros: 1+ goals + assists",
-   "evento": "1578533"
-  },
-  "7884823": {
-   "pregunta": "Folarin Balogun: 2+ goals + assists",
-   "evento": "1567670"
-  },
   "7882121": {
    "pregunta": "Guanzate (Doubles): Perego/Sciahbasi vs Duncan/Laaroussi",
    "evento": "1577831"
-  },
-  "7668809": {
-   "pregunta": "UConn vs. Florida Atlantic",
-   "evento": "1525495"
-  },
-  "7668810": {
-   "pregunta": "Spread: UConn (-24.5)",
-   "evento": "1525495"
-  },
-  "7668811": {
-   "pregunta": "Spread: UConn (-21.5)",
-   "evento": "1525495"
-  },
-  "7668812": {
-   "pregunta": "Spread: UConn (-20.5)",
-   "evento": "1525495"
-  },
-  "7668813": {
-   "pregunta": "Spread: UConn (-18.5)",
-   "evento": "1525495"
-  },
-  "7668814": {
-   "pregunta": "Spread: UConn (-17.5)",
-   "evento": "1525495"
-  },
-  "7668815": {
-   "pregunta": "Spread: UConn (-14.5)",
-   "evento": "1525495"
-  },
-  "7668816": {
-   "pregunta": "Spread: UConn (-12.5)",
-   "evento": "1525495"
-  },
-  "7668817": {
-   "pregunta": "Spread: UConn (-11.5)",
-   "evento": "1525495"
-  },
-  "7668818": {
-   "pregunta": "Spread: UConn (-10.5)",
-   "evento": "1525495"
-  },
-  "7668819": {
-   "pregunta": "Spread: UConn (-9.5)",
-   "evento": "1525495"
-  },
-  "7668820": {
-   "pregunta": "Spread: UConn (-8.5)",
-   "evento": "1525495"
-  },
-  "7668821": {
-   "pregunta": "Spread: UConn (-7.5)",
-   "evento": "1525495"
-  },
-  "7668822": {
-   "pregunta": "Spread: UConn (-6.5)",
-   "evento": "1525495"
-  },
-  "7668823": {
-   "pregunta": "Spread: UConn (-5.5)",
-   "evento": "1525495"
-  },
-  "7668824": {
-   "pregunta": "Spread: UConn (-4.5)",
-   "evento": "1525495"
-  },
-  "7668825": {
-   "pregunta": "Spread: UConn (-3.5)",
-   "evento": "1525495"
-  },
-  "7668826": {
-   "pregunta": "Spread: UConn (-2.5)",
-   "evento": "1525495"
-  },
-  "7668827": {
-   "pregunta": "Spread: UConn (-1.5)",
-   "evento": "1525495"
-  },
-  "7668828": {
-   "pregunta": "Spread: UConn (-0.5)",
-   "evento": "1525495"
-  },
-  "7668829": {
-   "pregunta": "Spread: Florida Atlantic (-0.5)",
-   "evento": "1525495"
-  },
-  "7668830": {
-   "pregunta": "Spread: Florida Atlantic (-1.5)",
-   "evento": "1525495"
-  },
-  "7668831": {
-   "pregunta": "Spread: Florida Atlantic (-2.5)",
-   "evento": "1525495"
-  },
-  "7668832": {
-   "pregunta": "Spread: Florida Atlantic (-3.5)",
-   "evento": "1525495"
-  },
-  "7668833": {
-   "pregunta": "Spread: Florida Atlantic (-4.5)",
-   "evento": "1525495"
-  },
-  "7668834": {
-   "pregunta": "Spread: Florida Atlantic (-6.5)",
-   "evento": "1525495"
-  },
-  "7668835": {
-   "pregunta": "Spread: Florida Atlantic (-9.5)",
-   "evento": "1525495"
-  },
-  "7668836": {
-   "pregunta": "Spread: Florida Atlantic (-10.5)",
-   "evento": "1525495"
-  },
-  "7668837": {
-   "pregunta": "Spread: Florida Atlantic (-12.5)",
-   "evento": "1525495"
-  },
-  "7668838": {
-   "pregunta": "Spread: Florida Atlantic (-13.5)",
-   "evento": "1525495"
-  },
-  "7668839": {
-   "pregunta": "Spread: Florida Atlantic (-16.5)",
-   "evento": "1525495"
-  },
-  "7668840": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 45.5",
-   "evento": "1525495"
-  },
-  "7668841": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 47.5",
-   "evento": "1525495"
-  },
-  "7668842": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 49.5",
-   "evento": "1525495"
-  },
-  "7668843": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 51.5",
-   "evento": "1525495"
-  },
-  "7668844": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 53.5",
-   "evento": "1525495"
-  },
-  "7668845": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 55.5",
-   "evento": "1525495"
-  },
-  "7668846": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 57.5",
-   "evento": "1525495"
-  },
-  "7668847": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 59.5",
-   "evento": "1525495"
-  },
-  "7668848": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 61.5",
-   "evento": "1525495"
-  },
-  "7668849": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 63.5",
-   "evento": "1525495"
-  },
-  "7668850": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 65.5",
-   "evento": "1525495"
-  },
-  "7668851": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 67.5",
-   "evento": "1525495"
-  },
-  "7668852": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 69.5",
-   "evento": "1525495"
-  },
-  "7668853": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 71.5",
-   "evento": "1525495"
-  },
-  "7668854": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 73.5",
-   "evento": "1525495"
-  },
-  "7668855": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 75.5",
-   "evento": "1525495"
-  },
-  "7668856": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 77.5",
-   "evento": "1525495"
-  },
-  "7668857": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 79.5",
-   "evento": "1525495"
-  },
-  "7668858": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 81.5",
-   "evento": "1525495"
-  },
-  "7668859": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 83.5",
-   "evento": "1525495"
-  },
-  "7668860": {
-   "pregunta": "UConn vs. Florida Atlantic: O/U 85.5",
-   "evento": "1525495"
-  },
-  "7818872": {
-   "pregunta": "UConn vs. Florida Atlantic: 2H Moneyline",
-   "evento": "1525495"
   },
   "7818873": {
    "pregunta": "UConn vs. Florida Atlantic: 1H Moneyline",
@@ -140977,14 +141977,6 @@
    "pregunta": "UConn vs. Florida Atlantic: 4Q Moneyline",
    "evento": "1525495"
   },
-  "7570694": {
-   "pregunta": "Tarleton State Texans vs. Dallas Christian Crusaders (W)",
-   "evento": "1504502"
-  },
-  "7570514": {
-   "pregunta": "Champion Christian College Tigers vs. Arkansas-Pine Bluff Golden Lions",
-   "evento": "1504472"
-  },
   "7904925": {
    "pregunta": "Diaa Sabi'a: 1+ goals + assists",
    "evento": "1582661"
@@ -140997,388 +141989,16 @@
    "pregunta": "Diaa Sabi'a: 3+ goals + assists",
    "evento": "1582661"
   },
-  "7826311": {
-   "pregunta": "Spread: Hellas Verona FC (-1.5)",
-   "evento": "1562663"
-  },
-  "7826312": {
-   "pregunta": "Spread: US Cremonese (-1.5)",
-   "evento": "1562663"
-  },
-  "7826313": {
-   "pregunta": "Spread: Hellas Verona FC (-2.5)",
-   "evento": "1562663"
-  },
-  "7826314": {
-   "pregunta": "Spread: US Cremonese (-2.5)",
-   "evento": "1562663"
-  },
-  "7826315": {
-   "pregunta": "Spread: Hellas Verona FC (-3.5)",
-   "evento": "1562663"
-  },
-  "7826316": {
-   "pregunta": "Spread: US Cremonese (-3.5)",
-   "evento": "1562663"
-  },
-  "7826317": {
-   "pregunta": "Spread: Hellas Verona FC (-4.5)",
-   "evento": "1562663"
-  },
-  "7826318": {
-   "pregunta": "Spread: US Cremonese (-4.5)",
-   "evento": "1562663"
-  },
-  "7826319": {
-   "pregunta": "Spread: Hellas Verona FC (-5.5)",
-   "evento": "1562663"
-  },
-  "7826320": {
-   "pregunta": "Spread: US Cremonese (-5.5)",
-   "evento": "1562663"
-  },
-  "7826321": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: O/U 0.5",
-   "evento": "1562663"
-  },
-  "7826322": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: O/U 1.5",
-   "evento": "1562663"
-  },
-  "7826323": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: O/U 2.5",
-   "evento": "1562663"
-  },
-  "7826324": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: O/U 3.5",
-   "evento": "1562663"
-  },
-  "7826325": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: O/U 4.5",
-   "evento": "1562663"
-  },
-  "7826326": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: O/U 5.5",
-   "evento": "1562663"
-  },
-  "7826327": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: O/U 6.5",
-   "evento": "1562663"
-  },
-  "7826328": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: O/U 7.5",
-   "evento": "1562663"
-  },
-  "7826329": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: O/U 8.5",
-   "evento": "1562663"
-  },
-  "7826330": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: Both Teams to Score",
-   "evento": "1562663"
-  },
-  "7826331": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: 1st Half O/U 0.5",
-   "evento": "1562663"
-  },
-  "7826332": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: 1st Half O/U 1.5",
-   "evento": "1562663"
-  },
-  "7826333": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: 1st Half O/U 2.5",
-   "evento": "1562663"
-  },
-  "7826334": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: 1st Half O/U 3.5",
-   "evento": "1562663"
-  },
-  "7826335": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: 1st Half O/U 4.5",
-   "evento": "1562663"
-  },
-  "7826336": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: Hellas Verona FC O/U 0.5",
-   "evento": "1562663"
-  },
-  "7826337": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: Hellas Verona FC O/U 1.5",
-   "evento": "1562663"
-  },
-  "7826338": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: Hellas Verona FC O/U 2.5",
-   "evento": "1562663"
-  },
-  "7826339": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: Hellas Verona FC O/U 3.5",
-   "evento": "1562663"
-  },
-  "7826340": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: Hellas Verona FC O/U 4.5",
-   "evento": "1562663"
-  },
-  "7826341": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: Hellas Verona FC O/U 5.5",
-   "evento": "1562663"
-  },
-  "7826342": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: US Cremonese O/U 0.5",
-   "evento": "1562663"
-  },
-  "7826343": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: US Cremonese O/U 1.5",
-   "evento": "1562663"
-  },
-  "7826344": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: US Cremonese O/U 2.5",
-   "evento": "1562663"
-  },
-  "7826345": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: US Cremonese O/U 3.5",
-   "evento": "1562663"
-  },
-  "7826346": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: US Cremonese O/U 4.5",
-   "evento": "1562663"
-  },
-  "7826347": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: US Cremonese O/U 5.5",
-   "evento": "1562663"
-  },
-  "7825781": {
-   "pregunta": "Exact Score: Hellas Verona FC 0 - 0 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825782": {
-   "pregunta": "Exact Score: Hellas Verona FC 0 - 1 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825783": {
-   "pregunta": "Exact Score: Hellas Verona FC 1 - 0 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825784": {
-   "pregunta": "Exact Score: Hellas Verona FC 0 - 2 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825785": {
-   "pregunta": "Exact Score: Hellas Verona FC 1 - 1 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825786": {
-   "pregunta": "Exact Score: Hellas Verona FC 2 - 0 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825787": {
-   "pregunta": "Exact Score: Hellas Verona FC 0 - 3 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825788": {
-   "pregunta": "Exact Score: Hellas Verona FC 1 - 2 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825789": {
-   "pregunta": "Exact Score: Hellas Verona FC 2 - 1 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825790": {
-   "pregunta": "Exact Score: Hellas Verona FC 3 - 0 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825791": {
-   "pregunta": "Exact Score: Hellas Verona FC 0 - 4 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825792": {
-   "pregunta": "Exact Score: Hellas Verona FC 1 - 3 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825793": {
-   "pregunta": "Exact Score: Hellas Verona FC 2 - 2 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825794": {
-   "pregunta": "Exact Score: Hellas Verona FC 3 - 1 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825795": {
-   "pregunta": "Exact Score: Hellas Verona FC 4 - 0 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825796": {
-   "pregunta": "Exact Score: Hellas Verona FC 0 - 5 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825797": {
-   "pregunta": "Exact Score: Hellas Verona FC 1 - 4 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825798": {
-   "pregunta": "Exact Score: Hellas Verona FC 2 - 3 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825799": {
-   "pregunta": "Exact Score: Hellas Verona FC 3 - 2 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825800": {
-   "pregunta": "Exact Score: Hellas Verona FC 4 - 1 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825801": {
-   "pregunta": "Exact Score: Hellas Verona FC 5 - 0 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825802": {
-   "pregunta": "Exact Score: Hellas Verona FC 1 - 5 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825803": {
-   "pregunta": "Exact Score: Hellas Verona FC 2 - 4 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825804": {
-   "pregunta": "Exact Score: Hellas Verona FC 3 - 3 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825805": {
-   "pregunta": "Exact Score: Hellas Verona FC 4 - 2 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825806": {
-   "pregunta": "Exact Score: Hellas Verona FC 5 - 1 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825807": {
-   "pregunta": "Exact Score: Hellas Verona FC 2 - 5 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825808": {
-   "pregunta": "Exact Score: Hellas Verona FC 3 - 4 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825809": {
-   "pregunta": "Exact Score: Hellas Verona FC 4 - 3 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825810": {
-   "pregunta": "Exact Score: Hellas Verona FC 5 - 2 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825811": {
-   "pregunta": "Exact Score: Hellas Verona FC 3 - 5 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825812": {
-   "pregunta": "Exact Score: Hellas Verona FC 4 - 4 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825813": {
-   "pregunta": "Exact Score: Hellas Verona FC 5 - 3 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825814": {
-   "pregunta": "Exact Score: Hellas Verona FC 4 - 5 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825815": {
-   "pregunta": "Exact Score: Hellas Verona FC 5 - 4 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825816": {
-   "pregunta": "Exact Score: Hellas Verona FC 5 - 5 US Cremonese?",
-   "evento": "1562549"
-  },
-  "7825817": {
-   "pregunta": "Exact Score: Any Other Score?",
-   "evento": "1562549"
-  },
-  "7825778": {
-   "pregunta": "Hellas Verona FC leading at halftime?",
-   "evento": "1562548"
-  },
-  "7825779": {
-   "pregunta": "Hellas Verona FC vs. US Cremonese: Draw at halftime?",
-   "evento": "1562548"
-  },
-  "7825780": {
-   "pregunta": "US Cremonese leading at halftime?",
-   "evento": "1562548"
-  },
-  "7823549": {
-   "pregunta": "Will Hellas Verona FC win on 2026-12-18?",
-   "evento": "1562117"
-  },
-  "7823550": {
-   "pregunta": "Will Hellas Verona FC vs. US Cremonese end in a draw?",
-   "evento": "1562117"
-  },
-  "7823551": {
-   "pregunta": "Will US Cremonese win on 2026-12-18?",
-   "evento": "1562117"
-  },
-  "7869110": {
-   "pregunta": "Luis Díaz: Anytime Goalscorer",
-   "evento": "1573052"
-  },
-  "7869111": {
-   "pregunta": "Michael Olise: Anytime Goalscorer",
-   "evento": "1573052"
-  },
   "7869112": {
    "pregunta": "Aleksandar Pavlovic: Anytime Goalscorer",
-   "evento": "1573052"
-  },
-  "7869113": {
-   "pregunta": "Lennart Karl: Anytime Goalscorer",
    "evento": "1573052"
   },
   "7869114": {
    "pregunta": "Niclas Füllkrug: Anytime Goalscorer",
    "evento": "1573052"
   },
-  "7869115": {
-   "pregunta": "Luis Díaz: 2+ goals",
-   "evento": "1573052"
-  },
-  "7869116": {
-   "pregunta": "Luis Díaz: 3+ goals",
-   "evento": "1573052"
-  },
-  "7869117": {
-   "pregunta": "Michael Olise: 2+ goals",
-   "evento": "1573052"
-  },
-  "7869118": {
-   "pregunta": "Michael Olise: 3+ goals",
-   "evento": "1573052"
-  },
   "7869119": {
    "pregunta": "Aleksandar Pavlovic: 2+ goals",
-   "evento": "1573052"
-  },
-  "7869120": {
-   "pregunta": "Aleksandar Pavlovic: 3+ goals",
-   "evento": "1573052"
-  },
-  "7869121": {
-   "pregunta": "Lennart Karl: 2+ goals",
-   "evento": "1573052"
-  },
-  "7869122": {
-   "pregunta": "Lennart Karl: 3+ goals",
-   "evento": "1573052"
-  },
-  "7869123": {
-   "pregunta": "Niclas Füllkrug: 2+ goals",
-   "evento": "1573052"
-  },
-  "7869124": {
-   "pregunta": "Niclas Füllkrug: 3+ goals",
-   "evento": "1573052"
-  },
-  "7869125": {
-   "pregunta": "Luis Díaz: 1+ goals + assists",
    "evento": "1573052"
   },
   "7869126": {
@@ -141417,14 +142037,6 @@
    "pregunta": "Lennart Karl: 1+ goals + assists",
    "evento": "1573052"
   },
-  "7869135": {
-   "pregunta": "Lennart Karl: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7869136": {
-   "pregunta": "Lennart Karl: 3+ goals + assists",
-   "evento": "1573052"
-  },
   "7869137": {
    "pregunta": "Niclas Füllkrug: 1+ goals + assists",
    "evento": "1573052"
@@ -141441,777 +142053,9 @@
    "pregunta": "Kim Minjae: Anytime Goalscorer",
    "evento": "1573052"
   },
-  "7906930": {
-   "pregunta": "Josip Stanišić: Anytime Goalscorer",
-   "evento": "1573052"
-  },
-  "7906931": {
-   "pregunta": "Alphonso Davies: Anytime Goalscorer",
-   "evento": "1573052"
-  },
-  "7906932": {
-   "pregunta": "Nathaniel Brown: Anytime Goalscorer",
-   "evento": "1573052"
-  },
   "7906933": {
    "pregunta": "Tom Bischof: Anytime Goalscorer",
    "evento": "1573052"
-  },
-  "7906934": {
-   "pregunta": "Dayot Upamecano: Anytime Goalscorer",
-   "evento": "1573052"
-  },
-  "7906935": {
-   "pregunta": "Serge Gnabry: Anytime Goalscorer",
-   "evento": "1573052"
-  },
-  "7906936": {
-   "pregunta": "Oskar Wójcik: Anytime Goalscorer",
-   "evento": "1573052"
-  },
-  "7906937": {
-   "pregunta": "Arthur: Anytime Goalscorer",
-   "evento": "1573052"
-  },
-  "7906938": {
-   "pregunta": "Mick Schmetgens: Anytime Goalscorer",
-   "evento": "1573052"
-  },
-  "7906939": {
-   "pregunta": "Eren Dinkci: Anytime Goalscorer",
-   "evento": "1573052"
-  },
-  "7906940": {
-   "pregunta": "Justin Njinmah: Anytime Goalscorer",
-   "evento": "1573052"
-  },
-  "7906941": {
-   "pregunta": "Ludovit Reis: Anytime Goalscorer",
-   "evento": "1573052"
-  },
-  "7906942": {
-   "pregunta": "Senne Lynen: Anytime Goalscorer",
-   "evento": "1573052"
-  },
-  "7906943": {
-   "pregunta": "Amos Pieper: Anytime Goalscorer",
-   "evento": "1573052"
-  },
-  "7906944": {
-   "pregunta": "Marco Grüll: Anytime Goalscorer",
-   "evento": "1573052"
-  },
-  "7906945": {
-   "pregunta": "Kim Minjae: 2+ goals",
-   "evento": "1573052"
-  },
-  "7906946": {
-   "pregunta": "Kim Minjae: 3+ goals",
-   "evento": "1573052"
-  },
-  "7906947": {
-   "pregunta": "Josip Stanišić: 2+ goals",
-   "evento": "1573052"
-  },
-  "7906948": {
-   "pregunta": "Josip Stanišić: 3+ goals",
-   "evento": "1573052"
-  },
-  "7906949": {
-   "pregunta": "Alphonso Davies: 2+ goals",
-   "evento": "1573052"
-  },
-  "7906950": {
-   "pregunta": "Alphonso Davies: 3+ goals",
-   "evento": "1573052"
-  },
-  "7906951": {
-   "pregunta": "Nathaniel Brown: 2+ goals",
-   "evento": "1573052"
-  },
-  "7906952": {
-   "pregunta": "Nathaniel Brown: 3+ goals",
-   "evento": "1573052"
-  },
-  "7906953": {
-   "pregunta": "Tom Bischof: 2+ goals",
-   "evento": "1573052"
-  },
-  "7906954": {
-   "pregunta": "Tom Bischof: 3+ goals",
-   "evento": "1573052"
-  },
-  "7906955": {
-   "pregunta": "Dayot Upamecano: 2+ goals",
-   "evento": "1573052"
-  },
-  "7906956": {
-   "pregunta": "Dayot Upamecano: 3+ goals",
-   "evento": "1573052"
-  },
-  "7906957": {
-   "pregunta": "Serge Gnabry: 2+ goals",
-   "evento": "1573052"
-  },
-  "7906958": {
-   "pregunta": "Serge Gnabry: 3+ goals",
-   "evento": "1573052"
-  },
-  "7906959": {
-   "pregunta": "Oskar Wójcik: 2+ goals",
-   "evento": "1573052"
-  },
-  "7906960": {
-   "pregunta": "Oskar Wójcik: 3+ goals",
-   "evento": "1573052"
-  },
-  "7906961": {
-   "pregunta": "Arthur: 2+ goals",
-   "evento": "1573052"
-  },
-  "7906962": {
-   "pregunta": "Arthur: 3+ goals",
-   "evento": "1573052"
-  },
-  "7906963": {
-   "pregunta": "Mick Schmetgens: 2+ goals",
-   "evento": "1573052"
-  },
-  "7906964": {
-   "pregunta": "Mick Schmetgens: 3+ goals",
-   "evento": "1573052"
-  },
-  "7906965": {
-   "pregunta": "Eren Dinkci: 2+ goals",
-   "evento": "1573052"
-  },
-  "7906966": {
-   "pregunta": "Eren Dinkci: 3+ goals",
-   "evento": "1573052"
-  },
-  "7906967": {
-   "pregunta": "Justin Njinmah: 2+ goals",
-   "evento": "1573052"
-  },
-  "7906968": {
-   "pregunta": "Justin Njinmah: 3+ goals",
-   "evento": "1573052"
-  },
-  "7906969": {
-   "pregunta": "Ludovit Reis: 2+ goals",
-   "evento": "1573052"
-  },
-  "7906970": {
-   "pregunta": "Ludovit Reis: 3+ goals",
-   "evento": "1573052"
-  },
-  "7906971": {
-   "pregunta": "Senne Lynen: 2+ goals",
-   "evento": "1573052"
-  },
-  "7906972": {
-   "pregunta": "Senne Lynen: 3+ goals",
-   "evento": "1573052"
-  },
-  "7906973": {
-   "pregunta": "Amos Pieper: 2+ goals",
-   "evento": "1573052"
-  },
-  "7906974": {
-   "pregunta": "Amos Pieper: 3+ goals",
-   "evento": "1573052"
-  },
-  "7906975": {
-   "pregunta": "Marco Grüll: 2+ goals",
-   "evento": "1573052"
-  },
-  "7906976": {
-   "pregunta": "Marco Grüll: 3+ goals",
-   "evento": "1573052"
-  },
-  "7906977": {
-   "pregunta": "Kim Minjae: 1+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906978": {
-   "pregunta": "Kim Minjae: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906979": {
-   "pregunta": "Kim Minjae: 3+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906980": {
-   "pregunta": "Josip Stanišić: 1+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906981": {
-   "pregunta": "Josip Stanišić: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906982": {
-   "pregunta": "Josip Stanišić: 3+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906983": {
-   "pregunta": "Alphonso Davies: 1+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906984": {
-   "pregunta": "Alphonso Davies: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906985": {
-   "pregunta": "Alphonso Davies: 3+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906986": {
-   "pregunta": "Nathaniel Brown: 1+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906987": {
-   "pregunta": "Nathaniel Brown: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906988": {
-   "pregunta": "Nathaniel Brown: 3+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906989": {
-   "pregunta": "Tom Bischof: 1+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906990": {
-   "pregunta": "Tom Bischof: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906991": {
-   "pregunta": "Tom Bischof: 3+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906992": {
-   "pregunta": "Dayot Upamecano: 1+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906993": {
-   "pregunta": "Dayot Upamecano: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906994": {
-   "pregunta": "Dayot Upamecano: 3+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906995": {
-   "pregunta": "Serge Gnabry: 1+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906996": {
-   "pregunta": "Serge Gnabry: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906997": {
-   "pregunta": "Serge Gnabry: 3+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906998": {
-   "pregunta": "Oskar Wójcik: 1+ goals + assists",
-   "evento": "1573052"
-  },
-  "7906999": {
-   "pregunta": "Oskar Wójcik: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907000": {
-   "pregunta": "Oskar Wójcik: 3+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907001": {
-   "pregunta": "Arthur: 1+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907002": {
-   "pregunta": "Arthur: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907003": {
-   "pregunta": "Arthur: 3+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907004": {
-   "pregunta": "Mick Schmetgens: 1+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907005": {
-   "pregunta": "Mick Schmetgens: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907006": {
-   "pregunta": "Mick Schmetgens: 3+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907007": {
-   "pregunta": "Eren Dinkci: 1+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907008": {
-   "pregunta": "Eren Dinkci: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907009": {
-   "pregunta": "Eren Dinkci: 3+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907010": {
-   "pregunta": "Justin Njinmah: 1+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907011": {
-   "pregunta": "Justin Njinmah: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907012": {
-   "pregunta": "Justin Njinmah: 3+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907013": {
-   "pregunta": "Ludovit Reis: 1+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907014": {
-   "pregunta": "Ludovit Reis: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907015": {
-   "pregunta": "Ludovit Reis: 3+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907016": {
-   "pregunta": "Senne Lynen: 1+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907017": {
-   "pregunta": "Senne Lynen: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907018": {
-   "pregunta": "Senne Lynen: 3+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907019": {
-   "pregunta": "Amos Pieper: 1+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907020": {
-   "pregunta": "Amos Pieper: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907021": {
-   "pregunta": "Amos Pieper: 3+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907022": {
-   "pregunta": "Marco Grüll: 1+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907023": {
-   "pregunta": "Marco Grüll: 2+ goals + assists",
-   "evento": "1573052"
-  },
-  "7907024": {
-   "pregunta": "Marco Grüll: 3+ goals + assists",
-   "evento": "1573052"
-  },
-  "7734511": {
-   "pregunta": "FC Bayern München to score first vs. SV Werder Bremen?",
-   "evento": "1541534"
-  },
-  "7734512": {
-   "pregunta": "SV Werder Bremen to score first vs. FC Bayern München?",
-   "evento": "1541534"
-  },
-  "7734513": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: Neither team to score first?",
-   "evento": "1541534"
-  },
-  "7734458": {
-   "pregunta": "Exact Score: FC Bayern München 0 - 0 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734459": {
-   "pregunta": "Exact Score: FC Bayern München 0 - 1 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734460": {
-   "pregunta": "Exact Score: FC Bayern München 1 - 0 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734461": {
-   "pregunta": "Exact Score: FC Bayern München 0 - 2 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734462": {
-   "pregunta": "Exact Score: FC Bayern München 1 - 1 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734463": {
-   "pregunta": "Exact Score: FC Bayern München 2 - 0 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734465": {
-   "pregunta": "Exact Score: FC Bayern München 0 - 3 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734466": {
-   "pregunta": "Exact Score: FC Bayern München 1 - 2 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734475": {
-   "pregunta": "Exact Score: FC Bayern München 2 - 1 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734476": {
-   "pregunta": "Exact Score: FC Bayern München 3 - 0 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734477": {
-   "pregunta": "Exact Score: FC Bayern München 0 - 4 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734478": {
-   "pregunta": "Exact Score: FC Bayern München 1 - 3 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734479": {
-   "pregunta": "Exact Score: FC Bayern München 2 - 2 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734481": {
-   "pregunta": "Exact Score: FC Bayern München 3 - 1 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734482": {
-   "pregunta": "Exact Score: FC Bayern München 4 - 0 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734483": {
-   "pregunta": "Exact Score: FC Bayern München 0 - 5 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734484": {
-   "pregunta": "Exact Score: FC Bayern München 1 - 4 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734485": {
-   "pregunta": "Exact Score: FC Bayern München 2 - 3 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734486": {
-   "pregunta": "Exact Score: FC Bayern München 3 - 2 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734487": {
-   "pregunta": "Exact Score: FC Bayern München 4 - 1 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734489": {
-   "pregunta": "Exact Score: FC Bayern München 5 - 0 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734490": {
-   "pregunta": "Exact Score: FC Bayern München 1 - 5 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734491": {
-   "pregunta": "Exact Score: FC Bayern München 2 - 4 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734492": {
-   "pregunta": "Exact Score: FC Bayern München 3 - 3 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734493": {
-   "pregunta": "Exact Score: FC Bayern München 4 - 2 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734494": {
-   "pregunta": "Exact Score: FC Bayern München 5 - 1 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734496": {
-   "pregunta": "Exact Score: FC Bayern München 2 - 5 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734497": {
-   "pregunta": "Exact Score: FC Bayern München 3 - 4 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734498": {
-   "pregunta": "Exact Score: FC Bayern München 4 - 3 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734499": {
-   "pregunta": "Exact Score: FC Bayern München 5 - 2 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734500": {
-   "pregunta": "Exact Score: FC Bayern München 3 - 5 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734501": {
-   "pregunta": "Exact Score: FC Bayern München 4 - 4 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734503": {
-   "pregunta": "Exact Score: FC Bayern München 5 - 3 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734504": {
-   "pregunta": "Exact Score: FC Bayern München 4 - 5 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734505": {
-   "pregunta": "Exact Score: FC Bayern München 5 - 4 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734506": {
-   "pregunta": "Exact Score: FC Bayern München 5 - 5 SV Werder Bremen?",
-   "evento": "1541517"
-  },
-  "7734507": {
-   "pregunta": "Exact Score: Any Other Score?",
-   "evento": "1541517"
-  },
-  "7734453": {
-   "pregunta": "FC Bayern München leading at halftime?",
-   "evento": "1541514"
-  },
-  "7734455": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: Draw at halftime?",
-   "evento": "1541514"
-  },
-  "7734456": {
-   "pregunta": "SV Werder Bremen leading at halftime?",
-   "evento": "1541514"
-  },
-  "7733678": {
-   "pregunta": "Spread: FC Bayern München (-1.5)",
-   "evento": "1541214"
-  },
-  "7733680": {
-   "pregunta": "Spread: SV Werder Bremen (-1.5)",
-   "evento": "1541214"
-  },
-  "7733682": {
-   "pregunta": "Spread: FC Bayern München (-2.5)",
-   "evento": "1541214"
-  },
-  "7733684": {
-   "pregunta": "Spread: SV Werder Bremen (-2.5)",
-   "evento": "1541214"
-  },
-  "7733686": {
-   "pregunta": "Spread: FC Bayern München (-3.5)",
-   "evento": "1541214"
-  },
-  "7733689": {
-   "pregunta": "Spread: SV Werder Bremen (-3.5)",
-   "evento": "1541214"
-  },
-  "7733691": {
-   "pregunta": "Spread: FC Bayern München (-4.5)",
-   "evento": "1541214"
-  },
-  "7733693": {
-   "pregunta": "Spread: SV Werder Bremen (-4.5)",
-   "evento": "1541214"
-  },
-  "7733695": {
-   "pregunta": "Spread: FC Bayern München (-5.5)",
-   "evento": "1541214"
-  },
-  "7733696": {
-   "pregunta": "Spread: SV Werder Bremen (-5.5)",
-   "evento": "1541214"
-  },
-  "7733697": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: O/U 0.5",
-   "evento": "1541214"
-  },
-  "7733698": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: O/U 1.5",
-   "evento": "1541214"
-  },
-  "7733699": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: O/U 2.5",
-   "evento": "1541214"
-  },
-  "7733700": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: O/U 3.5",
-   "evento": "1541214"
-  },
-  "7733701": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: O/U 4.5",
-   "evento": "1541214"
-  },
-  "7733702": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: O/U 5.5",
-   "evento": "1541214"
-  },
-  "7733703": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: O/U 6.5",
-   "evento": "1541214"
-  },
-  "7733704": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: O/U 7.5",
-   "evento": "1541214"
-  },
-  "7733705": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: O/U 8.5",
-   "evento": "1541214"
-  },
-  "7733706": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: Both Teams to Score",
-   "evento": "1541214"
-  },
-  "7733707": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: Both Teams to Score in First Half",
-   "evento": "1541214"
-  },
-  "7733708": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: 1st Half O/U 0.5",
-   "evento": "1541214"
-  },
-  "7733710": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: 1st Half O/U 1.5",
-   "evento": "1541214"
-  },
-  "7733713": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: 1st Half O/U 2.5",
-   "evento": "1541214"
-  },
-  "7733715": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: 1st Half O/U 3.5",
-   "evento": "1541214"
-  },
-  "7733717": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: 1st Half O/U 4.5",
-   "evento": "1541214"
-  },
-  "7733720": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: FC Bayern München O/U 0.5",
-   "evento": "1541214"
-  },
-  "7733722": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: FC Bayern München O/U 1.5",
-   "evento": "1541214"
-  },
-  "7733724": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: FC Bayern München O/U 2.5",
-   "evento": "1541214"
-  },
-  "7733726": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: FC Bayern München O/U 3.5",
-   "evento": "1541214"
-  },
-  "7733727": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: FC Bayern München O/U 4.5",
-   "evento": "1541214"
-  },
-  "7733729": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: FC Bayern München O/U 5.5",
-   "evento": "1541214"
-  },
-  "7733732": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: SV Werder Bremen O/U 0.5",
-   "evento": "1541214"
-  },
-  "7733734": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: SV Werder Bremen O/U 1.5",
-   "evento": "1541214"
-  },
-  "7733736": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: SV Werder Bremen O/U 2.5",
-   "evento": "1541214"
-  },
-  "7733738": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: SV Werder Bremen O/U 3.5",
-   "evento": "1541214"
-  },
-  "7733739": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: SV Werder Bremen O/U 4.5",
-   "evento": "1541214"
-  },
-  "7733740": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: SV Werder Bremen O/U 5.5",
-   "evento": "1541214"
-  },
-  "7733741": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: FC Bayern München 1st Half O/U 0.5",
-   "evento": "1541214"
-  },
-  "7733742": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: FC Bayern München 1st Half O/U 1.5",
-   "evento": "1541214"
-  },
-  "7733751": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: FC Bayern München 1st Half O/U 2.5",
-   "evento": "1541214"
-  },
-  "7733752": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: FC Bayern München 1st Half O/U 3.5",
-   "evento": "1541214"
-  },
-  "7733753": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: SV Werder Bremen 1st Half O/U 0.5",
-   "evento": "1541214"
-  },
-  "7733754": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: SV Werder Bremen 1st Half O/U 1.5",
-   "evento": "1541214"
-  },
-  "7733755": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: SV Werder Bremen 1st Half O/U 2.5",
-   "evento": "1541214"
-  },
-  "7733756": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: SV Werder Bremen 1st Half O/U 3.5",
-   "evento": "1541214"
-  },
-  "7733757": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: 2nd Half O/U 0.5",
-   "evento": "1541214"
-  },
-  "7733758": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: 2nd Half O/U 1.5",
-   "evento": "1541214"
-  },
-  "7733759": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: 2nd Half O/U 2.5",
-   "evento": "1541214"
-  },
-  "7733760": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: 2nd Half O/U 3.5",
-   "evento": "1541214"
-  },
-  "7733761": {
-   "pregunta": "FC Bayern München vs. SV Werder Bremen: 2nd Half O/U 4.5",
-   "evento": "1541214"
-  },
-  "7733224": {
-   "pregunta": "Will FC Bayern München win on 2026-12-18?",
-   "evento": "1541133"
-  },
-  "7733225": {
-   "pregunta": "Will FC Bayern München vs. SV Werder Bremen end in a draw?",
-   "evento": "1541133"
-  },
-  "7733226": {
-   "pregunta": "Will SV Werder Bremen win on 2026-12-18?",
-   "evento": "1541133"
-  },
-  "7905002": {
-   "pregunta": "W15 Mogi das Cruzes: Miriana Tona vs Valentina Mediorreal Arias",
-   "evento": "1582663"
   },
   "7570456": {
    "pregunta": "Florida Atlantic Owls vs. Loyola Chicago Ramblers",
@@ -142437,104 +142281,492 @@
    "pregunta": "Florida Atlantic Owls vs. Loyola Chicago Ramblers: O/U 147.5",
    "evento": "1504448"
   },
-  "7869854": {
-   "pregunta": "La Paz 2: Juan Pablo Ficovich vs Luis Carlos Alvarez",
-   "evento": "1573419"
-  },
-  "7873711": {
-   "pregunta": "Game Spread: Luis Carlos Alvarez (-3.5) vs Juan Pablo Ficovich (+3.5)",
-   "evento": "1573419"
-  },
   "7570449": {
    "pregunta": "Piedmont Lions vs. Charleston Southern Buccaneers",
    "evento": "1504441"
   },
-  "7906743": {
-   "pregunta": "Nathan Tjoe-A-On: 1+ goals + assists",
-   "evento": "1583031"
-  },
   "7570724": {
    "pregunta": "Hampton Pirates vs. North Carolina Central Eagles (W)",
    "evento": "1504512"
+  },
+  "7834735": {
+   "pregunta": "Spread: Fath Union Sport (-1.5)",
+   "evento": "1565837"
+  },
+  "7834736": {
+   "pregunta": "Spread: Difaâ Hassani El Jadida (-1.5)",
+   "evento": "1565837"
+  },
+  "7834737": {
+   "pregunta": "Spread: Fath Union Sport (-2.5)",
+   "evento": "1565837"
+  },
+  "7834738": {
+   "pregunta": "Spread: Difaâ Hassani El Jadida (-2.5)",
+   "evento": "1565837"
+  },
+  "7834739": {
+   "pregunta": "Spread: Fath Union Sport (-3.5)",
+   "evento": "1565837"
+  },
+  "7834740": {
+   "pregunta": "Spread: Difaâ Hassani El Jadida (-3.5)",
+   "evento": "1565837"
+  },
+  "7834741": {
+   "pregunta": "Spread: Fath Union Sport (-4.5)",
+   "evento": "1565837"
+  },
+  "7834742": {
+   "pregunta": "Spread: Difaâ Hassani El Jadida (-4.5)",
+   "evento": "1565837"
+  },
+  "7834743": {
+   "pregunta": "Spread: Fath Union Sport (-5.5)",
+   "evento": "1565837"
+  },
+  "7834744": {
+   "pregunta": "Spread: Difaâ Hassani El Jadida (-5.5)",
+   "evento": "1565837"
+  },
+  "7834745": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: O/U 0.5",
+   "evento": "1565837"
+  },
+  "7834746": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: O/U 1.5",
+   "evento": "1565837"
+  },
+  "7834747": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: O/U 2.5",
+   "evento": "1565837"
+  },
+  "7834748": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: O/U 3.5",
+   "evento": "1565837"
+  },
+  "7834749": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: O/U 4.5",
+   "evento": "1565837"
+  },
+  "7834750": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: O/U 5.5",
+   "evento": "1565837"
+  },
+  "7834751": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: O/U 6.5",
+   "evento": "1565837"
+  },
+  "7834752": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: O/U 7.5",
+   "evento": "1565837"
+  },
+  "7834753": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: O/U 8.5",
+   "evento": "1565837"
+  },
+  "7834754": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Both Teams to Score",
+   "evento": "1565837"
+  },
+  "7834755": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Both Teams to Score in First Half",
+   "evento": "1565837"
+  },
+  "7834756": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: 1st Half O/U 0.5",
+   "evento": "1565837"
+  },
+  "7834757": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: 1st Half O/U 1.5",
+   "evento": "1565837"
+  },
+  "7834758": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: 1st Half O/U 2.5",
+   "evento": "1565837"
+  },
+  "7834759": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: 1st Half O/U 3.5",
+   "evento": "1565837"
+  },
+  "7834760": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: 1st Half O/U 4.5",
+   "evento": "1565837"
+  },
+  "7834761": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Fath Union Sport O/U 0.5",
+   "evento": "1565837"
+  },
+  "7834762": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Fath Union Sport O/U 1.5",
+   "evento": "1565837"
+  },
+  "7834763": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Fath Union Sport O/U 2.5",
+   "evento": "1565837"
+  },
+  "7834764": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Fath Union Sport O/U 3.5",
+   "evento": "1565837"
+  },
+  "7834765": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Fath Union Sport O/U 4.5",
+   "evento": "1565837"
+  },
+  "7834766": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Fath Union Sport O/U 5.5",
+   "evento": "1565837"
+  },
+  "7834767": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Difaâ Hassani El Jadida O/U 0.5",
+   "evento": "1565837"
+  },
+  "7834768": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Difaâ Hassani El Jadida O/U 1.5",
+   "evento": "1565837"
+  },
+  "7834769": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Difaâ Hassani El Jadida O/U 2.5",
+   "evento": "1565837"
+  },
+  "7834770": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Difaâ Hassani El Jadida O/U 3.5",
+   "evento": "1565837"
+  },
+  "7834771": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Difaâ Hassani El Jadida O/U 4.5",
+   "evento": "1565837"
+  },
+  "7834772": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Difaâ Hassani El Jadida O/U 5.5",
+   "evento": "1565837"
+  },
+  "7834773": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Fath Union Sport 1st Half O/U 0.5",
+   "evento": "1565837"
+  },
+  "7834774": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Fath Union Sport 1st Half O/U 1.5",
+   "evento": "1565837"
+  },
+  "7834775": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Fath Union Sport 1st Half O/U 2.5",
+   "evento": "1565837"
+  },
+  "7834776": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Fath Union Sport 1st Half O/U 3.5",
+   "evento": "1565837"
+  },
+  "7834777": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Difaâ Hassani El Jadida 1st Half O/U 0.5",
+   "evento": "1565837"
+  },
+  "7834778": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Difaâ Hassani El Jadida 1st Half O/U 1.5",
+   "evento": "1565837"
+  },
+  "7834779": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Difaâ Hassani El Jadida 1st Half O/U 2.5",
+   "evento": "1565837"
+  },
+  "7834780": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Difaâ Hassani El Jadida 1st Half O/U 3.5",
+   "evento": "1565837"
+  },
+  "7828311": {
+   "pregunta": "Exact Score: Fath Union Sport 0 - 0 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828312": {
+   "pregunta": "Exact Score: Fath Union Sport 0 - 1 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828313": {
+   "pregunta": "Exact Score: Fath Union Sport 1 - 0 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828314": {
+   "pregunta": "Exact Score: Fath Union Sport 0 - 2 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828315": {
+   "pregunta": "Exact Score: Fath Union Sport 1 - 1 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828316": {
+   "pregunta": "Exact Score: Fath Union Sport 2 - 0 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828317": {
+   "pregunta": "Exact Score: Fath Union Sport 0 - 3 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828318": {
+   "pregunta": "Exact Score: Fath Union Sport 1 - 2 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828319": {
+   "pregunta": "Exact Score: Fath Union Sport 2 - 1 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828320": {
+   "pregunta": "Exact Score: Fath Union Sport 3 - 0 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828321": {
+   "pregunta": "Exact Score: Fath Union Sport 0 - 4 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828322": {
+   "pregunta": "Exact Score: Fath Union Sport 1 - 3 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828323": {
+   "pregunta": "Exact Score: Fath Union Sport 2 - 2 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828324": {
+   "pregunta": "Exact Score: Fath Union Sport 3 - 1 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828325": {
+   "pregunta": "Exact Score: Fath Union Sport 4 - 0 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828326": {
+   "pregunta": "Exact Score: Fath Union Sport 0 - 5 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828327": {
+   "pregunta": "Exact Score: Fath Union Sport 1 - 4 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828328": {
+   "pregunta": "Exact Score: Fath Union Sport 2 - 3 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828329": {
+   "pregunta": "Exact Score: Fath Union Sport 3 - 2 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828330": {
+   "pregunta": "Exact Score: Fath Union Sport 4 - 1 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828331": {
+   "pregunta": "Exact Score: Fath Union Sport 5 - 0 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828332": {
+   "pregunta": "Exact Score: Fath Union Sport 1 - 5 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828333": {
+   "pregunta": "Exact Score: Fath Union Sport 2 - 4 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828334": {
+   "pregunta": "Exact Score: Fath Union Sport 3 - 3 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828335": {
+   "pregunta": "Exact Score: Fath Union Sport 4 - 2 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828336": {
+   "pregunta": "Exact Score: Fath Union Sport 5 - 1 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828337": {
+   "pregunta": "Exact Score: Fath Union Sport 2 - 5 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828338": {
+   "pregunta": "Exact Score: Fath Union Sport 3 - 4 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828339": {
+   "pregunta": "Exact Score: Fath Union Sport 4 - 3 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828340": {
+   "pregunta": "Exact Score: Fath Union Sport 5 - 2 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828341": {
+   "pregunta": "Exact Score: Fath Union Sport 3 - 5 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828342": {
+   "pregunta": "Exact Score: Fath Union Sport 4 - 4 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828343": {
+   "pregunta": "Exact Score: Fath Union Sport 5 - 3 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828344": {
+   "pregunta": "Exact Score: Fath Union Sport 4 - 5 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828345": {
+   "pregunta": "Exact Score: Fath Union Sport 5 - 4 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828346": {
+   "pregunta": "Exact Score: Fath Union Sport 5 - 5 Difaâ Hassani El Jadida?",
+   "evento": "1563318"
+  },
+  "7828347": {
+   "pregunta": "Exact Score: Any Other Score?",
+   "evento": "1563318"
+  },
+  "7828308": {
+   "pregunta": "Fath Union Sport leading at halftime?",
+   "evento": "1563317"
+  },
+  "7828309": {
+   "pregunta": "Fath Union Sport vs. Difaâ Hassani El Jadida: Draw at halftime?",
+   "evento": "1563317"
+  },
+  "7828310": {
+   "pregunta": "Difaâ Hassani El Jadida leading at halftime?",
+   "evento": "1563317"
+  },
+  "7827619": {
+   "pregunta": "Will Fath Union Sport win on 2026-12-18?",
+   "evento": "1563113"
+  },
+  "7827620": {
+   "pregunta": "Will Fath Union Sport vs. Difaâ Hassani El Jadida end in a draw?",
+   "evento": "1563113"
+  },
+  "7827621": {
+   "pregunta": "Will Difaâ Hassani El Jadida win on 2026-12-18?",
+   "evento": "1563113"
+  },
+  "7613915": {
+   "pregunta": "Will CA Pontarlier win on 2026-12-18?",
+   "evento": "1512753"
+  },
+  "7613917": {
+   "pregunta": "Will CA Pontarlier vs. AS Saint-Étienne end in a draw?",
+   "evento": "1512753"
+  },
+  "7613918": {
+   "pregunta": "Will AS Saint-Étienne win on 2026-12-18?",
+   "evento": "1512753"
+  },
+  "7888082": {
+   "pregunta": "West Bromwich Albion FC vs. Sheffield United FC: West Bromwich Albion FC 1st Half O/U 1.5",
+   "evento": "1578871"
+  },
+  "7825869": {
+   "pregunta": "Exact Score: West Bromwich Albion FC 2 - 0 Sheffield United FC?",
+   "evento": "1562559"
+  },
+  "7613858": {
+   "pregunta": "Will Aviron Bayonnais FC win on 2026-12-18?",
+   "evento": "1512745"
+  },
+  "7613859": {
+   "pregunta": "Will Aviron Bayonnais FC vs. Angers SCO end in a draw?",
+   "evento": "1512745"
+  },
+  "7613861": {
+   "pregunta": "Will Angers SCO win on 2026-12-18?",
+   "evento": "1512745"
+  },
+  "7869228": {
+   "pregunta": "Lautaro Martínez: 2+ goals + assists",
+   "evento": "1573104"
+  },
+  "7907400": {
+   "pregunta": "Amar Ahmed: Anytime Goalscorer",
+   "evento": "1573104"
+  },
+  "7907411": {
+   "pregunta": "Willem Geubbels: 3+ goals",
+   "evento": "1573104"
+  },
+  "7907422": {
+   "pregunta": "Amar Ahmed: 2+ goals",
+   "evento": "1573104"
+  },
+  "7907423": {
+   "pregunta": "Amar Ahmed: 3+ goals",
+   "evento": "1573104"
+  },
+  "7907448": {
+   "pregunta": "Jamil Siebert: 1+ goals + assists",
+   "evento": "1573104"
+  },
+  "7907460": {
+   "pregunta": "Amar Ahmed: 1+ goals + assists",
+   "evento": "1573104"
+  },
+  "7907461": {
+   "pregunta": "Amar Ahmed: 2+ goals + assists",
+   "evento": "1573104"
+  },
+  "7907462": {
+   "pregunta": "Amar Ahmed: 3+ goals + assists",
+   "evento": "1573104"
+  },
+  "7907466": {
+   "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists",
+   "evento": "1573104"
+  },
+  "7613903": {
+   "pregunta": "Will Clermont Foot 63 win on 2026-12-18?",
+   "evento": "1512752"
+  },
+  "7613905": {
+   "pregunta": "Will Clermont Foot 63 vs. Red Star FC end in a draw?",
+   "evento": "1512752"
+  },
+  "7613906": {
+   "pregunta": "Will Red Star FC win on 2026-12-18?",
+   "evento": "1512752"
+  },
+  "7613880": {
+   "pregunta": "Will FC Versailles 78 win on 2026-12-18?",
+   "evento": "1512748"
+  },
+  "7613882": {
+   "pregunta": "Will FC Versailles 78 vs. FC Nantes end in a draw?",
+   "evento": "1512748"
+  },
+  "7613884": {
+   "pregunta": "Will FC Nantes win on 2026-12-18?",
+   "evento": "1512748"
+  },
+  "7613870": {
+   "pregunta": "Will Stade Bordelais win on 2026-12-18?",
+   "evento": "1512747"
+  },
+  "7613872": {
+   "pregunta": "Will Stade Bordelais vs. FC Lorient end in a draw?",
+   "evento": "1512747"
+  },
+  "7613873": {
+   "pregunta": "Will FC Lorient win on 2026-12-18?",
+   "evento": "1512747"
+  },
+  "7613891": {
+   "pregunta": "Will US Oberlauterbach-Eberbach win on 2026-12-18?",
+   "evento": "1512749"
+  },
+  "7613892": {
+   "pregunta": "Will US Oberlauterbach-Eberbach vs. RC Strasbourg Alsace end in a draw?",
+   "evento": "1512749"
+  },
+  "7613893": {
+   "pregunta": "Will RC Strasbourg Alsace win on 2026-12-18?",
+   "evento": "1512749"
   }
  },
  "senales": [
-  {
-   "t": "2026-12-14 23:19",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7821368",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 93.55,
-   "pregunta": "Samuel Dahl: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-14 23:19",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7821374",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 93.29,
-   "pregunta": "Vangelis Pavlidis: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-15 01:32",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7805160",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 164.51,
-   "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez"
-  },
-  {
-   "t": "2026-12-15 01:32",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7805165",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 164.26,
-   "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit"
-  },
-  {
-   "t": "2026-12-15 01:32",
-   "bot": "caza-g1-0f844f",
-   "accion": "VENDER",
-   "mercado_id": "7821010",
-   "lado": "NO",
-   "motivo": "cortar_perdida"
-  },
-  {
-   "t": "2026-12-15 01:32",
-   "bot": "caza-g1-0f844f",
-   "accion": "VENDER",
-   "mercado_id": "7821016",
-   "lado": "SI",
-   "motivo": "cortar_perdida"
-  },
-  {
-   "t": "2026-12-15 01:32",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7805160",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 66.18,
-   "pregunta": "M15 Santiago: Valentino De Pellegrin vs Joseph hernandez"
-  },
-  {
-   "t": "2026-12-15 01:32",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7805165",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 66.11,
-   "pregunta": "M15 Santiago: FERNANDO ELIAS INOSTROZA vs Joaquin Benoit"
-  },
   {
    "t": "2026-12-15 03:38",
    "bot": "caza-g0-1ca35c",
@@ -145272,6 +145504,86 @@
    "precio": 0.905,
    "monto": 558.61,
    "pregunta": "Luis Díaz: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-18 22:32",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7869131",
+   "lado": "NO",
+   "precio": 0.93,
+   "monto": 583.67,
+   "pregunta": "Aleksandar Pavlovic: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-18 22:32",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7869132",
+   "lado": "NO",
+   "precio": 0.93,
+   "monto": 582.22,
+   "pregunta": "Aleksandar Pavlovic: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-18 22:32",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7907448",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 582.22,
+   "pregunta": "Jamil Siebert: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-18 22:32",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7907466",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 580.55,
+   "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-18 22:32",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7869131",
+   "lado": "NO",
+   "precio": 0.93,
+   "monto": 173.44,
+   "pregunta": "Aleksandar Pavlovic: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-18 22:32",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7869132",
+   "lado": "NO",
+   "precio": 0.93,
+   "monto": 173.04,
+   "pregunta": "Aleksandar Pavlovic: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-18 22:32",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7907448",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 173.04,
+   "pregunta": "Jamil Siebert: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-18 22:32",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7907466",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 172.58,
+   "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists"
   }
  ],
  "cementerio": [],
@@ -145279,5 +145591,5 @@
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2026-12-18T21:33:53.583626+00:00"
+ "actualizado": "2026-12-18T22:32:14.080596+00:00"
 }
