@@ -70,7 +70,7 @@
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 1739.764591671519,
+   "efectivo": 2237.1031637473598,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -105,26 +105,15 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886003": {
+    "7886178": {
      "lado": "NO",
-     "acciones": 457.0542551755528,
+     "acciones": 456.76257344414745,
      "entrada": 0.9095,
-     "monto": 415.69084508216525,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 415.4255605474521,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7886005": {
-     "lado": "NO",
-     "acciones": 455.70987744774027,
-     "entrada": 0.9095,
-     "monto": 414.46813353871977,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -2130,6 +2119,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 415.69084508216525,
+     "pnl": 41.36341009338753,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 414.46813353871977,
+     "pnl": 41.2417439090205,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -2468,10 +2483,14 @@
     [
      1797555179,
      2943.68
+    ],
+    [
+     1797558670,
+     3030.62
     ]
    ],
    "muerto": null,
-   "n_entradas": 159,
+   "n_entradas": 160,
    "operados": [
     "7707364",
     "7707371",
@@ -2631,7 +2650,8 @@
     "7886003",
     "7886005",
     "7886160",
-    "7886170"
+    "7886170",
+    "7886178"
    ]
   },
   "caza-g0-cac5b6": {
@@ -3037,6 +3057,10 @@
     [
      1797555179,
      425.93
+    ],
+    [
+     1797558670,
+     425.93
     ]
    ],
    "muerto": null,
@@ -3050,7 +3074,7 @@
    ]
   },
   "caza-g1-0f844f": {
-   "efectivo": 705.0882862064655,
+   "efectivo": 724.2465958315828,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -3063,37 +3087,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7886003": {
+    "7886178": {
      "lado": "NO",
-     "acciones": 104.80223225922411,
+     "acciones": 148.5273639223606,
      "entrada": 0.9095,
-     "monto": 95.31763023976433,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 135.08563748738695,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7886005": {
+    "7886199": {
      "lado": "NO",
-     "acciones": 104.69857451527709,
+     "acciones": 148.12151432937557,
      "entrada": 0.9095,
-     "monto": 95.22335352164451,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 134.71651728256708,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7886011": {
-     "lado": "NO",
-     "acciones": 79.45965762057033,
-     "entrada": 0.9095,
-     "monto": 72.26855860590871,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "pregunta": "Thiago Pinar: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -5099,6 +5112,45 @@
      "motivo": "cortar_perdida",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 95.31763023976433,
+     "pnl": 9.484602019459786,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 95.22335352164451,
+     "pnl": 9.475220993632576,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886011",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 72.26855860590871,
+     "pnl": 7.191099014661617,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -5437,10 +5489,14 @@
     [
      1797555179,
      1003.87
+    ],
+    [
+     1797558670,
+     1029.95
     ]
    ],
    "muerto": null,
-   "n_entradas": 158,
+   "n_entradas": 160,
    "operados": [
     "7707364",
     "7707371",
@@ -5599,7 +5655,9 @@
     "7886005",
     "7886011",
     "7886160",
-    "7886170"
+    "7886170",
+    "7886178",
+    "7886199"
    ]
   }
  },
@@ -6757,7 +6815,7 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 1417.8483721543307,
+   "efectivo": 857.0201452348495,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -6781,26 +6839,48 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886005": {
-     "lado": "NO",
-     "acciones": 324.3235526507061,
-     "entrada": 0.9095,
-     "monto": 294.9722711358172,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+    "7870340": {
+     "lado": "SI",
+     "acciones": 304.1549233438202,
+     "entrada": 0.9950194875,
+     "monto": 302.64007594616976,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-36.5)",
      "categoria": "deportes"
     },
-    "7886011": {
+    "7870348": {
+     "lado": "SI",
+     "acciones": 305.02582772900956,
+     "entrada": 0.99073875,
+     "monto": 302.2009072819543,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.985,
+     "pregunta": "Spread: Nebraska Cornhuskers (-40.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 317.547091740405,
+     "entrada": 0.9516431999999999,
+     "monto": 302.19153053453255,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7872277": {
      "lado": "NO",
-     "acciones": 323.43734166329807,
-     "entrada": 0.9095,
-     "monto": 294.16626224276956,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "acciones": 316.5620440619185,
+     "entrada": 0.9525987499999999,
+     "monto": 301.5566074708285,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.945,
+     "pregunta": "Spread: Liberty Flames (-37.5)",
      "categoria": "deportes"
     }
    },
@@ -8689,6 +8769,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 294.9722711358172,
+     "pnl": 29.35128151488891,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886011",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 294.16626224276956,
+     "pnl": 29.27107942052851,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -9027,10 +9133,14 @@
     [
      1797555179,
      2248.99
+    ],
+    [
+     1797558670,
+     2305.5
     ]
    ],
    "muerto": null,
-   "n_entradas": 149,
+   "n_entradas": 153,
    "operados": [
     "7611715",
     "7707364",
@@ -9162,6 +9272,10 @@
     "7868897",
     "7868905",
     "7868909",
+    "7870340",
+    "7870348",
+    "7872270",
+    "7872277",
     "7878762",
     "7878765",
     "7880277",
@@ -9184,7 +9298,7 @@
    ]
   },
   "azar1": {
-   "efectivo": 1640.4085567486704,
+   "efectivo": 389.04253303673494,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -9208,15 +9322,70 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7886005": {
+    "7552648": {
      "lado": "NO",
-     "acciones": 277.4094987459441,
+     "acciones": 256.62180708933045,
+     "entrada": 0.9959704875000001,
+     "monto": 255.58774630989143,
+     "t_abre": 1797558670,
+     "event_id": "1498988",
+     "ultimo": 0.9905,
+     "pregunta": "Rice Owls vs. Middle Tennessee Blue Raiders (W)",
+     "categoria": "deportes"
+    },
+    "7870354": {
+     "lado": "SI",
+     "acciones": 256.68253377032767,
+     "entrada": 0.9950194875,
+     "monto": 255.40412320235288,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-26.5)",
+     "categoria": "deportes"
+    },
+    "7870356": {
+     "lado": "SI",
+     "acciones": 292.7986726173621,
+     "entrada": 0.87102,
+     "monto": 255.03349982317474,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.86,
+     "pregunta": "Spread: Nebraska Cornhuskers (-44.5)",
+     "categoria": "deportes"
+    },
+    "7872276": {
+     "lado": "SI",
+     "acciones": 290.9174397927408,
+     "entrada": 0.87583875,
+     "monto": 254.7967668212744,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-7.5)",
+     "categoria": "deportes"
+    },
+    "7872283": {
+     "lado": "NO",
+     "acciones": 288.54753997221445,
+     "entrada": 0.8801734874999999,
+     "monto": 253.9718945668896,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.8694999999999999,
+     "pregunta": "Spread: Coppin State Eagles (-3.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
+     "lado": "NO",
+     "acciones": 279.2539766182482,
      "entrada": 0.9095,
-     "monto": 252.3039391094362,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 253.98149173429675,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -10988,6 +11157,19 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 252.3039391094362,
+     "pnl": 25.105559636507934,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -11326,11 +11508,16 @@
     [
      1797555179,
      1926.29
+    ],
+    [
+     1797558670,
+     1939.1
     ]
    ],
    "muerto": null,
-   "n_entradas": 139,
+   "n_entradas": 145,
    "operados": [
+    "7552648",
     "7733544",
     "7740424",
     "7742832",
@@ -11458,6 +11645,10 @@
     "7868874",
     "7868978",
     "7868989",
+    "7870354",
+    "7870356",
+    "7872276",
+    "7872283",
     "7878768",
     "7878770",
     "7880736",
@@ -11469,11 +11660,12 @@
     "7883959",
     "7884088",
     "7884584",
-    "7886005"
+    "7886005",
+    "7886178"
    ]
   },
   "azar2": {
-   "efectivo": 1132.7967495578725,
+   "efectivo": 548.6869414478659,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -11519,15 +11711,48 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886055": {
+    "7870412": {
+     "lado": "SI",
+     "acciones": 228.5542973423938,
+     "entrada": 0.8801734874999999,
+     "monto": 201.16743297496672,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.8694999999999999,
+     "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 135.5",
+     "categoria": "deportes"
+    },
+    "7870781": {
+     "lado": "SI",
+     "acciones": 201.5330048974273,
+     "entrada": 0.9950194875,
+     "monto": 200.5292672473731,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-33.5)",
+     "categoria": "deportes"
+    },
+    "7872276": {
+     "lado": "SI",
+     "acciones": 229.155028327841,
+     "entrada": 0.87583875,
+     "monto": 200.70285356687086,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-7.5)",
+     "categoria": "deportes"
+    },
+    "7872277": {
      "lado": "NO",
-     "acciones": 218.34284918311872,
-     "entrada": 0.9095,
-     "monto": 198.58282133204648,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "acciones": 210.00773253577609,
+     "entrada": 0.9525987499999999,
+     "monto": 200.05310350391463,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.945,
+     "pregunta": "Spread: Liberty Flames (-37.5)",
      "categoria": "deportes"
     }
    },
@@ -13091,6 +13316,19 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 198.58282133204648,
+     "pnl": 19.760027851072238,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -13429,10 +13667,14 @@
     [
      1797555179,
      1516.14
+    ],
+    [
+     1797558670,
+     1530.35
     ]
    ],
    "muerto": null,
-   "n_entradas": 125,
+   "n_entradas": 129,
    "operados": [
     "7611715",
     "7707364",
@@ -13542,6 +13784,10 @@
     "7868978",
     "7868979",
     "7868987",
+    "7870412",
+    "7870781",
+    "7872276",
+    "7872277",
     "7878761",
     "7878764",
     "7880741",
@@ -13562,7 +13808,7 @@
    ]
   },
   "azar3": {
-   "efectivo": 1384.944525185661,
+   "efectivo": 1163.9715514986367,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -13586,26 +13832,37 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7886003": {
+    "7552648": {
      "lado": "NO",
-     "acciones": 276.46644023100987,
-     "entrada": 0.9095,
-     "monto": 251.44622739010347,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "acciones": 259.0263224054397,
+     "entrada": 0.9959704875000001,
+     "monto": 257.98257260147795,
+     "t_abre": 1797558670,
+     "event_id": "1498988",
+     "ultimo": 0.9905,
+     "pregunta": "Rice Owls vs. Middle Tennessee Blue Raiders (W)",
      "categoria": "deportes"
     },
-    "7886011": {
-     "lado": "NO",
-     "acciones": 275.7109983428712,
-     "entrada": 0.9095,
-     "monto": 250.75915299284136,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Diego Iturralde: 2+ goals + assists",
+    "7870356": {
+     "lado": "SI",
+     "acciones": 295.97165273772725,
+     "entrada": 0.87102,
+     "monto": 257.7972289676152,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.86,
+     "pregunta": "Spread: Nebraska Cornhuskers (-44.5)",
+     "categoria": "deportes"
+    },
+    "7872280": {
+     "lado": "SI",
+     "acciones": 293.85615867282945,
+     "entrada": 0.87583875,
+     "monto": 257.3706106918126,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-2.5)",
      "categoria": "deportes"
     }
    },
@@ -15364,6 +15621,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 251.44622739010347,
+     "pnl": 25.020212840906396,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886011",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 250.75915299284136,
+     "pnl": 24.951845350029856,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -15702,12 +15985,17 @@
     [
      1797555179,
      1917.13
+    ],
+    [
+     1797558670,
+     1964.48
     ]
    ],
    "muerto": null,
-   "n_entradas": 139,
+   "n_entradas": 142,
    "operados": [
     "7493018",
+    "7552648",
     "7707364",
     "7707371",
     "7707424",
@@ -15828,6 +16116,8 @@
     "7868880",
     "7868909",
     "7869017",
+    "7870356",
+    "7872280",
     "7878766",
     "7878767",
     "7880736",
@@ -15849,7 +16139,7 @@
    ]
   },
   "azar4": {
-   "efectivo": 1241.288200883448,
+   "efectivo": 391.2030122247934,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -15884,15 +16174,59 @@
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7886003": {
+    "7870348": {
+     "lado": "SI",
+     "acciones": 220.66872689853145,
+     "entrada": 0.99073875,
+     "monto": 218.62505865154242,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.985,
+     "pregunta": "Spread: Nebraska Cornhuskers (-40.5)",
+     "categoria": "deportes"
+    },
+    "7870356": {
+     "lado": "SI",
+     "acciones": 250.61856005672078,
+     "entrada": 0.87102,
+     "monto": 218.29377818060493,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.86,
+     "pregunta": "Spread: Nebraska Cornhuskers (-44.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 229.18061392516753,
+     "entrada": 0.9516431999999999,
+     "monto": 218.09817281371096,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7872277": {
      "lado": "NO",
-     "acciones": 237.29098444450688,
+     "acciones": 228.46968368025873,
+     "entrada": 0.9525987499999999,
+     "monto": 217.63993508670984,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.945,
+     "pregunta": "Spread: Liberty Flames (-37.5)",
+     "categoria": "deportes"
+    },
+    "7886200": {
+     "lado": "NO",
+     "acciones": 236.08491299680435,
      "entrada": 0.9095,
-     "monto": 215.816150352279,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 214.71922837059356,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "pregunta": "Thiago Pinar: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -17521,6 +17855,19 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 215.816150352279,
+     "pnl": 21.474834092227866,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -17859,10 +18206,14 @@
     [
      1797555179,
      1647.72
+    ],
+    [
+     1797558670,
+     1661.69
     ]
    ],
    "muerto": null,
-   "n_entradas": 129,
+   "n_entradas": 134,
    "operados": [
     "7707364",
     "7707371",
@@ -17980,6 +18331,10 @@
     "7868909",
     "7868978",
     "7869017",
+    "7870348",
+    "7870356",
+    "7872270",
+    "7872277",
     "7878762",
     "7878764",
     "7880741",
@@ -17992,11 +18347,12 @@
     "7884071",
     "7884269",
     "7886003",
-    "7886160"
+    "7886160",
+    "7886200"
    ]
   },
   "azar5": {
-   "efectivo": 1179.682627105621,
+   "efectivo": 205.03939760446636,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -18020,26 +18376,70 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886005": {
+    "7552648": {
      "lado": "NO",
-     "acciones": 271.6091753594992,
-     "entrada": 0.9095,
-     "monto": 247.02854498946454,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "acciones": 254.47546460307768,
+     "entrada": 0.9959704875000001,
+     "monto": 253.45005253751629,
+     "t_abre": 1797558670,
+     "event_id": "1498988",
+     "ultimo": 0.9905,
+     "pregunta": "Rice Owls vs. Middle Tennessee Blue Raiders (W)",
      "categoria": "deportes"
     },
-    "7886011": {
+    "7870348": {
+     "lado": "SI",
+     "acciones": 255.63546921262133,
+     "entrada": 0.99073875,
+     "monto": 253.26796522337594,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.985,
+     "pregunta": "Spread: Nebraska Cornhuskers (-40.5)",
+     "categoria": "deportes"
+    },
+    "7870354": {
+     "lado": "SI",
+     "acciones": 254.14998787726978,
+     "entrada": 0.9950194875,
+     "monto": 252.88419068577218,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-26.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 265.7430795847344,
+     "entrada": 0.9516431999999999,
+     "monto": 252.8925946338713,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7872277": {
      "lado": "NO",
-     "acciones": 270.86700590089185,
+     "acciones": 264.9187306600313,
+     "entrada": 0.9525987499999999,
+     "monto": 252.36125167833248,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.945,
+     "pregunta": "Spread: Liberty Flames (-37.5)",
+     "categoria": "deportes"
+    },
+    "7886199": {
+     "lado": "NO",
+     "acciones": 277.36487740811145,
      "entrada": 0.9095,
-     "monto": 246.35354186686112,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 252.26335600267734,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "pregunta": "Thiago Pinar: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -19811,6 +20211,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 247.02854498946454,
+     "pnl": 24.58063037003467,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886011",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 246.35354186686112,
+     "pnl": 24.513464034030733,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -20149,11 +20575,16 @@
     [
      1797555179,
      1883.44
+    ],
+    [
+     1797558670,
+     1926.75
     ]
    ],
    "muerto": null,
-   "n_entradas": 140,
+   "n_entradas": 146,
    "operados": [
+    "7552648",
     "7707364",
     "7707424",
     "7733542",
@@ -20277,6 +20708,10 @@
     "7868594",
     "7868880",
     "7869017",
+    "7870348",
+    "7870354",
+    "7872270",
+    "7872277",
     "7878762",
     "7878765",
     "7878769",
@@ -20293,11 +20728,12 @@
     "7884251",
     "7886005",
     "7886011",
-    "7886170"
+    "7886170",
+    "7886199"
    ]
   },
   "azar6": {
-   "efectivo": 1201.104788088485,
+   "efectivo": 469.6058834907386,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -20321,26 +20757,59 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886003": {
-     "lado": "NO",
-     "acciones": 275.75156444713235,
-     "entrada": 0.9095,
-     "monto": 250.79604786466686,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+    "7870369": {
+     "lado": "SI",
+     "acciones": 293.7932258168598,
+     "entrada": 0.87583875,
+     "monto": 257.3154916579062,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-50.5)",
      "categoria": "deportes"
     },
-    "7886011": {
+    "7870404": {
+     "lado": "SI",
+     "acciones": 259.37828120251163,
+     "entrada": 0.98883555,
+     "monto": 256.48246535094023,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.983,
+     "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 139.5",
+     "categoria": "deportes"
+    },
+    "7872276": {
+     "lado": "SI",
+     "acciones": 293.09161951526676,
+     "entrada": 0.87583875,
+     "monto": 256.70099767172684,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-7.5)",
+     "categoria": "deportes"
+    },
+    "7872283": {
      "lado": "NO",
-     "acciones": 274.9980759501955,
+     "acciones": 290.70400818133675,
+     "entrada": 0.8801734874999999,
+     "monto": 255.8699607111957,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.8694999999999999,
+     "pregunta": "Spread: Coppin State Eagles (-3.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
+     "lado": "NO",
+     "acciones": 281.34098911853243,
      "entrada": 0.9095,
-     "monto": 250.11075007670283,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 255.87962960330523,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -22138,6 +22607,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 250.79604786466686,
+     "pnl": 24.955516582465492,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886011",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 250.11075007670283,
+     "pnl": 24.8873258734927,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -22476,10 +22971,14 @@
     [
      1797555179,
      1912.17
+    ],
+    [
+     1797558670,
+     1953.59
     ]
    ],
    "muerto": null,
-   "n_entradas": 142,
+   "n_entradas": 147,
    "operados": [
     "7707364",
     "7733544",
@@ -22605,6 +23104,10 @@
     "7868975",
     "7868987",
     "7869019",
+    "7870369",
+    "7870404",
+    "7872276",
+    "7872283",
     "7878765",
     "7878769",
     "7878771",
@@ -22622,11 +23125,12 @@
     "7884317",
     "7886003",
     "7886011",
-    "7886170"
+    "7886170",
+    "7886178"
    ]
   },
   "azar7": {
-   "efectivo": 1080.8208843281004,
+   "efectivo": 611.5660223803536,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -22639,37 +23143,59 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7886175": {
+    "7552648": {
      "lado": "NO",
-     "acciones": 256.63948837883174,
+     "acciones": 246.73574599519284,
+     "entrada": 0.9959704875000001,
+     "monto": 245.7415212225084,
+     "t_abre": 1797558670,
+     "event_id": "1498988",
+     "ultimo": 0.9905,
+     "pregunta": "Rice Owls vs. Middle Tennessee Blue Raiders (W)",
+     "categoria": "deportes"
+    },
+    "7870348": {
+     "lado": "SI",
+     "acciones": 247.8604697603701,
+     "entrada": 0.99073875,
+     "monto": 245.56497198480187,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.985,
+     "pregunta": "Spread: Nebraska Cornhuskers (-40.5)",
+     "categoria": "deportes"
+    },
+    "7870354": {
+     "lado": "SI",
+     "acciones": 246.42016844876204,
+     "entrada": 0.9950194875,
+     "monto": 245.19286971955088,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-26.5)",
+     "categoria": "deportes"
+    },
+    "7872281": {
+     "lado": "NO",
+     "acciones": 246.3106475337492,
+     "entrada": 0.995495,
+     "monto": 245.20101806660966,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.99,
+     "pregunta": "Spread: Liberty Flames (-43.5)",
+     "categoria": "deportes"
+    },
+    "7886200": {
+     "lado": "NO",
+     "acciones": 269.4051492841533,
      "entrada": 0.9095,
-     "monto": 233.41361468054748,
-     "t_abre": 1797550247,
+     "monto": 245.0239832739374,
+     "t_abre": 1797558670,
      "event_id": "1567673",
-     "ultimo": 0.65,
-     "pregunta": "De Frutos: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7886011": {
-     "lado": "NO",
-     "acciones": 250.75760333974964,
-     "entrada": 0.9095,
-     "monto": 228.0640402375023,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
      "ultimo": 0.9,
-     "pregunta": "Diego Iturralde: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7886055": {
-     "lado": "NO",
-     "acciones": 250.0724106010801,
-     "entrada": 0.9095,
-     "monto": 227.44085744168234,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "pregunta": "Thiago Pinar: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -24337,6 +24863,45 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886011",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 228.0640402375023,
+     "pnl": 22.69356310224734,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 227.44085744168234,
+     "pnl": 22.631553159397754,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886175",
+     "pregunta": "De Frutos: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 233.41361468054748,
+     "pnl": 23.22587369828426,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -24675,12 +25240,17 @@
     [
      1797555179,
      1738.85
+    ],
+    [
+     1797558670,
+     1870.71
     ]
    ],
    "muerto": null,
-   "n_entradas": 132,
+   "n_entradas": 137,
    "operados": [
     "7493018",
+    "7552648",
     "7707364",
     "7733542",
     "7733544",
@@ -24795,7 +25365,10 @@
     "7868880",
     "7868909",
     "7868989",
+    "7870348",
+    "7870354",
     "7872259",
+    "7872281",
     "7878765",
     "7878767",
     "7878770",
@@ -24811,11 +25384,12 @@
     "7884584",
     "7886011",
     "7886055",
-    "7886175"
+    "7886175",
+    "7886200"
    ]
   },
   "azar8": {
-   "efectivo": 1093.269157693246,
+   "efectivo": 421.0319627989106,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -24850,26 +25424,59 @@
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7886175": {
+    "7552648": {
      "lado": "NO",
-     "acciones": 256.71672237170117,
-     "entrada": 0.9095,
-     "monto": 233.4838589970622,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.65,
-     "pregunta": "De Frutos: 2+ goals + assists",
+     "acciones": 235.6099412471556,
+     "entrada": 0.9959704875000001,
+     "monto": 234.66054804377595,
+     "t_abre": 1797558670,
+     "event_id": "1498988",
+     "ultimo": 0.9905,
+     "pregunta": "Rice Owls vs. Middle Tennessee Blue Raiders (W)",
      "categoria": "deportes"
     },
-    "7886055": {
+    "7870346": {
+     "lado": "SI",
+     "acciones": 235.66569570506456,
+     "entrada": 0.9950194875,
+     "monto": 234.4919597617843,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-30.5)",
+     "categoria": "deportes"
+    },
+    "7870354": {
+     "lado": "SI",
+     "acciones": 235.32371525696752,
+     "entrada": 0.9950194875,
+     "monto": 234.15168255158375,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-26.5)",
+     "categoria": "deportes"
+    },
+    "7872283": {
      "lado": "NO",
-     "acciones": 241.93965912335648,
+     "acciones": 266.0292916900821,
+     "entrada": 0.8801734874999999,
+     "monto": 234.15192944401434,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.8694999999999999,
+     "pregunta": "Spread: Coppin State Eagles (-3.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
+     "lado": "NO",
+     "acciones": 256.6657026808518,
      "entrada": 0.9095,
-     "monto": 220.0441199726927,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 233.43745658823468,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -26563,6 +27170,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 220.0441199726927,
+     "pnl": 21.89553915066378,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886175",
+     "pregunta": "De Frutos: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 233.4838589970622,
+     "pnl": 23.232863374638953,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -26901,12 +27534,17 @@
     [
      1797555179,
      1680.0
+    ],
+    [
+     1797558670,
+     1784.87
     ]
    ],
    "muerto": null,
-   "n_entradas": 135,
+   "n_entradas": 140,
    "operados": [
     "7493018",
+    "7552648",
     "7733544",
     "7740424",
     "7742832",
@@ -27025,6 +27663,9 @@
     "7868978",
     "7868979",
     "7868987",
+    "7870346",
+    "7870354",
+    "7872283",
     "7878762",
     "7878764",
     "7880277",
@@ -27040,11 +27681,12 @@
     "7884317",
     "7886055",
     "7886160",
-    "7886175"
+    "7886175",
+    "7886178"
    ]
   },
   "azar9": {
-   "efectivo": 1011.0830913850325,
+   "efectivo": 412.8175535305794,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -27079,15 +27721,48 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886003": {
+    "7870354": {
+     "lado": "SI",
+     "acciones": 206.75504646797256,
+     "entrada": 0.9950194875,
+     "monto": 205.72530037460075,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-26.5)",
+     "categoria": "deportes"
+    },
+    "7870404": {
+     "lado": "SI",
+     "acciones": 207.74613856772103,
+     "entrada": 0.98883555,
+     "monto": 205.42676719098864,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.983,
+     "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 139.5",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 215.8555467481427,
+     "entrada": 0.9516431999999999,
+     "monto": 205.4174632451521,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7872281": {
      "lado": "NO",
-     "acciones": 223.2898614281812,
-     "entrada": 0.9095,
-     "monto": 203.08212896893082,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "acciones": 205.91350882916828,
+     "entrada": 0.995495,
+     "monto": 204.98586847189287,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.99,
+     "pregunta": "Spread: Liberty Flames (-43.5)",
      "categoria": "deportes"
     }
    },
@@ -28690,6 +29365,19 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 203.08212896893082,
+     "pnl": 20.207732459250394,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -29028,10 +29716,14 @@
     [
      1797555179,
      1550.49
+    ],
+    [
+     1797558670,
+     1567.69
     ]
    ],
    "muerto": null,
-   "n_entradas": 127,
+   "n_entradas": 131,
    "operados": [
     "7611715",
     "7707364",
@@ -29140,6 +29832,10 @@
     "7868874",
     "7868880",
     "7868909",
+    "7870354",
+    "7870404",
+    "7872270",
+    "7872281",
     "7878762",
     "7878763",
     "7878769",
@@ -29163,7 +29859,7 @@
    ]
   },
   "azar10": {
-   "efectivo": 1307.6286883590462,
+   "efectivo": 503.60188764705447,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -29187,26 +29883,70 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886005": {
-     "lado": "NO",
-     "acciones": 298.541023906098,
-     "entrada": 0.9095,
-     "monto": 271.52306124259616,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+    "7870346": {
+     "lado": "SI",
+     "acciones": 279.9757263973321,
+     "entrada": 0.9950194875,
+     "monto": 278.58130379231363,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-30.5)",
      "categoria": "deportes"
     },
-    "7886011": {
+    "7870354": {
+     "lado": "SI",
+     "acciones": 279.5694465436469,
+     "entrada": 0.9950194875,
+     "monto": 278.1770474205182,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-26.5)",
+     "categoria": "deportes"
+    },
+    "7872277": {
      "lado": "NO",
-     "acciones": 297.7252634304394,
+     "acciones": 292.01942657791454,
+     "entrada": 0.9525987499999999,
+     "monto": 278.17734073383815,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.945,
+     "pregunta": "Spread: Liberty Flames (-37.5)",
+     "categoria": "deportes"
+    },
+    "7872283": {
+     "lado": "NO",
+     "acciones": 315.388794167747,
+     "entrada": 0.8801734874999999,
+     "monto": 277.5968548810455,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.8694999999999999,
+     "pregunta": "Spread: Coppin State Eagles (-3.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
+     "lado": "NO",
+     "acciones": 305.0541901956849,
      "entrada": 0.9095,
-     "monto": 270.78112708998464,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 277.4467859829754,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886200": {
+     "lado": "NO",
+     "acciones": 11.340027749134808,
+     "entrada": 0.9095,
+     "monto": 10.313755237838109,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
+     "ultimo": 0.9,
+     "pregunta": "Thiago Pinar: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -31069,6 +31809,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 271.52306124259616,
+     "pnl": 27.017962663501862,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886011",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 270.78112708998464,
+     "pnl": 26.944136340454747,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -31407,10 +32173,14 @@
     [
      1797555179,
      2070.2
+    ],
+    [
+     1797558670,
+     2118.15
     ]
    ],
    "muerto": null,
-   "n_entradas": 147,
+   "n_entradas": 153,
    "operados": [
     "7493018",
     "7707364",
@@ -31535,6 +32305,10 @@
     "7868600",
     "7868811",
     "7869017",
+    "7870346",
+    "7870354",
+    "7872277",
+    "7872283",
     "7878766",
     "7878770",
     "7878772",
@@ -31558,11 +32332,13 @@
     "7884627",
     "7886005",
     "7886011",
-    "7886170"
+    "7886170",
+    "7886178",
+    "7886200"
    ]
   },
   "azar11": {
-   "efectivo": 1444.0271955660467,
+   "efectivo": 958.483028567576,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -31586,15 +32362,37 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886011": {
-     "lado": "NO",
-     "acciones": 275.67222642767257,
-     "entrada": 0.9095,
-     "monto": 250.7238899359682,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Diego Iturralde: 2+ goals + assists",
+    "7870340": {
+     "lado": "SI",
+     "acciones": 255.2584502512903,
+     "entrada": 0.9950194875,
+     "monto": 253.9871323490831,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-36.5)",
+     "categoria": "deportes"
+    },
+    "7870348": {
+     "lado": "SI",
+     "acciones": 255.9893465367639,
+     "entrada": 0.99073875,
+     "monto": 253.6185652011503,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.985,
+     "pregunta": "Spread: Nebraska Cornhuskers (-40.5)",
+     "categoria": "deportes"
+    },
+    "7872288": {
+     "lado": "SI",
+     "acciones": 255.0019995354754,
+     "entrada": 0.99454395,
+     "monto": 253.61069587590984,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.989,
+     "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 136.5",
      "categoria": "deportes"
     }
    },
@@ -33288,6 +34086,19 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886011",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 250.7238899359682,
+     "pnl": 24.948336491704367,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -33626,10 +34437,14 @@
     [
      1797555179,
      1914.23
+    ],
+    [
+     1797558670,
+     1937.51
     ]
    ],
    "muerto": null,
-   "n_entradas": 133,
+   "n_entradas": 136,
    "operados": [
     "7707371",
     "7707424",
@@ -33750,6 +34565,9 @@
     "7868891",
     "7868978",
     "7868989",
+    "7870340",
+    "7870348",
+    "7872288",
     "7878763",
     "7878764",
     "7880736",
@@ -33767,7 +34585,7 @@
    ]
   },
   "azar12": {
-   "efectivo": 2040.6146464444803,
+   "efectivo": 950.7250449694277,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -33778,6 +34596,50 @@
      "event_id": "1543523",
      "ultimo": 0.5305,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
+     "categoria": "deportes"
+    },
+    "7870346": {
+     "lado": "SI",
+     "acciones": 274.24978850699074,
+     "entrada": 0.9950194875,
+     "monto": 272.8838840072093,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-30.5)",
+     "categoria": "deportes"
+    },
+    "7870348": {
+     "lado": "SI",
+     "acciones": 275.03506378980467,
+     "entrada": 0.99073875,
+     "monto": 272.4878953052813,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.985,
+     "pregunta": "Spread: Nebraska Cornhuskers (-40.5)",
+     "categoria": "deportes"
+    },
+    "7872280": {
+     "lado": "SI",
+     "acciones": 311.1068567117696,
+     "entrada": 0.87583875,
+     "monto": 272.47944049886536,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-2.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
+     "lado": "NO",
+     "acciones": 299.10762140043624,
+     "entrada": 0.9095,
+     "monto": 272.0383816636968,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
+     "ultimo": 0.9,
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -35913,10 +36775,14 @@
     [
      1797555179,
      2086.27
+    ],
+    [
+     1797558670,
+     2076.96
     ]
    ],
    "muerto": null,
-   "n_entradas": 139,
+   "n_entradas": 143,
    "operados": [
     "7707371",
     "7707424",
@@ -36039,6 +36905,9 @@
     "7868909",
     "7868975",
     "7868987",
+    "7870346",
+    "7870348",
+    "7872280",
     "7878762",
     "7878768",
     "7878776",
@@ -36056,11 +36925,12 @@
     "7884102",
     "7884288",
     "7884317",
-    "7884323"
+    "7884323",
+    "7886178"
    ]
   },
   "azar13": {
-   "efectivo": 1657.8722348452052,
+   "efectivo": 925.3588877240811,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -36082,6 +36952,39 @@
      "event_id": "1567673",
      "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7870340": {
+     "lado": "SI",
+     "acciones": 245.63084131403653,
+     "entrada": 0.9950194875,
+     "monto": 244.40747383848645,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-36.5)",
+     "categoria": "deportes"
+    },
+    "7870346": {
+     "lado": "SI",
+     "acciones": 245.27440019125146,
+     "entrada": 0.9950194875,
+     "monto": 244.05280797516895,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-30.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 256.4543783925201,
+     "entrada": 0.9516431999999999,
+     "monto": 244.05306530746864,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
      "categoria": "deportes"
     }
    },
@@ -38178,10 +39081,14 @@
     [
      1797555179,
      1868.56
+    ],
+    [
+     1797558670,
+     1863.89
     ]
    ],
    "muerto": null,
-   "n_entradas": 137,
+   "n_entradas": 140,
    "operados": [
     "7733542",
     "7733544",
@@ -38301,7 +39208,10 @@
     "7868909",
     "7868972",
     "7868989",
+    "7870340",
+    "7870346",
     "7872259",
+    "7872270",
     "7878765",
     "7878767",
     "7878771",
@@ -38323,7 +39233,7 @@
    ]
   },
   "azar14": {
-   "efectivo": 1362.2097076982,
+   "efectivo": 433.99690593936435,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -38347,15 +39257,59 @@
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7886005": {
+    "7870374": {
+     "lado": "SI",
+     "acciones": 273.79251492715093,
+     "entrada": 0.87583875,
+     "monto": 239.7980940331522,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-15.5)",
+     "categoria": "deportes"
+    },
+    "7870404": {
+     "lado": "SI",
+     "acciones": 241.7204540045663,
+     "entrada": 0.98883555,
+     "monto": 239.02177808185502,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.983,
+     "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 139.5",
+     "categoria": "deportes"
+    },
+    "7872277": {
      "lado": "NO",
-     "acciones": 260.27174630396235,
+     "acciones": 251.12927480397144,
+     "entrada": 0.9525987499999999,
+     "monto": 239.22543326666968,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.945,
+     "pregunta": "Spread: Liberty Flames (-37.5)",
+     "categoria": "deportes"
+    },
+    "7872281": {
+     "lado": "NO",
+     "acciones": 239.80655875413564,
+     "entrada": 0.995495,
+     "monto": 238.72623020694826,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.99,
+     "pregunta": "Spread: Liberty Flames (-43.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
+     "lado": "NO",
+     "acciones": 254.769667371273,
      "entrada": 0.9095,
-     "monto": 236.71715326345372,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 231.71301247417279,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -40036,6 +40990,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 236.71715326345372,
+     "pnl": 23.55459304050862,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -40374,10 +41341,14 @@
     [
      1797555179,
      1807.29
+    ],
+    [
+     1797558670,
+     1823.29
     ]
    ],
    "muerto": null,
-   "n_entradas": 132,
+   "n_entradas": 137,
    "operados": [
     "7707364",
     "7707371",
@@ -40495,7 +41466,11 @@
     "7868909",
     "7868987",
     "7868994",
+    "7870374",
+    "7870404",
     "7872259",
+    "7872277",
+    "7872281",
     "7878762",
     "7878766",
     "7880277",
@@ -40510,11 +41485,12 @@
     "7884283",
     "7884503",
     "7886005",
-    "7886160"
+    "7886160",
+    "7886178"
    ]
   },
   "azar15": {
-   "efectivo": 887.5566647651814,
+   "efectivo": 458.25330165084137,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -40549,26 +41525,48 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886003": {
-     "lado": "NO",
-     "acciones": 248.74626165991452,
-     "entrada": 0.9095,
-     "monto": 226.23472497969226,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+    "7870367": {
+     "lado": "SI",
+     "acciones": 265.02104083968663,
+     "entrada": 0.87583875,
+     "monto": 232.1156971327301,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-20.5)",
      "categoria": "deportes"
     },
-    "7886005": {
-     "lado": "NO",
-     "acciones": 248.06656489303467,
-     "entrada": 0.9095,
-     "monto": 225.616540770215,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+    "7870404": {
+     "lado": "SI",
+     "acciones": 233.97647057508766,
+     "entrada": 0.98883555,
+     "monto": 231.36425196817564,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.983,
+     "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 139.5",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 243.32794335552046,
+     "entrada": 0.9516431999999999,
+     "monto": 231.5613826642662,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7872276": {
+     "lado": "SI",
+     "acciones": 263.8326494484484,
+     "entrada": 0.87583875,
+     "monto": 231.07485790211723,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-7.5)",
      "categoria": "deportes"
     }
    },
@@ -42249,6 +43247,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 226.23472497969226,
+     "pnl": 22.511536680222264,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 225.616540770215,
+     "pnl": 22.450024122819656,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -42587,10 +43611,14 @@
     [
      1797555179,
      1724.9
+    ],
+    [
+     1797558670,
+     1765.63
     ]
    ],
    "muerto": null,
-   "n_entradas": 134,
+   "n_entradas": 138,
    "operados": [
     "7493018",
     "7707364",
@@ -42708,7 +43736,11 @@
     "7868979",
     "7868987",
     "7869017",
+    "7870367",
+    "7870404",
     "7872259",
+    "7872270",
+    "7872276",
     "7878767",
     "7878769",
     "7878776",
@@ -42729,7 +43761,7 @@
    ]
   },
   "azar16": {
-   "efectivo": 1652.6519814987123,
+   "efectivo": 904.613654947661,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -42742,15 +43774,48 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7886055": {
-     "lado": "NO",
-     "acciones": 279.18048657508194,
-     "entrada": 0.9095,
-     "monto": 253.914652540037,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+    "7870340": {
+     "lado": "SI",
+     "acciones": 258.5069205811116,
+     "entrada": 0.9950194875,
+     "monto": 257.21942363182086,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-36.5)",
+     "categoria": "deportes"
+    },
+    "7870346": {
+     "lado": "SI",
+     "acciones": 258.1317946542259,
+     "entrada": 0.9950194875,
+     "monto": 256.8461660243031,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-30.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 269.8978323452297,
+     "entrada": 0.9516431999999999,
+     "monto": 256.84643684607784,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7872288": {
+     "lado": "SI",
+     "acciones": 257.71288098824715,
+     "entrada": 0.99454395,
+     "monto": 256.3067866239312,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.989,
+     "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 136.5",
      "categoria": "deportes"
     }
    },
@@ -44366,6 +45431,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 253.914652540037,
+     "pnl": 25.265834035044946,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -44704,10 +45782,14 @@
     [
      1797555179,
      1938.59
+    ],
+    [
+     1797558670,
+     1960.17
     ]
    ],
    "muerto": null,
-   "n_entradas": 126,
+   "n_entradas": 130,
    "operados": [
     "7611715",
     "7707371",
@@ -44823,6 +45905,10 @@
     "7868874",
     "7868978",
     "7868995",
+    "7870340",
+    "7870346",
+    "7872270",
+    "7872288",
     "7878761",
     "7878762",
     "7880744",
@@ -44838,7 +45924,7 @@
    ]
   },
   "azar17": {
-   "efectivo": 1214.907838052774,
+   "efectivo": 470.5641889054222,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -44873,26 +45959,59 @@
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7886175": {
-     "lado": "NO",
-     "acciones": 278.9742611273734,
-     "entrada": 0.9095,
-     "monto": 253.72709049534606,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.65,
-     "pregunta": "De Frutos: 2+ goals + assists",
+    "7870348": {
+     "lado": "SI",
+     "acciones": 261.14104509965523,
+     "entrada": 0.99073875,
+     "monto": 258.72255259572603,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.985,
+     "pregunta": "Spread: Nebraska Cornhuskers (-40.5)",
      "categoria": "deportes"
     },
-    "7886055": {
+    "7870356": {
+     "lado": "SI",
+     "acciones": 296.5839048170913,
+     "entrada": 0.87102,
+     "monto": 258.33051277378286,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.86,
+     "pregunta": "Spread: Nebraska Cornhuskers (-44.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 271.21407676638535,
+     "entrada": 0.9516431999999999,
+     "monto": 258.0990318990086,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7872277": {
      "lado": "NO",
-     "acciones": 266.9500998454148,
+     "acciones": 270.3727565224262,
+     "entrada": 0.9525987499999999,
+     "monto": 257.5567498973175,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.945,
+     "pregunta": "Spread: Liberty Flames (-37.5)",
+     "categoria": "deportes"
+    },
+    "7886199": {
+     "lado": "NO",
+     "acciones": 283.1876448095711,
      "entrada": 0.9095,
-     "monto": 242.79111580940474,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 257.5591629543049,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "pregunta": "Thiago Pinar: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -46716,6 +47835,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 242.79111580940474,
+     "pnl": 24.158984036010054,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886175",
+     "pregunta": "De Frutos: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 253.72709049534606,
+     "pnl": 25.24717063202732,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -47054,10 +48199,14 @@
     [
      1797555179,
      1853.67
+    ],
+    [
+     1797558670,
+     1966.42
     ]
    ],
    "muerto": null,
-   "n_entradas": 145,
+   "n_entradas": 150,
    "operados": [
     "7611715",
     "7733542",
@@ -47186,6 +48335,10 @@
     "7868978",
     "7868988",
     "7868989",
+    "7870348",
+    "7870356",
+    "7872270",
+    "7872277",
     "7878762",
     "7878764",
     "7880736",
@@ -47203,11 +48356,12 @@
     "7884584",
     "7886055",
     "7886160",
-    "7886175"
+    "7886175",
+    "7886199"
    ]
   },
   "azar18": {
-   "efectivo": 1477.8220612001046,
+   "efectivo": 469.09299004517,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -47231,15 +48385,59 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886011": {
+    "7552648": {
      "lado": "NO",
-     "acciones": 281.41982411660143,
+     "acciones": 260.33161857122485,
+     "entrada": 0.9959704875000001,
+     "monto": 259.28260906004687,
+     "t_abre": 1797558670,
+     "event_id": "1498988",
+     "ultimo": 0.9905,
+     "pregunta": "Rice Owls vs. Middle Tennessee Blue Raiders (W)",
+     "categoria": "deportes"
+    },
+    "7870374": {
+     "lado": "SI",
+     "acciones": 295.82652221641524,
+     "entrada": 0.87583875,
+     "monto": 259.09633143487235,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-15.5)",
+     "categoria": "deportes"
+    },
+    "7870781": {
+     "lado": "SI",
+     "acciones": 259.5502330648866,
+     "entrada": 0.9950194875,
+     "monto": 258.257539884729,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-33.5)",
+     "categoria": "deportes"
+    },
+    "7872281": {
+     "lado": "NO",
+     "acciones": 259.6593188691797,
+     "entrada": 0.995495,
+     "monto": 258.489553637674,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.99,
+     "pregunta": "Spread: Liberty Flames (-43.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
+     "lado": "NO",
+     "acciones": 280.3989678441052,
      "entrada": 0.9095,
-     "monto": 255.95133003404902,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 255.02286125421364,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -48933,6 +50131,19 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886011",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 255.95133003404902,
+     "pnl": 25.46849408255241,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -49271,11 +50482,16 @@
     [
      1797555179,
      1954.14
+    ],
+    [
+     1797558670,
+     1972.13
     ]
    ],
    "muerto": null,
-   "n_entradas": 133,
+   "n_entradas": 138,
    "operados": [
+    "7552648",
     "7707371",
     "7733542",
     "7733544",
@@ -49394,6 +50610,9 @@
     "7868972",
     "7868978",
     "7868995",
+    "7870374",
+    "7870781",
+    "7872281",
     "7878764",
     "7878773",
     "7880738",
@@ -49408,11 +50627,12 @@
     "7884223",
     "7884243",
     "7886011",
-    "7886170"
+    "7886170",
+    "7886178"
    ]
   },
   "azar19": {
-   "efectivo": 1642.777883535002,
+   "efectivo": 392.1603231464362,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -49425,15 +50645,70 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7886003": {
+    "7870356": {
+     "lado": "SI",
+     "acciones": 293.73456824419776,
+     "entrada": 0.87102,
+     "monto": 255.84868363206112,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.86,
+     "pregunta": "Spread: Nebraska Cornhuskers (-44.5)",
+     "categoria": "deportes"
+    },
+    "7870374": {
+     "lado": "SI",
+     "acciones": 291.1516488842502,
+     "entrada": 0.87583875,
+     "monto": 255.0018962192206,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-15.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 267.97072869141357,
+     "entrada": 0.9516431999999999,
+     "monto": 255.01252175822862,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7872276": {
+     "lado": "SI",
+     "acciones": 290.55202764768296,
+     "entrada": 0.87583875,
+     "monto": 254.4767247049121,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-7.5)",
+     "categoria": "deportes"
+    },
+    "7886199": {
      "lado": "NO",
-     "acciones": 277.69271456044345,
+     "acciones": 279.64013760558765,
      "entrada": 0.9095,
-     "monto": 252.56152389272333,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 254.332705152282,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "pregunta": "Thiago Pinar: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886200": {
+     "lado": "NO",
+     "acciones": 278.87602361990605,
+     "entrada": 0.9095,
+     "monto": 253.63774348230456,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
+     "ultimo": 0.9,
+     "pregunta": "Thiago Pinar: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -51114,6 +52389,19 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 252.56152389272333,
+     "pnl": 25.13119066772012,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -51452,10 +52740,14 @@
     [
      1797555179,
      1928.26
+    ],
+    [
+     1797558670,
+     1939.13
     ]
    ],
    "muerto": null,
-   "n_entradas": 131,
+   "n_entradas": 137,
    "operados": [
     "7493018",
     "7611715",
@@ -51571,7 +52863,11 @@
     "7868880",
     "7868975",
     "7868979",
+    "7870356",
+    "7870374",
     "7872259",
+    "7872270",
+    "7872276",
     "7878762",
     "7878763",
     "7878768",
@@ -51587,11 +52883,13 @@
     "7884102",
     "7884249",
     "7884317",
-    "7886003"
+    "7886003",
+    "7886199",
+    "7886200"
    ]
   },
   "azar20": {
-   "efectivo": 1307.7500849956566,
+   "efectivo": 643.1291160238178,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -51626,15 +52924,48 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886003": {
+    "7870367": {
+     "lado": "SI",
+     "acciones": 261.5102825046762,
+     "entrada": 0.87583875,
+     "monto": 229.04083894104244,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-20.5)",
+     "categoria": "deportes"
+    },
+    "7870412": {
+     "lado": "SI",
+     "acciones": 259.37994211664306,
+     "entrada": 0.8801734874999999,
+     "monto": 228.29934824035385,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.8694999999999999,
+     "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 135.5",
+     "categoria": "deportes"
+    },
+    "7872280": {
+     "lado": "SI",
+     "acciones": 260.6735261322372,
+     "entrada": 0.87583875,
+     "monto": 228.30797528575098,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-2.5)",
+     "categoria": "deportes"
+    },
+    "7872283": {
      "lado": "NO",
-     "acciones": 248.59605063361423,
-     "entrada": 0.9095,
-     "monto": 226.09810805127213,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "acciones": 258.55000220999693,
+     "entrada": 0.8801734874999999,
+     "monto": 227.56885713830567,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.8694999999999999,
+     "pregunta": "Spread: Coppin State Eagles (-3.5)",
      "categoria": "deportes"
     }
    },
@@ -53354,6 +54685,19 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 226.09810805127213,
+     "pnl": 22.49794258234209,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -53692,10 +55036,14 @@
     [
      1797555179,
      1726.22
+    ],
+    [
+     1797558670,
+     1739.89
     ]
    ],
    "muerto": null,
-   "n_entradas": 136,
+   "n_entradas": 140,
    "operados": [
     "7611715",
     "7707364",
@@ -53815,6 +55163,10 @@
     "7868891",
     "7868895",
     "7868987",
+    "7870367",
+    "7870412",
+    "7872280",
+    "7872283",
     "7878763",
     "7878767",
     "7880736",
@@ -53836,7 +55188,7 @@
    ]
   },
   "azar21": {
-   "efectivo": 1282.5141560598227,
+   "efectivo": 630.8117521934807,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -53871,15 +55223,48 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886005": {
+    "7870348": {
+     "lado": "SI",
+     "acciones": 228.25840173141313,
+     "entrada": 0.99073875,
+     "monto": 226.14444360837808,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.985,
+     "pregunta": "Spread: Nebraska Cornhuskers (-40.5)",
+     "categoria": "deportes"
+    },
+    "7870354": {
+     "lado": "SI",
+     "acciones": 226.9320067813948,
+     "entrada": 0.9950194875,
+     "monto": 225.80176908496998,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-26.5)",
+     "categoria": "deportes"
+    },
+    "7872281": {
      "lado": "NO",
-     "acciones": 245.45236479966852,
+     "acciones": 226.8311473380106,
+     "entrada": 0.995495,
+     "monto": 225.80927301925286,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.99,
+     "pregunta": "Spread: Liberty Flames (-43.5)",
+     "categoria": "deportes"
+    },
+    "7886200": {
+     "lado": "NO",
+     "acciones": 241.23065745289676,
      "entrada": 0.9095,
-     "monto": 223.2389257852985,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 219.3992829534096,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "pregunta": "Thiago Pinar: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -55560,6 +56945,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 223.2389257852985,
+     "pnl": 22.21343901437001,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -55898,10 +57296,14 @@
     [
      1797555179,
      1704.39
+    ],
+    [
+     1797558670,
+     1722.83
     ]
    ],
    "muerto": null,
-   "n_entradas": 133,
+   "n_entradas": 137,
    "operados": [
     "7733542",
     "7733544",
@@ -56021,6 +57423,9 @@
     "7868983",
     "7868987",
     "7869017",
+    "7870348",
+    "7870354",
+    "7872281",
     "7878762",
     "7878771",
     "7880741",
@@ -56035,11 +57440,12 @@
     "7884243",
     "7884256",
     "7886005",
-    "7886170"
+    "7886170",
+    "7886200"
    ]
   },
   "azar22": {
-   "efectivo": 835.0788486696412,
+   "efectivo": 219.34707251358898,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -56085,26 +57491,59 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886005": {
+    "7552648": {
      "lado": "NO",
-     "acciones": 231.64462423778616,
-     "entrada": 0.9095,
-     "monto": 210.6807857442665,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "acciones": 217.0319662349152,
+     "entrada": 0.9959704875000001,
+     "monto": 216.15743321407203,
+     "t_abre": 1797558670,
+     "event_id": "1498988",
+     "ultimo": 0.9905,
+     "pregunta": "Rice Owls vs. Middle Tennessee Blue Raiders (W)",
      "categoria": "deportes"
     },
-    "7886055": {
+    "7870340": {
+     "lado": "SI",
+     "acciones": 217.08332442278402,
+     "entrada": 0.9950194875,
+     "monto": 216.0021382119548,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-36.5)",
+     "categoria": "deportes"
+    },
+    "7870369": {
+     "lado": "SI",
+     "acciones": 246.2652994620108,
+     "entrada": 0.87583875,
+     "monto": 215.6886920491832,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-50.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 226.4465113839585,
+     "entrada": 0.9516431999999999,
+     "monto": 215.49628272226667,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7872277": {
      "lado": "NO",
-     "acciones": 231.01165753063307,
-     "entrada": 0.9095,
-     "monto": 210.10510252411078,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "acciones": 225.74406246805896,
+     "entrada": 0.9525987499999999,
+     "monto": 215.04351172699486,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.945,
+     "pregunta": "Spread: Liberty Flames (-37.5)",
      "categoria": "deportes"
     }
    },
@@ -57746,6 +59185,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 210.6807857442665,
+     "pnl": 20.96383849351966,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 210.10510252411078,
+     "pnl": 20.906555006522296,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -58084,11 +59549,16 @@
     [
      1797555179,
      1606.31
+    ],
+    [
+     1797558670,
+     1644.08
     ]
    ],
    "muerto": null,
-   "n_entradas": 132,
+   "n_entradas": 137,
    "operados": [
+    "7552648",
     "7707364",
     "7707371",
     "7733542",
@@ -58204,6 +59674,10 @@
     "7868979",
     "7868995",
     "7869017",
+    "7870340",
+    "7870369",
+    "7872270",
+    "7872277",
     "7878762",
     "7878767",
     "7880736",
@@ -58224,7 +59698,7 @@
    ]
   },
   "azar23": {
-   "efectivo": 1129.774637482506,
+   "efectivo": 921.5005310732776,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -58259,26 +59733,37 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886011": {
-     "lado": "NO",
-     "acciones": 260.5208869654125,
-     "entrada": 0.9095,
-     "monto": 236.94374669504268,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Diego Iturralde: 2+ goals + assists",
+    "7870354": {
+     "lado": "SI",
+     "acciones": 244.3199383973466,
+     "entrada": 0.9950194875,
+     "monto": 243.10309989015937,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-26.5)",
      "categoria": "deportes"
     },
-    "7886055": {
-     "lado": "NO",
-     "acciones": 259.80901614816526,
-     "entrada": 0.9095,
-     "monto": 236.29630018675627,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+    "7870781": {
+     "lado": "SI",
+     "acciones": 243.96539955892035,
+     "entrada": 0.9950194875,
+     "monto": 242.75032683684967,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-33.5)",
+     "categoria": "deportes"
+    },
+    "7872276": {
+     "lado": "SI",
+     "acciones": 277.1635564146907,
+     "entrada": 0.87583875,
+     "monto": 242.75058279579716,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-7.5)",
      "categoria": "deportes"
     }
    },
@@ -60037,6 +61522,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886011",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 236.94374669504268,
+     "pnl": 23.577140270369824,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 236.29630018675627,
+     "pnl": 23.512715961408986,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -60375,10 +61886,14 @@
     [
      1797555179,
      1806.55
+    ],
+    [
+     1797558670,
+     1852.89
     ]
    ],
    "muerto": null,
-   "n_entradas": 140,
+   "n_entradas": 143,
    "operados": [
     "7707364",
     "7707424",
@@ -60502,6 +62017,9 @@
     "7868992",
     "7869017",
     "7869019",
+    "7870354",
+    "7870781",
+    "7872276",
     "7878762",
     "7878765",
     "7880746",
@@ -60523,7 +62041,7 @@
    ]
   },
   "azar24": {
-   "efectivo": 1236.7159631032841,
+   "efectivo": 483.6740510860617,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -60547,26 +62065,59 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886003": {
-     "lado": "NO",
-     "acciones": 284.95445076074117,
-     "entrada": 0.9095,
-     "monto": 259.1660729668941,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+    "7870346": {
+     "lado": "SI",
+     "acciones": 267.23405814734906,
+     "entrada": 0.9950194875,
+     "monto": 265.90309558032044,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-30.5)",
      "categoria": "deportes"
     },
-    "7886011": {
+    "7870781": {
+     "lado": "SI",
+     "acciones": 266.84626805054006,
+     "entrada": 0.9950194875,
+     "monto": 265.517236876936,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-33.5)",
+     "categoria": "deportes"
+    },
+    "7872276": {
+     "lado": "SI",
+     "acciones": 303.15799208655136,
+     "entrada": 0.87583875,
+     "monto": 265.517516841595,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-7.5)",
+     "categoria": "deportes"
+    },
+    "7872288": {
+     "lado": "SI",
+     "acciones": 266.10984614319653,
+     "entrada": 0.99454395,
+     "monto": 264.65793751714693,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.989,
+     "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 136.5",
+     "categoria": "deportes"
+    },
+    "7886178": {
      "lado": "NO",
-     "acciones": 284.17581546549036,
+     "acciones": 286.5051032737278,
      "entrada": 0.9095,
-     "monto": 258.45790416586345,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 260.5763914274554,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -62299,6 +63850,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 259.1660729668941,
+     "pnl": 25.788377793847076,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886011",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 258.45790416586345,
+     "pnl": 25.717911299626905,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -62637,10 +64214,14 @@
     [
      1797555179,
      1975.99
+    ],
+    [
+     1797558670,
+     2022.47
     ]
    ],
    "muerto": null,
-   "n_entradas": 137,
+   "n_entradas": 142,
    "operados": [
     "7707371",
     "7733542",
@@ -62762,6 +64343,10 @@
     "7868883",
     "7868979",
     "7868995",
+    "7870346",
+    "7870781",
+    "7872276",
+    "7872288",
     "7878768",
     "7878770",
     "7880277",
@@ -62778,11 +64363,12 @@
     "7884243",
     "7886003",
     "7886011",
-    "7886170"
+    "7886170",
+    "7886178"
    ]
   },
   "azar25": {
-   "efectivo": 1424.3766919675645,
+   "efectivo": 1198.2348671177758,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -62795,26 +64381,37 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7886003": {
-     "lado": "NO",
-     "acciones": 284.0539190498746,
-     "entrada": 0.9095,
-     "monto": 258.34703937586096,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+    "7870367": {
+     "lado": "SI",
+     "acciones": 302.6387804939675,
+     "entrada": 0.87583875,
+     "monto": 265.06277120936085,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-20.5)",
      "categoria": "deportes"
     },
-    "7886005": {
+    "7870374": {
+     "lado": "SI",
+     "acciones": 301.6590257810459,
+     "entrada": 0.87583875,
+     "monto": 264.204664066289,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-15.5)",
+     "categoria": "deportes"
+    },
+    "7872281": {
      "lado": "NO",
-     "acciones": 283.27774444885995,
-     "entrada": 0.9095,
-     "monto": 257.64110857623814,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "acciones": 265.4016876758531,
+     "entrada": 0.995495,
+     "monto": 264.2060530728734,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.99,
+     "pregunta": "Spread: Liberty Flames (-43.5)",
      "categoria": "deportes"
     }
    },
@@ -64599,6 +66196,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 258.34703937586096,
+     "pnl": 25.706879674013635,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 257.64110857623814,
+     "pnl": 25.63663587262181,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -64937,10 +66560,14 @@
     [
      1797555179,
      1969.74
+    ],
+    [
+     1797558670,
+     2018.47
     ]
    ],
    "muerto": null,
-   "n_entradas": 140,
+   "n_entradas": 143,
    "operados": [
     "7707364",
     "7707371",
@@ -65066,6 +66693,9 @@
     "7868685",
     "7868822",
     "7868883",
+    "7870367",
+    "7870374",
+    "7872281",
     "7878763",
     "7878764",
     "7878765",
@@ -65085,7 +66715,7 @@
    ]
   },
   "azar26": {
-   "efectivo": 1056.296681908429,
+   "efectivo": 632.4655520074677,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -65120,26 +66750,48 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886005": {
-     "lado": "NO",
-     "acciones": 245.26656617665242,
-     "entrada": 0.9095,
-     "monto": 223.06994193766536,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+    "7870348": {
+     "lado": "SI",
+     "acciones": 231.00806902813721,
+     "entrada": 0.99073875,
+     "monto": 228.86864554885037,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.985,
+     "pregunta": "Spread: Nebraska Cornhuskers (-40.5)",
      "categoria": "deportes"
     },
-    "7886011": {
+    "7870354": {
+     "lado": "SI",
+     "acciones": 229.66569593760383,
+     "entrada": 0.9950194875,
+     "monto": 228.5218430681654,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-26.5)",
+     "categoria": "deportes"
+    },
+    "7872283": {
      "lado": "NO",
-     "acciones": 244.59637764420347,
+     "acciones": 259.6413555310932,
+     "entrada": 0.8801734874999999,
+     "monto": 228.5294373970297,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.8694999999999999,
+     "pregunta": "Spread: Coppin State Eagles (-3.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
+     "lado": "NO",
+     "acciones": 250.43886498930368,
      "entrada": 0.9095,
-     "monto": 222.46040546740306,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 227.7741477077717,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -66833,6 +68485,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 223.06994193766536,
+     "pnl": 22.196624238987056,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886011",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 222.46040546740306,
+     "pnl": 22.135972176800408,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -67171,10 +68849,14 @@
     [
      1797555179,
      1700.77
+    ],
+    [
+     1797558670,
+     1742.02
     ]
    ],
    "muerto": null,
-   "n_entradas": 135,
+   "n_entradas": 139,
    "operados": [
     "7707424",
     "7733544",
@@ -67295,6 +68977,9 @@
     "7868979",
     "7868987",
     "7868989",
+    "7870348",
+    "7870354",
+    "7872283",
     "7878765",
     "7878775",
     "7880277",
@@ -67310,11 +68995,12 @@
     "7884256",
     "7886005",
     "7886011",
-    "7886170"
+    "7886170",
+    "7886178"
    ]
   },
   "azar27": {
-   "efectivo": 1285.0136994201412,
+   "efectivo": 182.03740392586724,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -67349,26 +69035,70 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886175": {
+    "7552648": {
      "lado": "NO",
-     "acciones": 17.041907439538292,
-     "entrada": 0.9095,
-     "monto": 15.499614816260078,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.65,
-     "pregunta": "De Frutos: 2+ goals + assists",
+     "acciones": 229.44791042581846,
+     "entrada": 0.9959704875000001,
+     "monto": 228.52334720265875,
+     "t_abre": 1797558670,
+     "event_id": "1498988",
+     "ultimo": 0.9905,
+     "pregunta": "Rice Owls vs. Middle Tennessee Blue Raiders (W)",
      "categoria": "deportes"
     },
-    "7886055": {
+    "7870346": {
+     "lado": "SI",
+     "acciones": 229.50220670803995,
+     "entrada": 0.9950194875,
+     "monto": 228.35916809875297,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-30.5)",
+     "categoria": "deportes"
+    },
+    "7870374": {
+     "lado": "SI",
+     "acciones": 260.35362141439475,
+     "entrada": 0.87583875,
+     "monto": 228.02779033755675,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-15.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 239.40104198303516,
+     "entrada": 0.9516431999999999,
+     "monto": 227.8243736760699,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7872277": {
      "lado": "NO",
-     "acciones": 247.18758695791215,
+     "acciones": 238.65840743601368,
+     "entrada": 0.9525987499999999,
+     "monto": 227.34570060053733,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.945,
+     "pregunta": "Spread: Liberty Flames (-37.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
+     "lado": "NO",
+     "acciones": 249.72557446525443,
      "entrada": 0.9095,
-     "monto": 224.81711033822108,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 227.1254099761489,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -69062,6 +70792,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 224.81711033822108,
+     "pnl": 22.37047661969106,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886175",
+     "pregunta": "De Frutos: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 15.499614816260078,
+     "pnl": 1.5422926232782146,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -69400,11 +71156,16 @@
     [
      1797555179,
      1716.44
+    ],
+    [
+     1797558670,
+     1735.76
     ]
    ],
    "muerto": null,
-   "n_entradas": 135,
+   "n_entradas": 141,
    "operados": [
+    "7552648",
     "7611715",
     "7707371",
     "7707424",
@@ -69524,7 +71285,11 @@
     "7868975",
     "7868987",
     "7868989",
+    "7870346",
+    "7870374",
     "7872259",
+    "7872270",
+    "7872277",
     "7878763",
     "7878765",
     "7880736",
@@ -69539,11 +71304,12 @@
     "7884584",
     "7886055",
     "7886170",
-    "7886175"
+    "7886175",
+    "7886178"
    ]
   },
   "azar28": {
-   "efectivo": 1635.9853975202539,
+   "efectivo": 674.4378761268291,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -69565,6 +71331,50 @@
      "event_id": "1567673",
      "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7870340": {
+     "lado": "SI",
+     "acciones": 242.01001686259445,
+     "entrada": 0.9950194875,
+     "monto": 240.8046829484851,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-36.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 252.85733567716505,
+     "entrada": 0.9516431999999999,
+     "monto": 240.6299640672915,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7872276": {
+     "lado": "SI",
+     "acciones": 274.16506252514887,
+     "entrada": 0.87583875,
+     "monto": 240.12438565569823,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-7.5)",
+     "categoria": "deportes"
+    },
+    "7886199": {
+     "lado": "NO",
+     "acciones": 263.86859672561843,
+     "entrada": 0.9095,
+     "monto": 239.98848872194995,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
+     "ultimo": 0.9,
+     "pregunta": "Thiago Pinar: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -71635,10 +73445,14 @@
     [
      1797555179,
      1841.01
+    ],
+    [
+     1797558670,
+     1832.27
     ]
    ],
    "muerto": null,
-   "n_entradas": 135,
+   "n_entradas": 139,
    "operados": [
     "7707364",
     "7707371",
@@ -71755,6 +73569,9 @@
     "7868895",
     "7868897",
     "7869017",
+    "7870340",
+    "7872270",
+    "7872276",
     "7878767",
     "7878768",
     "7878769",
@@ -71774,11 +73591,12 @@
     "7884223",
     "7884323",
     "7884584",
-    "7886170"
+    "7886170",
+    "7886199"
    ]
   },
   "azar29": {
-   "efectivo": 1414.8194231533828,
+   "efectivo": 445.5801492201495,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -71802,15 +73620,59 @@
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7886003": {
+    "7552648": {
      "lado": "NO",
-     "acciones": 269.57628346614746,
-     "entrada": 0.9095,
-     "monto": 245.17962981246112,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "acciones": 249.37557410340762,
+     "entrada": 0.9959704875000001,
+     "monto": 248.37071211036329,
+     "t_abre": 1797558670,
+     "event_id": "1498988",
+     "ultimo": 0.9905,
+     "pregunta": "Rice Owls vs. Middle Tennessee Blue Raiders (W)",
+     "categoria": "deportes"
+    },
+    "7870346": {
+     "lado": "SI",
+     "acciones": 249.43458604439905,
+     "entrada": 0.9950194875,
+     "monto": 248.1922739706726,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-30.5)",
+     "categoria": "deportes"
+    },
+    "7871609": {
+     "lado": "SI",
+     "acciones": 282.96546126580114,
+     "entrada": 0.87583875,
+     "monto": 247.83211588821268,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 144.5",
+     "categoria": "deportes"
+    },
+    "7872276": {
+     "lado": "SI",
+     "acciones": 282.7130363777576,
+     "entrada": 0.87583875,
+     "monto": 247.61103238979973,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-7.5)",
+     "categoria": "deportes"
+    },
+    "7872288": {
+     "lado": "SI",
+     "acciones": 248.16341504096684,
+     "entrada": 0.99454395,
+     "monto": 246.80942304033255,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.989,
+     "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 136.5",
      "categoria": "deportes"
     }
    },
@@ -73491,6 +75353,19 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 245.17962981246112,
+     "pnl": 24.396653653686343,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -73829,11 +75704,16 @@
     [
      1797555179,
      1871.9
+    ],
+    [
+     1797558670,
+     1888.61
     ]
    ],
    "muerto": null,
-   "n_entradas": 132,
+   "n_entradas": 137,
    "operados": [
+    "7552648",
     "7611715",
     "7733542",
     "7740424",
@@ -73950,6 +75830,10 @@
     "7868945",
     "7868978",
     "7869019",
+    "7870346",
+    "7871609",
+    "7872276",
+    "7872288",
     "7878761",
     "7878764",
     "7878768",
@@ -73969,7 +75853,7 @@
    ]
   },
   "azar30": {
-   "efectivo": 1698.4141457302462,
+   "efectivo": 1196.6499475218855,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -73991,6 +75875,28 @@
      "event_id": "1567673",
      "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7870340": {
+     "lado": "SI",
+     "acciones": 252.3209495960641,
+     "entrada": 0.9950194875,
+     "monto": 251.06426195258905,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-36.5)",
+     "categoria": "deportes"
+    },
+    "7870346": {
+     "lado": "SI",
+     "acciones": 251.95480028804124,
+     "entrada": 0.9950194875,
+     "monto": 250.69993625577166,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-30.5)",
      "categoria": "deportes"
     }
    },
@@ -76048,10 +77954,14 @@
     [
      1797555179,
      1919.45
+    ],
+    [
+     1797558670,
+     1916.67
     ]
    ],
    "muerto": null,
-   "n_entradas": 134,
+   "n_entradas": 136,
    "operados": [
     "7493018",
     "7611715",
@@ -76174,6 +78084,8 @@
     "7868987",
     "7868995",
     "7869017",
+    "7870340",
+    "7870346",
     "7878765",
     "7878766",
     "7880736",
@@ -76190,7 +78102,7 @@
    ]
   },
   "azar31": {
-   "efectivo": 1306.8382074737312,
+   "efectivo": 1067.3753676774002,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -76214,26 +78126,37 @@
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7886003": {
+    "7552648": {
      "lado": "NO",
-     "acciones": 299.550934953215,
-     "entrada": 0.9095,
-     "monto": 272.44157533994905,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "acciones": 280.6545958677964,
+     "entrada": 0.9959704875000001,
+     "monto": 279.5236946655647,
+     "t_abre": 1797558670,
+     "event_id": "1498988",
+     "ultimo": 0.9905,
+     "pregunta": "Rice Owls vs. Middle Tennessee Blue Raiders (W)",
      "categoria": "deportes"
     },
-    "7886005": {
-     "lado": "NO",
-     "acciones": 298.7324149053363,
-     "entrada": 0.9095,
-     "monto": 271.69713135640336,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+    "7870348": {
+     "lado": "SI",
+     "acciones": 281.933935804965,
+     "entrada": 0.99073875,
+     "monto": 279.3228751419913,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.985,
+     "pregunta": "Spread: Nebraska Cornhuskers (-40.5)",
+     "categoria": "deportes"
+    },
+    "7870781": {
+     "lado": "SI",
+     "acciones": 280.2956357649492,
+     "entrada": 0.9950194875,
+     "monto": 278.89961984732645,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-33.5)",
      "categoria": "deportes"
     }
    },
@@ -77992,6 +79915,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 272.44157533994905,
+     "pnl": 27.10935961326595,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 271.69713135640336,
+     "pnl": 27.035283548932966,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -78330,12 +80279,17 @@
     [
      1797555179,
      2077.2
+    ],
+    [
+     1797558670,
+     2132.33
     ]
    ],
    "muerto": null,
-   "n_entradas": 139,
+   "n_entradas": 142,
    "operados": [
     "7493018",
+    "7552648",
     "7707371",
     "7733542",
     "7733544",
@@ -78458,6 +80412,8 @@
     "7868987",
     "7868994",
     "7869017",
+    "7870348",
+    "7870781",
     "7872259",
     "7878767",
     "7878768",
@@ -78477,7 +80433,7 @@
    ]
   },
   "azar32": {
-   "efectivo": 1115.5932875743902,
+   "efectivo": 671.6231754131586,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -78512,26 +80468,48 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886005": {
-     "lado": "NO",
-     "acciones": 257.75267266472287,
-     "entrada": 0.9095,
-     "monto": 234.42605578856546,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+    "7870369": {
+     "lado": "SI",
+     "acciones": 274.61671637987905,
+     "entrada": 0.87583875,
+     "monto": 240.51996160325777,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-50.5)",
      "categoria": "deportes"
     },
-    "7886055": {
+    "7870374": {
+     "lado": "SI",
+     "acciones": 273.72767954963183,
+     "entrada": 0.87583875,
+     "monto": 239.74130869715012,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-15.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 251.92484861156072,
+     "entrada": 0.9516431999999999,
+     "monto": 239.74256909222117,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
      "lado": "NO",
-     "acciones": 257.04836596642014,
+     "acciones": 262.52590588207306,
      "entrada": 0.9095,
-     "monto": 233.7854888464591,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 238.76731139974547,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -80251,6 +82229,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 234.42605578856546,
+     "pnl": 23.326616876157402,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 233.7854888464591,
+     "pnl": 23.262877119961047,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -80589,10 +82593,14 @@
     [
      1797555179,
      1787.36
+    ],
+    [
+     1797558670,
+     1828.47
     ]
    ],
    "muerto": null,
-   "n_entradas": 137,
+   "n_entradas": 141,
    "operados": [
     "7611715",
     "7707371",
@@ -80716,6 +82724,9 @@
     "7868880",
     "7868979",
     "7869017",
+    "7870369",
+    "7870374",
+    "7872270",
     "7878761",
     "7878762",
     "7880736",
@@ -80730,11 +82741,12 @@
     "7884243",
     "7886005",
     "7886055",
-    "7886170"
+    "7886170",
+    "7886178"
    ]
   },
   "azar33": {
-   "efectivo": 1482.537780174557,
+   "efectivo": 809.6517818929522,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -80758,15 +82770,48 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7886055": {
+    "7870346": {
+     "lado": "SI",
+     "acciones": 232.45706457718234,
+     "entrada": 0.9950194875,
+     "monto": 231.2993092613424,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-30.5)",
+     "categoria": "deportes"
+    },
+    "7870348": {
+     "lado": "SI",
+     "acciones": 233.12267233615876,
+     "entrada": 0.99073875,
+     "monto": 230.96366498698552,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.985,
+     "pregunta": "Spread: Nebraska Cornhuskers (-40.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 242.69232271329452,
+     "entrada": 0.9516431999999999,
+     "monto": 230.95649860231225,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
      "lado": "NO",
-     "acciones": 251.0473462396538,
+     "acciones": 253.67110683960243,
      "entrada": 0.9095,
-     "monto": 228.3275614049651,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 230.7138716706184,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -82473,6 +84518,19 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 228.3275614049651,
+     "pnl": 22.71978483468868,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -82811,10 +84869,14 @@
     [
      1797555179,
      1743.24
+    ],
+    [
+     1797558670,
+     1761.46
     ]
    ],
    "muerto": null,
-   "n_entradas": 134,
+   "n_entradas": 138,
    "operados": [
     "7707364",
     "7707371",
@@ -82936,6 +84998,9 @@
     "7868978",
     "7868987",
     "7869017",
+    "7870346",
+    "7870348",
+    "7872270",
     "7878763",
     "7878765",
     "7880744",
@@ -82949,11 +85014,12 @@
     "7884095",
     "7884102",
     "7884317",
-    "7886055"
+    "7886055",
+    "7886178"
    ]
   },
   "azar34": {
-   "efectivo": 1538.7481429985796,
+   "efectivo": 836.7915665239848,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -82977,15 +85043,48 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7886055": {
-     "lado": "NO",
-     "acciones": 262.1491212648201,
-     "entrada": 0.9095,
-     "monto": 238.42462579035387,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+    "7870340": {
+     "lado": "SI",
+     "acciones": 242.7367431820415,
+     "entrada": 0.9950194875,
+     "monto": 241.52778979841406,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-36.5)",
+     "categoria": "deportes"
+    },
+    "7870356": {
+     "lado": "SI",
+     "acciones": 276.8906600507435,
+     "entrada": 0.87102,
+     "monto": 241.17730271739862,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.86,
+     "pregunta": "Spread: Nebraska Cornhuskers (-44.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 253.19723992170452,
+     "entrada": 0.9516431999999999,
+     "monto": 240.95343163025862,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7872280": {
+     "lado": "SI",
+     "acciones": 274.5336097464789,
+     "entrada": 0.87583875,
+     "monto": 240.44717359334388,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-2.5)",
      "categoria": "deportes"
     }
    },
@@ -84757,6 +86856,19 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 238.42462579035387,
+     "pnl": 23.724495474466238,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -85095,10 +87207,14 @@
     [
      1797555179,
      1820.33
+    ],
+    [
+     1797558670,
+     1837.24
     ]
    ],
    "muerto": null,
-   "n_entradas": 139,
+   "n_entradas": 143,
    "operados": [
     "7707364",
     "7707371",
@@ -85223,7 +87339,11 @@
     "7868909",
     "7869017",
     "7869019",
+    "7870340",
+    "7870356",
     "7872259",
+    "7872270",
+    "7872280",
     "7878761",
     "7878764",
     "7880744",
@@ -85242,7 +87362,7 @@
    ]
   },
   "azar35": {
-   "efectivo": 1173.1960300383503,
+   "efectivo": 707.3953392362155,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -85266,26 +87386,48 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886003": {
-     "lado": "NO",
-     "acciones": 270.1406225128462,
-     "entrada": 0.9095,
-     "monto": 245.69289617543365,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+    "7870367": {
+     "lado": "SI",
+     "acciones": 287.8151754872086,
+     "entrada": 0.87583875,
+     "monto": 252.07968352974743,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-20.5)",
      "categoria": "deportes"
     },
-    "7886005": {
+    "7870412": {
+     "lado": "SI",
+     "acciones": 285.4705476325916,
+     "entrada": 0.8801734874999999,
+     "monto": 251.263607488313,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.8694999999999999,
+     "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 135.5",
+     "categoria": "deportes"
+    },
+    "7872281": {
      "lado": "NO",
-     "acciones": 269.4024658607639,
+     "acciones": 252.41021031159582,
+     "entrada": 0.995495,
+     "monto": 251.27310231414208,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.99,
+     "pregunta": "Spread: Liberty Flames (-43.5)",
+     "categoria": "deportes"
+    },
+    "7886200": {
+     "lado": "NO",
+     "acciones": 275.67607019630833,
      "entrada": 0.9095,
-     "monto": 245.02154270036476,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 250.72738584354244,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "pregunta": "Thiago Pinar: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -87044,6 +89186,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 245.69289617543365,
+     "pnl": 24.447726337412576,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 245.02154270036476,
+     "pnl": 24.380923160399163,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -87382,10 +89550,14 @@
     [
      1797555179,
      1873.26
+    ],
+    [
+     1797558670,
+     1917.04
     ]
    ],
    "muerto": null,
-   "n_entradas": 139,
+   "n_entradas": 143,
    "operados": [
     "7707371",
     "7733542",
@@ -87508,7 +89680,10 @@
     "7868978",
     "7868994",
     "7869017",
+    "7870367",
+    "7870412",
     "7872259",
+    "7872281",
     "7878765",
     "7878766",
     "7878776",
@@ -87525,11 +89700,12 @@
     "7884584",
     "7886003",
     "7886005",
-    "7886170"
+    "7886170",
+    "7886200"
    ]
   },
   "azar36": {
-   "efectivo": 1059.2353934732143,
+   "efectivo": 409.38433592478503,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -87564,26 +89740,59 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886005": {
+    "7552648": {
      "lado": "NO",
-     "acciones": 244.2381063483234,
-     "entrada": 0.9095,
-     "monto": 222.13455772380013,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "acciones": 228.8310234899131,
+     "entrada": 0.9959704875000001,
+     "monto": 227.9089460203727,
+     "t_abre": 1797558670,
+     "event_id": "1498988",
+     "ultimo": 0.9905,
+     "pregunta": "Rice Owls vs. Middle Tennessee Blue Raiders (W)",
      "categoria": "deportes"
     },
-    "7886055": {
+    "7870340": {
+     "lado": "SI",
+     "acciones": 228.88517379273944,
+     "entrada": 0.9950194875,
+     "monto": 227.74520832360002,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-36.5)",
+     "categoria": "deportes"
+    },
+    "7870781": {
+     "lado": "SI",
+     "acciones": 228.55303273138455,
+     "entrada": 0.9950194875,
+     "monto": 227.41472149495297,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-33.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 238.97082570846771,
+     "entrada": 0.9516431999999999,
+     "monto": 227.41496128384847,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
      "lado": "NO",
-     "acciones": 243.57072807246107,
+     "acciones": 249.78125876463912,
      "entrada": 0.9095,
-     "monto": 221.52757718190333,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 227.17605484643929,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -89251,6 +91460,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 222.13455772380013,
+     "pnl": 22.103548624523285,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 221.52757718190333,
+     "pnl": 22.04315089055774,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -89589,12 +91824,17 @@
     [
      1797555179,
      1693.64
+    ],
+    [
+     1797558670,
+     1734.45
     ]
    ],
    "muerto": null,
-   "n_entradas": 133,
+   "n_entradas": 138,
    "operados": [
     "7493018",
+    "7552648",
     "7611715",
     "7707371",
     "7707424",
@@ -89712,6 +91952,9 @@
     "7868972",
     "7868983",
     "7868995",
+    "7870340",
+    "7870781",
+    "7872270",
     "7878765",
     "7878774",
     "7880738",
@@ -89726,11 +91969,12 @@
     "7884317",
     "7886005",
     "7886055",
-    "7886170"
+    "7886170",
+    "7886178"
    ]
   },
   "azar37": {
-   "efectivo": 1269.069304790224,
+   "efectivo": 497.08299522989375,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -89754,26 +91998,59 @@
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7886011": {
-     "lado": "NO",
-     "acciones": 291.0324893530887,
-     "entrada": 0.9095,
-     "monto": 264.69404906663414,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Diego Iturralde: 2+ goals + assists",
+    "7870356": {
+     "lado": "SI",
+     "acciones": 311.78936353979617,
+     "entrada": 0.87102,
+     "monto": 271.57477143043326,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.86,
+     "pregunta": "Spread: Nebraska Cornhuskers (-44.5)",
      "categoria": "deportes"
     },
-    "7886055": {
+    "7870404": {
+     "lado": "SI",
+     "acciones": 273.7320023293674,
+     "entrada": 0.98883555,
+     "monto": 270.67593507596126,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.983,
+     "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 139.5",
+     "categoria": "deportes"
+    },
+    "7872280": {
+     "lado": "SI",
+     "acciones": 309.3222540902228,
+     "entrada": 0.87583875,
+     "monto": 270.91641636956314,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-2.5)",
+     "categoria": "deportes"
+    },
+    "7872283": {
      "lado": "NO",
-     "acciones": 290.2372458758592,
+     "acciones": 306.8024231891414,
+     "entrada": 0.8801734874999999,
+     "monto": 270.0393587918374,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.8694999999999999,
+     "pregunta": "Spread: Coppin State Eagles (-3.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
+     "lado": "NO",
+     "acciones": 296.9209050263694,
      "entrada": 0.9095,
-     "monto": 263.9707751240939,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 270.04956312148295,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -91532,6 +93809,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886011",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 264.69404906663414,
+     "pnl": 26.338440286454556,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 263.9707751240939,
+     "pnl": 26.26647075176527,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -91870,10 +94173,14 @@
     [
      1797555179,
      2018.13
+    ],
+    [
+     1797558670,
+     2061.78
     ]
    ],
    "muerto": null,
-   "n_entradas": 139,
+   "n_entradas": 144,
    "operados": [
     "7493018",
     "7707364",
@@ -91994,7 +94301,11 @@
     "7868987",
     "7868995",
     "7869017",
+    "7870356",
+    "7870404",
     "7872259",
+    "7872280",
+    "7872283",
     "7878763",
     "7878764",
     "7880277",
@@ -92013,11 +94324,12 @@
     "7884584",
     "7886011",
     "7886055",
-    "7886160"
+    "7886160",
+    "7886178"
    ]
   },
   "azar38": {
-   "efectivo": 1471.5964024011494,
+   "efectivo": 389.77807430317273,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -92050,6 +94362,61 @@
      "event_id": "1567673",
      "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7870348": {
+     "lado": "SI",
+     "acciones": 219.5781021360091,
+     "entrada": 0.99073875,
+     "monto": 217.54453443760198,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.985,
+     "pregunta": "Spread: Nebraska Cornhuskers (-40.5)",
+     "categoria": "deportes"
+    },
+    "7870356": {
+     "lado": "SI",
+     "acciones": 249.3799123725329,
+     "entrada": 0.87102,
+     "monto": 217.2148912747236,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.86,
+     "pregunta": "Spread: Nebraska Cornhuskers (-44.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 228.0479203344178,
+     "entrada": 0.9516431999999999,
+     "monto": 217.0202526603904,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7872280": {
+     "lado": "SI",
+     "acciones": 247.2650127779627,
+     "entrada": 0.87583875,
+     "monto": 216.56427971018488,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-2.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
+     "lado": "NO",
+     "acciones": 234.71618473345333,
+     "entrada": 0.9095,
+     "monto": 213.4743700150758,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
+     "ultimo": 0.9,
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -94068,10 +96435,14 @@
     [
      1797555179,
      1663.18
+    ],
+    [
+     1797558670,
+     1652.52
     ]
    ],
    "muerto": null,
-   "n_entradas": 132,
+   "n_entradas": 137,
    "operados": [
     "7707364",
     "7733544",
@@ -94190,6 +96561,10 @@
     "7868979",
     "7868986",
     "7869017",
+    "7870348",
+    "7870356",
+    "7872270",
+    "7872280",
     "7878762",
     "7878766",
     "7880744",
@@ -94204,11 +96579,12 @@
     "7884088",
     "7884317",
     "7884584",
-    "7886170"
+    "7886170",
+    "7886178"
    ]
   },
   "azar39": {
-   "efectivo": 1451.520683312735,
+   "efectivo": 459.81171086085163,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -94232,15 +96608,59 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886003": {
+    "7870354": {
+     "lado": "SI",
+     "acciones": 256.18708580659404,
+     "entrada": 0.9950194875,
+     "monto": 254.91114282339572,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-26.5)",
+     "categoria": "deportes"
+    },
+    "7870404": {
+     "lado": "SI",
+     "acciones": 257.41513320441084,
+     "entrada": 0.98883555,
+     "monto": 254.54123482050687,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.983,
+     "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 139.5",
+     "categoria": "deportes"
+    },
+    "7872276": {
+     "lado": "SI",
+     "acciones": 290.6125202160473,
+     "entrada": 0.87583875,
+     "monto": 254.52970644037262,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-7.5)",
+     "categoria": "deportes"
+    },
+    "7872281": {
      "lado": "NO",
-     "acciones": 276.6751277256255,
+     "acciones": 254.85381519760435,
+     "entrada": 0.995495,
+     "monto": 253.70569876013914,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.99,
+     "pregunta": "Spread: Liberty Flames (-43.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
+     "lado": "NO",
+     "acciones": 275.64191020681096,
      "entrada": 0.9095,
-     "monto": 251.63602866645638,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 250.69631733309456,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -96051,6 +98471,19 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 251.63602866645638,
+     "pnl": 25.039099059169104,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -96389,10 +98822,14 @@
     [
      1797555179,
      1921.19
+    ],
+    [
+     1797558670,
+     1938.78
     ]
    ],
    "muerto": null,
-   "n_entradas": 142,
+   "n_entradas": 147,
    "operados": [
     "7733542",
     "7733544",
@@ -96517,6 +98954,10 @@
     "7868988",
     "7869017",
     "7869019",
+    "7870354",
+    "7870404",
+    "7872276",
+    "7872281",
     "7878766",
     "7878767",
     "7878769",
@@ -96535,11 +98976,12 @@
     "7884249",
     "7884267",
     "7886003",
-    "7886170"
+    "7886170",
+    "7886178"
    ]
   },
   "azar40": {
-   "efectivo": 1156.476793634807,
+   "efectivo": 659.53079130163,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -96563,37 +99005,59 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7886175": {
+    "7552648": {
      "lado": "NO",
-     "acciones": 272.6564695858341,
+     "acciones": 262.13463036667,
+     "entrada": 0.9959704875000001,
+     "monto": 261.07835559692467,
+     "t_abre": 1797558670,
+     "event_id": "1498988",
+     "ultimo": 0.9905,
+     "pregunta": "Rice Owls vs. Middle Tennessee Blue Raiders (W)",
+     "categoria": "deportes"
+    },
+    "7870367": {
+     "lado": "SI",
+     "acciones": 297.87536557969577,
+     "entrada": 0.87583875,
+     "monto": 260.8907878451138,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-20.5)",
+     "categoria": "deportes"
+    },
+    "7871609": {
+     "lado": "SI",
+     "acciones": 296.91103181911944,
+     "entrada": 0.87583875,
+     "monto": 260.0461869696678,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 144.5",
+     "categoria": "deportes"
+    },
+    "7872276": {
+     "lado": "SI",
+     "acciones": 296.91259277331255,
+     "entrada": 0.87583875,
+     "monto": 260.0475541138371,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-7.5)",
+     "categoria": "deportes"
+    },
+    "7886200": {
+     "lado": "NO",
+     "acciones": 285.46082309764193,
      "entrada": 0.9095,
-     "monto": 247.9810590883161,
-     "t_abre": 1797550247,
+     "monto": 259.6266186073053,
+     "t_abre": 1797558670,
      "event_id": "1567673",
-     "ultimo": 0.65,
-     "pregunta": "De Frutos: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7886003": {
-     "lado": "NO",
-     "acciones": 266.4074935634904,
-     "entrada": 0.9095,
-     "monto": 242.2976153959945,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
      "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7886011": {
-     "lado": "NO",
-     "acciones": 265.67953765034696,
-     "entrada": 0.9095,
-     "monto": 241.63553949299057,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "pregunta": "Thiago Pinar: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -98365,6 +100829,45 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 242.2976153959945,
+     "pnl": 24.10987816749588,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886011",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 241.63553949299057,
+     "pnl": 24.043998157356384,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886175",
+     "pregunta": "De Frutos: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 247.9810590883161,
+     "pnl": 24.675410497517987,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -98703,12 +101206,17 @@
     [
      1797555179,
      1847.37
+    ],
+    [
+     1797558670,
+     1982.2
     ]
    ],
    "muerto": null,
-   "n_entradas": 141,
+   "n_entradas": 146,
    "operados": [
     "7493018",
+    "7552648",
     "7733542",
     "7733544",
     "7740424",
@@ -98831,6 +101339,9 @@
     "7868880",
     "7868989",
     "7869017",
+    "7870367",
+    "7871609",
+    "7872276",
     "7878762",
     "7878764",
     "7880738",
@@ -98848,11 +101359,12 @@
     "7884317",
     "7886003",
     "7886011",
-    "7886175"
+    "7886175",
+    "7886200"
    ]
   },
   "azar41": {
-   "efectivo": 1283.3586456196824,
+   "efectivo": 501.87548748179097,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -98876,26 +101388,59 @@
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7886005": {
-     "lado": "NO",
-     "acciones": 294.14739352001135,
-     "entrada": 0.9095,
-     "monto": 267.5270544064503,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+    "7870348": {
+     "lado": "SI",
+     "acciones": 277.0472243566062,
+     "entrada": 0.99073875,
+     "monto": 274.4814207500336,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.985,
+     "pregunta": "Spread: Nebraska Cornhuskers (-40.5)",
      "categoria": "deportes"
     },
-    "7886055": {
+    "7870367": {
+     "lado": "SI",
+     "acciones": 312.9177621624272,
+     "entrada": 0.87583875,
+     "monto": 274.06550166513756,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-20.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 287.7442249746196,
+     "entrada": 0.9516431999999999,
+     "monto": 273.8298350363669,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7872288": {
+     "lado": "SI",
+     "acciones": 274.75357086635097,
+     "entrada": 0.99454395,
+     "monto": 273.25450164602563,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.989,
+     "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 136.5",
+     "categoria": "deportes"
+    },
+    "7886178": {
      "lado": "NO",
-     "acciones": 293.34363859711306,
+     "acciones": 300.54198038202566,
      "entrada": 0.9095,
-     "monto": 266.7960393040743,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 273.3429311574523,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -100719,6 +103264,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 267.5270544064503,
+     "pnl": 26.620339113561045,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 266.7960393040743,
+     "pnl": 26.54759929303873,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -101057,10 +103628,14 @@
     [
      1797555179,
      2039.73
+    ],
+    [
+     1797558670,
+     2086.92
     ]
    ],
    "muerto": null,
-   "n_entradas": 144,
+   "n_entradas": 149,
    "operados": [
     "7493018",
     "7707424",
@@ -101188,6 +103763,10 @@
     "7868880",
     "7868995",
     "7869017",
+    "7870348",
+    "7870367",
+    "7872270",
+    "7872288",
     "7878762",
     "7878764",
     "7878765",
@@ -101205,11 +103784,12 @@
     "7884584",
     "7886005",
     "7886055",
-    "7886160"
+    "7886160",
+    "7886178"
    ]
   },
   "azar42": {
-   "efectivo": 1206.4418812332033,
+   "efectivo": 212.22005886222445,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -101233,26 +103813,70 @@
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7886003": {
+    "7552648": {
      "lado": "NO",
-     "acciones": 277.6566389053311,
-     "entrada": 0.9095,
-     "monto": 252.52871308439862,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "acciones": 260.1414407007512,
+     "entrada": 0.9959704875000001,
+     "monto": 259.09319751367957,
+     "t_abre": 1797558670,
+     "event_id": "1498988",
+     "ultimo": 0.9905,
+     "pregunta": "Rice Owls vs. Middle Tennessee Blue Raiders (W)",
      "categoria": "deportes"
     },
-    "7886005": {
+    "7870354": {
+     "lado": "SI",
+     "acciones": 260.20300026368454,
+     "entrada": 0.9950194875,
+     "monto": 258.9070559683338,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-26.5)",
+     "categoria": "deportes"
+    },
+    "7870367": {
+     "lado": "SI",
+     "acciones": 295.1814468072726,
+     "entrada": 0.87583875,
+     "monto": 258.53134939487313,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-20.5)",
+     "categoria": "deportes"
+    },
+    "7872276": {
+     "lado": "SI",
+     "acciones": 294.9181244097986,
+     "entrada": 0.87583875,
+     "monto": 258.30072143542253,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-7.5)",
+     "categoria": "deportes"
+    },
+    "7872280": {
+     "lado": "SI",
+     "acciones": 293.9633643428803,
+     "entrada": 0.87583875,
+     "monto": 257.46450557186284,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-2.5)",
+     "categoria": "deportes"
+    },
+    "7886199": {
      "lado": "NO",
-     "acciones": 276.8979448107654,
+     "acciones": 282.0006335381015,
      "entrada": 0.9095,
-     "monto": 251.83868080539114,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 256.47957620290333,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "pregunta": "Thiago Pinar: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -102959,6 +105583,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 252.52871308439862,
+     "pnl": 25.12792582093246,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 251.83868080539114,
+     "pnl": 25.059264005374274,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -103297,11 +105947,16 @@
     [
      1797555179,
      1925.38
+    ],
+    [
+     1797558670,
+     1965.71
     ]
    ],
    "muerto": null,
-   "n_entradas": 135,
+   "n_entradas": 141,
    "operados": [
+    "7552648",
     "7707371",
     "7733544",
     "7740424",
@@ -103420,6 +106075,10 @@
     "7868880",
     "7868909",
     "7868983",
+    "7870354",
+    "7870367",
+    "7872276",
+    "7872280",
     "7878762",
     "7878766",
     "7880736",
@@ -103436,11 +106095,12 @@
     "7884584",
     "7886003",
     "7886005",
-    "7886160"
+    "7886160",
+    "7886199"
    ]
   },
   "azar43": {
-   "efectivo": 1759.7873034548888,
+   "efectivo": 689.3285705828694,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -103453,15 +106113,59 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7886011": {
+    "7552648": {
      "lado": "NO",
-     "acciones": 297.651989884861,
-     "entrada": 0.9095,
-     "monto": 270.71448480028107,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "acciones": 275.3474263617115,
+     "entrada": 0.9959704875000001,
+     "monto": 274.23791046534416,
+     "t_abre": 1797558670,
+     "event_id": "1498988",
+     "ultimo": 0.9905,
+     "pregunta": "Rice Owls vs. Middle Tennessee Blue Raiders (W)",
+     "categoria": "deportes"
+    },
+    "7870348": {
+     "lado": "SI",
+     "acciones": 276.60257402124614,
+     "entrada": 0.99073875,
+     "monto": 274.0408884325919,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.985,
+     "pregunta": "Spread: Nebraska Cornhuskers (-40.5)",
+     "categoria": "deportes"
+    },
+    "7870374": {
+     "lado": "SI",
+     "acciones": 312.41554096815713,
+     "entrada": 0.87583875,
+     "monto": 273.6256368821245,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-15.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 287.28240635712575,
+     "entrada": 0.9516431999999999,
+     "monto": 273.3903484893955,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7872280": {
+     "lado": "SI",
+     "acciones": 311.4910575575977,
+     "entrada": 0.87583875,
+     "monto": 272.81593848742443,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-2.5)",
      "categoria": "deportes"
     }
    },
@@ -105194,6 +107898,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886011",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 270.71448480028107,
+     "pnl": 26.937505084579925,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -105532,11 +108249,16 @@
     [
      1797555179,
      2066.85
+    ],
+    [
+     1797558670,
+     2084.57
     ]
    ],
    "muerto": null,
-   "n_entradas": 135,
+   "n_entradas": 140,
    "operados": [
+    "7552648",
     "7707424",
     "7733542",
     "7740424",
@@ -105658,6 +108380,10 @@
     "7868989",
     "7868990",
     "7868994",
+    "7870348",
+    "7870374",
+    "7872270",
+    "7872280",
     "7878764",
     "7878771",
     "7880741",
@@ -105675,7 +108401,7 @@
    ]
   },
   "azar44": {
-   "efectivo": 1539.215320388863,
+   "efectivo": 488.2723459568234,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -105699,15 +108425,59 @@
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7886003": {
+    "7552648": {
      "lado": "NO",
-     "acciones": 292.21478593346535,
-     "entrada": 0.9095,
-     "monto": 265.76934780648673,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "acciones": 270.3176595014272,
+     "entrada": 0.9959704875000001,
+     "monto": 269.2284111134955,
+     "t_abre": 1797558670,
+     "event_id": "1498988",
+     "ultimo": 0.9905,
+     "pregunta": "Rice Owls vs. Middle Tennessee Blue Raiders (W)",
+     "categoria": "deportes"
+    },
+    "7870346": {
+     "lado": "SI",
+     "acciones": 270.3816271527451,
+     "entrada": 0.9950194875,
+     "monto": 269.03498807894056,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-30.5)",
+     "categoria": "deportes"
+    },
+    "7870374": {
+     "lado": "SI",
+     "acciones": 306.7283613646743,
+     "entrada": 0.87583875,
+     "monto": 268.64458460718464,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-15.5)",
+     "categoria": "deportes"
+    },
+    "7872277": {
+     "lado": "NO",
+     "acciones": 281.7607465241423,
+     "entrada": 0.9525987499999999,
+     "monto": 268.40493493796475,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.945,
+     "pregunta": "Spread: Liberty Flames (-37.5)",
+     "categoria": "deportes"
+    },
+    "7872283": {
+     "lado": "NO",
+     "acciones": 304.3091452216907,
+     "entrada": 0.8801734874999999,
+     "monto": 267.84484162791944,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.8694999999999999,
+     "pregunta": "Spread: Coppin State Eagles (-3.5)",
      "categoria": "deportes"
     }
    },
@@ -107492,6 +110262,19 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 265.76934780648673,
+     "pnl": 26.445438126978615,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -107830,11 +110613,16 @@
     [
      1797555179,
      2029.1
+    ],
+    [
+     1797558670,
+     2046.64
     ]
    ],
    "muerto": null,
-   "n_entradas": 140,
+   "n_entradas": 145,
    "operados": [
+    "7552648",
     "7611715",
     "7733542",
     "7733544",
@@ -107959,6 +110747,10 @@
     "7868979",
     "7868989",
     "7869019",
+    "7870346",
+    "7870374",
+    "7872277",
+    "7872283",
     "7878762",
     "7878767",
     "7878768",
@@ -107978,7 +110770,7 @@
    ]
   },
   "azar45": {
-   "efectivo": 1397.0123841915076,
+   "efectivo": 443.44060619486413,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -108002,15 +110794,59 @@
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7886055": {
+    "7870340": {
+     "lado": "SI",
+     "acciones": 245.47389929056516,
+     "entrada": 0.9950194875,
+     "monto": 244.25131346672475,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-36.5)",
+     "categoria": "deportes"
+    },
+    "7870346": {
+     "lado": "SI",
+     "acciones": 245.11768591031748,
+     "entrada": 0.9950194875,
+     "monto": 243.89687421167008,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-30.5)",
+     "categoria": "deportes"
+    },
+    "7872270": {
+     "lado": "SI",
+     "acciones": 256.29052083759046,
+     "entrada": 0.9516431999999999,
+     "monto": 243.89713137955124,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.944,
+     "pregunta": "Spread: Liberty Flames (-13.5)",
+     "categoria": "deportes"
+    },
+    "7872276": {
+     "lado": "SI",
+     "acciones": 277.88755458434787,
+     "entrada": 0.87583875,
+     "monto": 243.384688447712,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-7.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
      "lado": "NO",
-     "acciones": 265.10517587446765,
+     "acciones": 267.4512879224334,
      "entrada": 0.9095,
-     "monto": 241.1131574578283,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 243.24694636545317,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -109717,6 +112553,19 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 241.1131574578283,
+     "pnl": 23.992018416639354,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -110055,10 +112904,14 @@
     [
      1797555179,
      1840.85
+    ],
+    [
+     1797558670,
+     1857.15
     ]
    ],
    "muerto": null,
-   "n_entradas": 134,
+   "n_entradas": 139,
    "operados": [
     "7493018",
     "7707364",
@@ -110178,6 +113031,10 @@
     "7868975",
     "7868995",
     "7869019",
+    "7870340",
+    "7870346",
+    "7872270",
+    "7872276",
     "7878766",
     "7878774",
     "7878776",
@@ -110193,11 +113050,12 @@
     "7884317",
     "7884584",
     "7886055",
-    "7886160"
+    "7886160",
+    "7886178"
    ]
   },
   "azar46": {
-   "efectivo": 1380.924087145979,
+   "efectivo": 679.2894112504847,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -110221,15 +113079,48 @@
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7886011": {
+    "7870346": {
+     "lado": "SI",
+     "acciones": 243.6582074438891,
+     "entrada": 0.9950194875,
+     "monto": 242.44466469598723,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-30.5)",
+     "categoria": "deportes"
+    },
+    "7870356": {
+     "lado": "SI",
+     "acciones": 277.9417775879216,
+     "entrada": 0.87102,
+     "monto": 242.09284711463147,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.86,
+     "pregunta": "Spread: Nebraska Cornhuskers (-44.5)",
+     "categoria": "deportes"
+    },
+    "7872283": {
      "lado": "NO",
-     "acciones": 263.1442777596863,
+     "acciones": 274.79596876635725,
+     "entrada": 0.8801734874999999,
+     "monto": 241.86812618002568,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.8694999999999999,
+     "pregunta": "Spread: Coppin State Eagles (-3.5)",
+     "categoria": "deportes"
+    },
+    "7886200": {
+     "lado": "NO",
+     "acciones": 262.09270551350863,
      "entrada": 0.9095,
-     "monto": 239.3297206224347,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 238.3733156645361,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "pregunta": "Thiago Pinar: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -111884,6 +114775,19 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886011",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 239.3297206224347,
+     "pnl": 23.814557137251597,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -112222,10 +115126,14 @@
     [
      1797555179,
      1827.24
+    ],
+    [
+     1797558670,
+     1843.72
     ]
    ],
    "muerto": null,
-   "n_entradas": 130,
+   "n_entradas": 134,
    "operados": [
     "7707364",
     "7733542",
@@ -112343,6 +115251,9 @@
     "7868596",
     "7868811",
     "7868883",
+    "7870346",
+    "7870356",
+    "7872283",
     "7878761",
     "7878762",
     "7880744",
@@ -112356,11 +115267,12 @@
     "7884269",
     "7884277",
     "7886011",
-    "7886160"
+    "7886160",
+    "7886200"
    ]
   },
   "azar47": {
-   "efectivo": 1041.496467517788,
+   "efectivo": 403.3567215220261,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -112395,26 +115307,59 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886003": {
-     "lado": "NO",
-     "acciones": 240.17275479697767,
-     "entrada": 0.9095,
-     "monto": 218.4371204878512,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+    "7870346": {
+     "lado": "SI",
+     "acciones": 225.23719053861888,
+     "entrada": 0.9950194875,
+     "monto": 224.11539389567642,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-30.5)",
      "categoria": "deportes"
     },
-    "7886055": {
+    "7870354": {
+     "lado": "SI",
+     "acciones": 224.91034315797629,
+     "entrada": 0.9950194875,
+     "monto": 223.7901743824987,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-26.5)",
+     "categoria": "deportes"
+    },
+    "7872276": {
+     "lado": "SI",
+     "acciones": 255.51553907568817,
+     "entrada": 0.87583875,
+     "monto": 223.79041034962688,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-7.5)",
+     "categoria": "deportes"
+    },
+    "7872280": {
+     "lado": "SI",
+     "acciones": 254.6883398871853,
+     "entrada": 0.87583875,
+     "monto": 223.06591724636752,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-2.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
      "lado": "NO",
-     "acciones": 239.51648505511793,
+     "acciones": 245.26343042736477,
      "entrada": 0.9095,
-     "monto": 217.84024315762974,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 223.06708997368824,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -114043,6 +116988,32 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 218.4371204878512,
+     "pnl": 21.735634309126482,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 217.84024315762974,
+     "pnl": 21.676241897488183,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -114381,10 +117352,14 @@
     [
      1797555179,
      1665.45
+    ],
+    [
+     1797558670,
+     1703.08
     ]
    ],
    "muerto": null,
-   "n_entradas": 130,
+   "n_entradas": 135,
    "operados": [
     "7707364",
     "7707371",
@@ -114497,6 +117472,10 @@
     "7868978",
     "7868989",
     "7869017",
+    "7870346",
+    "7870354",
+    "7872276",
+    "7872280",
     "7878765",
     "7878767",
     "7880738",
@@ -114515,11 +117494,12 @@
     "7884584",
     "7886003",
     "7886055",
-    "7886170"
+    "7886170",
+    "7886178"
    ]
   },
   "azar48": {
-   "efectivo": 1614.7103203593101,
+   "efectivo": 632.7554437714367,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -114543,15 +117523,59 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7886003": {
+    "7870346": {
+     "lado": "SI",
+     "acciones": 252.78985292617398,
+     "entrada": 0.9950194875,
+     "monto": 251.53082990380202,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-30.5)",
+     "categoria": "deportes"
+    },
+    "7870348": {
+     "lado": "SI",
+     "acciones": 253.5136807341359,
+     "entrada": 0.99073875,
+     "monto": 251.16582715843688,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.985,
+     "pregunta": "Spread: Nebraska Cornhuskers (-40.5)",
+     "categoria": "deportes"
+    },
+    "7872277": {
      "lado": "NO",
-     "acciones": 273.0062080447424,
+     "acciones": 263.65564088470677,
+     "entrada": 0.9525987499999999,
+     "monto": 251.15803393722052,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.945,
+     "pregunta": "Spread: Liberty Flames (-37.5)",
+     "categoria": "deportes"
+    },
+    "7886178": {
+     "lado": "NO",
+     "acciones": 275.8614428207006,
      "entrada": 0.9095,
-     "monto": 248.2991462166932,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
+     "monto": 250.89598224542715,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
      "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "pregunta": "Dieguito: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886200": {
+     "lado": "NO",
+     "acciones": 275.107654082165,
+     "entrada": 0.9095,
+     "monto": 250.2104113877291,
+     "t_abre": 1797558670,
+     "event_id": "1567673",
+     "ultimo": 0.9,
+     "pregunta": "Thiago Pinar: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -116336,6 +119360,19 @@
      "motivo": "resolucion",
      "t_abre": 1797550247,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886003",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 248.2991462166932,
+     "pnl": 24.707061828049177,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -116674,10 +119711,14 @@
     [
      1797555179,
      1895.72
+    ],
+    [
+     1797558670,
+     1912.93
     ]
    ],
    "muerto": null,
-   "n_entradas": 140,
+   "n_entradas": 145,
    "operados": [
     "7611715",
     "7707371",
@@ -116804,7 +119845,10 @@
     "7868558",
     "7868600",
     "7869017",
+    "7870346",
+    "7870348",
     "7872259",
+    "7872277",
     "7878761",
     "7878763",
     "7880741",
@@ -116818,11 +119862,13 @@
     "7883947",
     "7884077",
     "7884317",
-    "7886003"
+    "7886003",
+    "7886178",
+    "7886200"
    ]
   },
   "azar49": {
-   "efectivo": 1200.6125879400302,
+   "efectivo": 474.8389991348715,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -116846,37 +119892,59 @@
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7886175": {
+    "7870354": {
+     "lado": "SI",
+     "acciones": 263.2589124842013,
+     "entrada": 0.9950194875,
+     "monto": 261.94774817983733,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.9895,
+     "pregunta": "Spread: Nebraska Cornhuskers (-26.5)",
+     "categoria": "deportes"
+    },
+    "7870367": {
+     "lado": "SI",
+     "acciones": 298.6481577585455,
+     "entrada": 0.87583875,
+     "monto": 261.56762918104727,
+     "t_abre": 1797558670,
+     "event_id": "1498943",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Nebraska Cornhuskers (-20.5)",
+     "categoria": "deportes"
+    },
+    "7872280": {
+     "lado": "SI",
+     "acciones": 298.38174281359284,
+     "entrada": 0.87583875,
+     "monto": 261.3342926486786,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.865,
+     "pregunta": "Spread: Liberty Flames (-2.5)",
+     "categoria": "deportes"
+    },
+    "7872283": {
      "lado": "NO",
-     "acciones": 20.543193473305475,
+     "acciones": 295.9510365649538,
+     "entrada": 0.8801734874999999,
+     "monto": 260.4882559826154,
+     "t_abre": 1797558670,
+     "event_id": "1498952",
+     "ultimo": 0.8694999999999999,
+     "pregunta": "Spread: Coppin State Eagles (-3.5)",
+     "categoria": "deportes"
+    },
+    "7886199": {
+     "lado": "NO",
+     "acciones": 285.4648499881195,
      "entrada": 0.9095,
-     "monto": 18.68403446397133,
-     "t_abre": 1797550247,
+     "monto": 259.63028106419466,
+     "t_abre": 1797558670,
      "event_id": "1567673",
-     "ultimo": 0.65,
-     "pregunta": "De Frutos: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7886005": {
-     "lado": "NO",
-     "acciones": 279.7078619098003,
-     "entrada": 0.9095,
-     "monto": 254.39430040696334,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
      "ultimo": 0.9,
-     "pregunta": "Mario Gambin: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7886055": {
-     "lado": "NO",
-     "acciones": 278.943562868109,
-     "entrada": 0.9095,
-     "monto": 253.69917042854513,
-     "t_abre": 1797555179,
-     "event_id": "1567674",
-     "ultimo": 0.9,
-     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "pregunta": "Thiago Pinar: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -118635,6 +121703,45 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886005",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 254.39430040696334,
+     "pnl": 25.313561502836933,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886055",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 253.69917042854513,
+     "pnl": 25.244392439563853,
+     "motivo": "resolucion",
+     "t_abre": 1797555179,
+     "t_cierra": 1797558670
+    },
+    {
+     "mercado_id": "7886175",
+     "pregunta": "De Frutos: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 18.68403446397133,
+     "pnl": 1.859159009334146,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797558670
     }
    ],
    "curva": [
@@ -118973,10 +122080,14 @@
     [
      1797555179,
      1939.6
+    ],
+    [
+     1797558670,
+     1988.86
     ]
    ],
    "muerto": null,
-   "n_entradas": 140,
+   "n_entradas": 145,
    "operados": [
     "7493018",
     "7611715",
@@ -119102,6 +122213,10 @@
     "7868876",
     "7868909",
     "7868987",
+    "7870354",
+    "7870367",
+    "7872280",
+    "7872283",
     "7878763",
     "7878765",
     "7878769",
@@ -119117,7 +122232,8 @@
     "7886005",
     "7886055",
     "7886170",
-    "7886175"
+    "7886175",
+    "7886199"
    ]
   }
  },
@@ -120251,26 +123367,6 @@
    "pregunta": "Dies Janse: 3+ goals + assists",
    "evento": "1567668"
   },
-  "7884201": {
-   "pregunta": "Daniel Correia: Anytime Goalscorer",
-   "evento": "1578535"
-  },
-  "7884257": {
-   "pregunta": "Daniel Correia: 2+ goals",
-   "evento": "1578535"
-  },
-  "7884259": {
-   "pregunta": "Daniel Correia: 3+ goals",
-   "evento": "1578535"
-  },
-  "7884317": {
-   "pregunta": "Uran Bislimi: 1+ goals + assists",
-   "evento": "1578535"
-  },
-  "7884323": {
-   "pregunta": "Dereck Moncada: 1+ goals + assists",
-   "evento": "1578535"
-  },
   "7884334": {
    "pregunta": "Behruz Karimov: 1+ goals + assists",
    "evento": "1578535"
@@ -120279,20 +123375,8 @@
    "pregunta": "Daniel Correia: 1+ goals + assists",
    "evento": "1578535"
   },
-  "7884354": {
-   "pregunta": "Daniel Correia: 2+ goals + assists",
-   "evento": "1578535"
-  },
-  "7884357": {
-   "pregunta": "Daniel Correia: 3+ goals + assists",
-   "evento": "1578535"
-  },
   "7884570": {
    "pregunta": "Éderson: 3+ goals + assists",
-   "evento": "1567669"
-  },
-  "7884584": {
-   "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
    "evento": "1567669"
   },
   "7886003": {
@@ -120303,20 +123387,12 @@
    "pregunta": "Mario Gambin: 2+ goals + assists",
    "evento": "1567674"
   },
-  "7886007": {
-   "pregunta": "Mario Gambin: 3+ goals + assists",
-   "evento": "1567674"
-  },
   "7886009": {
    "pregunta": "Diego Iturralde: 1+ goals + assists",
    "evento": "1567674"
   },
   "7886011": {
    "pregunta": "Diego Iturralde: 2+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886013": {
-   "pregunta": "Diego Iturralde: 3+ goals + assists",
    "evento": "1567674"
   },
   "7886051": {
@@ -120375,10 +123451,6 @@
    "pregunta": "Ahmed Ankrah: 2+ goals + assists",
    "evento": "1578552"
   },
-  "7846075": {
-   "pregunta": "Kylian Mbappé: 2+ goals + assists",
-   "evento": "1567673"
-  },
   "7886160": {
    "pregunta": "Moha Ndiaye: 2+ goals + assists",
    "evento": "1567673"
@@ -120426,10 +123498,6 @@
   "7884823": {
    "pregunta": "Folarin Balogun: 2+ goals + assists",
    "evento": "1567670"
-  },
-  "7552645": {
-   "pregunta": "Jacksonville Dolphins vs. Georgia Bulldogs (W)",
-   "evento": "1498987"
   },
   "7887763": {
    "pregunta": "Daniel Banjaqui: Anytime Goalscorer",
@@ -120550,39 +123618,737 @@
   "7552693": {
    "pregunta": "Jackson State Tigers vs. Auburn Tigers (W)",
    "evento": "1499003"
+  },
+  "7552648": {
+   "pregunta": "Rice Owls vs. Middle Tennessee Blue Raiders (W)",
+   "evento": "1498988"
+  },
+  "7552436": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames",
+   "evento": "1498952"
+  },
+  "7872262": {
+   "pregunta": "Spread: Liberty Flames (-21.5)",
+   "evento": "1498952"
+  },
+  "7872263": {
+   "pregunta": "Spread: Liberty Flames (-23.5)",
+   "evento": "1498952"
+  },
+  "7872264": {
+   "pregunta": "Spread: Liberty Flames (-19.5)",
+   "evento": "1498952"
+  },
+  "7872265": {
+   "pregunta": "Spread: Liberty Flames (-25.5)",
+   "evento": "1498952"
+  },
+  "7872266": {
+   "pregunta": "Spread: Liberty Flames (-17.5)",
+   "evento": "1498952"
+  },
+  "7872267": {
+   "pregunta": "Spread: Liberty Flames (-27.5)",
+   "evento": "1498952"
+  },
+  "7872268": {
+   "pregunta": "Spread: Liberty Flames (-15.5)",
+   "evento": "1498952"
+  },
+  "7872269": {
+   "pregunta": "Spread: Liberty Flames (-29.5)",
+   "evento": "1498952"
+  },
+  "7872270": {
+   "pregunta": "Spread: Liberty Flames (-13.5)",
+   "evento": "1498952"
+  },
+  "7872271": {
+   "pregunta": "Spread: Liberty Flames (-31.5)",
+   "evento": "1498952"
+  },
+  "7872272": {
+   "pregunta": "Spread: Liberty Flames (-11.5)",
+   "evento": "1498952"
+  },
+  "7872273": {
+   "pregunta": "Spread: Liberty Flames (-33.5)",
+   "evento": "1498952"
+  },
+  "7872274": {
+   "pregunta": "Spread: Liberty Flames (-9.5)",
+   "evento": "1498952"
+  },
+  "7872275": {
+   "pregunta": "Spread: Liberty Flames (-35.5)",
+   "evento": "1498952"
+  },
+  "7872276": {
+   "pregunta": "Spread: Liberty Flames (-7.5)",
+   "evento": "1498952"
+  },
+  "7872277": {
+   "pregunta": "Spread: Liberty Flames (-37.5)",
+   "evento": "1498952"
+  },
+  "7872278": {
+   "pregunta": "Spread: Liberty Flames (-5.5)",
+   "evento": "1498952"
+  },
+  "7872279": {
+   "pregunta": "Spread: Liberty Flames (-40.5)",
+   "evento": "1498952"
+  },
+  "7872280": {
+   "pregunta": "Spread: Liberty Flames (-2.5)",
+   "evento": "1498952"
+  },
+  "7872281": {
+   "pregunta": "Spread: Liberty Flames (-43.5)",
+   "evento": "1498952"
+  },
+  "7872282": {
+   "pregunta": "Spread: Liberty Flames (-46.5)",
+   "evento": "1498952"
+  },
+  "7872283": {
+   "pregunta": "Spread: Coppin State Eagles (-3.5)",
+   "evento": "1498952"
+  },
+  "7872284": {
+   "pregunta": "Spread: Liberty Flames (-49.5)",
+   "evento": "1498952"
+  },
+  "7872285": {
+   "pregunta": "Spread: Coppin State Eagles (-6.5)",
+   "evento": "1498952"
+  },
+  "7872286": {
+   "pregunta": "Spread: Liberty Flames (-52.5)",
+   "evento": "1498952"
+  },
+  "7872287": {
+   "pregunta": "Spread: Coppin State Eagles (-9.5)",
+   "evento": "1498952"
+  },
+  "7872288": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 136.5",
+   "evento": "1498952"
+  },
+  "7872289": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 138.5",
+   "evento": "1498952"
+  },
+  "7872290": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 134.5",
+   "evento": "1498952"
+  },
+  "7872291": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 140.5",
+   "evento": "1498952"
+  },
+  "7872292": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 132.5",
+   "evento": "1498952"
+  },
+  "7872293": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 142.5",
+   "evento": "1498952"
+  },
+  "7872294": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 130.5",
+   "evento": "1498952"
+  },
+  "7872295": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 144.5",
+   "evento": "1498952"
+  },
+  "7872296": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 128.5",
+   "evento": "1498952"
+  },
+  "7872297": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 146.5",
+   "evento": "1498952"
+  },
+  "7872298": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 126.5",
+   "evento": "1498952"
+  },
+  "7872299": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 148.5",
+   "evento": "1498952"
+  },
+  "7872300": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 124.5",
+   "evento": "1498952"
+  },
+  "7872301": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 150.5",
+   "evento": "1498952"
+  },
+  "7872302": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 122.5",
+   "evento": "1498952"
+  },
+  "7872303": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 152.5",
+   "evento": "1498952"
+  },
+  "7872304": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 120.5",
+   "evento": "1498952"
+  },
+  "7872305": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 155.5",
+   "evento": "1498952"
+  },
+  "7872306": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 117.5",
+   "evento": "1498952"
+  },
+  "7872307": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 158.5",
+   "evento": "1498952"
+  },
+  "7872308": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 114.5",
+   "evento": "1498952"
+  },
+  "7872309": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 161.5",
+   "evento": "1498952"
+  },
+  "7872310": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 111.5",
+   "evento": "1498952"
+  },
+  "7872311": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 164.5",
+   "evento": "1498952"
+  },
+  "7872312": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 108.5",
+   "evento": "1498952"
+  },
+  "7872313": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 167.5",
+   "evento": "1498952"
+  },
+  "7872314": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 105.5",
+   "evento": "1498952"
+  },
+  "7874713": {
+   "pregunta": "Coppin State Eagles vs. Liberty Flames: O/U 135.5",
+   "evento": "1498952"
+  },
+  "7881481": {
+   "pregunta": "Spread: Liberty Flames (-20.5)",
+   "evento": "1498952"
+  },
+  "7552653": {
+   "pregunta": "Mercyhurst Lakers vs. Pittsburgh Panthers (W)",
+   "evento": "1498991"
+  },
+  "7552427": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers",
+   "evento": "1498943"
+  },
+  "7870339": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-34.5)",
+   "evento": "1498943"
+  },
+  "7870340": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-36.5)",
+   "evento": "1498943"
+  },
+  "7870342": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-32.5)",
+   "evento": "1498943"
+  },
+  "7870344": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-38.5)",
+   "evento": "1498943"
+  },
+  "7870346": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-30.5)",
+   "evento": "1498943"
+  },
+  "7870348": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-40.5)",
+   "evento": "1498943"
+  },
+  "7870350": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-28.5)",
+   "evento": "1498943"
+  },
+  "7870352": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-42.5)",
+   "evento": "1498943"
+  },
+  "7870354": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-26.5)",
+   "evento": "1498943"
+  },
+  "7870356": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-44.5)",
+   "evento": "1498943"
+  },
+  "7870359": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-24.5)",
+   "evento": "1498943"
+  },
+  "7870360": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-46.5)",
+   "evento": "1498943"
+  },
+  "7870363": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-22.5)",
+   "evento": "1498943"
+  },
+  "7870365": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-48.5)",
+   "evento": "1498943"
+  },
+  "7870367": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-20.5)",
+   "evento": "1498943"
+  },
+  "7870369": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-50.5)",
+   "evento": "1498943"
+  },
+  "7870371": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-18.5)",
+   "evento": "1498943"
+  },
+  "7870372": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-53.5)",
+   "evento": "1498943"
+  },
+  "7870374": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-15.5)",
+   "evento": "1498943"
+  },
+  "7870376": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-56.5)",
+   "evento": "1498943"
+  },
+  "7870378": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-12.5)",
+   "evento": "1498943"
+  },
+  "7870380": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-59.5)",
+   "evento": "1498943"
+  },
+  "7870382": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-9.5)",
+   "evento": "1498943"
+  },
+  "7870384": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-62.5)",
+   "evento": "1498943"
+  },
+  "7870386": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-6.5)",
+   "evento": "1498943"
+  },
+  "7870388": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-65.5)",
+   "evento": "1498943"
+  },
+  "7870390": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-3.5)",
+   "evento": "1498943"
+  },
+  "7870392": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 145.5",
+   "evento": "1498943"
+  },
+  "7870394": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 147.5",
+   "evento": "1498943"
+  },
+  "7870396": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 143.5",
+   "evento": "1498943"
+  },
+  "7870398": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 149.5",
+   "evento": "1498943"
+  },
+  "7870400": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 141.5",
+   "evento": "1498943"
+  },
+  "7870402": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 151.5",
+   "evento": "1498943"
+  },
+  "7870404": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 139.5",
+   "evento": "1498943"
+  },
+  "7870406": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 153.5",
+   "evento": "1498943"
+  },
+  "7870408": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 137.5",
+   "evento": "1498943"
+  },
+  "7870410": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 155.5",
+   "evento": "1498943"
+  },
+  "7870412": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 135.5",
+   "evento": "1498943"
+  },
+  "7870414": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 157.5",
+   "evento": "1498943"
+  },
+  "7870416": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 133.5",
+   "evento": "1498943"
+  },
+  "7870418": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 159.5",
+   "evento": "1498943"
+  },
+  "7870420": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 131.5",
+   "evento": "1498943"
+  },
+  "7870422": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 161.5",
+   "evento": "1498943"
+  },
+  "7870424": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 129.5",
+   "evento": "1498943"
+  },
+  "7870426": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 164.5",
+   "evento": "1498943"
+  },
+  "7870428": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 126.5",
+   "evento": "1498943"
+  },
+  "7870430": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 167.5",
+   "evento": "1498943"
+  },
+  "7870432": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 123.5",
+   "evento": "1498943"
+  },
+  "7870434": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 170.5",
+   "evento": "1498943"
+  },
+  "7870436": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 120.5",
+   "evento": "1498943"
+  },
+  "7870438": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 173.5",
+   "evento": "1498943"
+  },
+  "7870440": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 117.5",
+   "evento": "1498943"
+  },
+  "7870442": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 176.5",
+   "evento": "1498943"
+  },
+  "7870445": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 114.5",
+   "evento": "1498943"
+  },
+  "7870781": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-33.5)",
+   "evento": "1498943"
+  },
+  "7871609": {
+   "pregunta": "Mount St. Mary's Mountaineers vs. Nebraska Cornhuskers: O/U 144.5",
+   "evento": "1498943"
+  },
+  "7883907": {
+   "pregunta": "Spread: Nebraska Cornhuskers (-35.5)",
+   "evento": "1498943"
+  },
+  "7552633": {
+   "pregunta": "Northern Kentucky Norse vs. Louisville Cardinals (W)",
+   "evento": "1498983"
+  },
+  "7552663": {
+   "pregunta": "Cheyney Wolves vs. Temple Owls (W)",
+   "evento": "1498993"
+  },
+  "7552698": {
+   "pregunta": "North Carolina State Wolfpack vs. Florida State Seminoles (W)",
+   "evento": "1499006"
+  },
+  "7877618": {
+   "pregunta": "W50 Tauranga: Jia-Jing Lu vs Vivian Yang",
+   "evento": "1575880"
+  },
+  "7552433": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers",
+   "evento": "1498949"
+  },
+  "7870282": {
+   "pregunta": "Spread: Murray State Racers (-9.5)",
+   "evento": "1498949"
+  },
+  "7870283": {
+   "pregunta": "Spread: Murray State Racers (-11.5)",
+   "evento": "1498949"
+  },
+  "7870284": {
+   "pregunta": "Spread: Murray State Racers (-7.5)",
+   "evento": "1498949"
+  },
+  "7870286": {
+   "pregunta": "Spread: Murray State Racers (-13.5)",
+   "evento": "1498949"
+  },
+  "7870287": {
+   "pregunta": "Spread: Murray State Racers (-5.5)",
+   "evento": "1498949"
+  },
+  "7870288": {
+   "pregunta": "Spread: Murray State Racers (-15.5)",
+   "evento": "1498949"
+  },
+  "7870290": {
+   "pregunta": "Spread: Murray State Racers (-3.5)",
+   "evento": "1498949"
+  },
+  "7870291": {
+   "pregunta": "Spread: Murray State Racers (-17.5)",
+   "evento": "1498949"
+  },
+  "7870293": {
+   "pregunta": "Spread: Murray State Racers (-1.5)",
+   "evento": "1498949"
+  },
+  "7870294": {
+   "pregunta": "Spread: Murray State Racers (-19.5)",
+   "evento": "1498949"
+  },
+  "7870295": {
+   "pregunta": "Spread: Murray State Racers (-21.5)",
+   "evento": "1498949"
+  },
+  "7870296": {
+   "pregunta": "Spread: Illinois State Redbirds (-2.5)",
+   "evento": "1498949"
+  },
+  "7870297": {
+   "pregunta": "Spread: Murray State Racers (-23.5)",
+   "evento": "1498949"
+  },
+  "7870298": {
+   "pregunta": "Spread: Illinois State Redbirds (-4.5)",
+   "evento": "1498949"
+  },
+  "7870299": {
+   "pregunta": "Spread: Murray State Racers (-25.5)",
+   "evento": "1498949"
+  },
+  "7870300": {
+   "pregunta": "Spread: Illinois State Redbirds (-6.5)",
+   "evento": "1498949"
+  },
+  "7870301": {
+   "pregunta": "Spread: Murray State Racers (-28.5)",
+   "evento": "1498949"
+  },
+  "7870302": {
+   "pregunta": "Spread: Illinois State Redbirds (-9.5)",
+   "evento": "1498949"
+  },
+  "7870303": {
+   "pregunta": "Spread: Murray State Racers (-31.5)",
+   "evento": "1498949"
+  },
+  "7870304": {
+   "pregunta": "Spread: Illinois State Redbirds (-12.5)",
+   "evento": "1498949"
+  },
+  "7870305": {
+   "pregunta": "Spread: Murray State Racers (-34.5)",
+   "evento": "1498949"
+  },
+  "7870306": {
+   "pregunta": "Spread: Illinois State Redbirds (-15.5)",
+   "evento": "1498949"
+  },
+  "7870307": {
+   "pregunta": "Spread: Murray State Racers (-37.5)",
+   "evento": "1498949"
+  },
+  "7870308": {
+   "pregunta": "Spread: Illinois State Redbirds (-18.5)",
+   "evento": "1498949"
+  },
+  "7870309": {
+   "pregunta": "Spread: Murray State Racers (-40.5)",
+   "evento": "1498949"
+  },
+  "7870310": {
+   "pregunta": "Spread: Illinois State Redbirds (-21.5)",
+   "evento": "1498949"
+  },
+  "7870311": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 149.5",
+   "evento": "1498949"
+  },
+  "7870312": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 151.5",
+   "evento": "1498949"
+  },
+  "7870313": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 147.5",
+   "evento": "1498949"
+  },
+  "7870314": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 153.5",
+   "evento": "1498949"
+  },
+  "7870315": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 145.5",
+   "evento": "1498949"
+  },
+  "7870316": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 155.5",
+   "evento": "1498949"
+  },
+  "7870317": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 143.5",
+   "evento": "1498949"
+  },
+  "7870318": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 157.5",
+   "evento": "1498949"
+  },
+  "7870319": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 141.5",
+   "evento": "1498949"
+  },
+  "7870320": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 159.5",
+   "evento": "1498949"
+  },
+  "7870321": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 139.5",
+   "evento": "1498949"
+  },
+  "7870322": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 161.5",
+   "evento": "1498949"
+  },
+  "7870323": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 137.5",
+   "evento": "1498949"
+  },
+  "7870324": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 163.5",
+   "evento": "1498949"
+  },
+  "7870325": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 135.5",
+   "evento": "1498949"
+  },
+  "7870326": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 165.5",
+   "evento": "1498949"
+  },
+  "7870327": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 133.5",
+   "evento": "1498949"
+  },
+  "7870328": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 168.5",
+   "evento": "1498949"
+  },
+  "7870329": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 130.5",
+   "evento": "1498949"
+  },
+  "7870330": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 171.5",
+   "evento": "1498949"
+  },
+  "7870331": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 127.5",
+   "evento": "1498949"
+  },
+  "7870332": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 174.5",
+   "evento": "1498949"
+  },
+  "7870333": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 124.5",
+   "evento": "1498949"
+  },
+  "7870334": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 177.5",
+   "evento": "1498949"
+  },
+  "7870335": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 121.5",
+   "evento": "1498949"
+  },
+  "7870336": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 180.5",
+   "evento": "1498949"
+  },
+  "7870337": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 118.5",
+   "evento": "1498949"
+  },
+  "7871094": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 150.5",
+   "evento": "1498949"
+  },
+  "7872090": {
+   "pregunta": "Spread: Murray State Racers (-8.5)",
+   "evento": "1498949"
+  },
+  "7876350": {
+   "pregunta": "Illinois State Redbirds vs. Murray State Racers: O/U 152.5",
+   "evento": "1498949"
+  },
+  "7552709": {
+   "pregunta": "Bob Jones Bruins vs. Furman Paladins (W)",
+   "evento": "1499009"
+  },
+  "7552708": {
+   "pregunta": "Duquesne Dukes vs. Akron Zips (W)",
+   "evento": "1499008"
+  },
+  "7552669": {
+   "pregunta": "Alabama State Hornets vs. South Carolina State Bulldogs (W)",
+   "evento": "1498996"
+  },
+  "7552705": {
+   "pregunta": "Nicholls Colonels vs. Houston Christian Huskies (W)",
+   "evento": "1499007"
+  },
+  "7552742": {
+   "pregunta": "Southern Jaguars vs. Oklahoma Sooners (W)",
+   "evento": "1499022"
   }
  },
  "senales": [
-  {
-   "t": "2026-12-14 10:52",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7773705",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 132.01,
-   "pregunta": "W15 Antalya: Ulyana Romanova vs Anastasia Huijsegoms"
-  },
-  {
-   "t": "2026-12-14 10:52",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7797332",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 131.82,
-   "pregunta": "Williams Kokolo: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-14 10:52",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7773031",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 74.75,
-   "pregunta": "M15 Antalya: Adam Dabrowski vs Simone Macchione"
-  },
   {
    "t": "2026-12-14 10:52",
    "bot": "caza-g1-0f844f",
@@ -123366,6 +127132,36 @@
    "precio": 0.9,
    "monto": 72.27,
    "pregunta": "Diego Iturralde: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-18 01:51",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7886178",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 415.43,
+   "pregunta": "Dieguito: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-18 01:51",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7886178",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 135.09,
+   "pregunta": "Dieguito: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-18 01:51",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7886199",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 134.72,
+   "pregunta": "Thiago Pinar: 2+ goals + assists"
   }
  ],
  "cementerio": [],
@@ -123373,5 +127169,5 @@
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2026-12-18T00:52:59.821210+00:00"
+ "actualizado": "2026-12-18T01:51:10.581403+00:00"
 }
