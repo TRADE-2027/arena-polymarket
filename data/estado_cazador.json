@@ -70,7 +70,7 @@
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 805.1850432718965,
+   "efectivo": 1739.764591671519,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -83,50 +83,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 414.02641348949214,
-     "entrada": 0.9095,
-     "monto": 376.55702306869307,
-     "t_abre": 1797546872,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 451.12133845285155,
-     "entrada": 0.9095,
-     "monto": 410.2948573228685,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884323": {
-     "lado": "NO",
-     "acciones": 449.7944117847602,
-     "entrada": 0.9095,
-     "monto": 409.0880175182394,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Dereck Moncada: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 449.7963632934037,
-     "entrada": 0.9095,
-     "monto": 409.08979241535064,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886160": {
      "lado": "NO",
      "acciones": 449.1348485979213,
@@ -134,7 +90,7 @@
      "monto": 408.4881447998094,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -145,8 +101,30 @@
      "monto": 30.729596184147226,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886003": {
+     "lado": "NO",
+     "acciones": 457.0542551755528,
+     "entrada": 0.9095,
+     "monto": 415.69084508216525,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886005": {
+     "lado": "NO",
+     "acciones": 455.70987744774027,
+     "entrada": 0.9095,
+     "monto": 414.46813353871977,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -2100,6 +2078,58 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 376.55702306869307,
+     "pnl": 37.46939042079907,
+     "motivo": "resolucion",
+     "t_abre": 1797546872,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 410.2948573228685,
+     "pnl": 40.82648112998305,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884323",
+     "pregunta": "Dereck Moncada: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 409.0880175182394,
+     "pnl": 40.70639426652082,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 409.08979241535064,
+     "pnl": 40.70657087805307,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -2434,10 +2464,14 @@
     [
      1797550247,
      2896.61
+    ],
+    [
+     1797555179,
+     2943.68
     ]
    ],
    "muerto": null,
-   "n_entradas": 157,
+   "n_entradas": 159,
    "operados": [
     "7707364",
     "7707371",
@@ -2594,6 +2628,8 @@
     "7884317",
     "7884323",
     "7884584",
+    "7886003",
+    "7886005",
     "7886160",
     "7886170"
    ]
@@ -2997,6 +3033,10 @@
     [
      1797550247,
      425.93
+    ],
+    [
+     1797555179,
+     425.93
     ]
    ],
    "muerto": null,
@@ -3010,7 +3050,7 @@
    ]
   },
   "caza-g1-0f844f": {
-   "efectivo": 309.6046563475182,
+   "efectivo": 705.0882862064655,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -3023,70 +3063,37 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
+    "7886003": {
      "lado": "NO",
-     "acciones": 131.72083888805645,
+     "acciones": 104.80223225922411,
      "entrada": 0.9095,
-     "monto": 119.80010296868733,
-     "t_abre": 1797546872,
-     "event_id": "1567673",
+     "monto": 95.31763023976433,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
      "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7884317": {
+    "7886005": {
      "lado": "NO",
-     "acciones": 143.37278121240962,
+     "acciones": 104.69857451527709,
      "entrada": 0.9095,
-     "monto": 130.39754451268655,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
+     "monto": 95.22335352164451,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
      "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7884323": {
+    "7886011": {
      "lado": "NO",
-     "acciones": 142.98101646708906,
+     "acciones": 79.45965762057033,
      "entrada": 0.9095,
-     "monto": 130.0412344768175,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
+     "monto": 72.26855860590871,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
      "ultimo": 0.9,
-     "pregunta": "Dereck Moncada: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 142.9815517137878,
-     "entrada": 0.9095,
-     "monto": 130.04172128369,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7886160": {
-     "lado": "NO",
-     "acciones": 142.78620385654804,
-     "entrada": 0.9095,
-     "monto": 129.86405240753044,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Moha Ndiaye: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7886170": {
-     "lado": "NO",
-     "acciones": 10.675203040152693,
-     "entrada": 0.9095,
-     "monto": 9.709097165018875,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Jesús: 3+ goals + assists",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -5014,6 +5021,84 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 119.80010296868733,
+     "pnl": 11.920735919369122,
+     "motivo": "resolucion",
+     "t_abre": 1797546872,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 130.39754451268655,
+     "pnl": 12.97523669972307,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884323",
+     "pregunta": "Dereck Moncada: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 130.0412344768175,
+     "pnl": 12.93978199027157,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 130.04172128369,
+     "pnl": 12.9398304300978,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886160",
+     "pregunta": "Moha Ndiaye: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 0.633625,
+     "monto": 129.86405240753044,
+     "pnl": -39.39114398892518,
+     "motivo": "cortar_perdida",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7886170",
+     "pregunta": "Jesús: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 0.633625,
+     "monto": 9.709097165018875,
+     "pnl": -2.9450216387021246,
+     "motivo": "cortar_perdida",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -5348,10 +5433,14 @@
     [
      1797550247,
      991.39
+    ],
+    [
+     1797555179,
+     1003.87
     ]
    ],
    "muerto": null,
-   "n_entradas": 155,
+   "n_entradas": 158,
    "operados": [
     "7707364",
     "7707371",
@@ -5506,6 +5595,9 @@
     "7884317",
     "7884323",
     "7884584",
+    "7886003",
+    "7886005",
+    "7886011",
     "7886160",
     "7886170"
    ]
@@ -6665,7 +6757,7 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 1351.504781144972,
+   "efectivo": 1417.8483721543307,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -6678,28 +6770,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 327.9651025658519,
-     "entrada": 0.9095,
-     "monto": 298.2842607836423,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884323": {
-     "lado": "NO",
-     "acciones": 327.51702182209345,
-     "entrada": 0.9095,
-     "monto": 297.876731347194,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Dereck Moncada: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 326.1740039671396,
@@ -6707,8 +6777,30 @@
      "monto": 296.65525660811346,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886005": {
+     "lado": "NO",
+     "acciones": 324.3235526507061,
+     "entrada": 0.9095,
+     "monto": 294.9722711358172,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886011": {
+     "lado": "NO",
+     "acciones": 323.43734166329807,
+     "entrada": 0.9095,
+     "monto": 294.16626224276956,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -8571,6 +8663,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 298.2842607836423,
+     "pnl": 29.680841782209598,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884323",
+     "pregunta": "Dereck Moncada: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 297.876731347194,
+     "pnl": 29.640290474899473,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -8905,10 +9023,14 @@
     [
      1797550247,
      2271.13
+    ],
+    [
+     1797555179,
+     2248.99
     ]
    ],
    "muerto": null,
-   "n_entradas": 147,
+   "n_entradas": 149,
    "operados": [
     "7611715",
     "7707364",
@@ -9056,11 +9178,13 @@
     "7884243",
     "7884249",
     "7884323",
+    "7886005",
+    "7886011",
     "7886170"
    ]
   },
   "azar1": {
-   "efectivo": 1618.8671715399619,
+   "efectivo": 1640.4085567486704,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -9084,15 +9208,15 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7884584": {
+    "7886005": {
      "lado": "NO",
-     "acciones": 273.84532431814466,
+     "acciones": 277.4094987459441,
      "entrada": 0.9095,
-     "monto": 249.06232246735257,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
+     "monto": 252.3039391094362,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
      "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -10851,6 +10975,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 249.06232246735257,
+     "pnl": 24.78300185079209,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -11185,10 +11322,14 @@
     [
      1797550247,
      1901.54
+    ],
+    [
+     1797555179,
+     1926.29
     ]
    ],
    "muerto": null,
-   "n_entradas": 138,
+   "n_entradas": 139,
    "operados": [
     "7733544",
     "7740424",
@@ -11327,11 +11468,12 @@
     "7883945",
     "7883959",
     "7884088",
-    "7884584"
+    "7884584",
+    "7886005"
    ]
   },
   "azar2": {
-   "efectivo": 693.4305341913042,
+   "efectivo": 1132.7967495578725,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -11355,39 +11497,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 201.25615931416772,
-     "entrada": 0.9095,
-     "monto": 183.04247689623554,
-     "t_abre": 1797546872,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884323": {
-     "lado": "NO",
-     "acciones": 218.49569804042864,
-     "entrada": 0.9095,
-     "monto": 198.72183736776984,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Dereck Moncada: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 218.19717934401845,
-     "entrada": 0.9095,
-     "monto": 198.45033461338477,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886160": {
      "lado": "NO",
      "acciones": 217.89906849734132,
@@ -11395,7 +11504,7 @@
      "monto": 198.17920279833191,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -11406,8 +11515,19 @@
      "monto": 14.595203137066733,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886055": {
+     "lado": "NO",
+     "acciones": 218.34284918311872,
+     "entrada": 0.9095,
+     "monto": 198.58282133204648,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -12932,6 +13052,45 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 183.04247689623554,
+     "pnl": 18.213682417932176,
+     "motivo": "resolucion",
+     "t_abre": 1797546872,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884323",
+     "pregunta": "Dereck Moncada: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 198.72183736776984,
+     "pnl": 19.7738606726588,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 198.45033461338477,
+     "pnl": 19.746844730633683,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -13266,10 +13425,14 @@
     [
      1797550247,
      1512.91
+    ],
+    [
+     1797555179,
+     1516.14
     ]
    ],
    "muerto": null,
-   "n_entradas": 124,
+   "n_entradas": 125,
    "operados": [
     "7611715",
     "7707364",
@@ -13393,12 +13556,13 @@
     "7884088",
     "7884323",
     "7884584",
+    "7886055",
     "7886160",
     "7886170"
    ]
   },
   "azar3": {
-   "efectivo": 1090.3168224260992,
+   "efectivo": 1384.944525185661,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -13422,37 +13586,26 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7884317": {
+    "7886003": {
      "lado": "NO",
-     "acciones": 266.09543205246,
+     "acciones": 276.46644023100987,
      "entrada": 0.9095,
-     "monto": 242.01379545171238,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
+     "monto": 251.44622739010347,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
      "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7884323": {
+    "7886011": {
      "lado": "NO",
-     "acciones": 265.3683288443932,
+     "acciones": 275.7109983428712,
      "entrada": 0.9095,
-     "monto": 241.3524950839756,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
+     "monto": 250.75915299284136,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
      "ultimo": 0.9,
-     "pregunta": "Dereck Moncada: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 265.3693222456537,
-     "entrada": 0.9095,
-     "monto": 241.353398582422,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -15172,6 +15325,45 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 242.01379545171238,
+     "pnl": 24.08163660074763,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884323",
+     "pregunta": "Dereck Moncada: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 241.3524950839756,
+     "pnl": 24.015833760417593,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 241.353398582422,
+     "pnl": 24.01592366323169,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -15506,10 +15698,14 @@
     [
      1797550247,
      1842.69
+    ],
+    [
+     1797555179,
+     1917.13
     ]
    ],
    "muerto": null,
-   "n_entradas": 137,
+   "n_entradas": 139,
    "operados": [
     "7493018",
     "7707364",
@@ -15647,11 +15843,13 @@
     "7884317",
     "7884323",
     "7884353",
-    "7884584"
+    "7884584",
+    "7886003",
+    "7886011"
    ]
   },
   "azar4": {
-   "efectivo": 1213.9278121614936,
+   "efectivo": 1241.288200883448,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -15675,17 +15873,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 243.17653907423352,
-     "entrada": 0.9095,
-     "monto": 221.16906228801537,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886160": {
      "lado": "NO",
      "acciones": 242.51206152073456,
@@ -15693,8 +15880,19 @@
      "monto": 220.56471995310807,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886003": {
+     "lado": "NO",
+     "acciones": 237.29098444450688,
+     "entrada": 0.9095,
+     "monto": 215.816150352279,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -17310,6 +17508,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 221.16906228801537,
+     "pnl": 22.00747678621815,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -17644,10 +17855,14 @@
     [
      1797550247,
      1686.28
+    ],
+    [
+     1797555179,
+     1647.72
     ]
    ],
    "muerto": null,
-   "n_entradas": 128,
+   "n_entradas": 129,
    "operados": [
     "7707364",
     "7707371",
@@ -17776,11 +17991,12 @@
     "7883959",
     "7884071",
     "7884269",
+    "7886003",
     "7886160"
    ]
   },
   "azar5": {
-   "efectivo": 1394.718786073667,
+   "efectivo": 1179.682627105621,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -17793,17 +18009,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 278.3459278882796,
-     "entrada": 0.9095,
-     "monto": 253.1556214143903,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 277.58535031819946,
@@ -17811,8 +18016,30 @@
      "monto": 252.46387611440238,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886005": {
+     "lado": "NO",
+     "acciones": 271.6091753594992,
+     "entrada": 0.9095,
+     "monto": 247.02854498946454,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886011": {
+     "lado": "NO",
+     "acciones": 270.86700590089185,
+     "entrada": 0.9095,
+     "monto": 246.35354186686112,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -19571,6 +19798,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 253.1556214143903,
+     "pnl": 25.190306473889308,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -19905,10 +20145,14 @@
     [
      1797550247,
      1930.16
+    ],
+    [
+     1797555179,
+     1883.44
     ]
    ],
    "muerto": null,
-   "n_entradas": 138,
+   "n_entradas": 140,
    "operados": [
     "7707364",
     "7707424",
@@ -20047,11 +20291,13 @@
     "7884088",
     "7884126",
     "7884251",
+    "7886005",
+    "7886011",
     "7886170"
    ]
   },
   "azar6": {
-   "efectivo": 1144.6970777561608,
+   "efectivo": 1201.104788088485,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -20064,28 +20310,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 278.8477413294671,
-     "entrada": 0.9095,
-     "monto": 253.61202073915032,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 278.46676694422683,
-     "entrada": 0.9095,
-     "monto": 253.26552453577432,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 277.3248847973485,
@@ -20093,8 +20317,30 @@
      "monto": 252.22698272318846,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886003": {
+     "lado": "NO",
+     "acciones": 275.75156444713235,
+     "entrada": 0.9095,
+     "monto": 250.79604786466686,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886011": {
+     "lado": "NO",
+     "acciones": 274.9980759501955,
+     "entrada": 0.9095,
+     "monto": 250.11075007670283,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -21866,6 +22112,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 253.61202073915032,
+     "pnl": 25.235720590316788,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 253.26552453577432,
+     "pnl": 25.201242408452515,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -22200,10 +22472,14 @@
     [
      1797550247,
      1931.0
+    ],
+    [
+     1797555179,
+     1912.17
     ]
    ],
    "muerto": null,
-   "n_entradas": 140,
+   "n_entradas": 142,
    "operados": [
     "7707364",
     "7733544",
@@ -22344,11 +22620,13 @@
     "7884077",
     "7884088",
     "7884317",
+    "7886003",
+    "7886011",
     "7886170"
    ]
   },
   "azar7": {
-   "efectivo": 1279.3351814566618,
+   "efectivo": 1080.8208843281004,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -22361,17 +22639,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 256.99060055062307,
-     "entrada": 0.9095,
-     "monto": 233.73295120079166,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886175": {
      "lado": "NO",
      "acciones": 256.63948837883174,
@@ -22379,8 +22646,30 @@
      "monto": 233.41361468054748,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "De Frutos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886011": {
+     "lado": "NO",
+     "acciones": 250.75760333974964,
+     "entrada": 0.9095,
+     "monto": 228.0640402375023,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886055": {
+     "lado": "NO",
+     "acciones": 250.0724106010801,
+     "entrada": 0.9095,
+     "monto": 227.44085744168234,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -24035,6 +24324,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 233.73295120079166,
+     "pnl": 23.25764934983141,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -24369,10 +24671,14 @@
     [
      1797550247,
      1782.07
+    ],
+    [
+     1797555179,
+     1738.85
     ]
    ],
    "muerto": null,
-   "n_entradas": 130,
+   "n_entradas": 132,
    "operados": [
     "7493018",
     "7707364",
@@ -24503,11 +24809,13 @@
     "7884088",
     "7884223",
     "7884584",
+    "7886011",
+    "7886055",
     "7886175"
    ]
   },
   "azar8": {
-   "efectivo": 1055.5409771262284,
+   "efectivo": 1093.269157693246,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -24531,17 +24839,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 257.7723005397103,
-     "entrada": 0.9095,
-     "monto": 234.4439073408665,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886160": {
      "lado": "NO",
      "acciones": 257.42012037406914,
@@ -24549,7 +24846,7 @@
      "monto": 234.1235994802159,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -24560,8 +24857,19 @@
      "monto": 233.4838589970622,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "De Frutos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886055": {
+     "lado": "NO",
+     "acciones": 241.93965912335648,
+     "entrada": 0.9095,
+     "monto": 220.0441199726927,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -26242,6 +26550,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 234.4439073408665,
+     "pnl": 23.32839319884377,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -26576,10 +26897,14 @@
     [
      1797550247,
      1785.05
+    ],
+    [
+     1797555179,
+     1680.0
     ]
    ],
    "muerto": null,
-   "n_entradas": 134,
+   "n_entradas": 135,
    "operados": [
     "7493018",
     "7733544",
@@ -26713,12 +27038,13 @@
     "7884088",
     "7884126",
     "7884317",
+    "7886055",
     "7886160",
     "7886175"
    ]
   },
   "azar9": {
-   "efectivo": 745.5425280166457,
+   "efectivo": 1011.0830913850325,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -26731,28 +27057,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 234.63191088825175,
-     "entrada": 0.9095,
-     "monto": 213.39772295286497,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884323": {
-     "lado": "NO",
-     "acciones": 233.990781449066,
-     "entrada": 0.9095,
-     "monto": 212.8146157279255,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Dereck Moncada: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886160": {
      "lado": "NO",
      "acciones": 233.99165738907823,
@@ -26760,7 +27064,7 @@
      "monto": 212.81541239536665,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -26771,8 +27075,19 @@
      "monto": 212.23389632842327,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886003": {
+     "lado": "NO",
+     "acciones": 223.2898614281812,
+     "entrada": 0.9095,
+     "monto": 203.08212896893082,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -28349,6 +28664,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 213.39772295286497,
+     "pnl": 21.234187935386785,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884323",
+     "pregunta": "Dereck Moncada: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 212.8146157279255,
+     "pnl": 21.176165721140478,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -28683,10 +29024,14 @@
     [
      1797550247,
      1622.59
+    ],
+    [
+     1797555179,
+     1550.49
     ]
    ],
    "muerto": null,
-   "n_entradas": 126,
+   "n_entradas": 127,
    "operados": [
     "7611715",
     "7707364",
@@ -28812,12 +29157,13 @@
     "7884251",
     "7884317",
     "7884323",
+    "7886003",
     "7886160",
     "7886170"
    ]
   },
   "azar10": {
-   "efectivo": 696.3181681561623,
+   "efectivo": 1307.6286883590462,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -28830,50 +29176,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 272.96942629575045,
-     "entrada": 0.9095,
-     "monto": 248.26569321598504,
-     "t_abre": 1797546872,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 294.08378218732713,
-     "entrada": 0.9095,
-     "monto": 267.469199899374,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884323": {
-     "lado": "NO",
-     "acciones": 293.28020108178356,
-     "entrada": 0.9095,
-     "monto": 266.7383428838821,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Dereck Moncada: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 293.2812989706035,
-     "entrada": 0.9095,
-     "monto": 266.73934141376384,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 292.88060480666627,
@@ -28881,8 +29183,30 @@
      "monto": 266.37491007166295,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886005": {
+     "lado": "NO",
+     "acciones": 298.541023906098,
+     "entrada": 0.9095,
+     "monto": 271.52306124259616,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886011": {
+     "lado": "NO",
+     "acciones": 297.7252634304394,
+     "entrada": 0.9095,
+     "monto": 270.78112708998464,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -30693,6 +31017,58 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 248.26569321598504,
+     "pnl": 24.703733079765414,
+     "motivo": "resolucion",
+     "t_abre": 1797546872,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 267.469199899374,
+     "pnl": 26.614582287953112,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884323",
+     "pregunta": "Dereck Moncada: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 266.7383428838821,
+     "pnl": 26.541858197901433,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 266.73934141376384,
+     "pnl": 26.541957556839634,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -31027,10 +31403,14 @@
     [
      1797550247,
      2033.72
+    ],
+    [
+     1797555179,
+     2070.2
     ]
    ],
    "muerto": null,
-   "n_entradas": 145,
+   "n_entradas": 147,
    "operados": [
     "7493018",
     "7707364",
@@ -31176,11 +31556,13 @@
     "7884584",
     "7884611",
     "7884627",
+    "7886005",
+    "7886011",
     "7886170"
    ]
   },
   "azar11": {
-   "efectivo": 1412.226567476584,
+   "efectivo": 1444.0271955660467,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -31193,17 +31575,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 282.5245180254308,
-     "entrada": 0.9095,
-     "monto": 256.9560491441293,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 282.1385202617162,
@@ -31211,8 +31582,19 @@
      "monto": 256.6049841780309,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886011": {
+     "lado": "NO",
+     "acciones": 275.67222642767257,
+     "entrada": 0.9095,
+     "monto": 250.7238899359682,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -32893,6 +33275,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 256.9560491441293,
+     "pnl": 25.5684688813015,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -33227,10 +33622,14 @@
     [
      1797550247,
      1959.13
+    ],
+    [
+     1797555179,
+     1914.23
     ]
    ],
    "muerto": null,
-   "n_entradas": 132,
+   "n_entradas": 133,
    "operados": [
     "7707371",
     "7707424",
@@ -33363,11 +33762,12 @@
     "7884089",
     "7884283",
     "7884584",
+    "7886011",
     "7886170"
    ]
   },
   "azar12": {
-   "efectivo": 1329.1425302747675,
+   "efectivo": 2040.6146464444803,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -33378,39 +33778,6 @@
      "event_id": "1543523",
      "ultimo": 0.5305,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 130.67171523673832,
-     "entrada": 0.9095,
-     "monto": 118.84592500781349,
-     "t_abre": 1797546872,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 290.59871501474305,
-     "entrada": 0.9095,
-     "monto": 264.2995313059088,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884323": {
-     "lado": "NO",
-     "acciones": 290.2016859182315,
-     "entrada": 0.9095,
-     "monto": 263.9384333426315,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Dereck Moncada: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -35169,6 +35536,45 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 264.2995313059088,
+     "pnl": 26.299183708834278,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 118.84592500781349,
+     "pnl": 11.82579022892483,
+     "motivo": "resolucion",
+     "t_abre": 1797546872,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884323",
+     "pregunta": "Dereck Moncada: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 263.9384333426315,
+     "pnl": 26.26325257559995,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -35503,6 +35909,10 @@
     [
      1797550247,
      2015.12
+    ],
+    [
+     1797555179,
+     2086.27
     ]
    ],
    "muerto": null,
@@ -35650,7 +36060,7 @@
    ]
   },
   "azar13": {
-   "efectivo": 854.6097481453909,
+   "efectivo": 1657.8722348452052,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -35663,39 +36073,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 268.24247508269445,
-     "entrada": 0.9095,
-     "monto": 243.9665310877106,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884323": {
-     "lado": "NO",
-     "acciones": 267.5095051002035,
-     "entrada": 0.9095,
-     "monto": 243.29989488863507,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Dereck Moncada: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 267.5105065169163,
-     "entrada": 0.9095,
-     "monto": 243.30080567713534,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886160": {
      "lado": "NO",
      "acciones": 267.1450215742028,
@@ -35703,7 +36080,7 @@
      "monto": 242.96839712173744,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -37424,6 +37801,45 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 243.9665310877106,
+     "pnl": 24.275943994983862,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884323",
+     "pregunta": "Dereck Moncada: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 243.29989488863507,
+     "pnl": 24.209610211568446,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 243.30080567713534,
+     "pnl": 24.209700839780936,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -37758,6 +38174,10 @@
     [
      1797550247,
      1855.02
+    ],
+    [
+     1797555179,
+     1868.56
     ]
    ],
    "muerto": null,
@@ -37903,7 +38323,7 @@
    ]
   },
   "azar14": {
-   "efectivo": 1598.9268609616538,
+   "efectivo": 1362.2097076982,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -37923,8 +38343,19 @@
      "monto": 245.89393098968856,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886005": {
+     "lado": "NO",
+     "acciones": 260.27174630396235,
+     "entrada": 0.9095,
+     "monto": 236.71715326345372,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -39939,10 +40370,14 @@
     [
      1797550247,
      1877.35
+    ],
+    [
+     1797555179,
+     1807.29
     ]
    ],
    "muerto": null,
-   "n_entradas": 131,
+   "n_entradas": 132,
    "operados": [
     "7707364",
     "7707371",
@@ -40074,11 +40509,12 @@
     "7884249",
     "7884283",
     "7884503",
+    "7886005",
     "7886160"
    ]
   },
   "azar15": {
-   "efectivo": 1339.4079305150885,
+   "efectivo": 887.5566647651814,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -40098,7 +40534,7 @@
      "monto": 244.45602620530246,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -40109,8 +40545,30 @@
      "monto": 243.78805246552747,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886003": {
+     "lado": "NO",
+     "acciones": 248.74626165991452,
+     "entrada": 0.9095,
+     "monto": 226.23472497969226,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886005": {
+     "lado": "NO",
+     "acciones": 248.06656489303467,
+     "entrada": 0.9095,
+     "monto": 225.616540770215,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -42125,10 +42583,14 @@
     [
      1797550247,
      1863.83
+    ],
+    [
+     1797555179,
+     1724.9
     ]
    ],
    "muerto": null,
-   "n_entradas": 132,
+   "n_entradas": 134,
    "operados": [
     "7493018",
     "7707364",
@@ -42260,12 +42722,14 @@
     "7883945",
     "7884065",
     "7884126",
+    "7886003",
+    "7886005",
     "7886160",
     "7886170"
    ]
   },
   "azar16": {
-   "efectivo": 1906.5666340387493,
+   "efectivo": 1652.6519814987123,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -42276,6 +42740,17 @@
      "event_id": "1543523",
      "ultimo": 0.5305,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
+     "categoria": "deportes"
+    },
+    "7886055": {
+     "lado": "NO",
+     "acciones": 279.18048657508194,
+     "entrada": 0.9095,
+     "monto": 253.914652540037,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -44225,10 +44700,14 @@
     [
      1797550247,
      1941.24
+    ],
+    [
+     1797555179,
+     1938.59
     ]
    ],
    "muerto": null,
-   "n_entradas": 125,
+   "n_entradas": 126,
    "operados": [
     "7611715",
     "7707371",
@@ -44354,11 +44833,12 @@
     "7884127",
     "7884223",
     "7884288",
-    "7884565"
+    "7884565",
+    "7886055"
    ]
   },
   "azar17": {
-   "efectivo": 897.0729983251248,
+   "efectivo": 1214.907838052774,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -44382,28 +44862,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 280.5045967965531,
-     "entrada": 0.9095,
-     "monto": 255.118930786465,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 280.12135874050097,
-     "entrada": 0.9095,
-     "monto": 254.77037577448561,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886160": {
      "lado": "NO",
      "acciones": 279.7386442815994,
@@ -44411,7 +44869,7 @@
      "monto": 254.4222969741147,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -44422,8 +44880,19 @@
      "monto": 253.72709049534606,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "De Frutos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886055": {
+     "lado": "NO",
+     "acciones": 266.9500998454148,
+     "entrada": 0.9095,
+     "monto": 242.79111580940474,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -46221,6 +46690,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 255.118930786465,
+     "pnl": 25.385666010088073,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 254.77037577448561,
+     "pnl": 25.35098296601535,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -46555,10 +47050,14 @@
     [
      1797550247,
      1939.82
+    ],
+    [
+     1797555179,
+     1853.67
     ]
    ],
    "muerto": null,
-   "n_entradas": 144,
+   "n_entradas": 145,
    "operados": [
     "7611715",
     "7733542",
@@ -46702,12 +47201,13 @@
     "7884249",
     "7884317",
     "7884584",
+    "7886055",
     "7886160",
     "7886175"
    ]
   },
   "azar18": {
-   "efectivo": 1445.373479978533,
+   "efectivo": 1477.8220612001046,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -46720,17 +47220,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 288.3999112556207,
-     "entrada": 0.9095,
-     "monto": 262.299719286987,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 287.61186127271526,
@@ -46738,8 +47227,19 @@
      "monto": 261.5829878275345,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886011": {
+     "lado": "NO",
+     "acciones": 281.41982411660143,
+     "entrada": 0.9095,
+     "monto": 255.95133003404902,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -48420,6 +48920,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 262.299719286987,
+     "pnl": 26.10019196863368,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -48754,10 +49267,14 @@
     [
      1797550247,
      1999.88
+    ],
+    [
+     1797555179,
+     1954.14
     ]
    ],
    "muerto": null,
-   "n_entradas": 132,
+   "n_entradas": 133,
    "operados": [
     "7707371",
     "7733542",
@@ -48890,11 +49407,12 @@
     "7884102",
     "7884223",
     "7884243",
+    "7886011",
     "7886170"
    ]
   },
   "azar19": {
-   "efectivo": 1621.2145060694136,
+   "efectivo": 1642.777883535002,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -48907,15 +49425,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7884317": {
+    "7886003": {
      "lado": "NO",
-     "acciones": 274.12490135831166,
+     "acciones": 277.69271456044345,
      "entrada": 0.9095,
-     "monto": 249.31659778538446,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
+     "monto": 252.56152389272333,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
      "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -50583,6 +51101,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 249.31659778538446,
+     "pnl": 24.8083035729272,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -50917,10 +51448,14 @@
     [
      1797550247,
      1903.49
+    ],
+    [
+     1797555179,
+     1928.26
     ]
    ],
    "muerto": null,
-   "n_entradas": 130,
+   "n_entradas": 131,
    "operados": [
     "7493018",
     "7611715",
@@ -51051,11 +51586,12 @@
     "7884088",
     "7884102",
     "7884249",
-    "7884317"
+    "7884317",
+    "7886003"
    ]
   },
   "azar20": {
-   "efectivo": 574.0322053610632,
+   "efectivo": 1307.7500849956566,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -51079,50 +51615,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 226.463835406523,
-     "entrada": 0.9095,
-     "monto": 205.96885830223266,
-     "t_abre": 1797546872,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 244.89653094947326,
-     "entrada": 0.9095,
-     "monto": 222.73339489854592,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884323": {
-     "lado": "NO",
-     "acciones": 244.22735353472274,
-     "entrada": 0.9095,
-     "monto": 222.12477803983032,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Dereck Moncada: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 244.22826779514668,
-     "entrada": 0.9095,
-     "monto": 222.1256095596859,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 243.89459209909143,
@@ -51130,8 +51622,19 @@
      "monto": 221.82213151412364,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886003": {
+     "lado": "NO",
+     "acciones": 248.59605063361423,
+     "entrada": 0.9095,
+     "monto": 226.09810805127213,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -52799,6 +53302,58 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 205.96885830223266,
+     "pnl": 20.494977104290342,
+     "motivo": "resolucion",
+     "t_abre": 1797546872,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 222.73339489854592,
+     "pnl": 22.163136050927335,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884323",
+     "pregunta": "Dereck Moncada: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 222.12477803983032,
+     "pnl": 22.10257549489242,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 222.1256095596859,
+     "pnl": 22.10265823546078,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -53133,10 +53688,14 @@
     [
      1797550247,
      1693.57
+    ],
+    [
+     1797555179,
+     1726.22
     ]
    ],
    "muerto": null,
-   "n_entradas": 135,
+   "n_entradas": 136,
    "operados": [
     "7611715",
     "7707364",
@@ -53272,11 +53831,12 @@
     "7884317",
     "7884323",
     "7884584",
+    "7886003",
     "7886170"
    ]
   },
   "azar21": {
-   "efectivo": 1505.7530818451212,
+   "efectivo": 1282.5141560598227,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -53307,8 +53867,19 @@
      "monto": 231.8931951254469,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886005": {
+     "lado": "NO",
+     "acciones": 245.45236479966852,
+     "entrada": 0.9095,
+     "monto": 223.2389257852985,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -55323,10 +55894,14 @@
     [
      1797550247,
      1770.46
+    ],
+    [
+     1797555179,
+     1704.39
     ]
    ],
    "muerto": null,
-   "n_entradas": 132,
+   "n_entradas": 133,
    "operados": [
     "7733542",
     "7733544",
@@ -55459,11 +56034,12 @@
     "7884071",
     "7884243",
     "7884256",
+    "7886005",
     "7886170"
    ]
   },
   "azar22": {
-   "efectivo": 1009.0611830527662,
+   "efectivo": 835.0788486696412,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -55487,17 +56063,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7884323": {
-     "lado": "NO",
-     "acciones": 246.80355388525228,
-     "entrada": 0.9095,
-     "monto": 224.46783225863695,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Dereck Moncada: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886160": {
      "lado": "NO",
      "acciones": 246.46635971696443,
@@ -55505,7 +56070,7 @@
      "monto": 224.16115416257915,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -55516,8 +56081,30 @@
      "monto": 223.54863596541057,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886005": {
+     "lado": "NO",
+     "acciones": 231.64462423778616,
+     "entrada": 0.9095,
+     "monto": 210.6807857442665,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886055": {
+     "lado": "NO",
+     "acciones": 231.01165753063307,
+     "entrada": 0.9095,
+     "monto": 210.10510252411078,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -57146,6 +57733,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884323",
+     "pregunta": "Dereck Moncada: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 224.46783225863695,
+     "pnl": 22.33572162661534,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -57480,10 +58080,14 @@
     [
      1797550247,
      1709.09
+    ],
+    [
+     1797555179,
+     1606.31
     ]
    ],
    "muerto": null,
-   "n_entradas": 130,
+   "n_entradas": 132,
    "operados": [
     "7707364",
     "7707371",
@@ -57613,12 +58217,14 @@
     "7884102",
     "7884126",
     "7884323",
+    "7886005",
+    "7886055",
     "7886160",
     "7886170"
    ]
   },
   "azar23": {
-   "efectivo": 1096.3732427325815,
+   "efectivo": 1129.774637482506,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -57642,28 +58248,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 243.22984067108897,
-     "entrada": 0.9095,
-     "monto": 221.2175400903554,
-     "t_abre": 1797546872,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884323": {
-     "lado": "NO",
-     "acciones": 263.41160096063436,
-     "entrada": 0.9095,
-     "monto": 239.57285107369697,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Dereck Moncada: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 263.05171612792003,
@@ -57671,8 +58255,30 @@
      "monto": 239.24553581834326,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886011": {
+     "lado": "NO",
+     "acciones": 260.5208869654125,
+     "entrada": 0.9095,
+     "monto": 236.94374669504268,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886055": {
+     "lado": "NO",
+     "acciones": 259.80901614816526,
+     "entrada": 0.9095,
+     "monto": 236.29630018675627,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -59405,6 +60011,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 221.2175400903554,
+     "pnl": 22.01230058073355,
+     "motivo": "resolucion",
+     "t_abre": 1797546872,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884323",
+     "pregunta": "Dereck Moncada: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 239.57285107369697,
+     "pnl": 23.838749886937393,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -59739,10 +60371,14 @@
     [
      1797550247,
      1826.6
+    ],
+    [
+     1797555179,
+     1806.55
     ]
    ],
    "muerto": null,
-   "n_entradas": 138,
+   "n_entradas": 140,
    "operados": [
     "7707364",
     "7707424",
@@ -59881,11 +60517,13 @@
     "7884256",
     "7884319",
     "7884323",
+    "7886011",
+    "7886055",
     "7886170"
    ]
   },
   "azar24": {
-   "efectivo": 1754.3399402360417,
+   "efectivo": 1236.7159631032841,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -59905,8 +60543,30 @@
      "monto": 269.2131245345995,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886003": {
+     "lado": "NO",
+     "acciones": 284.95445076074117,
+     "entrada": 0.9095,
+     "monto": 259.1660729668941,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886011": {
+     "lado": "NO",
+     "acciones": 284.17581546549036,
+     "entrada": 0.9095,
+     "monto": 258.45790416586345,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -61973,10 +62633,14 @@
     [
      1797550247,
      2055.39
+    ],
+    [
+     1797555179,
+     1975.99
     ]
    ],
    "muerto": null,
-   "n_entradas": 135,
+   "n_entradas": 137,
    "operados": [
     "7707371",
     "7733542",
@@ -62112,11 +62776,13 @@
     "7883945",
     "7884065",
     "7884243",
+    "7886003",
+    "7886011",
     "7886170"
    ]
   },
   "azar25": {
-   "efectivo": 1407.7172591877961,
+   "efectivo": 1424.3766919675645,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -62129,26 +62795,26 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
+    "7886003": {
      "lado": "NO",
-     "acciones": 255.87580984413432,
+     "acciones": 284.0539190498746,
      "entrada": 0.9095,
-     "monto": 232.71904905324016,
-     "t_abre": 1797546872,
-     "event_id": "1567673",
+     "monto": 258.34703937586096,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
      "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7884317": {
+    "7886005": {
      "lado": "NO",
-     "acciones": 276.77177088773306,
+     "acciones": 283.27774444885995,
      "entrada": 0.9095,
-     "monto": 251.72392562239318,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
+     "monto": 257.64110857623814,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
      "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "pregunta": "Mario Gambin: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -63907,6 +64573,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 232.71904905324016,
+     "pnl": 23.156760790894168,
+     "motivo": "resolucion",
+     "t_abre": 1797546872,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 251.72392562239318,
+     "pnl": 25.047845265339873,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -64241,10 +64933,14 @@
     [
      1797550247,
      1921.87
+    ],
+    [
+     1797555179,
+     1969.74
     ]
    ],
    "muerto": null,
-   "n_entradas": 138,
+   "n_entradas": 140,
    "operados": [
     "7707364",
     "7707371",
@@ -64383,11 +65079,13 @@
     "7884077",
     "7884223",
     "7884251",
-    "7884317"
+    "7884317",
+    "7886003",
+    "7886005"
    ]
   },
   "azar26": {
-   "efectivo": 1269.4075554570236,
+   "efectivo": 1056.296681908429,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -64411,17 +65109,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 232.4194738564737,
-     "entrada": 0.9095,
-     "monto": 211.38551147246284,
-     "t_abre": 1797546872,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 251.30265042545773,
@@ -64429,8 +65116,30 @@
      "monto": 228.5597605619538,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886005": {
+     "lado": "NO",
+     "acciones": 245.26656617665242,
+     "entrada": 0.9095,
+     "monto": 223.06994193766536,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886011": {
+     "lado": "NO",
+     "acciones": 244.59637764420347,
+     "entrada": 0.9095,
+     "monto": 222.46040546740306,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -66111,6 +66820,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 211.38551147246284,
+     "pnl": 21.033962384010863,
+     "motivo": "resolucion",
+     "t_abre": 1797546872,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -66445,10 +67167,14 @@
     [
      1797550247,
      1745.01
+    ],
+    [
+     1797555179,
+     1700.77
     ]
    ],
    "muerto": null,
-   "n_entradas": 133,
+   "n_entradas": 135,
    "operados": [
     "7707424",
     "7733544",
@@ -66582,11 +67308,13 @@
     "7884073",
     "7884223",
     "7884256",
+    "7886005",
+    "7886011",
     "7886170"
    ]
   },
   "azar27": {
-   "efectivo": 1026.7847445827524,
+   "efectivo": 1285.0136994201412,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -66610,28 +67338,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 232.48906311602866,
-     "entrada": 0.9095,
-     "monto": 211.44880290402807,
-     "t_abre": 1797546872,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 250.5570020595809,
-     "entrada": 0.9095,
-     "monto": 227.88159337318882,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 250.21467976078023,
@@ -66639,7 +67345,7 @@
      "monto": 227.5702512424296,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -66650,8 +67356,19 @@
      "monto": 15.499614816260078,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "De Frutos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886055": {
+     "lado": "NO",
+     "acciones": 247.18758695791215,
+     "entrada": 0.9095,
+     "monto": 224.81711033822108,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -68319,6 +69036,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 211.44880290402807,
+     "pnl": 21.04026021200059,
+     "motivo": "resolucion",
+     "t_abre": 1797546872,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 227.88159337318882,
+     "pnl": 22.675408686392075,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -68653,10 +69396,14 @@
     [
      1797550247,
      1737.29
+    ],
+    [
+     1797555179,
+     1716.44
     ]
    ],
    "muerto": null,
-   "n_entradas": 134,
+   "n_entradas": 135,
    "operados": [
     "7611715",
     "7707371",
@@ -68790,12 +69537,13 @@
     "7881548",
     "7883945",
     "7884584",
+    "7886055",
     "7886170",
     "7886175"
    ]
   },
   "azar28": {
-   "efectivo": 844.3379474962144,
+   "efectivo": 1635.9853975202539,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -68808,39 +69556,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 264.2433401191962,
-     "entrada": 0.9095,
-     "monto": 240.32931783840894,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884323": {
-     "lado": "NO",
-     "acciones": 263.8823189268574,
-     "entrada": 0.9095,
-     "monto": 240.0009690639768,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Dereck Moncada: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 263.5217909779861,
-     "entrada": 0.9095,
-     "monto": 239.67306889447835,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 262.08017107818495,
@@ -68848,7 +69563,7 @@
      "monto": 238.36191559560922,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     }
@@ -70543,6 +71258,45 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 240.32931783840894,
+     "pnl": 23.914022280787265,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884323",
+     "pregunta": "Dereck Moncada: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 240.0009690639768,
+     "pnl": 23.881349862880597,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 239.67306889447835,
+     "pnl": 23.848722083507738,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -70877,6 +71631,10 @@
     [
      1797550247,
      1827.37
+    ],
+    [
+     1797555179,
+     1841.01
     ]
    ],
    "muerto": null,
@@ -71020,7 +71778,7 @@
    ]
   },
   "azar29": {
-   "efectivo": 1383.72200270107,
+   "efectivo": 1414.8194231533828,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -71033,17 +71791,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7884323": {
-     "lado": "NO",
-     "acciones": 276.27705026477383,
-     "entrada": 0.9095,
-     "monto": 251.2739772158118,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Dereck Moncada: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886160": {
      "lado": "NO",
      "acciones": 275.8995880738349,
@@ -71051,8 +71798,19 @@
      "monto": 250.93067535315282,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886003": {
+     "lado": "NO",
+     "acciones": 269.57628346614746,
+     "entrada": 0.9095,
+     "monto": 245.17962981246112,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -72720,6 +73478,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884323",
+     "pregunta": "Dereck Moncada: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 251.2739772158118,
+     "pnl": 25.003073048962023,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -73054,10 +73825,14 @@
     [
      1797550247,
      1915.81
+    ],
+    [
+     1797555179,
+     1871.9
     ]
    ],
    "muerto": null,
-   "n_entradas": 131,
+   "n_entradas": 132,
    "operados": [
     "7611715",
     "7733542",
@@ -73189,6 +73964,7 @@
     "7884223",
     "7884243",
     "7884323",
+    "7886003",
     "7886160"
    ]
   },
@@ -73213,7 +73989,7 @@
      "monto": 260.7972318501103,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     }
@@ -75268,6 +76044,10 @@
     [
      1797550247,
      1991.14
+    ],
+    [
+     1797555179,
+     1919.45
     ]
    ],
    "muerto": null,
@@ -75410,7 +76190,7 @@
    ]
   },
   "azar31": {
-   "efectivo": 1245.562100473231,
+   "efectivo": 1306.8382074737312,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -75423,28 +76203,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 302.9143344746045,
-     "entrada": 0.9095,
-     "monto": 275.5005872046528,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 302.50047922224815,
-     "entrada": 0.9095,
-     "monto": 275.1241858526347,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886160": {
      "lado": "NO",
      "acciones": 301.26004432067464,
@@ -75452,8 +76210,30 @@
      "monto": 273.99601030965357,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886003": {
+     "lado": "NO",
+     "acciones": 299.550934953215,
+     "entrada": 0.9095,
+     "monto": 272.44157533994905,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886005": {
+     "lado": "NO",
+     "acciones": 298.7324149053363,
+     "entrada": 0.9095,
+     "monto": 271.69713135640336,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -77186,6 +77966,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 275.5005872046528,
+     "pnl": 27.413747269951728,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 275.1241858526347,
+     "pnl": 27.37629336961345,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -77520,10 +78326,14 @@
     [
      1797550247,
      2097.66
+    ],
+    [
+     1797555179,
+     2077.2
     ]
    ],
    "muerto": null,
-   "n_entradas": 137,
+   "n_entradas": 139,
    "operados": [
     "7493018",
     "7707371",
@@ -77661,11 +78471,13 @@
     "7884077",
     "7884102",
     "7884317",
+    "7886003",
+    "7886005",
     "7886160"
    ]
   },
   "azar32": {
-   "efectivo": 1340.9340766899068,
+   "efectivo": 1115.5932875743902,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -77689,17 +78501,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 242.87075551950778,
-     "entrada": 0.9095,
-     "monto": 220.89095214499233,
-     "t_abre": 1797546872,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 264.1166716269776,
@@ -77707,8 +78508,30 @@
      "monto": 240.21411284473615,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886005": {
+     "lado": "NO",
+     "acciones": 257.75267266472287,
+     "entrada": 0.9095,
+     "monto": 234.42605578856546,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886055": {
+     "lado": "NO",
+     "acciones": 257.04836596642014,
+     "entrada": 0.9095,
+     "monto": 233.7854888464591,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -79415,6 +80238,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 220.89095214499233,
+     "pnl": 21.979803374515456,
+     "motivo": "resolucion",
+     "t_abre": 1797546872,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -79749,10 +80585,14 @@
     [
      1797550247,
      1833.99
+    ],
+    [
+     1797555179,
+     1787.36
     ]
    ],
    "muerto": null,
-   "n_entradas": 135,
+   "n_entradas": 137,
    "operados": [
     "7611715",
     "7707371",
@@ -79888,11 +80728,13 @@
     "7884088",
     "7884101",
     "7884243",
+    "7886005",
+    "7886055",
     "7886170"
    ]
   },
   "azar33": {
-   "efectivo": 1463.0434671989042,
+   "efectivo": 1482.537780174557,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -79916,15 +80758,15 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7884317": {
+    "7886055": {
      "lado": "NO",
-     "acciones": 247.8218743806179,
+     "acciones": 251.0473462396538,
      "entrada": 0.9095,
-     "monto": 225.39399474917198,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
+     "monto": 228.3275614049651,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
      "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -81618,6 +82460,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 225.39399474917198,
+     "pnl": 22.427879631445933,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -81952,10 +82807,14 @@
     [
      1797550247,
      1720.84
+    ],
+    [
+     1797555179,
+     1743.24
     ]
    ],
    "muerto": null,
-   "n_entradas": 133,
+   "n_entradas": 134,
    "operados": [
     "7707364",
     "7707371",
@@ -82089,11 +82948,12 @@
     "7884089",
     "7884095",
     "7884102",
-    "7884317"
+    "7884317",
+    "7886055"
    ]
   },
   "azar34": {
-   "efectivo": 1266.5162831839423,
+   "efectivo": 1538.7481429985796,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -82117,26 +82977,15 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7884323": {
+    "7886055": {
      "lado": "NO",
-     "acciones": 255.5027825262819,
+     "acciones": 262.1491212648201,
      "entrada": 0.9095,
-     "monto": 232.37978070765337,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
+     "monto": 238.42462579035387,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
      "ultimo": 0.9,
-     "pregunta": "Dereck Moncada: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 255.1537030787094,
-     "entrada": 0.9095,
-     "monto": 232.0622929500862,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -83882,6 +84731,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884323",
+     "pregunta": "Dereck Moncada: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 232.37978070765337,
+     "pnl": 23.123001818628524,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 232.0622929500862,
+     "pnl": 23.09141012862321,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -84216,10 +85091,14 @@
     [
      1797550247,
      1771.75
+    ],
+    [
+     1797555179,
+     1820.33
     ]
    ],
    "muerto": null,
-   "n_entradas": 138,
+   "n_entradas": 139,
    "operados": [
     "7707364",
     "7707371",
@@ -84358,11 +85237,12 @@
     "7884102",
     "7884126",
     "7884323",
-    "7884584"
+    "7884584",
+    "7886055"
    ]
   },
   "azar35": {
-   "efectivo": 1387.0550520172421,
+   "efectivo": 1173.1960300383503,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -84375,17 +85255,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 276.8554168969066,
-     "entrada": 0.9095,
-     "monto": 251.80000166773655,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 276.47716451533864,
@@ -84393,8 +85262,30 @@
      "monto": 251.45598112670046,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886003": {
+     "lado": "NO",
+     "acciones": 270.1406225128462,
+     "entrada": 0.9095,
+     "monto": 245.69289617543365,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886005": {
+     "lado": "NO",
+     "acciones": 269.4024658607639,
+     "entrada": 0.9095,
+     "monto": 245.02154270036476,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -86140,6 +87031,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 251.80000166773655,
+     "pnl": 25.055415229170052,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -86474,10 +87378,14 @@
     [
      1797550247,
      1919.82
+    ],
+    [
+     1797555179,
+     1873.26
     ]
    ],
    "muerto": null,
-   "n_entradas": 137,
+   "n_entradas": 139,
    "operados": [
     "7707371",
     "7733542",
@@ -86615,11 +87523,13 @@
     "7884243",
     "7884249",
     "7884584",
+    "7886003",
+    "7886005",
     "7886170"
    ]
   },
   "azar36": {
-   "efectivo": 1009.2740727364358,
+   "efectivo": 1059.2353934732143,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -86643,28 +87553,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 246.9804457442106,
-     "entrada": 0.9095,
-     "monto": 224.62871540435955,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 246.64300989827137,
-     "entrada": 0.9095,
-     "monto": 224.3218175024778,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 245.63162440065622,
@@ -86672,8 +87560,30 @@
      "monto": 223.40196239239683,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886005": {
+     "lado": "NO",
+     "acciones": 244.2381063483234,
+     "entrada": 0.9095,
+     "monto": 222.13455772380013,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886055": {
+     "lado": "NO",
+     "acciones": 243.57072807246107,
+     "entrada": 0.9095,
+     "monto": 221.52757718190333,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -88315,6 +89225,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 224.62871540435955,
+     "pnl": 22.35173033985106,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 224.3218175024778,
+     "pnl": 22.32119239579356,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -88649,10 +89585,14 @@
     [
      1797550247,
      1710.32
+    ],
+    [
+     1797555179,
+     1693.64
     ]
    ],
    "muerto": null,
-   "n_entradas": 131,
+   "n_entradas": 133,
    "operados": [
     "7493018",
     "7611715",
@@ -88784,11 +89724,13 @@
     "7884071",
     "7884126",
     "7884317",
+    "7886005",
+    "7886055",
     "7886170"
    ]
   },
   "azar37": {
-   "efectivo": 1209.4751092564475,
+   "efectivo": 1269.069304790224,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -88801,28 +89743,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7884323": {
-     "lado": "NO",
-     "acciones": 294.33057372751546,
-     "entrada": 0.9095,
-     "monto": 267.6936568051753,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Dereck Moncada: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 293.928445996989,
-     "entrada": 0.9095,
-     "monto": 267.3279216342615,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886160": {
      "lado": "NO",
      "acciones": 293.52686767154006,
@@ -88830,8 +89750,30 @@
      "monto": 266.9626861472657,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886011": {
+     "lado": "NO",
+     "acciones": 291.0324893530887,
+     "entrada": 0.9095,
+     "monto": 264.69404906663414,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886055": {
+     "lado": "NO",
+     "acciones": 290.2372458758592,
+     "entrada": 0.9095,
+     "monto": 263.9707751240939,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -90564,6 +91506,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884323",
+     "pregunta": "Dereck Moncada: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 267.6936568051753,
+     "pnl": 26.636916922340163,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 267.3279216342615,
+     "pnl": 26.600524362727526,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -90898,10 +91866,14 @@
     [
      1797550247,
      2038.21
+    ],
+    [
+     1797555179,
+     2018.13
     ]
    ],
    "muerto": null,
-   "n_entradas": 137,
+   "n_entradas": 139,
    "operados": [
     "7493018",
     "7707364",
@@ -91039,11 +92011,13 @@
     "7884243",
     "7884323",
     "7884584",
+    "7886011",
+    "7886055",
     "7886160"
    ]
   },
   "azar38": {
-   "efectivo": 988.1229921528079,
+   "efectivo": 1471.5964024011494,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -91067,28 +92041,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 241.90195381455553,
-     "entrada": 0.9095,
-     "monto": 220.00982699433825,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 241.5714564337859,
-     "entrada": 0.9095,
-     "monto": 219.70923962652827,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 241.24141059347295,
@@ -91096,7 +92048,7 @@
      "monto": 219.40906293476365,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     }
@@ -92752,6 +93704,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 220.00982699433825,
+     "pnl": 21.89212682021727,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 219.70923962652827,
+     "pnl": 21.862216807257624,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -93086,6 +94064,10 @@
     [
      1797550247,
      1675.15
+    ],
+    [
+     1797555179,
+     1663.18
     ]
    ],
    "muerto": null,
@@ -93226,7 +94208,7 @@
    ]
   },
   "azar39": {
-   "efectivo": 1419.6191803458582,
+   "efectivo": 1451.520683312735,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -93239,17 +94221,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 283.5375316333331,
-     "entrada": 0.9095,
-     "monto": 257.87738502051644,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 282.7627680559662,
@@ -93257,8 +94228,19 @@
      "monto": 257.17273754690126,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886003": {
+     "lado": "NO",
+     "acciones": 276.6751277256255,
+     "entrada": 0.9095,
+     "monto": 251.63602866645638,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -95056,6 +96038,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 257.87738502051644,
+     "pnl": 25.660146612816675,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -95390,10 +96385,14 @@
     [
      1797550247,
      1966.16
+    ],
+    [
+     1797555179,
+     1921.19
     ]
    ],
    "muerto": null,
-   "n_entradas": 141,
+   "n_entradas": 142,
    "operados": [
     "7733542",
     "7733544",
@@ -95535,11 +96534,12 @@
     "7884088",
     "7884249",
     "7884267",
+    "7886003",
     "7886170"
    ]
   },
   "azar40": {
-   "efectivo": 1367.3804537040241,
+   "efectivo": 1156.476793634807,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -95563,17 +96563,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 273.02949481976816,
-     "entrada": 0.9095,
-     "monto": 248.32032553857914,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886175": {
      "lado": "NO",
      "acciones": 272.6564695858341,
@@ -95581,8 +96570,30 @@
      "monto": 247.9810590883161,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "De Frutos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886003": {
+     "lado": "NO",
+     "acciones": 266.4074935634904,
+     "entrada": 0.9095,
+     "monto": 242.2976153959945,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886011": {
+     "lado": "NO",
+     "acciones": 265.67953765034696,
+     "entrada": 0.9095,
+     "monto": 241.63553949299057,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -97341,6 +98352,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 248.32032553857914,
+     "pnl": 24.70916928118902,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -97675,10 +98699,14 @@
     [
      1797550247,
      1893.29
+    ],
+    [
+     1797555179,
+     1847.37
     ]
    ],
    "muerto": null,
-   "n_entradas": 139,
+   "n_entradas": 141,
    "operados": [
     "7493018",
     "7733542",
@@ -97818,11 +98846,13 @@
     "7884065",
     "7884251",
     "7884317",
+    "7886003",
+    "7886011",
     "7886175"
    ]
   },
   "azar41": {
-   "efectivo": 960.3438862903006,
+   "efectivo": 1283.3586456196824,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -97835,39 +98865,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 270.6503016217109,
-     "entrada": 0.9095,
-     "monto": 246.1564493249461,
-     "t_abre": 1797546872,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 293.54430245468893,
-     "entrada": 0.9095,
-     "monto": 266.9785430825396,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 293.1432489635068,
-     "entrada": 0.9095,
-     "monto": 266.6137849323094,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886160": {
      "lado": "NO",
      "acciones": 292.74274340972767,
@@ -97875,8 +98872,30 @@
      "monto": 266.2495251311473,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886005": {
+     "lado": "NO",
+     "acciones": 294.14739352001135,
+     "entrada": 0.9095,
+     "monto": 267.5270544064503,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886055": {
+     "lado": "NO",
+     "acciones": 293.34363859711306,
+     "entrada": 0.9095,
+     "monto": 266.7960393040743,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -99661,6 +100680,45 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 246.1564493249461,
+     "pnl": 24.49385229676483,
+     "motivo": "resolucion",
+     "t_abre": 1797546872,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 266.9785430825396,
+     "pnl": 26.56575937214933,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 266.6137849323094,
+     "pnl": 26.529464031197392,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -99995,10 +101053,14 @@
     [
      1797550247,
      2032.77
+    ],
+    [
+     1797555179,
+     2039.73
     ]
    ],
    "muerto": null,
-   "n_entradas": 142,
+   "n_entradas": 144,
    "operados": [
     "7493018",
     "7707424",
@@ -100141,11 +101203,13 @@
     "7884277",
     "7884317",
     "7884584",
+    "7886005",
+    "7886055",
     "7886160"
    ]
   },
   "azar42": {
-   "efectivo": 1426.251018747931,
+   "efectivo": 1206.4418812332033,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -100158,17 +101222,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 284.55825637506183,
-     "entrada": 0.9095,
-     "monto": 258.8057341731187,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886160": {
      "lado": "NO",
      "acciones": 284.16948002611,
@@ -100176,8 +101229,30 @@
      "monto": 258.45214208374705,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886003": {
+     "lado": "NO",
+     "acciones": 277.6566389053311,
+     "entrada": 0.9095,
+     "monto": 252.52871308439862,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886005": {
+     "lado": "NO",
+     "acciones": 276.8979448107654,
+     "entrada": 0.9095,
+     "monto": 251.83868080539114,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -101871,6 +102946,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 258.8057341731187,
+     "pnl": 25.752522201943123,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -102205,10 +103293,14 @@
     [
      1797550247,
      1973.23
+    ],
+    [
+     1797555179,
+     1925.38
     ]
    ],
    "muerto": null,
-   "n_entradas": 133,
+   "n_entradas": 135,
    "operados": [
     "7707371",
     "7733544",
@@ -102342,11 +103434,13 @@
     "7884267",
     "7884292",
     "7884584",
+    "7886003",
+    "7886005",
     "7886160"
    ]
   },
   "azar43": {
-   "efectivo": 1758.5476971415596,
+   "efectivo": 1759.7873034548888,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -102359,15 +103453,15 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
+    "7886011": {
      "lado": "NO",
-     "acciones": 271.95409111361033,
+     "acciones": 297.651989884861,
      "entrada": 0.9095,
-     "monto": 247.34224586782858,
-     "t_abre": 1797546872,
-     "event_id": "1567673",
+     "monto": 270.71448480028107,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
      "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -104087,6 +105181,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 247.34224586782858,
+     "pnl": 24.61184524578175,
+     "motivo": "resolucion",
+     "t_abre": 1797546872,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -104421,10 +105528,14 @@
     [
      1797550247,
      2042.49
+    ],
+    [
+     1797555179,
+     2066.85
     ]
    ],
    "muerto": null,
-   "n_entradas": 134,
+   "n_entradas": 135,
    "operados": [
     "7707424",
     "7733542",
@@ -104559,11 +105670,12 @@
     "7884127",
     "7884223",
     "7884319",
-    "7884353"
+    "7884353",
+    "7886011"
    ]
   },
   "azar44": {
-   "efectivo": 1237.1267854322405,
+   "efectivo": 1539.215320388863,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -104576,28 +105688,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 272.39443538299645,
-     "entrada": 0.9095,
-     "monto": 247.74273898083527,
-     "t_abre": 1797546872,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 295.46344738011265,
-     "entrada": 0.9095,
-     "monto": 268.72400539221246,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886160": {
      "lado": "NO",
      "acciones": 295.05977186640797,
@@ -104605,8 +105695,19 @@
      "monto": 268.356862512498,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886003": {
+     "lado": "NO",
+     "acciones": 292.21478593346535,
+     "entrada": 0.9095,
+     "monto": 265.76934780648673,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -106365,6 +107466,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 247.74273898083527,
+     "pnl": 24.65169640216118,
+     "motivo": "resolucion",
+     "t_abre": 1797546872,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 268.72400539221246,
+     "pnl": 26.739441987900193,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -106699,10 +107826,14 @@
     [
      1797550247,
      2048.85
+    ],
+    [
+     1797555179,
+     2029.1
     ]
    ],
    "muerto": null,
-   "n_entradas": 139,
+   "n_entradas": 140,
    "operados": [
     "7611715",
     "7733542",
@@ -106842,11 +107973,12 @@
     "7884243",
     "7884269",
     "7884317",
+    "7886003",
     "7886160"
    ]
   },
   "azar45": {
-   "efectivo": 845.4639790435604,
+   "efectivo": 1397.0123841915076,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -106859,39 +107991,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 264.5818399095342,
-     "entrada": 0.9095,
-     "monto": 240.63718339772134,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 264.2203562434852,
-     "entrada": 0.9095,
-     "monto": 240.30841400344977,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 263.85936645275603,
-     "entrada": 0.9095,
-     "monto": 239.98009378878163,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886160": {
      "lado": "NO",
      "acciones": 262.4158998156498,
@@ -106899,8 +107998,19 @@
      "monto": 238.6672608823335,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886055": {
+     "lado": "NO",
+     "acciones": 265.10517587446765,
+     "entrada": 0.9095,
+     "monto": 241.1131574578283,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -108568,6 +109678,45 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 240.63718339772134,
+     "pnl": 23.944656511812866,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 240.30841400344977,
+     "pnl": 23.911942240035415,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 239.98009378878163,
+     "pnl": 23.879272663974405,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -108902,10 +110051,14 @@
     [
      1797550247,
      1829.71
+    ],
+    [
+     1797555179,
+     1840.85
     ]
    ],
    "muerto": null,
-   "n_entradas": 133,
+   "n_entradas": 134,
    "operados": [
     "7493018",
     "7707364",
@@ -109039,11 +110192,12 @@
     "7884088",
     "7884317",
     "7884584",
+    "7886055",
     "7886160"
    ]
   },
   "azar46": {
-   "efectivo": 1350.5827332748347,
+   "efectivo": 1380.924087145979,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -109056,17 +110210,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 269.671074493579,
-     "entrada": 0.9095,
-     "monto": 245.2658422519101,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886160": {
      "lado": "NO",
      "acciones": 268.9342008769419,
@@ -109074,8 +110217,19 @@
      "monto": 244.59565569757865,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Moha Ndiaye: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886011": {
+     "lado": "NO",
+     "acciones": 263.1442777596863,
+     "entrada": 0.9095,
+     "monto": 239.3297206224347,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Diego Iturralde: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -110717,6 +111871,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 245.2658422519101,
+     "pnl": 24.405232241668898,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -111051,10 +112218,14 @@
     [
      1797550247,
      1870.0
+    ],
+    [
+     1797555179,
+     1827.24
     ]
    ],
    "muerto": null,
-   "n_entradas": 129,
+   "n_entradas": 130,
    "operados": [
     "7707364",
     "7733542",
@@ -111184,11 +112355,12 @@
     "7883959",
     "7884269",
     "7884277",
+    "7886011",
     "7886160"
    ]
   },
   "azar47": {
-   "efectivo": 992.3667546566244,
+   "efectivo": 1041.496467517788,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -111212,28 +112384,6 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 242.86944786075034,
-     "entrada": 0.9095,
-     "monto": 220.88976282935243,
-     "t_abre": 1797550247,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884584": {
-     "lado": "NO",
-     "acciones": 242.5376286458941,
-     "entrada": 0.9095,
-     "monto": 220.58797325344068,
-     "t_abre": 1797550247,
-     "event_id": "1567669",
-     "ultimo": 0.9,
-     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 241.54307769413765,
@@ -111241,8 +112391,30 @@
      "monto": 219.6834291628182,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886003": {
+     "lado": "NO",
+     "acciones": 240.17275479697767,
+     "entrada": 0.9095,
+     "monto": 218.4371204878512,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886055": {
+     "lado": "NO",
+     "acciones": 239.51648505511793,
+     "entrada": 0.9095,
+     "monto": 217.84024315762974,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -112845,6 +114017,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 220.88976282935243,
+     "pnl": 21.979685031397906,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884584",
+     "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 220.58797325344068,
+     "pnl": 21.949655392453423,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -113179,10 +114377,14 @@
     [
      1797550247,
      1681.85
+    ],
+    [
+     1797555179,
+     1665.45
     ]
    ],
    "muerto": null,
-   "n_entradas": 128,
+   "n_entradas": 130,
    "operados": [
     "7707364",
     "7707371",
@@ -113311,11 +114513,13 @@
     "7884126",
     "7884283",
     "7884584",
+    "7886003",
+    "7886055",
     "7886170"
    ]
   },
   "azar48": {
-   "efectivo": 1349.5578817181672,
+   "efectivo": 1614.7103203593101,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -113339,26 +114543,15 @@
      "pregunta": "Spread: Oregon Ducks (-15.5)",
      "categoria": "deportes"
     },
-    "7846075": {
+    "7886003": {
      "lado": "NO",
-     "acciones": 247.46619405699835,
+     "acciones": 273.0062080447424,
      "entrada": 0.9095,
-     "monto": 225.07050349483998,
-     "t_abre": 1797546872,
-     "event_id": "1567673",
+     "monto": 248.2991462166932,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
      "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7884317": {
-     "lado": "NO",
-     "acciones": 265.9853908008376,
-     "entrada": 0.9095,
-     "monto": 241.91371293336178,
-     "t_abre": 1797550247,
-     "event_id": "1578535",
-     "ultimo": 0.9,
-     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "pregunta": "Mario Gambin: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -115117,6 +116310,32 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 225.07050349483998,
+     "pnl": 22.395690562158364,
+     "motivo": "resolucion",
+     "t_abre": 1797546872,
+     "t_cierra": 1797555179
+    },
+    {
+     "mercado_id": "7884317",
+     "pregunta": "Uran Bislimi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 241.91371293336178,
+     "pnl": 24.071677867475813,
+     "motivo": "resolucion",
+     "t_abre": 1797550247,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -115451,10 +116670,14 @@
     [
      1797550247,
      1846.97
+    ],
+    [
+     1797555179,
+     1895.72
     ]
    ],
    "muerto": null,
-   "n_entradas": 139,
+   "n_entradas": 140,
    "operados": [
     "7611715",
     "7707371",
@@ -115594,11 +116817,12 @@
     "7881547",
     "7883947",
     "7884077",
-    "7884317"
+    "7884317",
+    "7886003"
    ]
   },
   "azar49": {
-   "efectivo": 1442.6613051738577,
+   "efectivo": 1200.6125879400302,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -115611,17 +116835,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7846075": {
-     "lado": "NO",
-     "acciones": 266.0447536016809,
-     "entrada": 0.9095,
-     "monto": 241.96770340072877,
-     "t_abre": 1797546872,
-     "event_id": "1567673",
-     "ultimo": 0.9,
-     "pregunta": "Kylian Mbappé: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7886170": {
      "lado": "NO",
      "acciones": 287.3731915561908,
@@ -115629,7 +116842,7 @@
      "monto": 261.3659177203555,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jesús: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -115640,8 +116853,30 @@
      "monto": 18.68403446397133,
      "t_abre": 1797550247,
      "event_id": "1567673",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "De Frutos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886005": {
+     "lado": "NO",
+     "acciones": 279.7078619098003,
+     "entrada": 0.9095,
+     "monto": 254.39430040696334,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Mario Gambin: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7886055": {
+     "lado": "NO",
+     "acciones": 278.943562868109,
+     "entrada": 0.9095,
+     "monto": 253.69917042854513,
+     "t_abre": 1797555179,
+     "event_id": "1567674",
+     "ultimo": 0.9,
+     "pregunta": "Dani Vivian: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -117387,6 +118622,19 @@
      "motivo": "resolucion",
      "t_abre": 1797546872,
      "t_cierra": 1797550247
+    },
+    {
+     "mercado_id": "7846075",
+     "pregunta": "Kylian Mbappé: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 241.96770340072877,
+     "pnl": 24.07705020095213,
+     "motivo": "resolucion",
+     "t_abre": 1797546872,
+     "t_cierra": 1797555179
     }
    ],
    "curva": [
@@ -117721,10 +118969,14 @@
     [
      1797550247,
      1995.29
+    ],
+    [
+     1797555179,
+     1939.6
     ]
    ],
    "muerto": null,
-   "n_entradas": 138,
+   "n_entradas": 140,
    "operados": [
     "7493018",
     "7611715",
@@ -117862,6 +119114,8 @@
     "7884126",
     "7884256",
     "7884283",
+    "7886005",
+    "7886055",
     "7886170",
     "7886175"
    ]
@@ -118969,122 +120223,6 @@
    "pregunta": "Blumenau (Doubles): Ribeiro/Zormann vs Tosetto/Zanellato",
    "evento": "1568584"
   },
-  "7837332": {
-   "pregunta": "Set 2 Winner: Lorenzo Joaquin Rodriguez vs Alvaro Guillen Meza",
-   "evento": "1566495"
-  },
-  "7837334": {
-   "pregunta": "Lorenzo Joaquin Rodriguez vs. Alvaro Guillen Meza: Total Sets O/U 2.5",
-   "evento": "1566495"
-  },
-  "7837336": {
-   "pregunta": "Rodriguez vs. Meza: Match O/U 21.5",
-   "evento": "1566495"
-  },
-  "7837338": {
-   "pregunta": "Rodriguez vs. Meza: Match O/U 22.5",
-   "evento": "1566495"
-  },
-  "7837340": {
-   "pregunta": "Rodriguez vs. Meza: Match O/U 23.5",
-   "evento": "1566495"
-  },
-  "7837344": {
-   "pregunta": "Set Handicap: Alvaro Guillen Meza (-1.5) vs Lorenzo Joaquin Rodriguez (+1.5)",
-   "evento": "1566495"
-  },
-  "7843133": {
-   "pregunta": "Game Spread: Alvaro Guillen Meza (-1.5) vs Lorenzo Joaquin Rodriguez (+1.5)",
-   "evento": "1566495"
-  },
-  "7872259": {
-   "pregunta": "M25 Punta Cana: Alberto Puello vs Nikita Mashtakov",
-   "evento": "1574076"
-  },
-  "7552683": {
-   "pregunta": "Sam Houston Bearkats vs. Texas A&M Aggies (W)",
-   "evento": "1499001"
-  },
-  "7846050": {
-   "pregunta": "Igor Matanović: Anytime Goalscorer",
-   "evento": "1567671"
-  },
-  "7846060": {
-   "pregunta": "Yuito Suzuki: 1+ goals + assists",
-   "evento": "1567671"
-  },
-  "7846066": {
-   "pregunta": "Igor Matanović: 1+ goals + assists",
-   "evento": "1567671"
-  },
-  "7846068": {
-   "pregunta": "Igor Matanović: 2+ goals + assists",
-   "evento": "1567671"
-  },
-  "7846070": {
-   "pregunta": "Igor Matanović: 3+ goals + assists",
-   "evento": "1567671"
-  },
-  "7883945": {
-   "pregunta": "Vakhtang Tchanturishvili: Anytime Goalscorer",
-   "evento": "1578532"
-  },
-  "7883947": {
-   "pregunta": "Dušan Pavlović: Anytime Goalscorer",
-   "evento": "1578532"
-  },
-  "7883959": {
-   "pregunta": "Jiří Sláma: Anytime Goalscorer",
-   "evento": "1578532"
-  },
-  "7884065": {
-   "pregunta": "Vakhtang Tchanturishvili: 1+ goals + assists",
-   "evento": "1578532"
-  },
-  "7884071": {
-   "pregunta": "Dušan Pavlović: 1+ goals + assists",
-   "evento": "1578532"
-  },
-  "7884073": {
-   "pregunta": "Dušan Pavlović: 2+ goals + assists",
-   "evento": "1578532"
-  },
-  "7884077": {
-   "pregunta": "Garang Kuol: 1+ goals + assists",
-   "evento": "1578532"
-  },
-  "7884083": {
-   "pregunta": "Nelson Okeke: 1+ goals + assists",
-   "evento": "1578532"
-  },
-  "7884089": {
-   "pregunta": "Saidou Alioum: 1+ goals + assists",
-   "evento": "1578532"
-  },
-  "7884095": {
-   "pregunta": "Sebastian Nebyla: 1+ goals + assists",
-   "evento": "1578532"
-  },
-  "7884101": {
-   "pregunta": "Nemanja Tekijaški: 1+ goals + assists",
-   "evento": "1578532"
-  },
-  "7884127": {
-   "pregunta": "Giorgi Kobuladze: 2+ goals + assists",
-   "evento": "1578532"
-  },
-  "7884137": {
-   "pregunta": "Vahid Selimović: 1+ goals + assists",
-   "evento": "1578532"
-  },
-  "7884161": {
-   "pregunta": "Bakar Kardava: 1+ goals + assists",
-   "evento": "1578532"
-  },
-  "7846042": {
-   "pregunta": "Martín Satriano: 1+ goals + assists",
-   "evento": "1567668"
-  },
   "7884441": {
    "pregunta": "Dies Janse: Anytime Goalscorer",
    "evento": "1567668"
@@ -119095,14 +120233,6 @@
   },
   "7884500": {
    "pregunta": "Dies Janse: 3+ goals",
-   "evento": "1567668"
-  },
-  "7884565": {
-   "pregunta": "Julian Brandt: 1+ goals + assists",
-   "evento": "1567668"
-  },
-  "7884571": {
-   "pregunta": "Thilo Kehrer: 1+ goals + assists",
    "evento": "1567668"
   },
   "7884583": {
@@ -119121,32 +120251,8 @@
    "pregunta": "Dies Janse: 3+ goals + assists",
    "evento": "1567668"
   },
-  "7884607": {
-   "pregunta": "Francho Serrano: 1+ goals + assists",
-   "evento": "1567668"
-  },
-  "7846085": {
-   "pregunta": "Diego Gómez: 1+ goals + assists",
-   "evento": "1567672"
-  },
   "7884201": {
    "pregunta": "Daniel Correia: Anytime Goalscorer",
-   "evento": "1578535"
-  },
-  "7884223": {
-   "pregunta": "Visar Musliu: Anytime Goalscorer",
-   "evento": "1578535"
-  },
-  "7884243": {
-   "pregunta": "Antonios Papadopoulos: 3+ goals",
-   "evento": "1578535"
-  },
-  "7884249": {
-   "pregunta": "Joel Bichsel: 2+ goals",
-   "evento": "1578535"
-  },
-  "7884251": {
-   "pregunta": "Joel Bichsel: 3+ goals",
    "evento": "1578535"
   },
   "7884257": {
@@ -119157,36 +120263,8 @@
    "pregunta": "Daniel Correia: 3+ goals",
    "evento": "1578535"
   },
-  "7884267": {
-   "pregunta": "Shion Shinkawa: 3+ goals",
-   "evento": "1578535"
-  },
-  "7884269": {
-   "pregunta": "Nelson Ishiwatari: 2+ goals",
-   "evento": "1578535"
-  },
-  "7884277": {
-   "pregunta": "Robert-Jan Vanwesemael: 2+ goals",
-   "evento": "1578535"
-  },
-  "7884283": {
-   "pregunta": "Kōta Takai: 3+ goals",
-   "evento": "1578535"
-  },
-  "7884288": {
-   "pregunta": "Ryan Merlen: 2+ goals",
-   "evento": "1578535"
-  },
-  "7884292": {
-   "pregunta": "Taiga Hata: 2+ goals",
-   "evento": "1578535"
-  },
   "7884317": {
    "pregunta": "Uran Bislimi: 1+ goals + assists",
-   "evento": "1578535"
-  },
-  "7884319": {
-   "pregunta": "Uran Bislimi: 2+ goals + assists",
    "evento": "1578535"
   },
   "7884323": {
@@ -119195,14 +120273,6 @@
   },
   "7884334": {
    "pregunta": "Behruz Karimov: 1+ goals + assists",
-   "evento": "1578535"
-  },
-  "7884336": {
-   "pregunta": "Behruz Karimov: 2+ goals + assists",
-   "evento": "1578535"
-  },
-  "7884346": {
-   "pregunta": "Mattia Zanotti: 1+ goals + assists",
    "evento": "1578535"
   },
   "7884352": {
@@ -119217,10 +120287,6 @@
    "pregunta": "Daniel Correia: 3+ goals + assists",
    "evento": "1578535"
   },
-  "7884503": {
-   "pregunta": "Villiam Granath: 2+ goals",
-   "evento": "1567669"
-  },
   "7884570": {
    "pregunta": "Éderson: 3+ goals + assists",
    "evento": "1567669"
@@ -119228,26 +120294,6 @@
   "7884584": {
    "pregunta": "Lorenzo Bernasconi: 1+ goals + assists",
    "evento": "1567669"
-  },
-  "7884611": {
-   "pregunta": "Abdullah Iqbal: 2+ goals + assists",
-   "evento": "1567669"
-  },
-  "7884627": {
-   "pregunta": "Martin Agnarsson: 1+ goals + assists",
-   "evento": "1567669"
-  },
-  "7846096": {
-   "pregunta": "Nico Williams: 1+ goals + assists",
-   "evento": "1567674"
-  },
-  "7846097": {
-   "pregunta": "Nico Williams: 2+ goals + assists",
-   "evento": "1567674"
-  },
-  "7846098": {
-   "pregunta": "Nico Williams: 3+ goals + assists",
-   "evento": "1567674"
   },
   "7886003": {
    "pregunta": "Mario Gambin: 1+ goals + assists",
@@ -119273,30 +120319,6 @@
    "pregunta": "Diego Iturralde: 3+ goals + assists",
    "evento": "1567674"
   },
-  "7886039": {
-   "pregunta": "Yuri Berchiche: 1+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886041": {
-   "pregunta": "Yuri Berchiche: 2+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886043": {
-   "pregunta": "Yuri Berchiche: 3+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886045": {
-   "pregunta": "Iñaki Williams: 1+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886047": {
-   "pregunta": "Iñaki Williams: 2+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886049": {
-   "pregunta": "Iñaki Williams: 3+ goals + assists",
-   "evento": "1567674"
-  },
   "7886051": {
    "pregunta": "Dani Vivian: 1+ goals + assists",
    "evento": "1567674"
@@ -119307,78 +120329,6 @@
   },
   "7886055": {
    "pregunta": "Dani Vivian: 3+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886057": {
-   "pregunta": "Roberto Navarro: 1+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886059": {
-   "pregunta": "Roberto Navarro: 2+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886061": {
-   "pregunta": "Roberto Navarro: 3+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886063": {
-   "pregunta": "Alejandro Rego: 1+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886065": {
-   "pregunta": "Alejandro Rego: 2+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886067": {
-   "pregunta": "Alejandro Rego: 3+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886069": {
-   "pregunta": "Hugo Rincón: 1+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886071": {
-   "pregunta": "Hugo Rincón: 2+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886073": {
-   "pregunta": "Hugo Rincón: 3+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886075": {
-   "pregunta": "Peio Canales: 1+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886077": {
-   "pregunta": "Peio Canales: 2+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886079": {
-   "pregunta": "Peio Canales: 3+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886081": {
-   "pregunta": "Mikel Jauregizar: 1+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886083": {
-   "pregunta": "Mikel Jauregizar: 2+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886085": {
-   "pregunta": "Mikel Jauregizar: 3+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886087": {
-   "pregunta": "Beñat Gerenabarrena: 1+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886089": {
-   "pregunta": "Beñat Gerenabarrena: 2+ goals + assists",
-   "evento": "1567674"
-  },
-  "7886091": {
-   "pregunta": "Beñat Gerenabarrena: 3+ goals + assists",
    "evento": "1567674"
   },
   "7884188": {
@@ -119393,10 +120343,6 @@
    "pregunta": "Rafael Baldres Hermann: 3+ goals",
    "evento": "1578534"
   },
-  "7884256": {
-   "pregunta": "Domingo Berlanga: 2+ goals",
-   "evento": "1578534"
-  },
   "7884316": {
    "pregunta": "Rafael Baldres Hermann: 1+ goals + assists",
    "evento": "1578534"
@@ -119407,10 +120353,6 @@
   },
   "7884320": {
    "pregunta": "Rafael Baldres Hermann: 3+ goals + assists",
-   "evento": "1578534"
-  },
-  "7884353": {
-   "pregunta": "Domingo Berlanga: 1+ goals + assists",
    "evento": "1578534"
   },
   "7885643": {
@@ -119433,88 +120375,16 @@
    "pregunta": "Ahmed Ankrah: 2+ goals + assists",
    "evento": "1578552"
   },
-  "7846073": {
-   "pregunta": "Kylian Mbappé: 1+ goals + assists",
-   "evento": "1567673"
-  },
   "7846075": {
    "pregunta": "Kylian Mbappé: 2+ goals + assists",
-   "evento": "1567673"
-  },
-  "7846078": {
-   "pregunta": "Vinícius Júnior: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7846080": {
-   "pregunta": "Vinícius Júnior: 2+ goals + assists",
-   "evento": "1567673"
-  },
-  "7846083": {
-   "pregunta": "Vinícius Júnior: 3+ goals + assists",
-   "evento": "1567673"
-  },
-  "7846084": {
-   "pregunta": "Arda Güler: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7846087": {
-   "pregunta": "Arda Güler: 2+ goals + assists",
-   "evento": "1567673"
-  },
-  "7846089": {
-   "pregunta": "Arda Güler: 3+ goals + assists",
-   "evento": "1567673"
-  },
-  "7846091": {
-   "pregunta": "Yan Diomandé: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7846095": {
-   "pregunta": "Yan Diomandé: 3+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886150": {
-   "pregunta": "Álex Muñiz: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886153": {
-   "pregunta": "Boubacar Diallo: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886156": {
-   "pregunta": "Miguel de la Peña: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886159": {
-   "pregunta": "Moha Ndiaye: 1+ goals + assists",
    "evento": "1567673"
   },
   "7886160": {
    "pregunta": "Moha Ndiaye: 2+ goals + assists",
    "evento": "1567673"
   },
-  "7886162": {
-   "pregunta": "Mamadou Sarr: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886165": {
-   "pregunta": "Asier Grande: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886168": {
-   "pregunta": "Jesús: 1+ goals + assists",
-   "evento": "1567673"
-  },
   "7886170": {
    "pregunta": "Jesús: 3+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886171": {
-   "pregunta": "Molina: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886174": {
-   "pregunta": "De Frutos: 1+ goals + assists",
    "evento": "1567673"
   },
   "7886175": {
@@ -119533,78 +120403,6 @@
    "pregunta": "Dieguito: 3+ goals + assists",
    "evento": "1567673"
   },
-  "7886180": {
-   "pregunta": "Trent Alexander-Arnold: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886181": {
-   "pregunta": "Trent Alexander-Arnold: 2+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886182": {
-   "pregunta": "Trent Alexander-Arnold: 3+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886183": {
-   "pregunta": "Brahim Díaz: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886184": {
-   "pregunta": "Brahim Díaz: 2+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886185": {
-   "pregunta": "Brahim Díaz: 3+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886186": {
-   "pregunta": "Éder Militão: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886187": {
-   "pregunta": "Éder Militão: 2+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886188": {
-   "pregunta": "Éder Militão: 3+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886189": {
-   "pregunta": "Aurélien Tchouameni: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886190": {
-   "pregunta": "Aurélien Tchouameni: 2+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886191": {
-   "pregunta": "Aurélien Tchouameni: 3+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886192": {
-   "pregunta": "Denzel Dumfries: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886193": {
-   "pregunta": "Denzel Dumfries: 2+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886194": {
-   "pregunta": "Denzel Dumfries: 3+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886195": {
-   "pregunta": "Álvaro Carreras: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886196": {
-   "pregunta": "Álvaro Carreras: 2+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886197": {
-   "pregunta": "Álvaro Carreras: 3+ goals + assists",
-   "evento": "1567673"
-  },
   "7886198": {
    "pregunta": "Thiago Pinar: 1+ goals + assists",
    "evento": "1567673"
@@ -119617,44 +120415,8 @@
    "pregunta": "Thiago Pinar: 3+ goals + assists",
    "evento": "1567673"
   },
-  "7886201": {
-   "pregunta": "Endrick: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886202": {
-   "pregunta": "Endrick: 2+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886203": {
-   "pregunta": "Endrick: 3+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886204": {
-   "pregunta": "Carlos Espí: 1+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886205": {
-   "pregunta": "Carlos Espí: 2+ goals + assists",
-   "evento": "1567673"
-  },
-  "7886206": {
-   "pregunta": "Carlos Espí: 3+ goals + assists",
-   "evento": "1567673"
-  },
   "7884076": {
    "pregunta": "Jovan Milošević: 1+ goals + assists",
-   "evento": "1578533"
-  },
-  "7884088": {
-   "pregunta": "Jean Gorby: 1+ goals + assists",
-   "evento": "1578533"
-  },
-  "7884102": {
-   "pregunta": "Victor Gomez: 2+ goals + assists",
-   "evento": "1578533"
-  },
-  "7884126": {
-   "pregunta": "Daniel Adjessa: 2+ goals + assists",
    "evento": "1578533"
   },
   "7884179": {
@@ -119665,57 +120427,9 @@
    "pregunta": "Folarin Balogun: 2+ goals + assists",
    "evento": "1567670"
   },
-  "7884826": {
-   "pregunta": "Folarin Balogun: 3+ goals + assists",
-   "evento": "1567670"
-  },
-  "7873143": {
-   "pregunta": "La Paz 2 (Doubles): Gomez/Perez vs Ambrogi/Ganesan",
-   "evento": "1574265"
-  },
   "7552645": {
    "pregunta": "Jacksonville Dolphins vs. Georgia Bulldogs (W)",
    "evento": "1498987"
-  },
-  "7871569": {
-   "pregunta": "Blumenau (Doubles): Orlov/Ribero vs Carou/Taverna",
-   "evento": "1573859"
-  },
-  "7871570": {
-   "pregunta": "La Paz 2 (Doubles): Dickerson/Osorio vs Matta/Urrea",
-   "evento": "1573860"
-  },
-  "7846564": {
-   "pregunta": "Blumenau: Pedro Boscardin Dias vs Gabriel Schenekenberg",
-   "evento": "1567788"
-  },
-  "7846621": {
-   "pregunta": "Set 2 Winner: Pedro Boscardin Dias vs Gabriel Schenekenberg",
-   "evento": "1567788"
-  },
-  "7846622": {
-   "pregunta": "Pedro Boscardin Dias vs. Gabriel Schenekenberg: Total Sets O/U 2.5",
-   "evento": "1567788"
-  },
-  "7846624": {
-   "pregunta": "Dias vs. Schenekenberg: Match O/U 21.5",
-   "evento": "1567788"
-  },
-  "7846625": {
-   "pregunta": "Dias vs. Schenekenberg: Match O/U 22.5",
-   "evento": "1567788"
-  },
-  "7846626": {
-   "pregunta": "Dias vs. Schenekenberg: Match O/U 23.5",
-   "evento": "1567788"
-  },
-  "7846627": {
-   "pregunta": "Set Handicap: Pedro Boscardin Dias (-1.5) vs Gabriel Schenekenberg (+1.5)",
-   "evento": "1567788"
-  },
-  "7849837": {
-   "pregunta": "Game Spread: Pedro Boscardin Dias (-6.5) vs Gabriel Schenekenberg (+6.5)",
-   "evento": "1567788"
   },
   "7887763": {
    "pregunta": "Daniel Banjaqui: Anytime Goalscorer",
@@ -119820,79 +120534,25 @@
   "7887814": {
    "pregunta": "José Marí: 3+ goals",
    "evento": "1578794"
+  },
+  "7552694": {
+   "pregunta": "Georgia Tech Yellow Jackets vs. North Carolina Tar Heels (W)",
+   "evento": "1499004"
+  },
+  "7552634": {
+   "pregunta": "Norfolk State Spartans vs. Florida Gators (W)",
+   "evento": "1498984"
+  },
+  "7714499": {
+   "pregunta": "Lyon Scots vs. Central Arkansas Bears (W)",
+   "evento": "1537139"
+  },
+  "7552693": {
+   "pregunta": "Jackson State Tigers vs. Auburn Tigers (W)",
+   "evento": "1499003"
   }
  },
  "senales": [
-  {
-   "t": "2026-12-14 05:47",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7758738",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 70.97,
-   "pregunta": "Nicolás Ibáñez: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-14 05:47",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7799678",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 70.97,
-   "pregunta": "W35 Lima: Tania Sfilio vs Bianca Jolie Fernandez"
-  },
-  {
-   "t": "2026-12-14 05:47",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7799679",
-   "lado": "SI",
-   "precio": 0.905,
-   "monto": 70.88,
-   "pregunta": "W35 Lima: Michela Montori vs Celina Chiara Camarda"
-  },
-  {
-   "t": "2026-12-14 10:52",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7773031",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 132.79,
-   "pregunta": "M15 Antalya: Adam Dabrowski vs Simone Macchione"
-  },
-  {
-   "t": "2026-12-14 10:52",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7773693",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 132.59,
-   "pregunta": "W15 Antalya: Andreya Glushkova vs Andzhelina Kostova"
-  },
-  {
-   "t": "2026-12-14 10:52",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7773696",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 132.4,
-   "pregunta": "W15 Antalya: Nina Kuptsova vs EYLUL ASYA YILMAZ"
-  },
-  {
-   "t": "2026-12-14 10:52",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7773702",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 132.2,
-   "pregunta": "W15 Antalya: Elysa Axinie vs Hana Shabanpour"
-  },
   {
    "t": "2026-12-14 10:52",
    "bot": "caza-g0-1ca35c",
@@ -122640,6 +123300,72 @@
    "precio": 0.9,
    "monto": 9.71,
    "pregunta": "Jesús: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-18 00:52",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7886003",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 415.69,
+   "pregunta": "Mario Gambin: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-18 00:52",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7886005",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 414.47,
+   "pregunta": "Mario Gambin: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-18 00:52",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7886160",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-18 00:52",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7886170",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-18 00:52",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7886003",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 95.32,
+   "pregunta": "Mario Gambin: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-18 00:52",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7886005",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 95.22,
+   "pregunta": "Mario Gambin: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-18 00:52",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7886011",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 72.27,
+   "pregunta": "Diego Iturralde: 2+ goals + assists"
   }
  ],
  "cementerio": [],
@@ -122647,5 +123373,5 @@
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2026-12-17T23:30:47.273767+00:00"
+ "actualizado": "2026-12-18T00:52:59.821210+00:00"
 }
