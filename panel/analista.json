@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T04:24:32.412261+00:00",
+ "actualizado": "2026-12-18T05:17:10.660909+00:00",
  "inicio": "2026-12-13T10:56:18.274798+00:00",
  "valor": 500.0,
  "azar_valores": [
@@ -36,10 +36,70 @@
  },
  "mercados_medidos": 34,
  "brier": {
-  "n": 18,
-  "analista": 0.0681,
-  "mercado": 0.0791,
+  "n": 24,
+  "analista": 0.0511,
+  "mercado": 0.0594,
   "ultimos": [
+   {
+    "mercado_id": "4713376",
+    "pregunta": "Bank of Japan increases interest rates by 50+ bps after the December 2026 meeting?",
+    "t": "2026-12-14T18:45:36.920700+00:00",
+    "prob": 0.002,
+    "precio": 0.0015,
+    "resultado": 0.0,
+    "b_analista": 4e-06,
+    "b_mercado": 2e-06
+   },
+   {
+    "mercado_id": "4713376",
+    "pregunta": "Bank of Japan increases interest rates by 50+ bps after the December 2026 meeting?",
+    "t": "2026-12-13T09:02:01.116179+00:00",
+    "prob": 0.003,
+    "precio": 0.0015,
+    "resultado": 0.0,
+    "b_analista": 9e-06,
+    "b_mercado": 2e-06
+   },
+   {
+    "mercado_id": "4713375",
+    "pregunta": "Bank of Japan increases interest rates by 25 bps after the December 2026 meeting?",
+    "t": "2026-12-14T18:45:36.920700+00:00",
+    "prob": 0.995,
+    "precio": 0.9975,
+    "resultado": 1.0,
+    "b_analista": 2.5e-05,
+    "b_mercado": 6e-06
+   },
+   {
+    "mercado_id": "4713375",
+    "pregunta": "Bank of Japan increases interest rates by 25 bps after the December 2026 meeting?",
+    "t": "2026-12-13T09:02:01.116179+00:00",
+    "prob": 0.99,
+    "precio": 0.9965,
+    "resultado": 1.0,
+    "b_analista": 0.0001,
+    "b_mercado": 1.2e-05
+   },
+   {
+    "mercado_id": "4713374",
+    "pregunta": "No change in Bank of Japan’s interest rates after the December 2026 meeting?",
+    "t": "2026-12-14T18:45:36.920700+00:00",
+    "prob": 0.004,
+    "precio": 0.0025,
+    "resultado": 0.0,
+    "b_analista": 1.6e-05,
+    "b_mercado": 6e-06
+   },
+   {
+    "mercado_id": "4713374",
+    "pregunta": "No change in Bank of Japan’s interest rates after the December 2026 meeting?",
+    "t": "2026-12-13T09:02:01.116179+00:00",
+    "prob": 0.008,
+    "precio": 0.0035,
+    "resultado": 0.0,
+    "b_analista": 6.4e-05,
+    "b_mercado": 1.2e-05
+   },
    {
     "mercado_id": "7796170",
     "pregunta": "Israel x Iran ceasefire continues through December 17?",
@@ -129,66 +189,6 @@
     "resultado": 1.0,
     "b_analista": 0.0144,
     "b_mercado": 0.006006
-   },
-   {
-    "mercado_id": "7745902",
-    "pregunta": "US x Iran effective ceasefire continues through December 13, 2026?",
-    "t": "2026-12-13T09:02:01.116179+00:00",
-    "prob": 0.97,
-    "precio": 0.9735,
-    "resultado": 1.0,
-    "b_analista": 0.0009,
-    "b_mercado": 0.000702
-   },
-   {
-    "mercado_id": "6831496",
-    "pregunta": "US x Iran Effective Ceasefire by November 30?",
-    "t": "2026-12-13T09:02:01.116179+00:00",
-    "prob": 0.88,
-    "precio": 0.886,
-    "resultado": 1.0,
-    "b_analista": 0.0144,
-    "b_mercado": 0.012996
-   },
-   {
-    "mercado_id": "6831497",
-    "pregunta": "US x Iran Effective Ceasefire by December 31?",
-    "t": "2026-12-14T18:45:36.920700+00:00",
-    "prob": 0.85,
-    "precio": 0.924,
-    "resultado": 1.0,
-    "b_analista": 0.0225,
-    "b_mercado": 0.005776
-   },
-   {
-    "mercado_id": "6831497",
-    "pregunta": "US x Iran Effective Ceasefire by December 31?",
-    "t": "2026-12-13T09:02:01.116179+00:00",
-    "prob": 0.93,
-    "precio": 0.946,
-    "resultado": 1.0,
-    "b_analista": 0.0049,
-    "b_mercado": 0.002916
-   },
-   {
-    "mercado_id": "6367369",
-    "pregunta": "Israel x Iran ceasefire continues through December 15?",
-    "t": "2026-12-14T18:45:36.920700+00:00",
-    "prob": 0.99,
-    "precio": 0.996,
-    "resultado": 1.0,
-    "b_analista": 0.0001,
-    "b_mercado": 1.6e-05
-   },
-   {
-    "mercado_id": "6367369",
-    "pregunta": "Israel x Iran ceasefire continues through December 15?",
-    "t": "2026-12-13T09:02:01.116179+00:00",
-    "prob": 0.985,
-    "precio": 0.99,
-    "resultado": 1.0,
-    "b_analista": 0.000225,
-    "b_mercado": 0.0001
    }
   ]
  },
