@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T23:28:25.654634+00:00",
+ "actualizado": "2026-12-19T00:52:14.143806+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 4270.58,
+   "valor": 4108.19,
    "abiertas": 2,
    "cerradas": 182,
    "ganadas": 181,
    "perdidas": 1,
    "suerte": {
-    "pnl": 3770.58,
+    "pnl": 3608.19,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 182,
@@ -181,34 +181,21 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 1363.23,
-   "abiertas": 2,
-   "cerradas": 181,
+   "valor": 1311.87,
+   "abiertas": 1,
+   "cerradas": 182,
    "ganadas": 160,
-   "perdidas": 21,
+   "perdidas": 22,
    "suerte": {
-    "pnl": 863.23,
+    "pnl": 811.87,
     "percentil": 0.0,
     "color": "rojo",
-    "n_cerradas": 181,
+    "n_cerradas": 182,
     "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Ahmed Asiri: 1+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 158.77,
-     "pnl": 15.8,
-     "motivo": "resolucion",
-     "abre": "2026-12-18 15:37",
-     "cierra": "2026-12-18 18:43"
-    },
     {
      "bot": "caza-g1-0f844f",
      "fase": "en vivo",
@@ -325,6 +312,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-18 22:32",
      "cierra": "2026-12-18 23:28"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Jamil Siebert: 1+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9143,
+     "salida": 0.6336,
+     "monto": 173.04,
+     "pnl": -53.12,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-18 22:32",
+     "cierra": "2026-12-19 00:52"
     }
    ]
   },
@@ -428,6 +428,14 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-19 00:52",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7907448",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
   {
    "t": "2026-12-18 22:32",
    "bot": "caza-g1-0f844f",
@@ -1013,16 +1021,6 @@
    "precio": 0.9,
    "monto": 415.69,
    "pregunta": "Mario Gambin: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-17 23:30",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7886170",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 9.71,
-   "pregunta": "Jesús: 3+ goals + assists"
   }
  ],
  "radar": {
