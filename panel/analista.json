@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T08:12:50.058772+00:00",
+ "actualizado": "2026-12-19T09:09:18.386036+00:00",
  "inicio": "2026-12-13T10:56:18.274798+00:00",
  "valor": 500.0,
  "azar_valores": [
@@ -36,10 +36,20 @@
  },
  "mercados_medidos": 34,
  "brier": {
-  "n": 26,
-  "analista": 0.0524,
-  "mercado": 0.0575,
+  "n": 27,
+  "analista": 0.0505,
+  "mercado": 0.0554,
   "ultimos": [
+   {
+    "mercado_id": "7485804",
+    "pregunta": "Israel x Iran ceasefire continues through December 18?",
+    "t": "2026-12-13T09:02:01.116179+00:00",
+    "prob": 0.965,
+    "precio": 0.9735,
+    "resultado": 1.0,
+    "b_analista": 0.001225,
+    "b_mercado": 0.000702
+   },
    {
     "mercado_id": "7488574",
     "pregunta": "US x Iran effective ceasefire continues through December 15, 2026?",
@@ -179,16 +189,6 @@
     "resultado": 0.0,
     "b_analista": 0.0225,
     "b_mercado": 0.0897
-   },
-   {
-    "mercado_id": "7796173",
-    "pregunta": "Israel x Iran ceasefire continues through December 16?",
-    "t": "2026-12-15T02:06:59.623808+00:00",
-    "prob": 0.985,
-    "precio": 0.9895,
-    "resultado": 1.0,
-    "b_analista": 0.000225,
-    "b_mercado": 0.00011
    }
   ]
  },
