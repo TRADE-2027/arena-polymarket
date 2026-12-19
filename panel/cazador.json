@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T00:52:14.143806+00:00",
+ "actualizado": "2026-12-19T01:51:29.783593+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,34 +18,21 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 4108.19,
+   "valor": 4324.7,
    "abiertas": 2,
-   "cerradas": 182,
-   "ganadas": 181,
+   "cerradas": 183,
+   "ganadas": 182,
    "perdidas": 1,
    "suerte": {
-    "pnl": 3608.19,
+    "pnl": 3824.7,
     "percentil": 1.0,
     "color": "verde",
-    "n_cerradas": 182,
+    "n_cerradas": 183,
     "le_gano_a": 50,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g0-1ca35c",
-     "fase": "en vivo",
-     "mercado": "Mohammed Al Kuwaykibi: 1+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9143,
-     "salida": 1.0,
-     "monto": 530.97,
-     "pnl": 49.77,
-     "motivo": "resolucion",
-     "abre": "2026-12-18 17:35",
-     "cierra": "2026-12-18 19:42"
-    },
     {
      "bot": "caza-g0-1ca35c",
      "fase": "en vivo",
@@ -162,6 +149,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-18 22:32",
      "cierra": "2026-12-18 23:28"
+    },
+    {
+     "bot": "caza-g0-1ca35c",
+     "fase": "en vivo",
+     "mercado": "Jamil Siebert: 1+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9143,
+     "salida": 1.0,
+     "monto": 582.22,
+     "pnl": 54.57,
+     "motivo": "resolucion",
+     "abre": "2026-12-18 22:32",
+     "cierra": "2026-12-19 01:51"
     }
    ]
   },
@@ -181,13 +181,13 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 1311.87,
-   "abiertas": 1,
+   "valor": 1310.32,
+   "abiertas": 2,
    "cerradas": 182,
    "ganadas": 160,
    "perdidas": 22,
    "suerte": {
-    "pnl": 811.87,
+    "pnl": 810.32,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 182,
@@ -428,6 +428,26 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-19 01:51",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7821755",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 147.91,
+   "pregunta": "Cincinnati vs. Alabama: 1Q Moneyline"
+  },
+  {
+   "t": "2026-12-19 01:51",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7821755",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 609.82,
+   "pregunta": "Cincinnati vs. Alabama: 1Q Moneyline"
+  },
   {
    "t": "2026-12-19 00:52",
    "bot": "caza-g1-0f844f",
@@ -1001,26 +1021,6 @@
    "mercado_id": "7886160",
    "lado": "NO",
    "motivo": "cortar_perdida"
-  },
-  {
-   "t": "2026-12-18 00:52",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7886005",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 414.47,
-   "pregunta": "Mario Gambin: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-18 00:52",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7886003",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 415.69,
-   "pregunta": "Mario Gambin: 1+ goals + assists"
   }
  ],
  "radar": {
