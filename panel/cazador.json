@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T18:35:34.002010+00:00",
+ "actualizado": "2026-12-19T19:32:47.155942+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,34 +18,21 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 6238.33,
-   "abiertas": 2,
-   "cerradas": 212,
-   "ganadas": 211,
+   "valor": 6298.63,
+   "abiertas": 5,
+   "cerradas": 213,
+   "ganadas": 212,
    "perdidas": 1,
    "suerte": {
-    "pnl": 5738.33,
+    "pnl": 5798.63,
     "percentil": 1.0,
     "color": "verde",
-    "n_cerradas": 212,
+    "n_cerradas": 213,
     "le_gano_a": 50,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g0-1ca35c",
-     "fase": "en vivo",
-     "mercado": "Robin Fellhauer: 2+ goals",
-     "lado": "NO",
-     "entrada": 0.9143,
-     "salida": 1.0,
-     "monto": 750.26,
-     "pnl": 70.33,
-     "motivo": "resolucion",
-     "abre": "2026-12-19 16:33",
-     "cierra": "2026-12-19 17:28"
-    },
     {
      "bot": "caza-g0-1ca35c",
      "fase": "en vivo",
@@ -162,6 +149,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-19 17:28",
      "cierra": "2026-12-19 18:35"
+    },
+    {
+     "bot": "caza-g0-1ca35c",
+     "fase": "en vivo",
+     "mercado": "Roland Sallai: 2+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 879.65,
+     "pnl": 87.53,
+     "motivo": "resolucion",
+     "abre": "2026-12-19 18:35",
+     "cierra": "2026-12-19 19:32"
     }
    ]
   },
@@ -181,34 +181,21 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 1673.54,
-   "abiertas": 2,
-   "cerradas": 204,
-   "ganadas": 182,
+   "valor": 1693.13,
+   "abiertas": 3,
+   "cerradas": 205,
+   "ganadas": 183,
    "perdidas": 22,
    "suerte": {
-    "pnl": 1173.54,
+    "pnl": 1193.13,
     "percentil": 0.0,
     "color": "rojo",
-    "n_cerradas": 204,
+    "n_cerradas": 205,
     "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Onur Bulut: 2+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 193.27,
-     "pnl": 19.23,
-     "motivo": "resolucion",
-     "abre": "2026-12-19 15:30",
-     "cierra": "2026-12-19 16:33"
-    },
     {
      "bot": "caza-g1-0f844f",
      "fase": "en vivo",
@@ -325,6 +312,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-19 17:28",
      "cierra": "2026-12-19 18:35"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Roland Sallai: 2+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 219.2,
+     "pnl": 21.81,
+     "motivo": "resolucion",
+     "abre": "2026-12-19 18:35",
+     "cierra": "2026-12-19 19:32"
     }
    ]
   },
@@ -441,6 +441,66 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-19 19:32",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7882317",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 221.46,
+   "pregunta": "Nico Paz: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-19 19:32",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7882310",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 222.05,
+   "pregunta": "Gonçalo Ramos: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-19 19:32",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7882605",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 886.88,
+   "pregunta": "Antonio Nusa: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-19 19:32",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7882591",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 889.42,
+   "pregunta": "Maximilian Beier: Anytime Goalscorer"
+  },
+  {
+   "t": "2026-12-19 19:32",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7882317",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 889.42,
+   "pregunta": "Nico Paz: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-19 19:32",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7882310",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 891.98,
+   "pregunta": "Gonçalo Ramos: 1+ goals + assists"
+  },
   {
    "t": "2026-12-19 18:35",
    "bot": "caza-g1-0f844f",
@@ -980,64 +1040,6 @@
    "precio": 0.9,
    "monto": 609.82,
    "pregunta": "Cincinnati vs. Alabama: 1Q Moneyline"
-  },
-  {
-   "t": "2026-12-19 00:52",
-   "bot": "caza-g1-0f844f",
-   "accion": "VENDER",
-   "mercado_id": "7907448",
-   "lado": "NO",
-   "motivo": "cortar_perdida"
-  },
-  {
-   "t": "2026-12-18 22:32",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7907466",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 172.58,
-   "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-18 22:32",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7907448",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 173.04,
-   "pregunta": "Jamil Siebert: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-18 22:32",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7869132",
-   "lado": "NO",
-   "precio": 0.93,
-   "monto": 173.04,
-   "pregunta": "Aleksandar Pavlovic: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-18 22:32",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7869131",
-   "lado": "NO",
-   "precio": 0.93,
-   "monto": 173.44,
-   "pregunta": "Aleksandar Pavlovic: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-18 22:32",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7907466",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 580.55,
-   "pregunta": "Henrikh Mkhitaryan: 1+ goals + assists"
   }
  ],
  "radar": {
