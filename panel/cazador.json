@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T06:48:35.926601+00:00",
+ "actualizado": "2026-12-20T07:48:53.096273+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 8917.25,
+   "valor": 8709.87,
    "abiertas": 3,
    "cerradas": 243,
    "ganadas": 242,
    "perdidas": 1,
    "suerte": {
-    "pnl": 8417.25,
+    "pnl": 8209.87,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 243,
@@ -181,34 +181,21 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 2111.56,
+   "valor": 2058.56,
    "abiertas": 3,
-   "cerradas": 230,
+   "cerradas": 231,
    "ganadas": 207,
-   "perdidas": 23,
+   "perdidas": 24,
    "suerte": {
-    "pnl": 1611.56,
+    "pnl": 1558.56,
     "percentil": 0.0,
     "color": "rojo",
-    "n_cerradas": 230,
+    "n_cerradas": 231,
     "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Buatu: 1+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 249.01,
-     "pnl": 24.78,
-     "motivo": "resolucion",
-     "abre": "2026-12-20 00:47",
-     "cierra": "2026-12-20 01:45"
-    },
     {
      "bot": "caza-g1-0f844f",
      "fase": "en vivo",
@@ -325,6 +312,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-20 04:38",
      "cierra": "2026-12-20 06:48"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Texas Tech vs. Miami (FL): 1H Moneyline",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 0.6387,
+     "monto": 276.95,
+     "pnl": -82.46,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-20 06:48",
+     "cierra": "2026-12-20 07:48"
     }
    ]
   },
@@ -467,6 +467,24 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-20 07:48",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7882947",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 232.37,
+   "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline"
+  },
+  {
+   "t": "2026-12-20 07:48",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7882942",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
   {
    "t": "2026-12-20 06:48",
    "bot": "caza-g1-0f844f",
@@ -1044,26 +1062,6 @@
    "precio": 0.905,
    "monto": 222.05,
    "pregunta": "Gonçalo Ramos: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-19 19:32",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7882605",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 886.88,
-   "pregunta": "Antonio Nusa: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-19 19:32",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7882591",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 889.42,
-   "pregunta": "Maximilian Beier: Anytime Goalscorer"
   }
  ],
  "radar": {
