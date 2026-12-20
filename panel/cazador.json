@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T09:33:21.948324+00:00",
+ "actualizado": "2026-12-20T10:30:53.613686+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 9193.75,
-   "abiertas": 1,
+   "valor": 9166.75,
+   "abiertas": 3,
    "cerradas": 245,
    "ganadas": 244,
    "perdidas": 1,
    "suerte": {
-    "pnl": 8693.75,
+    "pnl": 8666.75,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 245,
@@ -181,13 +181,13 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 2085.48,
-   "abiertas": 1,
+   "valor": 2079.79,
+   "abiertas": 3,
    "cerradas": 233,
    "ganadas": 209,
    "perdidas": 24,
    "suerte": {
-    "pnl": 1585.48,
+    "pnl": 1579.79,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 233,
@@ -344,17 +344,17 @@
     "min_horas_desde_fin": 0.228,
     "horas_max_desde_fin": 19.8983
    },
-   "valor": 500.0,
-   "abiertas": 0,
+   "valor": 498.48,
+   "abiertas": 2,
    "cerradas": 0,
    "ganadas": 0,
    "perdidas": 0,
    "suerte": {
-    "pnl": 0.0,
-    "percentil": 0.44,
+    "pnl": -1.52,
+    "percentil": 1.0,
     "color": "gris",
     "n_cerradas": 0,
-    "le_gano_a": 22,
+    "le_gano_a": 50,
     "de": 50
    },
    "muerto": null,
@@ -362,6 +362,66 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-20 10:30",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7937092",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 72.58,
+   "pregunta": "Panagiotis Kikianis: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-20 10:30",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7937083",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 72.8,
+   "pregunta": "Jay Barnett: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-20 10:30",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7937092",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 272.04,
+   "pregunta": "Panagiotis Kikianis: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-20 10:30",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7937083",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 272.78,
+   "pregunta": "Jay Barnett: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-20 10:30",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7937092",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 1290.67,
+   "pregunta": "Panagiotis Kikianis: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-20 10:30",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7937083",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 1294.48,
+   "pregunta": "Jay Barnett: 1+ goals + assists"
+  },
   {
    "t": "2026-12-20 07:48",
    "bot": "caza-g1-0f844f",
@@ -897,66 +957,6 @@
    "precio": 0.905,
    "monto": 224.47,
    "pregunta": "Jacobo Ramón: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-19 20:30",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7926787",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 922.51,
-   "pregunta": "Davy Gui: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-19 20:30",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7926786",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 925.23,
-   "pregunta": "Davy Gui: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-19 20:30",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7924900",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 31.97,
-   "pregunta": "Máximo Perrone: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-19 20:30",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7924896",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 926.6,
-   "pregunta": "Jacobo Ramón: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-19 19:32",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7882317",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 221.46,
-   "pregunta": "Nico Paz: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-19 19:32",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7882310",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 222.05,
-   "pregunta": "Gonçalo Ramos: 1+ goals + assists"
   }
  ],
  "radar": {
