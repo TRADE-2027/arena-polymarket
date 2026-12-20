@@ -1,6 +1,6 @@
 {
  "inicio": "2026-12-13T08:24:07.122838+00:00",
- "ultima_evolucion": "2026-12-13T08:24:07.122838+00:00",
+ "ultima_evolucion": "2026-12-20T08:40:54.800685+00:00",
  "bots": [
   {
    "id": "caza-g0-1ca35c",
@@ -17,27 +17,6 @@
     "p_max": 0.9821,
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
-   },
-   "padres": [],
-   "generacion": 0,
-   "nacido": "2026-11-13 00:00",
-   "etiqueta": "en prueba (no aprobó el examen)"
-  },
-  {
-   "id": "caza-g0-cac5b6",
-   "familia": "cazador_final",
-   "params": {
-    "tam_pct": 0.1085,
-    "max_abiertas": 10,
-    "tomar_ganancia": 0.6079,
-    "cortar_perdida": 0.5565,
-    "horas_max": 942.4832,
-    "memoria": 0.2514,
-    "freno_racha": 0.5532,
-    "p_min": 0.9631,
-    "p_max": 0.987,
-    "min_horas_desde_fin": 0.2291,
-    "horas_max_desde_fin": 21.3501
    },
    "padres": [],
    "generacion": 0,
@@ -66,11 +45,35 @@
    "generacion": 1,
    "nacido": "2026-11-23 00:00",
    "etiqueta": "en prueba (no aprobó el examen)"
+  },
+  {
+   "id": "caza-g2-4abd02",
+   "familia": "cazador_final",
+   "params": {
+    "tam_pct": 0.1456,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.2856,
+    "cortar_perdida": 0.3158,
+    "horas_max": 131.2663,
+    "memoria": 0.8296,
+    "freno_racha": 0.944,
+    "p_min": 0.8604,
+    "p_max": 0.9787,
+    "min_horas_desde_fin": 0.228,
+    "horas_max_desde_fin": 19.8983
+   },
+   "padres": [
+    "caza-g0-1ca35c",
+    "caza-g1-0f844f"
+   ],
+   "generacion": 2,
+   "nacido": "2026-12-20 08:40",
+   "etiqueta": ""
   }
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 6360.456077865971,
+   "efectivo": 9125.480409812597,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -81,28 +84,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7882942": {
-     "lado": "NO",
-     "acciones": 1384.5484188210485,
-     "entrada": 0.9095,
-     "monto": 1259.2467869177435,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.655,
-     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 1380.4759131255782,
-     "entrada": 0.9095,
-     "monto": 1255.5428429877134,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
      "categoria": "deportes"
     }
    },
@@ -3265,6 +3246,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882942",
+     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 1259.2467869177435,
+     "pnl": 125.30163190330495,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 1255.5428429877134,
+     "pnl": 124.93307013786489,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -3823,6 +3830,10 @@
     [
      1797752933,
      8709.87
+    ],
+    [
+     1797756054,
+     9193.75
     ]
    ],
    "muerto": null,
@@ -4764,6 +4775,10 @@
     [
      1797752933,
      428.39
+    ],
+    [
+     1797756054,
+     428.39
     ]
    ],
    "muerto": null,
@@ -4782,7 +4797,7 @@
    ]
   },
   "caza-g1-0f844f": {
-   "efectivo": 1487.7464446270517,
+   "efectivo": 2046.9090691287195,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -4793,28 +4808,6 @@
      "event_id": "1543523",
      "ultimo": 0.5285,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 303.6730098110984,
-     "entrada": 0.9095,
-     "monto": 276.190602423194,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 255.48961469056943,
-     "entrada": 0.9095,
-     "monto": 232.3678045610729,
-     "t_abre": 1797752933,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -7821,6 +7814,32 @@
      "motivo": "cortar_perdida",
      "t_abre": 1797749315,
      "t_cierra": 1797752933
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 276.190602423194,
+     "pnl": 27.482407387904402,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 232.3678045610729,
+     "pnl": 23.121810129496538,
+     "motivo": "resolucion",
+     "t_abre": 1797752933,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -8379,6 +8398,10 @@
     [
      1797752933,
      2058.56
+    ],
+    [
+     1797756054,
+     2085.48
     ]
    ],
    "muerto": null,
@@ -8619,6 +8642,15 @@
     "7929291",
     "7929331"
    ]
+  },
+  "caza-g2-4abd02": {
+   "efectivo": 500.0,
+   "posiciones": {},
+   "cerradas": [],
+   "curva": [],
+   "muerto": null,
+   "n_entradas": 0,
+   "operados": []
   }
  },
  "azar": [
@@ -13452,6 +13484,10 @@
     [
      1797752933,
      6414.85
+    ],
+    [
+     1797756054,
+     6414.85
     ]
    ],
    "muerto": null,
@@ -13700,7 +13736,7 @@
    ]
   },
   "azar1": {
-   "efectivo": 3647.860386903883,
+   "efectivo": 5277.4329986212415,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -13733,28 +13769,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882942": {
-     "lado": "NO",
-     "acciones": 815.9010267116669,
-     "entrada": 0.9095,
-     "monto": 742.061983794261,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.655,
-     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 813.6715850056921,
-     "entrada": 0.9095,
-     "monto": 740.034306562677,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
      "categoria": "deportes"
     }
    },
@@ -16774,6 +16788,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882942",
+     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 742.061983794261,
+     "pnl": 73.83904291740589,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 740.034306562677,
+     "pnl": 73.63727844301513,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -17332,6 +17372,10 @@
     [
      1797752933,
      5535.59
+    ],
+    [
+     1797756054,
+     5820.73
     ]
    ],
    "muerto": null,
@@ -17577,7 +17621,7 @@
    ]
   },
   "azar2": {
-   "efectivo": 2664.27824571551,
+   "efectivo": 3865.4635030559953,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -17610,28 +17654,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 596.9013565539129,
-     "entrada": 0.9095,
-     "monto": 542.8817837857838,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 604.2839007865724,
-     "entrada": 0.9095,
-     "monto": 549.5962077653876,
-     "t_abre": 1797752933,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -20378,6 +20400,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 542.8817837857838,
+     "pnl": 54.01957276812914,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 549.5962077653876,
+     "pnl": 54.68769302118483,
+     "motivo": "resolucion",
+     "t_abre": 1797752933,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -20936,6 +20984,10 @@
     [
      1797752933,
      4196.07
+    ],
+    [
+     1797756054,
+     4259.18
     ]
    ],
    "muerto": null,
@@ -21160,7 +21212,7 @@
    ]
   },
   "azar3": {
-   "efectivo": 4351.9903326246185,
+   "efectivo": 5167.548310106125,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -21193,17 +21245,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 815.5579774815067,
-     "entrada": 0.9095,
-     "monto": 741.7499805194303,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -24197,6 +24238,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 741.7499805194303,
+     "pnl": 73.80799696207634,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -24755,6 +24809,10 @@
     [
      1797752933,
      5663.12
+    ],
+    [
+     1797756054,
+     5744.68
     ]
    ],
    "muerto": null,
@@ -24997,7 +25055,7 @@
    ]
   },
   "azar4": {
-   "efectivo": 3057.1926799522644,
+   "efectivo": 4489.722755179377,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -25030,28 +25088,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882946": {
-     "lado": "SI",
-     "acciones": 711.8628371285142,
-     "entrada": 0.9095,
-     "monto": 647.4392503683837,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 720.667238098598,
-     "entrada": 0.9095,
-     "monto": 655.4468530506748,
-     "t_abre": 1797752933,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -27967,6 +28003,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882946",
+     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 647.4392503683837,
+     "pnl": 64.42358676013055,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 655.4468530506748,
+     "pnl": 65.22038504792317,
+     "motivo": "resolucion",
+     "t_abre": 1797752933,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -28525,6 +28587,10 @@
     [
      1797752933,
      5004.22
+    ],
+    [
+     1797756054,
+     5079.49
     ]
    ],
    "muerto": null,
@@ -32296,6 +32362,10 @@
     [
      1797752933,
      5110.29
+    ],
+    [
+     1797756054,
+     5110.29
     ]
    ],
    "muerto": null,
@@ -32533,7 +32603,7 @@
    ]
   },
   "azar6": {
-   "efectivo": 4802.551056837023,
+   "efectivo": 5690.286909059908,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -32555,17 +32625,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 887.7358522228849,
-     "entrada": 0.9095,
-     "monto": 807.3957575967138,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -35637,6 +35696,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 807.3957575967138,
+     "pnl": 80.3400946261711,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -36195,6 +36267,10 @@
     [
      1797752933,
      6164.32
+    ],
+    [
+     1797756054,
+     6253.09
     ]
    ],
    "muerto": null,
@@ -36442,7 +36518,7 @@
    ]
   },
   "azar7": {
-   "efectivo": 3323.8003301627255,
+   "efectivo": 4738.4532309370825,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -36464,28 +36540,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882942": {
-     "lado": "NO",
-     "acciones": 734.1988550104904,
-     "entrada": 0.9095,
-     "monto": 667.753858632041,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.655,
-     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 680.4540457638667,
-     "entrada": 0.9095,
-     "monto": 618.8729546222368,
-     "t_abre": 1797752933,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -39414,6 +39468,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882942",
+     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 667.753858632041,
+     "pnl": 66.44499637844945,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 618.8729546222368,
+     "pnl": 61.58109114162994,
+     "motivo": "resolucion",
+     "t_abre": 1797752933,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -39972,6 +40052,10 @@
     [
      1797752933,
      4911.83
+    ],
+    [
+     1797756054,
+     5233.18
     ]
    ],
    "muerto": null,
@@ -40209,7 +40293,7 @@
    ]
   },
   "azar8": {
-   "efectivo": 3538.795575095421,
+   "efectivo": 4199.037544242052,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -40242,17 +40326,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 660.2419691466307,
-     "entrada": 0.9095,
-     "monto": 600.4900709388606,
-     "t_abre": 1797752933,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -43103,6 +43176,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 600.4900709388606,
+     "pnl": 59.75189820777007,
+     "motivo": "resolucion",
+     "t_abre": 1797752933,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -43661,6 +43747,10 @@
     [
      1797752933,
      4584.63
+    ],
+    [
+     1797756054,
+     4650.65
     ]
    ],
    "muerto": null,
@@ -43892,7 +43982,7 @@
    ]
   },
   "azar9": {
-   "efectivo": 3435.3938442610897,
+   "efectivo": 4082.371932672688,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -43914,17 +44004,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882946": {
-     "lado": "SI",
-     "acciones": 646.9780884115984,
-     "entrada": 0.9095,
-     "monto": 588.4265714103487,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -46710,6 +46789,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882946",
+     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 588.4265714103487,
+     "pnl": 58.551517001249636,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -47268,6 +47360,10 @@
     [
      1797752933,
      4554.31
+    ],
+    [
+     1797756054,
+     4557.23
     ]
    ],
    "muerto": null,
@@ -47493,7 +47589,7 @@
    ]
   },
   "azar10": {
-   "efectivo": 4751.342149048359,
+   "efectivo": 5647.719584731845,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -47515,17 +47611,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 896.3774356834867,
-     "entrada": 0.9095,
-     "monto": 815.2552777541312,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -50623,6 +50708,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 815.2552777541312,
+     "pnl": 81.12215792935558,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -51181,6 +51279,10 @@
     [
      1797752933,
      6224.32
+    ],
+    [
+     1797756054,
+     6313.96
     ]
    ],
    "muerto": null,
@@ -51430,7 +51532,7 @@
    ]
   },
   "azar11": {
-   "efectivo": 4419.569037270682,
+   "efectivo": 5239.500855381108,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -51452,17 +51554,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 819.931818110425,
-     "entrada": 0.9095,
-     "monto": 745.7279885714315,
-     "t_abre": 1797752933,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -54391,6 +54482,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 745.7279885714315,
+     "pnl": 74.20382953899343,
+     "motivo": "resolucion",
+     "t_abre": 1797752933,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -54949,6 +55053,10 @@
     [
      1797752933,
      5693.49
+    ],
+    [
+     1797756054,
+     5775.49
     ]
    ],
    "muerto": null,
@@ -55185,7 +55293,7 @@
    ]
   },
   "azar12": {
-   "efectivo": 3468.692361746038,
+   "efectivo": 5078.944613692648,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -55207,28 +55315,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 806.2276305953807,
-     "entrada": 0.9095,
-     "monto": 733.2640300264987,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882946": {
-     "lado": "SI",
-     "acciones": 804.0246213512295,
-     "entrada": 0.9095,
-     "monto": 731.2603931189432,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -58222,6 +58308,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 733.2640300264987,
+     "pnl": 72.96360056888193,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882946",
+     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 731.2603931189432,
+     "pnl": 72.76422823228631,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -58780,6 +58892,10 @@
     [
      1797752933,
      5744.48
+    ],
+    [
+     1797756054,
+     5751.72
     ]
    ],
    "muerto": null,
@@ -59022,7 +59138,7 @@
    ]
   },
   "azar13": {
-   "efectivo": 4198.8870882704,
+   "efectivo": 4975.4177293772345,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -59044,17 +59160,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882946": {
-     "lado": "SI",
-     "acciones": 776.5306411068343,
-     "entrada": 0.9095,
-     "monto": 706.2546180866658,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -62009,6 +62114,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882946",
+     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 706.2546180866658,
+     "pnl": 70.27602302016851,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -62567,6 +62685,10 @@
     [
      1797752933,
      5466.28
+    ],
+    [
+     1797756054,
+     5469.78
     ]
    ],
    "muerto": null,
@@ -62805,7 +62927,7 @@
    ]
   },
   "azar14": {
-   "efectivo": 4388.969567280735,
+   "efectivo": 5198.603442039371,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -62827,17 +62949,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882946": {
-     "lado": "SI",
-     "acciones": 809.6338747586364,
-     "entrada": 0.9095,
-     "monto": 736.3620090929797,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -65792,6 +65903,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882946",
+     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 736.3620090929797,
+     "pnl": 73.2718656656566,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -66350,6 +66474,10 @@
     [
      1797752933,
      5699.31
+    ],
+    [
+     1797756054,
+     5702.95
     ]
    ],
    "muerto": null,
@@ -70083,6 +70211,10 @@
     [
      1797752933,
      5376.2
+    ],
+    [
+     1797756054,
+     5376.2
     ]
    ],
    "muerto": null,
@@ -70317,7 +70449,7 @@
    ]
   },
   "azar16": {
-   "efectivo": 4130.243397034695,
+   "efectivo": 4893.327544144431,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -70339,17 +70471,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 763.0841471097365,
-     "entrada": 0.9095,
-     "monto": 694.0250317963053,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
      "categoria": "deportes"
     }
    },
@@ -73148,6 +73269,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 694.0250317963053,
+     "pnl": 69.05911531343122,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -73706,6 +73840,10 @@
     [
      1797752933,
      5371.63
+    ],
+    [
+     1797756054,
+     5375.06
     ]
    ],
    "muerto": null,
@@ -73932,7 +74070,7 @@
    ]
   },
   "azar17": {
-   "efectivo": 3853.407310354878,
+   "efectivo": 5592.116991977968,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -73965,28 +74103,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 870.544217661315,
-     "entrada": 0.9095,
-     "monto": 791.7599659629659,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 868.1654639617747,
-     "entrada": 0.9095,
-     "monto": 789.596489473234,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -77097,6 +77213,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 791.7599659629659,
+     "pnl": 78.78425169834907,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 789.596489473234,
+     "pnl": 78.56897448854068,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -77655,6 +77797,10 @@
     [
      1797752933,
      6119.83
+    ],
+    [
+     1797756054,
+     6210.56
     ]
    ],
    "muerto": null,
@@ -77907,7 +78053,7 @@
    ]
   },
   "azar18": {
-   "efectivo": 3713.970342893467,
+   "efectivo": 5426.168798879081,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -77929,28 +78075,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 857.2704696482048,
-     "entrada": 0.9095,
-     "monto": 779.6874921450423,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 854.9279863374082,
-     "entrada": 0.9095,
-     "monto": 777.5570035738727,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -80918,6 +81042,32 @@
      "motivo": "resolucion",
      "t_abre": 1797744836,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 779.6874921450423,
+     "pnl": 77.58297750316251,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 777.5570035738727,
+     "pnl": 77.3709827635355,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -81476,6 +81626,10 @@
     [
      1797752933,
      6026.52
+    ],
+    [
+     1797756054,
+     6115.87
     ]
    ],
    "muerto": null,
@@ -81716,7 +81870,7 @@
    ]
   },
   "azar19": {
-   "efectivo": 4385.511560143075,
+   "efectivo": 5202.143603430017,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -81738,17 +81892,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 816.6320432869416,
-     "entrada": 0.9095,
-     "monto": 742.7268433694733,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -84651,6 +84794,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 742.7268433694733,
+     "pnl": 73.90519991746828,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -85209,6 +85365,10 @@
     [
      1797752933,
      5670.58
+    ],
+    [
+     1797756054,
+     5752.24
     ]
    ],
    "muerto": null,
@@ -85443,7 +85603,7 @@
    ]
   },
   "azar20": {
-   "efectivo": 3199.444236654017,
+   "efectivo": 4638.696882333901,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -85476,28 +85636,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 715.203463729005,
-     "entrada": 0.9095,
-     "monto": 650.47755026153,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 724.0491819508795,
-     "entrada": 0.9095,
-     "monto": 658.5227309843249,
-     "t_abre": 1797752933,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -88361,6 +88499,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 650.47755026153,
+     "pnl": 64.72591346747492,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 658.5227309843249,
+     "pnl": 65.52645096655465,
+     "motivo": "resolucion",
+     "t_abre": 1797752933,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -88919,6 +89083,10 @@
     [
      1797752933,
      5027.7
+    ],
+    [
+     1797756054,
+     5103.32
     ]
    ],
    "muerto": null,
@@ -89152,7 +89320,7 @@
    ]
   },
   "azar21": {
-   "efectivo": 3688.3147914676206,
+   "efectivo": 4379.18817681055,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -89185,17 +89353,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 690.8733853429295,
-     "entrada": 0.9095,
-     "monto": 628.3493439693943,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -92085,6 +92242,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 628.3493439693943,
+     "pnl": 62.52404137353517,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -92643,6 +92813,10 @@
     [
      1797752933,
      4797.33
+    ],
+    [
+     1797756054,
+     4866.42
     ]
    ],
    "muerto": null,
@@ -92877,7 +93051,7 @@
    ]
   },
   "azar22": {
-   "efectivo": 3390.6151531409146,
+   "efectivo": 4900.962782360628,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -92910,28 +93084,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882942": {
-     "lado": "NO",
-     "acciones": 756.206978756974,
-     "entrada": 0.9095,
-     "monto": 687.7702471794678,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.655,
-     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 754.140650462739,
-     "entrada": 0.9095,
-     "monto": 685.8909215958611,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
      "categoria": "deportes"
     }
    },
@@ -95873,6 +96025,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882942",
+     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 687.7702471794678,
+     "pnl": 68.43673157750618,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 685.8909215958611,
+     "pnl": 68.24972886687794,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -96431,6 +96609,10 @@
     [
      1797752933,
      5130.58
+    ],
+    [
+     1797756054,
+     5394.87
     ]
    ],
    "muerto": null,
@@ -96670,7 +96852,7 @@
    ]
   },
   "azar23": {
-   "efectivo": 3480.128586668694,
+   "efectivo": 5056.329569102739,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -96703,28 +96885,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882946": {
-     "lado": "SI",
-     "acciones": 783.256786467372,
-     "entrada": 0.9095,
-     "monto": 712.3720472920747,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 792.9441959666727,
-     "entrada": 0.9095,
-     "monto": 721.1827462316888,
-     "t_abre": 1797752933,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -99718,6 +99878,32 @@
      "motivo": "resolucion",
      "t_abre": 1797744836,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882946",
+     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 712.3720472920747,
+     "pnl": 70.88473917529723,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 721.1827462316888,
+     "pnl": 71.7614497349839,
+     "motivo": "resolucion",
+     "t_abre": 1797752933,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -100276,6 +100462,10 @@
     [
      1797752933,
      5506.1
+    ],
+    [
+     1797756054,
+     5588.92
     ]
    ],
    "muerto": null,
@@ -104053,6 +104243,10 @@
     [
      1797752933,
      5684.75
+    ],
+    [
+     1797756054,
+     5684.75
     ]
    ],
    "muerto": null,
@@ -104290,7 +104484,7 @@
    ]
   },
   "azar25": {
-   "efectivo": 3691.2682062056424,
+   "efectivo": 5344.46820297867,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -104312,28 +104506,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 821.5196737542285,
-     "entrada": 0.9095,
-     "monto": 747.1721432794708,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 831.6803230187985,
-     "entrada": 0.9095,
-     "monto": 756.4132537855972,
-     "t_abre": 1797752933,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -107340,6 +107512,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 747.1721432794708,
+     "pnl": 74.34753047475772,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 756.4132537855972,
+     "pnl": 75.26706923320125,
+     "motivo": "resolucion",
+     "t_abre": 1797752933,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -107898,6 +108096,10 @@
     [
      1797752933,
      5775.07
+    ],
+    [
+     1797756054,
+     5861.94
     ]
    ],
    "muerto": null,
@@ -111673,6 +111875,10 @@
     [
      1797752933,
      5156.26
+    ],
+    [
+     1797756054,
+     5156.26
     ]
    ],
    "muerto": null,
@@ -111910,7 +112116,7 @@
    ]
   },
   "azar27": {
-   "efectivo": 3871.405604909458,
+   "efectivo": 4608.345293974355,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -111943,17 +112149,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882942": {
-     "lado": "NO",
-     "acciones": 736.9396890648969,
-     "entrada": 0.9095,
-     "monto": 670.2466472045237,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.655,
-     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
      "categoria": "deportes"
     }
    },
@@ -114895,6 +115090,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882942",
+     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 670.2466472045237,
+     "pnl": 66.69304186037323,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -115453,6 +115661,10 @@
     [
      1797752933,
      4936.66
+    ],
+    [
+     1797756054,
+     5190.9
     ]
    ],
    "muerto": null,
@@ -115691,7 +115903,7 @@
    ]
   },
   "azar28": {
-   "efectivo": 3438.3841471385476,
+   "efectivo": 4993.694500405941,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -115713,28 +115925,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882946": {
-     "lado": "SI",
-     "acciones": 772.8756693061043,
-     "entrada": 0.9095,
-     "monto": 702.9304212339018,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 782.434683961289,
-     "entrada": 0.9095,
-     "monto": 711.6243450627924,
-     "t_abre": 1797752933,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -118689,6 +118879,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882946",
+     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 702.9304212339018,
+     "pnl": 69.9452480722025,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 711.6243450627924,
+     "pnl": 70.81033889849664,
+     "motivo": "resolucion",
+     "t_abre": 1797752933,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -119247,6 +119463,10 @@
     [
      1797752933,
      5433.12
+    ],
+    [
+     1797756054,
+     5514.84
     ]
    ],
    "muerto": null,
@@ -119486,7 +119706,7 @@
    ]
   },
   "azar29": {
-   "efectivo": 4002.3157119850075,
+   "efectivo": 4745.489141585722,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -119508,17 +119728,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 743.1734296007146,
-     "entrada": 0.9095,
-     "monto": 675.9162342218499,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
      "categoria": "deportes"
     }
    },
@@ -122382,6 +122591,19 @@
      "motivo": "resolucion",
      "t_abre": 1797744836,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 675.9162342218499,
+     "pnl": 67.25719537886471,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -122940,6 +123162,10 @@
     [
      1797752933,
      5231.47
+    ],
+    [
+     1797756054,
+     5234.81
     ]
    ],
    "muerto": null,
@@ -123171,7 +123397,7 @@
    ]
   },
   "azar30": {
-   "efectivo": 3295.9151614179395,
+   "efectivo": 4774.365678196443,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -123193,28 +123419,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 740.2366030874335,
-     "entrada": 0.9095,
-     "monto": 673.2451905080208,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882946": {
-     "lado": "SI",
-     "acciones": 738.2139136910698,
-     "entrada": 0.9095,
-     "monto": 671.4055545020279,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -126078,6 +126282,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 673.2451905080208,
+     "pnl": 66.99141257941278,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882946",
+     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 671.4055545020279,
+     "pnl": 66.80835918904188,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -126636,6 +126866,10 @@
     [
      1797752933,
      5274.28
+    ],
+    [
+     1797756054,
+     5280.93
     ]
    ],
    "muerto": null,
@@ -126868,7 +127102,7 @@
    ]
   },
   "azar31": {
-   "efectivo": 3753.450264106583,
+   "efectivo": 5436.117660918551,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -126890,28 +127124,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882946": {
-     "lado": "SI",
-     "acciones": 836.1628197218243,
-     "entrada": 0.9095,
-     "monto": 760.4900845369992,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 846.5045770901442,
-     "entrada": 0.9095,
-     "monto": 769.895912863486,
-     "t_abre": 1797752933,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -129866,6 +130078,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882946",
+     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 760.4900845369992,
+     "pnl": 75.67273518482511,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 769.895912863486,
+     "pnl": 76.6086642266581,
+     "motivo": "resolucion",
+     "t_abre": 1797752933,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -130424,6 +130662,10 @@
     [
      1797752933,
      5878.01
+    ],
+    [
+     1797756054,
+     5966.43
     ]
    ],
    "muerto": null,
@@ -130663,7 +130905,7 @@
    ]
   },
   "azar32": {
-   "efectivo": 3433.8879292695165,
+   "efectivo": 4957.761315166941,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -130696,28 +130938,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882942": {
-     "lado": "NO",
-     "acciones": 762.979109486863,
-     "entrada": 0.9095,
-     "monto": 693.9295000783019,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.655,
-     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882946": {
-     "lado": "SI",
-     "acciones": 760.8942764105609,
-     "entrada": 0.9095,
-     "monto": 692.0333443954052,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -133633,6 +133853,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882942",
+     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 693.9295000783019,
+     "pnl": 69.04960940856108,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882946",
+     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 692.0333443954052,
+     "pnl": 68.86093201515575,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -134191,6 +134437,10 @@
     [
      1797752933,
      5176.53
+    ],
+    [
+     1797756054,
+     5443.18
     ]
    ],
    "muerto": null,
@@ -134428,7 +134678,7 @@
    ]
   },
   "azar33": {
-   "efectivo": 3236.196837629721,
+   "efectivo": 4680.172681733051,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -134461,28 +134711,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882942": {
-     "lado": "NO",
-     "acciones": 722.9756841023141,
-     "entrada": 0.9095,
-     "monto": 657.5463846910546,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.655,
-     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882946": {
-     "lado": "SI",
-     "acciones": 721.0001600010155,
-     "entrada": 0.9095,
-     "monto": 655.7496455209235,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -137424,6 +137652,32 @@
      "motivo": "resolucion",
      "t_abre": 1797744836,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882942",
+     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 657.5463846910546,
+     "pnl": 65.42929941125942,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882946",
+     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 655.7496455209235,
+     "pnl": 65.25051448009197,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -137982,6 +138236,10 @@
     [
      1797752933,
      4905.12
+    ],
+    [
+     1797756054,
+     5157.79
     ]
    ],
    "muerto": null,
@@ -138221,7 +138479,7 @@
    ]
   },
   "azar34": {
-   "efectivo": 3099.1646405392084,
+   "efectivo": 4509.731816305715,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -138254,28 +138512,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 706.2484964942967,
-     "entrada": 0.9095,
-     "monto": 642.3330075615628,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882946": {
-     "lado": "SI",
-     "acciones": 704.31867927221,
-     "entrada": 0.9095,
-     "monto": 640.577838798075,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -141230,6 +141466,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 642.3330075615628,
+     "pnl": 63.915488932733865,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882946",
+     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 640.577838798075,
+     "pnl": 63.740840474134984,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -141788,6 +142050,10 @@
     [
      1797752933,
      5032.11
+    ],
+    [
+     1797756054,
+     5038.46
     ]
    ],
    "muerto": null,
@@ -145614,6 +145880,10 @@
     [
      1797752933,
      5672.62
+    ],
+    [
+     1797756054,
+     5672.62
     ]
    ],
    "muerto": null,
@@ -145855,7 +146125,7 @@
    ]
   },
   "azar36": {
-   "efectivo": 3796.052920803039,
+   "efectivo": 4499.3242450194175,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -145888,17 +146158,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 703.2713242163784,
-     "entrada": 0.9095,
-     "monto": 639.6252693747962,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
      "categoria": "deportes"
     }
    },
@@ -148840,6 +149099,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 639.6252693747962,
+     "pnl": 63.64605484158221,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -149398,6 +149670,10 @@
     [
      1797752933,
      4950.58
+    ],
+    [
+     1797756054,
+     4953.75
     ]
    ],
    "muerto": null,
@@ -149636,7 +149912,7 @@
    ]
   },
   "azar37": {
-   "efectivo": 5100.472275628435,
+   "efectivo": 6038.331286819563,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -149658,17 +149934,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882946": {
-     "lado": "SI",
-     "acciones": 937.8590111911276,
-     "entrada": 0.9095,
-     "monto": 852.9827706783306,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -152688,6 +152953,19 @@
      "motivo": "resolucion",
      "t_abre": 1797744836,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882946",
+     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 852.9827706783306,
+     "pnl": 84.87624051279704,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -153246,6 +153524,10 @@
     [
      1797752933,
      6601.93
+    ],
+    [
+     1797756054,
+     6606.15
     ]
    ],
    "muerto": null,
@@ -153489,7 +153771,7 @@
    ]
   },
   "azar38": {
-   "efectivo": 3786.9394503450694,
+   "efectivo": 4492.517512951057,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -153522,17 +153804,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 705.5780626059876,
-     "entrada": 0.9095,
-     "monto": 641.7232479401457,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -156435,6 +156706,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 641.7232479401457,
+     "pnl": 63.8548146658419,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -156993,6 +157277,10 @@
     [
      1797752933,
      4899.44
+    ],
+    [
+     1797756054,
+     4970.0
     ]
    ],
    "muerto": null,
@@ -160827,6 +161115,10 @@
     [
      1797752933,
      5350.34
+    ],
+    [
+     1797756054,
+     5350.34
     ]
    ],
    "muerto": null,
@@ -161069,7 +161361,7 @@
    ]
   },
   "azar40": {
-   "efectivo": 3582.395596150079,
+   "efectivo": 5187.402241775936,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -161102,28 +161394,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882946": {
-     "lado": "SI",
-     "acciones": 803.6012391403126,
-     "entrada": 0.9095,
-     "monto": 730.8753269981142,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 801.4054064855443,
-     "entrada": 0.9095,
-     "monto": 728.8782171986026,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -164117,6 +164387,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882946",
+     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 730.8753269981142,
+     "pnl": 72.72591214219835,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 728.8782171986026,
+     "pnl": 72.52718928694173,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -164675,6 +164971,10 @@
     [
      1797752933,
      5649.23
+    ],
+    [
+     1797756054,
+     5732.98
     ]
    ],
    "muerto": null,
@@ -164918,7 +165218,7 @@
    ]
   },
   "azar41": {
-   "efectivo": 4083.8063871562,
+   "efectivo": 5933.28342807687,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -164940,28 +165240,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882946": {
-     "lado": "SI",
-     "acciones": 926.0036685180598,
-     "entrada": 0.9095,
-     "monto": 842.2003365171754,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 923.473372402611,
-     "entrada": 0.9095,
-     "monto": 839.8990322001746,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -168124,6 +168402,32 @@
      "motivo": "resolucion",
      "t_abre": 1797744836,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882946",
+     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 842.2003365171754,
+     "pnl": 83.80333200088444,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 839.8990322001746,
+     "pnl": 83.57434020243636,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -168682,6 +168986,10 @@
     [
      1797752933,
      6509.7
+    ],
+    [
+     1797756054,
+     6606.22
     ]
    ],
    "muerto": null,
@@ -168937,7 +169245,7 @@
    ]
   },
   "azar42": {
-   "efectivo": 4328.750718912658,
+   "efectivo": 5132.726302950894,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -168959,17 +169267,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 803.9755840382358,
-     "entrada": 0.9095,
-     "monto": 731.2157936827754,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -171872,6 +172169,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 731.2157936827754,
+     "pnl": 72.75979035546038,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -172430,6 +172740,10 @@
     [
      1797752933,
      5582.7
+    ],
+    [
+     1797756054,
+     5663.09
     ]
    ],
    "muerto": null,
@@ -172664,7 +172978,7 @@
    ]
   },
   "azar43": {
-   "efectivo": 3655.2020355178265,
+   "efectivo": 5295.827039324177,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -172686,28 +173000,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 815.2708205364626,
-     "entrada": 0.9095,
-     "monto": 741.4888112779126,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 825.354183269888,
-     "entrada": 0.9095,
-     "monto": 750.6596296839632,
-     "t_abre": 1797752933,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -175623,6 +175915,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 741.4888112779126,
+     "pnl": 73.78200925854992,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 750.6596296839632,
+     "pnl": 74.69455358592484,
+     "motivo": "resolucion",
+     "t_abre": 1797752933,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -176181,6 +176499,10 @@
     [
      1797752933,
      5731.15
+    ],
+    [
+     1797756054,
+     5817.35
     ]
    ],
    "muerto": null,
@@ -176417,7 +176739,7 @@
    ]
   },
   "azar44": {
-   "efectivo": 3748.8144579657546,
+   "efectivo": 5432.829833583391,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -176439,28 +176761,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882946": {
-     "lado": "SI",
-     "acciones": 843.1596506256045,
-     "entrada": 0.9095,
-     "monto": 766.8537022439873,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 840.8557249920316,
-     "entrada": 0.9095,
-     "monto": 764.7582818802528,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -179467,6 +179767,32 @@
      "motivo": "resolucion",
      "t_abre": 1797744836,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882946",
+     "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 766.8537022439873,
+     "pnl": 76.30594838161721,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 764.7582818802528,
+     "pnl": 76.09744311177883,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -180025,6 +180351,10 @@
     [
      1797752933,
      5927.32
+    ],
+    [
+     1797756054,
+     6015.2
     ]
    ],
    "muerto": null,
@@ -180268,7 +180598,7 @@
    ]
   },
   "azar45": {
-   "efectivo": 3994.123970866064,
+   "efectivo": 4742.26996662353,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -180290,17 +180620,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 748.1459957574658,
-     "entrada": 0.9095,
-     "monto": 680.4387831414151,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -183190,6 +183509,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 680.4387831414151,
+     "pnl": 67.7072126160507,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -183748,6 +184080,10 @@
     [
      1797752933,
      5195.02
+    ],
+    [
+     1797756054,
+     5269.84
     ]
    ],
    "muerto": null,
@@ -183981,7 +184317,7 @@
    ]
   },
   "azar46": {
-   "efectivo": 4227.751643910444,
+   "efectivo": 5009.016666126119,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -184003,17 +184339,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 781.2650222156758,
-     "entrada": 0.9095,
-     "monto": 710.5605377051571,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -186903,6 +187228,19 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 710.5605377051571,
+     "pnl": 70.70448451051868,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -187461,6 +187799,10 @@
     [
      1797752933,
      5425.0
+    ],
+    [
+     1797756054,
+     5503.12
     ]
    ],
    "muerto": null,
@@ -187694,7 +188036,7 @@
    ]
   },
   "azar47": {
-   "efectivo": 2990.726301107691,
+   "efectivo": 4333.403472822207,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -187727,28 +188069,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882942": {
-     "lado": "NO",
-     "acciones": 672.2570538232619,
-     "entrada": 0.9095,
-     "monto": 611.4177904522567,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.655,
-     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 670.4201178912537,
-     "entrada": 0.9095,
-     "monto": 609.7470972220951,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -190573,6 +190893,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882942",
+     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 611.4177904522567,
+     "pnl": 60.839263371005245,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 609.7470972220951,
+     "pnl": 60.67302066915852,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -191131,6 +191477,10 @@
     [
      1797752933,
      4496.99
+    ],
+    [
+     1797756054,
+     4795.96
     ]
    ],
    "muerto": null,
@@ -191361,7 +191711,7 @@
    ]
   },
   "azar48": {
-   "efectivo": 3440.5901590616427,
+   "efectivo": 4963.788455537034,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -191394,28 +191744,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882942": {
-     "lado": "NO",
-     "acciones": 762.6411029760774,
-     "entrada": 0.9095,
-     "monto": 693.6220831567424,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.655,
-     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882943": {
-     "lado": "SI",
-     "acciones": 760.5571934993139,
-     "entrada": 0.9095,
-     "monto": 691.726767487626,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9955,
-     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
      "categoria": "deportes"
     }
    },
@@ -194448,6 +194776,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797749315
+    },
+    {
+     "mercado_id": "7882942",
+     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 693.6220831567424,
+     "pnl": 69.01901981933497,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882943",
+     "pregunta": "Texas Tech vs. Miami (FL): 2H Moneyline",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 691.726767487626,
+     "pnl": 68.8304260116879,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -195006,6 +195360,10 @@
     [
      1797752933,
      5174.24
+    ],
+    [
+     1797756054,
+     5440.77
     ]
    ],
    "muerto": null,
@@ -195252,7 +195610,7 @@
    ]
   },
   "azar49": {
-   "efectivo": 3607.479347103384,
+   "efectivo": 5251.869698988369,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -195274,28 +195632,6 @@
      "event_id": "1577390",
      "ultimo": 0.991,
      "pregunta": "Oliver McBurnie: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "7882942": {
-     "lado": "NO",
-     "acciones": 823.320032977102,
-     "entrada": 0.9095,
-     "monto": 748.8095699926743,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.655,
-     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
-     "categoria": "deportes"
-    },
-    "7882947": {
-     "lado": "NO",
-     "acciones": 821.0703189078829,
-     "entrada": 0.9095,
-     "monto": 746.7634550467195,
-     "t_abre": 1797749315,
-     "event_id": "1578052",
-     "ultimo": 0.9,
-     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -198289,6 +198625,32 @@
      "motivo": "resolucion",
      "t_abre": 1797741506,
      "t_cierra": 1797744836
+    },
+    {
+     "mercado_id": "7882942",
+     "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 748.8095699926743,
+     "pnl": 74.5104629844277,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
+    },
+    {
+     "mercado_id": "7882947",
+     "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 746.7634550467195,
+     "pnl": 74.30686386116338,
+     "motivo": "resolucion",
+     "t_abre": 1797749315,
+     "t_cierra": 1797756054
     }
    ],
    "curva": [
@@ -198847,6 +199209,10 @@
     [
      1797752933,
      5507.51
+    ],
+    [
+     1797756054,
+     5873.66
     ]
    ],
    "muerto": null,
@@ -200479,182 +200845,6 @@
    "pregunta": "San Francisco Dons vs. Idaho State Bengals (W)",
    "evento": "1509906"
   },
-  "7882854": {
-   "pregunta": "Spread: Texas Tech (-12.5)",
-   "evento": "1578052"
-  },
-  "7882855": {
-   "pregunta": "Spread: Texas Tech (-9.5)",
-   "evento": "1578052"
-  },
-  "7882856": {
-   "pregunta": "Spread: Texas Tech (-8.5)",
-   "evento": "1578052"
-  },
-  "7882857": {
-   "pregunta": "Spread: Texas Tech (-6.5)",
-   "evento": "1578052"
-  },
-  "7882858": {
-   "pregunta": "Spread: Texas Tech (-5.5)",
-   "evento": "1578052"
-  },
-  "7882860": {
-   "pregunta": "Spread: Texas Tech (-2.5)",
-   "evento": "1578052"
-  },
-  "7882865": {
-   "pregunta": "Spread: Texas Tech (-0.5)",
-   "evento": "1578052"
-  },
-  "7882866": {
-   "pregunta": "Spread: Miami (FL) (-0.5)",
-   "evento": "1578052"
-  },
-  "7882867": {
-   "pregunta": "Spread: Miami (FL) (-1.5)",
-   "evento": "1578052"
-  },
-  "7882868": {
-   "pregunta": "Spread: Miami (FL) (-2.5)",
-   "evento": "1578052"
-  },
-  "7882869": {
-   "pregunta": "Spread: Miami (FL) (-3.5)",
-   "evento": "1578052"
-  },
-  "7882880": {
-   "pregunta": "Spread: Miami (FL) (-4.5)",
-   "evento": "1578052"
-  },
-  "7882896": {
-   "pregunta": "Spread: Miami (FL) (-5.5)",
-   "evento": "1578052"
-  },
-  "7882904": {
-   "pregunta": "Spread: Miami (FL) (-6.5)",
-   "evento": "1578052"
-  },
-  "7882905": {
-   "pregunta": "Spread: Miami (FL) (-7.5)",
-   "evento": "1578052"
-  },
-  "7882906": {
-   "pregunta": "Spread: Miami (FL) (-8.5)",
-   "evento": "1578052"
-  },
-  "7882907": {
-   "pregunta": "Spread: Miami (FL) (-9.5)",
-   "evento": "1578052"
-  },
-  "7882908": {
-   "pregunta": "Spread: Miami (FL) (-10.5)",
-   "evento": "1578052"
-  },
-  "7882909": {
-   "pregunta": "Spread: Miami (FL) (-11.5)",
-   "evento": "1578052"
-  },
-  "7882910": {
-   "pregunta": "Spread: Miami (FL) (-12.5)",
-   "evento": "1578052"
-  },
-  "7882911": {
-   "pregunta": "Spread: Miami (FL) (-13.5)",
-   "evento": "1578052"
-  },
-  "7882912": {
-   "pregunta": "Spread: Miami (FL) (-14.5)",
-   "evento": "1578052"
-  },
-  "7882913": {
-   "pregunta": "Spread: Miami (FL) (-15.5)",
-   "evento": "1578052"
-  },
-  "7882914": {
-   "pregunta": "Spread: Miami (FL) (-16.5)",
-   "evento": "1578052"
-  },
-  "7882915": {
-   "pregunta": "Spread: Miami (FL) (-18.5)",
-   "evento": "1578052"
-  },
-  "7882916": {
-   "pregunta": "Spread: Miami (FL) (-21.5)",
-   "evento": "1578052"
-  },
-  "7882917": {
-   "pregunta": "Spread: Miami (FL) (-22.5)",
-   "evento": "1578052"
-  },
-  "7882918": {
-   "pregunta": "Spread: Miami (FL) (-24.5)",
-   "evento": "1578052"
-  },
-  "7882919": {
-   "pregunta": "Spread: Miami (FL) (-25.5)",
-   "evento": "1578052"
-  },
-  "7882920": {
-   "pregunta": "Spread: Miami (FL) (-28.5)",
-   "evento": "1578052"
-  },
-  "7882926": {
-   "pregunta": "Texas Tech vs. Miami (FL): O/U 52.5",
-   "evento": "1578052"
-  },
-  "7882927": {
-   "pregunta": "Texas Tech vs. Miami (FL): O/U 54.5",
-   "evento": "1578052"
-  },
-  "7882928": {
-   "pregunta": "Texas Tech vs. Miami (FL): O/U 56.5",
-   "evento": "1578052"
-  },
-  "7882929": {
-   "pregunta": "Texas Tech vs. Miami (FL): O/U 58.5",
-   "evento": "1578052"
-  },
-  "7882930": {
-   "pregunta": "Texas Tech vs. Miami (FL): O/U 60.5",
-   "evento": "1578052"
-  },
-  "7882931": {
-   "pregunta": "Texas Tech vs. Miami (FL): O/U 62.5",
-   "evento": "1578052"
-  },
-  "7882932": {
-   "pregunta": "Texas Tech vs. Miami (FL): O/U 64.5",
-   "evento": "1578052"
-  },
-  "7882933": {
-   "pregunta": "Texas Tech vs. Miami (FL): O/U 66.5",
-   "evento": "1578052"
-  },
-  "7882934": {
-   "pregunta": "Texas Tech vs. Miami (FL): O/U 68.5",
-   "evento": "1578052"
-  },
-  "7882935": {
-   "pregunta": "Texas Tech vs. Miami (FL): O/U 70.5",
-   "evento": "1578052"
-  },
-  "7882936": {
-   "pregunta": "Texas Tech vs. Miami (FL): O/U 72.5",
-   "evento": "1578052"
-  },
-  "7882937": {
-   "pregunta": "Texas Tech vs. Miami (FL): O/U 74.5",
-   "evento": "1578052"
-  },
-  "7882938": {
-   "pregunta": "Texas Tech vs. Miami (FL): O/U 76.5",
-   "evento": "1578052"
-  },
-  "7882939": {
-   "pregunta": "Texas Tech vs. Miami (FL): O/U 78.5",
-   "evento": "1578052"
-  },
   "7882942": {
    "pregunta": "Texas Tech vs. Miami (FL): 1H Moneyline",
    "evento": "1578052"
@@ -200667,10 +200857,6 @@
    "pregunta": "Texas Tech vs. Miami (FL): 1Q Moneyline",
    "evento": "1578052"
   },
-  "7882945": {
-   "pregunta": "Texas Tech vs. Miami (FL): 2Q Moneyline",
-   "evento": "1578052"
-  },
   "7882946": {
    "pregunta": "Texas Tech vs. Miami (FL): 3Q Moneyline",
    "evento": "1578052"
@@ -200679,13 +200865,25 @@
    "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline",
    "evento": "1578052"
   },
-  "7596991": {
-   "pregunta": "Notre Dame Fighting Irish vs. USC Trojans (W)",
-   "evento": "1509911"
-  },
   "7926514": {
    "pregunta": "M15 Antalya: Aleksandr Chistiakov vs Jian Huang",
    "evento": "1587458"
+  },
+  "7926847": {
+   "pregunta": "W15 Antalya: Amalia Ignatenko vs Lucia Scheberova",
+   "evento": "1587557"
+  },
+  "7926522": {
+   "pregunta": "M15 Antalya: Matteo Mura vs Cagan Celik",
+   "evento": "1587465"
+  },
+  "7926520": {
+   "pregunta": "M15 Antalya: Yaroslav Mironchenko vs Luca Ugel",
+   "evento": "1587463"
+  },
+  "7926518": {
+   "pregunta": "M15 Antalya: Filip Czyrek vs Eneko Rios Perez",
+   "evento": "1587461"
   }
  },
  "senales": [
@@ -203594,10 +203792,33 @@
    "pregunta": "Texas Tech vs. Miami (FL): 4Q Moneyline"
   }
  ],
- "cementerio": [],
+ "cementerio": [
+  {
+   "id": "caza-g0-cac5b6",
+   "familia": "cazador_final",
+   "generacion": 0,
+   "causa": "último 25 % de su generación",
+   "valor_final": 428.39,
+   "padres": [],
+   "params": {
+    "tam_pct": 0.1085,
+    "max_abiertas": 10,
+    "tomar_ganancia": 0.6079,
+    "cortar_perdida": 0.5565,
+    "horas_max": 942.4832,
+    "memoria": 0.2514,
+    "freno_racha": 0.5532,
+    "p_min": 0.9631,
+    "p_max": 0.987,
+    "min_horas_desde_fin": 0.2291,
+    "horas_max_desde_fin": 21.3501
+   },
+   "fase": "en vivo"
+  }
+ ],
  "graduacion": {
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2026-12-20T07:48:53.096273+00:00"
+ "actualizado": "2026-12-20T08:40:54.800685+00:00"
 }
