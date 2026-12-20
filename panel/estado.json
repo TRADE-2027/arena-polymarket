@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T12:59:38+00:00",
+ "actualizado": "2026-12-20T18:57:00+00:00",
  "fase": "en_vivo",
  "inicio_vivo": "2026-12-13T05:08",
  "aviso_sesgos": [
@@ -161,6 +161,10 @@
     [
      1797771578,
      503.9
+    ],
+    [
+     1797793020,
+     503.9
     ]
    ],
    "suerte": {
@@ -190,6 +194,370 @@
      "motivo": "resolucion",
      "abre": "2026-12-17 01:11",
      "cierra": "2026-12-17 07:12"
+    }
+   ]
+  },
+  {
+   "id": "impu-g0-ce9ff5",
+   "familia": "impulso",
+   "params": {
+    "tam_pct": 0.0256,
+    "max_abiertas": 9,
+    "tomar_ganancia": 0.231,
+    "cortar_perdida": 0.834,
+    "horas_max": 168.6548,
+    "horas": 25.3498,
+    "salto": 0.1369
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": "variedad: mejor de impulso en el historial (397 USD)",
+   "valor": 502.31,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797139235,
+     499.12
+    ],
+    [
+     1797143505,
+     500.19
+    ],
+    [
+     1797149570,
+     500.22
+    ],
+    [
+     1797169174,
+     504.7
+    ],
+    [
+     1797189991,
+     486.84
+    ],
+    [
+     1797213415,
+     490.26
+    ],
+    [
+     1797237544,
+     496.03
+    ],
+    [
+     1797257111,
+     494.82
+    ],
+    [
+     1797277102,
+     509.48
+    ],
+    [
+     1797299682,
+     511.33
+    ],
+    [
+     1797322235,
+     520.73
+    ],
+    [
+     1797342879,
+     513.41
+    ],
+    [
+     1797363555,
+     506.88
+    ],
+    [
+     1797384315,
+     563.14
+    ],
+    [
+     1797405046,
+     562.67
+    ],
+    [
+     1797426524,
+     569.64
+    ],
+    [
+     1797447340,
+     556.47
+    ],
+    [
+     1797469907,
+     559.76
+    ],
+    [
+     1797491530,
+     550.82
+    ],
+    [
+     1797512613,
+     549.33
+    ],
+    [
+     1797533783,
+     553.91
+    ],
+    [
+     1797556178,
+     568.84
+    ],
+    [
+     1797578166,
+     565.45
+    ],
+    [
+     1797599089,
+     557.01
+    ],
+    [
+     1797620285,
+     548.21
+    ],
+    [
+     1797642598,
+     551.41
+    ],
+    [
+     1797663562,
+     527.47
+    ],
+    [
+     1797685006,
+     507.57
+    ],
+    [
+     1797706278,
+     502.16
+    ],
+    [
+     1797728815,
+     503.84
+    ],
+    [
+     1797750119,
+     488.53
+    ],
+    [
+     1797771578,
+     498.2
+    ],
+    [
+     1797793020,
+     502.31
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.98,
+    "color": "verde",
+    "n_cerradas": 53,
+    "pnl": 2.31,
+    "pnl_sin_top3": -34.5,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 98,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 62,
+   "abiertas": [
+    {
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.959,
+     "monto": 13.05,
+     "abre": "2026-12-14 19:38"
+    },
+    {
+     "mercado": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+     "lado": "NO",
+     "entrada": 0.955,
+     "monto": 14.45,
+     "abre": "2026-12-16 01:25"
+    },
+    {
+     "mercado": "Will \"Avengers: Doomsday\" score at least 65 on the Rotten Tomatoes Tomatometer?",
+     "lado": "NO",
+     "entrada": 0.99,
+     "monto": 14.44,
+     "abre": "2026-12-16 01:25"
+    },
+    {
+     "mercado": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+     "lado": "SI",
+     "entrada": 0.681,
+     "monto": 14.34,
+     "abre": "2026-12-17 01:11"
+    },
+    {
+     "mercado": "Will Spider-Man die in Avengers: Doomsday?",
+     "lado": "SI",
+     "entrada": 0.445,
+     "monto": 14.07,
+     "abre": "2026-12-18 18:58"
+    },
+    {
+     "mercado": "Will Ethereum reach $1,600 December 14-20?",
+     "lado": "NO",
+     "entrada": 0.967,
+     "monto": 14.04,
+     "abre": "2026-12-18 18:58"
+    },
+    {
+     "mercado": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+     "lado": "SI",
+     "entrada": 0.884,
+     "monto": 13.51,
+     "abre": "2026-12-19 06:59"
+    },
+    {
+     "mercado": "Valorant: Gentle Mates vs Eintracht Frankfurt (BO5) - Project Blender Phase 3 Playoffs",
+     "lado": "SI",
+     "entrada": 0.705,
+     "monto": 12.87,
+     "abre": "2026-12-20 18:57"
+    },
+    {
+     "mercado": "Dota 2: Zero Tenacity vs 4Pirates - Game 2 Winner",
+     "lado": "NO",
+     "entrada": 0.99,
+     "monto": 12.86,
+     "abre": "2026-12-20 18:57"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "US x Iran effective ceasefire continues through December 15, 2026?",
+     "lado": "SI",
+     "entrada": 0.93,
+     "salida": 1.0,
+     "monto": 12.57,
+     "pnl": 0.95,
+     "motivo": "resolucion",
+     "abre": "2026-12-14 01:56",
+     "cierra": "2026-12-19 01:09"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Magic vs. Nets",
+     "lado": "NO",
+     "entrada": 0.625,
+     "salida": 0.0,
+     "monto": 14.13,
+     "pnl": -14.13,
+     "motivo": "resolucion",
+     "abre": "2026-12-19 01:09",
+     "cierra": "2026-12-19 06:59"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 300m and 340m?",
+     "lado": "SI",
+     "entrada": 0.1875,
+     "salida": 0.01,
+     "monto": 14.52,
+     "pnl": -13.74,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-18 07:16",
+     "cierra": "2026-12-19 12:56"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $46,000 on December 19?",
+     "lado": "NO",
+     "entrada": 0.855,
+     "salida": 0.075,
+     "monto": 14.05,
+     "pnl": -12.82,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-18 18:58",
+     "cierra": "2026-12-19 12:56"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be between $44,000 and $46,000 on December 19?",
+     "lado": "NO",
+     "entrada": 0.95,
+     "salida": 1.0,
+     "monto": 13.01,
+     "pnl": 0.68,
+     "motivo": "resolucion",
+     "abre": "2026-12-19 12:56",
+     "cierra": "2026-12-19 18:51"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will the price of Ethereum be above $1,500 on December 19?",
+     "lado": "SI",
+     "entrada": 0.9775,
+     "salida": 1.0,
+     "monto": 13.0,
+     "pnl": 0.3,
+     "motivo": "resolucion",
+     "abre": "2026-12-19 12:56",
+     "cierra": "2026-12-19 18:51"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Lakers vs. Nuggets",
+     "lado": "NO",
+     "entrada": 0.675,
+     "salida": 0.0,
+     "monto": 12.87,
+     "pnl": -12.87,
+     "motivo": "resolucion",
+     "abre": "2026-12-19 18:51",
+     "cierra": "2026-12-20 07:01"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Counter-Strike: Kazakhstan vs Lithuania (BO3) - IESF World Championship Playoffs",
+     "lado": "NO",
+     "entrada": 0.655,
+     "salida": 1.0,
+     "monto": 12.52,
+     "pnl": 6.59,
+     "motivo": "resolucion",
+     "abre": "2026-12-20 07:01",
+     "cierra": "2026-12-20 12:59"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will the price of Ethereum be above $1,500 on December 20?",
+     "lado": "SI",
+     "entrada": 0.9335,
+     "salida": 1.0,
+     "monto": 12.86,
+     "pnl": 0.92,
+     "motivo": "resolucion",
+     "abre": "2026-12-19 18:51",
+     "cierra": "2026-12-20 18:57"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $48,000 on December 20?",
+     "lado": "NO",
+     "entrada": 0.968,
+     "salida": 1.0,
+     "monto": 12.76,
+     "pnl": 0.42,
+     "motivo": "resolucion",
+     "abre": "2026-12-20 12:59",
+     "cierra": "2026-12-20 18:57"
     }
    ]
   },
@@ -339,6 +707,10 @@
     ],
     [
      1797771578,
+     500.78
+    ],
+    [
+     1797793020,
      500.78
     ]
    ],
@@ -490,6 +862,10 @@
     [
      1797771578,
      500.0
+    ],
+    [
+     1797793020,
+     500.0
     ]
    ],
    "suerte": {
@@ -541,6 +917,10 @@
    "curva": [
     [
      1797771578,
+     500.0
+    ],
+    [
+     1797793020,
      500.0
     ]
    ],
@@ -594,6 +974,10 @@
     [
      1797771578,
      500.0
+    ],
+    [
+     1797793020,
+     500.0
     ]
    ],
    "suerte": {
@@ -638,6 +1022,10 @@
    "curva": [
     [
      1797771578,
+     500.0
+    ],
+    [
+     1797793020,
      500.0
     ]
    ],
@@ -691,6 +1079,10 @@
     [
      1797771578,
      500.0
+    ],
+    [
+     1797793020,
+     500.0
     ]
    ],
    "suerte": {
@@ -736,6 +1128,10 @@
     [
      1797771578,
      500.0
+    ],
+    [
+     1797793020,
+     500.0
     ]
    ],
    "suerte": {
@@ -774,28 +1170,32 @@
    "generacion": 6,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 498.74,
+   "valor": 499.77,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
     [
      1797771578,
      498.74
+    ],
+    [
+     1797793020,
+     499.77
     ]
    ],
    "suerte": {
-    "percentil": 0.96,
+    "percentil": 0.98,
     "color": "gris",
-    "n_cerradas": 0,
-    "pnl": -1.26,
+    "n_cerradas": 2,
+    "pnl": -0.23,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 96,
+    "le_gano_a": 98,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 5,
+   "n_entradas": 7,
    "abiertas": [
     {
      "mercado": "Exact Score: Any Other Score?",
@@ -819,21 +1219,48 @@
      "abre": "2026-12-20 12:59"
     },
     {
-     "mercado": "SC Freiburg vs. VfB Stuttgart: O/U 0.5",
-     "lado": "SI",
-     "entrada": 0.971,
-     "monto": 11.58,
-     "abre": "2026-12-20 12:59"
+     "mercado": "Will RC Deportivo A Coruña win on 2026-12-20?",
+     "lado": "NO",
+     "entrada": 0.965,
+     "monto": 11.61,
+     "abre": "2026-12-20 18:57"
     },
     {
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.9,
+     "monto": 11.6,
+     "abre": "2026-12-20 18:57"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "cier-g6-45c34d",
+     "fase": "en vivo",
+     "mercado": "SC Freiburg vs. VfB Stuttgart: O/U 0.5",
+     "lado": "SI",
+     "entrada": 0.9705,
+     "salida": 1.0,
+     "monto": 11.58,
+     "pnl": 0.35,
+     "motivo": "resolucion",
+     "abre": "2026-12-20 12:59",
+     "cierra": "2026-12-20 18:57"
+    },
+    {
+     "bot": "cier-g6-45c34d",
+     "fase": "en vivo",
      "mercado": "Will Manchester United FC win on 2026-12-20?",
      "lado": "NO",
      "entrada": 0.885,
+     "salida": 1.0,
      "monto": 11.58,
-     "abre": "2026-12-20 12:59"
+     "pnl": 1.5,
+     "motivo": "resolucion",
+     "abre": "2026-12-20 12:59",
+     "cierra": "2026-12-20 18:57"
     }
-   ],
-   "ultimas_cerradas": []
+   ]
   },
   {
    "id": "cier-g6-c003ec",
@@ -855,28 +1282,32 @@
    "generacion": 6,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 498.71,
+   "valor": 499.39,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
     [
      1797771578,
      498.71
+    ],
+    [
+     1797793020,
+     499.39
     ]
    ],
    "suerte": {
-    "percentil": 0.96,
+    "percentil": 0.97,
     "color": "gris",
-    "n_cerradas": 0,
-    "pnl": -1.29,
+    "n_cerradas": 2,
+    "pnl": -0.61,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 96,
+    "le_gano_a": 97,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 6,
+   "n_entradas": 8,
    "abiertas": [
     {
      "mercado": "Exact Score: Any Other Score?",
@@ -900,386 +1331,53 @@
      "abre": "2026-12-20 12:59"
     },
     {
-     "mercado": "SC Freiburg vs. VfB Stuttgart: O/U 0.5",
-     "lado": "SI",
-     "entrada": 0.971,
-     "monto": 9.99,
-     "abre": "2026-12-20 12:59"
-    },
-    {
-     "mercado": "Will Manchester United FC win on 2026-12-20?",
-     "lado": "NO",
-     "entrada": 0.885,
-     "monto": 9.98,
-     "abre": "2026-12-20 12:59"
-    },
-    {
      "mercado": "Exact Score: Any Other Score?",
      "lado": "NO",
      "entrada": 0.975,
      "monto": 9.98,
      "abre": "2026-12-20 12:59"
-    }
-   ],
-   "ultimas_cerradas": []
-  },
-  {
-   "id": "impu-g0-ce9ff5",
-   "familia": "impulso",
-   "params": {
-    "tam_pct": 0.0256,
-    "max_abiertas": 9,
-    "tomar_ganancia": 0.231,
-    "cortar_perdida": 0.834,
-    "horas_max": 168.6548,
-    "horas": 25.3498,
-    "salto": 0.1369
-   },
-   "padres": [],
-   "generacion": 0,
-   "nacido": "",
-   "etiqueta": "variedad: mejor de impulso en el historial (397 USD)",
-   "valor": 498.2,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797139235,
-     499.12
-    ],
-    [
-     1797143505,
-     500.19
-    ],
-    [
-     1797149570,
-     500.22
-    ],
-    [
-     1797169174,
-     504.7
-    ],
-    [
-     1797189991,
-     486.84
-    ],
-    [
-     1797213415,
-     490.26
-    ],
-    [
-     1797237544,
-     496.03
-    ],
-    [
-     1797257111,
-     494.82
-    ],
-    [
-     1797277102,
-     509.48
-    ],
-    [
-     1797299682,
-     511.33
-    ],
-    [
-     1797322235,
-     520.73
-    ],
-    [
-     1797342879,
-     513.41
-    ],
-    [
-     1797363555,
-     506.88
-    ],
-    [
-     1797384315,
-     563.14
-    ],
-    [
-     1797405046,
-     562.67
-    ],
-    [
-     1797426524,
-     569.64
-    ],
-    [
-     1797447340,
-     556.47
-    ],
-    [
-     1797469907,
-     559.76
-    ],
-    [
-     1797491530,
-     550.82
-    ],
-    [
-     1797512613,
-     549.33
-    ],
-    [
-     1797533783,
-     553.91
-    ],
-    [
-     1797556178,
-     568.84
-    ],
-    [
-     1797578166,
-     565.45
-    ],
-    [
-     1797599089,
-     557.01
-    ],
-    [
-     1797620285,
-     548.21
-    ],
-    [
-     1797642598,
-     551.41
-    ],
-    [
-     1797663562,
-     527.47
-    ],
-    [
-     1797685006,
-     507.57
-    ],
-    [
-     1797706278,
-     502.16
-    ],
-    [
-     1797728815,
-     503.84
-    ],
-    [
-     1797750119,
-     488.53
-    ],
-    [
-     1797771578,
-     498.2
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.96,
-    "color": "verde",
-    "n_cerradas": 51,
-    "pnl": -1.8,
-    "pnl_sin_top3": -35.83,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 96,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 60,
-   "abiertas": [
+    },
+    {
+     "mercado": "Will RC Deportivo A Coruña win on 2026-12-20?",
+     "lado": "NO",
+     "entrada": 0.965,
+     "monto": 10.0,
+     "abre": "2026-12-20 18:57"
+    },
     {
      "mercado": "Exact Score: Any Other Score?",
      "lado": "NO",
-     "entrada": 0.959,
-     "monto": 13.05,
-     "abre": "2026-12-14 19:38"
-    },
-    {
-     "mercado": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-     "lado": "NO",
-     "entrada": 0.955,
-     "monto": 14.45,
-     "abre": "2026-12-16 01:25"
-    },
-    {
-     "mercado": "Will \"Avengers: Doomsday\" score at least 65 on the Rotten Tomatoes Tomatometer?",
-     "lado": "NO",
-     "entrada": 0.99,
-     "monto": 14.44,
-     "abre": "2026-12-16 01:25"
-    },
-    {
-     "mercado": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-     "lado": "SI",
-     "entrada": 0.681,
-     "monto": 14.34,
-     "abre": "2026-12-17 01:11"
-    },
-    {
-     "mercado": "Will Spider-Man die in Avengers: Doomsday?",
-     "lado": "SI",
-     "entrada": 0.445,
-     "monto": 14.07,
-     "abre": "2026-12-18 18:58"
-    },
-    {
-     "mercado": "Will Ethereum reach $1,600 December 14-20?",
-     "lado": "NO",
-     "entrada": 0.967,
-     "monto": 14.04,
-     "abre": "2026-12-18 18:58"
-    },
-    {
-     "mercado": "Will there be at least 10000 measles cases in the U.S. in 2026?",
-     "lado": "SI",
-     "entrada": 0.884,
-     "monto": 13.51,
-     "abre": "2026-12-19 06:59"
-    },
-    {
-     "mercado": "Will the price of Ethereum be above $1,500 on December 20?",
-     "lado": "SI",
-     "entrada": 0.933,
-     "monto": 12.86,
-     "abre": "2026-12-19 18:51"
-    },
-    {
-     "mercado": "Will the price of Bitcoin be above $48,000 on December 20?",
-     "lado": "NO",
-     "entrada": 0.968,
-     "monto": 12.76,
-     "abre": "2026-12-20 12:59"
+     "entrada": 0.9,
+     "monto": 9.99,
+     "abre": "2026-12-20 18:57"
     }
    ],
    "ultimas_cerradas": [
     {
-     "bot": "impu-g0-ce9ff5",
+     "bot": "cier-g6-c003ec",
      "fase": "en vivo",
-     "mercado": "Will the price of Ethereum be above $1,400 on December 18?",
+     "mercado": "SC Freiburg vs. VfB Stuttgart: O/U 0.5",
      "lado": "SI",
-     "entrada": 0.9715,
+     "entrada": 0.9705,
      "salida": 1.0,
-     "monto": 14.57,
-     "pnl": 0.43,
-     "motivo": "resolucion",
-     "abre": "2026-12-18 01:09",
-     "cierra": "2026-12-18 18:58"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
-     "lado": "SI",
-     "entrada": 0.425,
-     "salida": 0.665,
-     "monto": 14.61,
-     "pnl": 8.25,
-     "motivo": "tomar_ganancia",
-     "abre": "2026-12-16 13:08",
-     "cierra": "2026-12-18 18:58"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "US x Iran effective ceasefire continues through December 15, 2026?",
-     "lado": "SI",
-     "entrada": 0.93,
-     "salida": 1.0,
-     "monto": 12.57,
-     "pnl": 0.95,
-     "motivo": "resolucion",
-     "abre": "2026-12-14 01:56",
-     "cierra": "2026-12-19 01:09"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Magic vs. Nets",
-     "lado": "NO",
-     "entrada": 0.625,
-     "salida": 0.0,
-     "monto": 14.13,
-     "pnl": -14.13,
-     "motivo": "resolucion",
-     "abre": "2026-12-19 01:09",
-     "cierra": "2026-12-19 06:59"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 300m and 340m?",
-     "lado": "SI",
-     "entrada": 0.1875,
-     "salida": 0.01,
-     "monto": 14.52,
-     "pnl": -13.74,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-18 07:16",
-     "cierra": "2026-12-19 12:56"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will the price of Bitcoin be above $46,000 on December 19?",
-     "lado": "NO",
-     "entrada": 0.855,
-     "salida": 0.075,
-     "monto": 14.05,
-     "pnl": -12.82,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-18 18:58",
-     "cierra": "2026-12-19 12:56"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will the price of Bitcoin be between $44,000 and $46,000 on December 19?",
-     "lado": "NO",
-     "entrada": 0.95,
-     "salida": 1.0,
-     "monto": 13.01,
-     "pnl": 0.68,
-     "motivo": "resolucion",
-     "abre": "2026-12-19 12:56",
-     "cierra": "2026-12-19 18:51"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will the price of Ethereum be above $1,500 on December 19?",
-     "lado": "SI",
-     "entrada": 0.9775,
-     "salida": 1.0,
-     "monto": 13.0,
+     "monto": 9.99,
      "pnl": 0.3,
      "motivo": "resolucion",
-     "abre": "2026-12-19 12:56",
-     "cierra": "2026-12-19 18:51"
+     "abre": "2026-12-20 12:59",
+     "cierra": "2026-12-20 18:57"
     },
     {
-     "bot": "impu-g0-ce9ff5",
+     "bot": "cier-g6-c003ec",
      "fase": "en vivo",
-     "mercado": "Lakers vs. Nuggets",
+     "mercado": "Will Manchester United FC win on 2026-12-20?",
      "lado": "NO",
-     "entrada": 0.675,
-     "salida": 0.0,
-     "monto": 12.87,
-     "pnl": -12.87,
-     "motivo": "resolucion",
-     "abre": "2026-12-19 18:51",
-     "cierra": "2026-12-20 07:01"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Counter-Strike: Kazakhstan vs Lithuania (BO3) - IESF World Championship Playoffs",
-     "lado": "NO",
-     "entrada": 0.655,
+     "entrada": 0.885,
      "salida": 1.0,
-     "monto": 12.52,
-     "pnl": 6.59,
+     "monto": 9.98,
+     "pnl": 1.3,
      "motivo": "resolucion",
-     "abre": "2026-12-20 07:01",
-     "cierra": "2026-12-20 12:59"
+     "abre": "2026-12-20 12:59",
+     "cierra": "2026-12-20 18:57"
     }
    ]
   },
@@ -1301,7 +1399,7 @@
    "generacion": 5,
    "nacido": "2026-05-31 15:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 495.61,
+   "valor": 495.58,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -1440,13 +1538,17 @@
     [
      1797771578,
      495.61
+    ],
+    [
+     1797793020,
+     495.58
     ]
    ],
    "suerte": {
     "percentil": 0.96,
     "color": "gris",
     "n_cerradas": 15,
-    "pnl": -4.39,
+    "pnl": -4.42,
     "pnl_sin_top3": -10.45,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 96,
@@ -1643,7 +1745,7 @@
    "generacion": 1,
    "nacido": "",
    "etiqueta": "variedad: mejor de favorito en el historial (384 USD)",
-   "valor": 482.67,
+   "valor": 484.98,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -1774,50 +1876,26 @@
     [
      1797771578,
      482.67
+    ],
+    [
+     1797793020,
+     484.98
     ]
    ],
    "suerte": {
-    "percentil": 0.95,
-    "color": "amarillo",
-    "n_cerradas": 112,
-    "pnl": -17.33,
-    "pnl_sin_top3": -20.81,
+    "percentil": 0.96,
+    "color": "verde",
+    "n_cerradas": 118,
+    "pnl": -15.02,
+    "pnl_sin_top3": -18.04,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 95,
+    "le_gano_a": 96,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 124,
+   "n_entradas": 128,
    "abiertas": [
-    {
-     "mercado": "US x Iran effective ceasefire continues through December 22, 2026?",
-     "lado": "SI",
-     "entrada": 0.88,
-     "monto": 11.96,
-     "abre": "2026-12-20 01:06"
-    },
-    {
-     "mercado": "Will Bitcoin dip to $44,000 December 14-20?",
-     "lado": "NO",
-     "entrada": 0.9,
-     "monto": 11.95,
-     "abre": "2026-12-20 01:06"
-    },
-    {
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.885,
-     "monto": 11.94,
-     "abre": "2026-12-20 01:06"
-    },
-    {
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.88,
-     "monto": 11.94,
-     "abre": "2026-12-20 01:06"
-    },
     {
      "mercado": "Will Elon Musk post 300-319 tweets from December 15 to December 22, 2026?",
      "lado": "NO",
@@ -1828,13 +1906,6 @@
     {
      "mercado": "Exact Score: Any Other Score?",
      "lado": "NO",
-     "entrada": 0.885,
-     "monto": 12.02,
-     "abre": "2026-12-20 07:01"
-    },
-    {
-     "mercado": "Will the price of Bitcoin be above $46,000 on December 20?",
-     "lado": "SI",
      "entrada": 0.885,
      "monto": 12.02,
      "abre": "2026-12-20 07:01"
@@ -1868,92 +1939,35 @@
      "abre": "2026-12-20 12:59"
     },
     {
-     "mercado": "Will the price of Ethereum be above $1,600 on December 20?",
+     "mercado": "Exact Score: Any Other Score?",
      "lado": "NO",
-     "entrada": 0.958,
-     "monto": 11.98,
-     "abre": "2026-12-20 12:59"
+     "entrada": 0.885,
+     "monto": 12.05,
+     "abre": "2026-12-20 18:57"
+    },
+    {
+     "mercado": "US x Iran effective ceasefire continues through December 25, 2026?",
+     "lado": "SI",
+     "entrada": 0.895,
+     "monto": 12.05,
+     "abre": "2026-12-20 18:57"
+    },
+    {
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.943,
+     "monto": 12.04,
+     "abre": "2026-12-20 18:57"
+    },
+    {
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.895,
+     "monto": 12.03,
+     "abre": "2026-12-20 18:57"
     }
    ],
    "ultimas_cerradas": [
-    {
-     "bot": "favo-g1-c4c2e2",
-     "fase": "en vivo",
-     "mercado": "Will the price of Bitcoin be above $44,000 on December 19?",
-     "lado": "SI",
-     "entrada": 0.955,
-     "salida": 1.0,
-     "monto": 12.29,
-     "pnl": 0.58,
-     "motivo": "resolucion",
-     "abre": "2026-12-19 01:09",
-     "cierra": "2026-12-19 18:51"
-    },
-    {
-     "bot": "favo-g1-c4c2e2",
-     "fase": "en vivo",
-     "mercado": "Russia x Ukraine ceasefire by December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.938,
-     "salida": 0.9225,
-     "monto": 12.3,
-     "pnl": -0.2,
-     "motivo": "horas_max",
-     "abre": "2026-12-19 01:09",
-     "cierra": "2026-12-19 18:51"
-    },
-    {
-     "bot": "favo-g1-c4c2e2",
-     "fase": "en vivo",
-     "mercado": "Will FC Barcelona win on 2026-12-19?",
-     "lado": "SI",
-     "entrada": 0.885,
-     "salida": 1.0,
-     "monto": 12.12,
-     "pnl": 1.58,
-     "motivo": "resolucion",
-     "abre": "2026-12-19 06:59",
-     "cierra": "2026-12-20 01:06"
-    },
-    {
-     "bot": "favo-g1-c4c2e2",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 140-164 tweets from December 17 to December 19, 2026?",
-     "lado": "NO",
-     "entrada": 0.9125,
-     "salida": 1.0,
-     "monto": 12.1,
-     "pnl": 1.16,
-     "motivo": "resolucion",
-     "abre": "2026-12-19 06:59",
-     "cierra": "2026-12-20 01:06"
-    },
-    {
-     "bot": "favo-g1-c4c2e2",
-     "fase": "en vivo",
-     "mercado": "Will there be at least 10000 measles cases in the U.S. in 2026?",
-     "lado": "SI",
-     "entrada": 0.8835,
-     "salida": 0.859,
-     "monto": 12.13,
-     "pnl": -0.34,
-     "motivo": "horas_max",
-     "abre": "2026-12-19 06:59",
-     "cierra": "2026-12-20 01:06"
-    },
-    {
-     "bot": "favo-g1-c4c2e2",
-     "fase": "en vivo",
-     "mercado": "Will the price of Ethereum be above $1,500 on December 20?",
-     "lado": "SI",
-     "entrada": 0.922,
-     "salida": 0.823,
-     "monto": 11.9,
-     "pnl": -1.28,
-     "motivo": "horas_max",
-     "abre": "2026-12-19 12:56",
-     "cierra": "2026-12-20 01:06"
-    },
     {
      "bot": "favo-g1-c4c2e2",
      "fase": "en vivo",
@@ -2005,6 +2019,84 @@
      "motivo": "horas_max",
      "abre": "2026-12-19 18:51",
      "cierra": "2026-12-20 07:01"
+    },
+    {
+     "bot": "favo-g1-c4c2e2",
+     "fase": "en vivo",
+     "mercado": "Will the price of Ethereum be above $1,600 on December 20?",
+     "lado": "NO",
+     "entrada": 0.958,
+     "salida": 1.0,
+     "monto": 11.98,
+     "pnl": 0.53,
+     "motivo": "resolucion",
+     "abre": "2026-12-20 12:59",
+     "cierra": "2026-12-20 18:57"
+    },
+    {
+     "bot": "favo-g1-c4c2e2",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $46,000 on December 20?",
+     "lado": "SI",
+     "entrada": 0.885,
+     "salida": 1.0,
+     "monto": 12.02,
+     "pnl": 1.56,
+     "motivo": "resolucion",
+     "abre": "2026-12-20 07:01",
+     "cierra": "2026-12-20 18:57"
+    },
+    {
+     "bot": "favo-g1-c4c2e2",
+     "fase": "en vivo",
+     "mercado": "US x Iran effective ceasefire continues through December 22, 2026?",
+     "lado": "SI",
+     "entrada": 0.88,
+     "salida": 0.925,
+     "monto": 11.96,
+     "pnl": 0.61,
+     "motivo": "horas_max",
+     "abre": "2026-12-20 01:06",
+     "cierra": "2026-12-20 18:57"
+    },
+    {
+     "bot": "favo-g1-c4c2e2",
+     "fase": "en vivo",
+     "mercado": "Will Bitcoin dip to $44,000 December 14-20?",
+     "lado": "NO",
+     "entrada": 0.9,
+     "salida": 0.905,
+     "monto": 11.95,
+     "pnl": 0.07,
+     "motivo": "horas_max",
+     "abre": "2026-12-20 01:06",
+     "cierra": "2026-12-20 18:57"
+    },
+    {
+     "bot": "favo-g1-c4c2e2",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.885,
+     "salida": 0.885,
+     "monto": 11.94,
+     "pnl": 0.0,
+     "motivo": "horas_max",
+     "abre": "2026-12-20 01:06",
+     "cierra": "2026-12-20 18:57"
+    },
+    {
+     "bot": "favo-g1-c4c2e2",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.88,
+     "salida": 0.88,
+     "monto": 11.94,
+     "pnl": 0.0,
+     "motivo": "horas_max",
+     "abre": "2026-12-20 01:06",
+     "cierra": "2026-12-20 18:57"
     }
    ]
   },
@@ -2026,7 +2118,7 @@
    "generacion": 4,
    "nacido": "2026-05-31 15:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 482.29,
+   "valor": 481.44,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -2165,13 +2257,17 @@
     [
      1797771578,
      482.29
+    ],
+    [
+     1797793020,
+     481.44
     ]
    ],
    "suerte": {
     "percentil": 0.95,
     "color": "gris",
     "n_cerradas": 25,
-    "pnl": -17.71,
+    "pnl": -18.56,
     "pnl_sin_top3": -29.88,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 95,
@@ -2382,7 +2478,7 @@
    "generacion": 4,
    "nacido": "2026-01-27 00:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 477.37,
+   "valor": 480.05,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -2521,21 +2617,25 @@
     [
      1797771578,
      477.37
+    ],
+    [
+     1797793020,
+     480.05
     ]
    ],
    "suerte": {
-    "percentil": 0.93,
+    "percentil": 0.95,
     "color": "gris",
-    "n_cerradas": 14,
-    "pnl": -22.63,
-    "pnl_sin_top3": -33.16,
+    "n_cerradas": 15,
+    "pnl": -19.95,
+    "pnl_sin_top3": -30.49,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 93,
+    "le_gano_a": 95,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 19,
+   "n_entradas": 20,
    "abiertas": [
     {
      "mercado": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 300m and 340m?",
@@ -2552,13 +2652,6 @@
      "abre": "2026-12-18 01:09"
     },
     {
-     "mercado": "Will Manchester United FC win on 2026-12-20?",
-     "lado": "NO",
-     "entrada": 0.885,
-     "monto": 20.58,
-     "abre": "2026-12-19 01:09"
-    },
-    {
      "mercado": "Exact Score: Any Other Score?",
      "lado": "NO",
      "entrada": 0.915,
@@ -2571,22 +2664,16 @@
      "entrada": 0.875,
      "monto": 20.96,
      "abre": "2026-12-20 07:01"
+    },
+    {
+     "mercado": "US x Iran effective ceasefire continues through December 22, 2026?",
+     "lado": "SI",
+     "entrada": 0.965,
+     "monto": 21.09,
+     "abre": "2026-12-20 18:57"
     }
    ],
    "ultimas_cerradas": [
-    {
-     "bot": "cier-g4-5e9953",
-     "fase": "en vivo",
-     "mercado": "No change in Bank of England’s interest rates after December 2026 meeting?",
-     "lado": "NO",
-     "entrada": 0.8915,
-     "salida": 0.0,
-     "monto": 21.97,
-     "pnl": -21.97,
-     "motivo": "resolucion",
-     "abre": "2026-12-14 01:56",
-     "cierra": "2026-12-17 18:56"
-    },
     {
      "bot": "cier-g4-5e9953",
      "fase": "en vivo",
@@ -2703,6 +2790,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-19 18:51",
      "cierra": "2026-12-20 07:01"
+    },
+    {
+     "bot": "cier-g4-5e9953",
+     "fase": "en vivo",
+     "mercado": "Will Manchester United FC win on 2026-12-20?",
+     "lado": "NO",
+     "entrada": 0.885,
+     "salida": 1.0,
+     "monto": 20.58,
+     "pnl": 2.67,
+     "motivo": "resolucion",
+     "abre": "2026-12-19 01:09",
+     "cierra": "2026-12-20 18:57"
     }
    ]
   },
@@ -2726,7 +2826,7 @@
    "generacion": 4,
    "nacido": "2025-04-08 00:00",
    "etiqueta": "entrenado 4 años: mejor de cierre_cercano en el examen (472 USD)",
-   "valor": 477.11,
+   "valor": 478.7,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -2853,21 +2953,25 @@
     [
      1797771578,
      477.11
+    ],
+    [
+     1797793020,
+     478.7
     ]
    ],
    "suerte": {
-    "percentil": 0.92,
+    "percentil": 0.94,
     "color": "amarillo",
-    "n_cerradas": 64,
-    "pnl": -22.89,
-    "pnl_sin_top3": -29.16,
+    "n_cerradas": 66,
+    "pnl": -21.3,
+    "pnl_sin_top3": -27.32,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 92,
+    "le_gano_a": 94,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 70,
+   "n_entradas": 72,
    "abiertas": [
     {
      "mercado": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
@@ -2884,13 +2988,6 @@
      "abre": "2026-12-20 01:06"
     },
     {
-     "mercado": "Will Manchester United FC win on 2026-12-20?",
-     "lado": "NO",
-     "entrada": 0.885,
-     "monto": 9.56,
-     "abre": "2026-12-20 07:01"
-    },
-    {
      "mercado": "Exact Score: Any Other Score?",
      "lado": "NO",
      "entrada": 0.975,
@@ -2905,40 +3002,21 @@
      "abre": "2026-12-20 07:01"
     },
     {
+     "mercado": "Will RC Deportivo A Coruña win on 2026-12-20?",
+     "lado": "NO",
+     "entrada": 0.965,
+     "monto": 9.58,
+     "abre": "2026-12-20 18:57"
+    },
+    {
      "mercado": "Exact Score: Any Other Score?",
      "lado": "NO",
-     "entrada": 0.849,
-     "monto": 9.54,
-     "abre": "2026-12-20 07:01"
+     "entrada": 0.9,
+     "monto": 9.58,
+     "abre": "2026-12-20 18:57"
     }
    ],
    "ultimas_cerradas": [
-    {
-     "bot": "cier-g4-17d30f",
-     "fase": "en vivo",
-     "mercado": "Will the price of Ethereum be above $1,600 on December 19?",
-     "lado": "NO",
-     "entrada": 0.978,
-     "salida": 1.0,
-     "monto": 9.33,
-     "pnl": 0.21,
-     "motivo": "resolucion",
-     "abre": "2026-12-19 06:59",
-     "cierra": "2026-12-19 18:51"
-    },
-    {
-     "bot": "cier-g4-17d30f",
-     "fase": "en vivo",
-     "mercado": "Will the price of Bitcoin be above $44,000 on December 19?",
-     "lado": "SI",
-     "entrada": 0.981,
-     "salida": 1.0,
-     "monto": 9.33,
-     "pnl": 0.18,
-     "motivo": "resolucion",
-     "abre": "2026-12-19 06:59",
-     "cierra": "2026-12-19 18:51"
-    },
     {
      "bot": "cier-g4-17d30f",
      "fase": "en vivo",
@@ -3042,75 +3120,34 @@
      "motivo": "resolucion",
      "abre": "2026-12-20 01:06",
      "cierra": "2026-12-20 07:01"
+    },
+    {
+     "bot": "cier-g4-17d30f",
+     "fase": "en vivo",
+     "mercado": "Will Manchester United FC win on 2026-12-20?",
+     "lado": "NO",
+     "entrada": 0.885,
+     "salida": 1.0,
+     "monto": 9.56,
+     "pnl": 1.24,
+     "motivo": "resolucion",
+     "abre": "2026-12-20 07:01",
+     "cierra": "2026-12-20 18:57"
+    },
+    {
+     "bot": "cier-g4-17d30f",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.849,
+     "salida": 0.9025,
+     "monto": 9.54,
+     "pnl": 0.6,
+     "motivo": "tomar_ganancia",
+     "abre": "2026-12-20 07:01",
+     "cierra": "2026-12-20 18:57"
     }
    ]
-  },
-  {
-   "id": "reve-g6-29a9b4",
-   "familia": "reversion",
-   "params": {
-    "tam_pct": 0.1163,
-    "max_abiertas": 3,
-    "tomar_ganancia": 0.8409,
-    "cortar_perdida": 0.7774,
-    "horas_max": 1856.0935,
-    "memoria": 0.6448,
-    "freno_racha": 0.2669,
-    "horas": 72,
-    "caida": 0.2846
-   },
-   "padres": [
-    "reve-g5-3f5e3b"
-   ],
-   "generacion": 6,
-   "nacido": "2026-12-20 07:01",
-   "etiqueta": "nació en vivo",
-   "valor": 473.78,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797771578,
-     473.78
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.9,
-    "color": "gris",
-    "n_cerradas": 0,
-    "pnl": -26.22,
-    "pnl_sin_top3": 0,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 90,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 3,
-   "abiertas": [
-    {
-     "mercado": "Will South Africa win?",
-     "lado": "SI",
-     "entrada": 0.18,
-     "monto": 58.15,
-     "abre": "2026-12-20 12:59"
-    },
-    {
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "SI",
-     "entrada": 0.115,
-     "monto": 57.4,
-     "abre": "2026-12-20 12:59"
-    },
-    {
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "SI",
-     "entrada": 0.115,
-     "monto": 56.24,
-     "abre": "2026-12-20 12:59"
-    }
-   ],
-   "ultimas_cerradas": []
   },
   {
    "id": "impu-g21-bd90b8",
@@ -3132,7 +3169,7 @@
    "generacion": 21,
    "nacido": "2025-06-07 00:00",
    "etiqueta": "entrenado 4 años: mejor de impulso en el examen (466 USD)",
-   "valor": 473.42,
+   "valor": 473.46,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -3259,13 +3296,17 @@
     [
      1797771578,
      473.42
+    ],
+    [
+     1797793020,
+     473.46
     ]
    ],
    "suerte": {
     "percentil": 0.9,
     "color": "gris",
     "n_cerradas": 16,
-    "pnl": -26.58,
+    "pnl": -26.54,
     "pnl_sin_top3": -32.34,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 90,
@@ -3450,7 +3491,7 @@
    "generacion": 8,
    "nacido": "2025-07-27 12:00",
    "etiqueta": "entrenado 4 años: mejor de favorito en el examen (508 USD)",
-   "valor": 469.69,
+   "valor": 469.91,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -3577,13 +3618,17 @@
     [
      1797771578,
      469.69
+    ],
+    [
+     1797793020,
+     469.91
     ]
    ],
    "suerte": {
     "percentil": 0.87,
     "color": "gris",
     "n_cerradas": 1,
-    "pnl": -30.31,
+    "pnl": -30.09,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 87,
@@ -3688,87 +3733,6 @@
    ]
   },
   {
-   "id": "reve-g6-958ada",
-   "familia": "reversion",
-   "params": {
-    "tam_pct": 0.0899,
-    "max_abiertas": 5,
-    "tomar_ganancia": 0.7617,
-    "cortar_perdida": 0.7489,
-    "horas_max": 1907.4779,
-    "memoria": 0.8245,
-    "freno_racha": 0.0973,
-    "horas": 68.0235,
-    "caida": 0.2894
-   },
-   "padres": [
-    "reve-g5-3f5e3b"
-   ],
-   "generacion": 6,
-   "nacido": "2026-12-20 07:01",
-   "etiqueta": "nació en vivo",
-   "valor": 467.12,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797771578,
-     467.12
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.87,
-    "color": "gris",
-    "n_cerradas": 0,
-    "pnl": -32.88,
-    "pnl_sin_top3": 0,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 87,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 5,
-   "abiertas": [
-    {
-     "mercado": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
-     "lado": "NO",
-     "entrada": 0.159,
-     "monto": 44.95,
-     "abre": "2026-12-20 12:59"
-    },
-    {
-     "mercado": "Will South Africa win?",
-     "lado": "SI",
-     "entrada": 0.18,
-     "monto": 44.44,
-     "abre": "2026-12-20 12:59"
-    },
-    {
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "SI",
-     "entrada": 0.115,
-     "monto": 44.0,
-     "abre": "2026-12-20 12:59"
-    },
-    {
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "SI",
-     "entrada": 0.115,
-     "monto": 43.31,
-     "abre": "2026-12-20 12:59"
-    },
-    {
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "SI",
-     "entrada": 0.12,
-     "monto": 42.63,
-     "abre": "2026-12-20 12:59"
-    }
-   ],
-   "ultimas_cerradas": []
-  },
-  {
    "id": "sorp-g12-160c55",
    "familia": "sorpresa",
    "params": {
@@ -3788,28 +3752,32 @@
    "generacion": 12,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 466.34,
+   "valor": 464.18,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
     [
      1797771578,
      466.34
+    ],
+    [
+     1797793020,
+     464.18
     ]
    ],
    "suerte": {
-    "percentil": 0.87,
+    "percentil": 0.82,
     "color": "gris",
-    "n_cerradas": 0,
-    "pnl": -33.66,
+    "n_cerradas": 1,
+    "pnl": -35.82,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 87,
+    "le_gano_a": 82,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 4,
+   "n_entradas": 5,
    "abiertas": [
     {
      "mercado": "Jeffrey Epstein foul play confirmed by December 31, 2026?",
@@ -3833,14 +3801,28 @@
      "abre": "2026-12-20 12:59"
     },
     {
-     "mercado": "US strike on Colombia by December 31?",
+     "mercado": "US strike on Cuba by December 31?",
      "lado": "SI",
-     "entrada": 0.033,
-     "monto": 18.05,
-     "abre": "2026-12-20 12:59"
+     "entrada": 0.137,
+     "monto": 16.52,
+     "abre": "2026-12-20 18:57"
     }
    ],
-   "ultimas_cerradas": []
+   "ultimas_cerradas": [
+    {
+     "bot": "sorp-g12-160c55",
+     "fase": "en vivo",
+     "mercado": "US strike on Colombia by December 31?",
+     "lado": "SI",
+     "entrada": 0.0325,
+     "salida": 0.01,
+     "monto": 18.05,
+     "pnl": -12.49,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-20 12:59",
+     "cierra": "2026-12-20 18:57"
+    }
+   ]
   },
   {
    "id": "cier-g6-cf8ebc",
@@ -3860,7 +3842,7 @@
    "generacion": 6,
    "nacido": "2026-04-27 00:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 455.88,
+   "valor": 460.42,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -3999,21 +3981,25 @@
     [
      1797771578,
      455.88
+    ],
+    [
+     1797793020,
+     460.42
     ]
    ],
    "suerte": {
-    "percentil": 0.76,
+    "percentil": 0.81,
     "color": "gris",
-    "n_cerradas": 13,
-    "pnl": -44.12,
-    "pnl_sin_top3": -58.59,
+    "n_cerradas": 14,
+    "pnl": -39.58,
+    "pnl_sin_top3": -54.52,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 76,
+    "le_gano_a": 81,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 17,
+   "n_entradas": 18,
    "abiertas": [
     {
      "mercado": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 300m and 340m?",
@@ -4030,34 +4016,21 @@
      "abre": "2026-12-18 01:09"
     },
     {
-     "mercado": "Will Manchester United FC win on 2026-12-20?",
-     "lado": "NO",
-     "entrada": 0.885,
-     "monto": 31.69,
-     "abre": "2026-12-19 01:09"
-    },
-    {
      "mercado": "US x Iran effective ceasefire continues through December 22, 2026?",
      "lado": "SI",
      "entrada": 0.975,
      "monto": 32.55,
      "abre": "2026-12-20 07:01"
+    },
+    {
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.885,
+     "monto": 32.88,
+     "abre": "2026-12-20 18:57"
     }
    ],
    "ultimas_cerradas": [
-    {
-     "bot": "cier-g6-cf8ebc",
-     "fase": "en vivo",
-     "mercado": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
-     "lado": "NO",
-     "entrada": 0.9695,
-     "salida": 1.0,
-     "monto": 35.54,
-     "pnl": 1.12,
-     "motivo": "resolucion",
-     "abre": "2026-12-13 05:11",
-     "cierra": "2026-12-16 07:10"
-    },
     {
      "bot": "cier-g6-cf8ebc",
      "fase": "en vivo",
@@ -4174,6 +4147,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-19 18:51",
      "cierra": "2026-12-20 07:01"
+    },
+    {
+     "bot": "cier-g6-cf8ebc",
+     "fase": "en vivo",
+     "mercado": "Will Manchester United FC win on 2026-12-20?",
+     "lado": "NO",
+     "entrada": 0.885,
+     "salida": 1.0,
+     "monto": 31.69,
+     "pnl": 4.12,
+     "motivo": "resolucion",
+     "abre": "2026-12-19 01:09",
+     "cierra": "2026-12-20 18:57"
     }
    ]
   },
@@ -4197,7 +4183,7 @@
    "generacion": 11,
    "nacido": "2025-07-07 00:00",
    "etiqueta": "entrenado 4 años: mejor de sorpresa en el examen (442 USD)",
-   "valor": 454.97,
+   "valor": 454.02,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -4324,13 +4310,17 @@
     [
      1797771578,
      454.97
+    ],
+    [
+     1797793020,
+     454.02
     ]
    ],
    "suerte": {
     "percentil": 0.76,
     "color": "gris",
     "n_cerradas": 8,
-    "pnl": -45.03,
+    "pnl": -45.98,
     "pnl_sin_top3": -33.26,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 76,
@@ -4501,7 +4491,7 @@
    "generacion": 5,
    "nacido": "2026-05-31 15:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 446.85,
+   "valor": 447.61,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -4640,16 +4630,20 @@
     [
      1797771578,
      446.85
+    ],
+    [
+     1797793020,
+     447.61
     ]
    ],
    "suerte": {
-    "percentil": 0.7,
+    "percentil": 0.71,
     "color": "gris",
     "n_cerradas": 12,
-    "pnl": -53.15,
+    "pnl": -52.39,
     "pnl_sin_top3": -68.24,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 70,
+    "le_gano_a": 71,
     "de": 100
    },
    "aprobado": false,
@@ -4815,6 +4809,183 @@
      "motivo": "resolucion",
      "abre": "2026-12-19 06:59",
      "cierra": "2026-12-20 07:01"
+    }
+   ]
+  },
+  {
+   "id": "reve-g6-958ada",
+   "familia": "reversion",
+   "params": {
+    "tam_pct": 0.0899,
+    "max_abiertas": 5,
+    "tomar_ganancia": 0.7617,
+    "cortar_perdida": 0.7489,
+    "horas_max": 1907.4779,
+    "memoria": 0.8245,
+    "freno_racha": 0.0973,
+    "horas": 68.0235,
+    "caida": 0.2894
+   },
+   "padres": [
+    "reve-g5-3f5e3b"
+   ],
+   "generacion": 6,
+   "nacido": "2026-12-20 07:01",
+   "etiqueta": "nació en vivo",
+   "valor": 421.54,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797771578,
+     467.12
+    ],
+    [
+     1797793020,
+     421.54
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.41,
+    "color": "gris",
+    "n_cerradas": 1,
+    "pnl": -78.46,
+    "pnl_sin_top3": 0,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 41,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 5,
+   "abiertas": [
+    {
+     "mercado": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+     "lado": "NO",
+     "entrada": 0.159,
+     "monto": 44.95,
+     "abre": "2026-12-20 12:59"
+    },
+    {
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "SI",
+     "entrada": 0.115,
+     "monto": 44.0,
+     "abre": "2026-12-20 12:59"
+    },
+    {
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "SI",
+     "entrada": 0.115,
+     "monto": 43.31,
+     "abre": "2026-12-20 12:59"
+    },
+    {
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "SI",
+     "entrada": 0.12,
+     "monto": 42.63,
+     "abre": "2026-12-20 12:59"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "reve-g6-958ada",
+     "fase": "en vivo",
+     "mercado": "Will South Africa win?",
+     "lado": "SI",
+     "entrada": 0.18,
+     "salida": 0.0,
+     "monto": 44.44,
+     "pnl": -44.44,
+     "motivo": "resolucion",
+     "abre": "2026-12-20 12:59",
+     "cierra": "2026-12-20 18:57"
+    }
+   ]
+  },
+  {
+   "id": "reve-g6-29a9b4",
+   "familia": "reversion",
+   "params": {
+    "tam_pct": 0.1163,
+    "max_abiertas": 3,
+    "tomar_ganancia": 0.8409,
+    "cortar_perdida": 0.7774,
+    "horas_max": 1856.0935,
+    "memoria": 0.6448,
+    "freno_racha": 0.2669,
+    "horas": 72,
+    "caida": 0.2846
+   },
+   "padres": [
+    "reve-g5-3f5e3b"
+   ],
+   "generacion": 6,
+   "nacido": "2026-12-20 07:01",
+   "etiqueta": "nació en vivo",
+   "valor": 415.23,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797771578,
+     473.78
+    ],
+    [
+     1797793020,
+     415.23
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.31,
+    "color": "gris",
+    "n_cerradas": 1,
+    "pnl": -84.77,
+    "pnl_sin_top3": 0,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 31,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 4,
+   "abiertas": [
+    {
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "SI",
+     "entrada": 0.115,
+     "monto": 57.4,
+     "abre": "2026-12-20 12:59"
+    },
+    {
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "SI",
+     "entrada": 0.115,
+     "monto": 56.24,
+     "abre": "2026-12-20 12:59"
+    },
+    {
+     "mercado": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+     "lado": "NO",
+     "entrada": 0.138,
+     "monto": 47.12,
+     "abre": "2026-12-20 18:57"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "reve-g6-29a9b4",
+     "fase": "en vivo",
+     "mercado": "Will South Africa win?",
+     "lado": "SI",
+     "entrada": 0.18,
+     "salida": 0.0,
+     "monto": 58.15,
+     "pnl": -58.15,
+     "motivo": "resolucion",
+     "abre": "2026-12-20 12:59",
+     "cierra": "2026-12-20 18:57"
     }
    ]
   }
@@ -5526,270 +5697,6 @@
  "aprobados": [],
  "senales": [
   {
-   "hora": "2026-12-20 01:06",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "VENDER",
-   "lado": "NO",
-   "mercado": "Will Bitcoin dip to $42,000 December 14-20?",
-   "mercado_id": "7807926",
-   "monto": 12.12,
-   "precio": 0.973,
-   "motivo": "horas_max",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 01:06",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "US x Iran effective ceasefire continues through December 22, 2026?",
-   "mercado_id": "7503886",
-   "monto": 11.96,
-   "precio": 0.86,
-   "motivo": "favorito",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 01:06",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Bitcoin dip to $44,000 December 14-20?",
-   "mercado_id": "7906392",
-   "monto": 11.95,
-   "precio": 0.88,
-   "motivo": "favorito",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 01:06",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Exact Score: Any Other Score?",
-   "mercado_id": "7907110",
-   "monto": 11.94,
-   "precio": 0.865,
-   "motivo": "favorito",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 01:06",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Exact Score: Any Other Score?",
-   "mercado_id": "7910398",
-   "monto": 11.94,
-   "precio": 0.86,
-   "motivo": "favorito",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 01:06",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Bitcoin dip to $45,000 on December 19?",
-   "mercado_id": "7916796",
-   "monto": 11.93,
-   "precio": 0.933,
-   "motivo": "favorito",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 01:06",
-   "bot": "volu-g0-654821",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Seahawks vs. Eagles",
-   "mercado_id": "7597093",
-   "monto": 55.55,
-   "precio": 0.835,
-   "motivo": "volumen",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 01:06",
-   "bot": "volu-g0-654821",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Boise State vs. Texas",
-   "mercado_id": "7669021",
-   "monto": 27.32,
-   "precio": 0.875,
-   "motivo": "volumen",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 01:06",
-   "bot": "reve-g5-3f5e3b",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "India Women Tour of South Africa ODIs: South Africa Women vs India Women",
-   "mercado_id": "7860102",
-   "monto": 37.78,
-   "precio": 0.003,
-   "motivo": "reversion",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 01:06",
-   "bot": "volu-g6-25cf00",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Boise State vs. Texas",
-   "mercado_id": "7669021",
-   "monto": 18.05,
-   "precio": 0.875,
-   "motivo": "volumen",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 01:06",
-   "bot": "cier-g4-17d30f",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-   "mercado_id": "6439064",
-   "monto": 9.46,
-   "precio": 0.969,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 01:06",
-   "bot": "cier-g4-17d30f",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-   "mercado_id": "7491736",
-   "monto": 9.45,
-   "precio": 0.963,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 01:06",
-   "bot": "cier-g4-17d30f",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Bitcoin reach $49,000 on December 19?",
-   "mercado_id": "7916784",
-   "monto": 9.45,
-   "precio": 0.954,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 01:06",
-   "bot": "cier-g4-17d30f",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Counter-Strike: TYLOO vs 100RA (BO3) - eXTREMESLAND Stage 2 Playoffs",
-   "mercado_id": "7924057",
-   "monto": 9.45,
-   "precio": 0.825,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 07:01",
-   "bot": "cier-g6-cf8ebc",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "US x Iran effective ceasefire continues through December 22, 2026?",
-   "mercado_id": "7503886",
-   "monto": 32.55,
-   "precio": 0.955,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 07:01",
-   "bot": "cier-g5-6e6981",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Exact Score: Any Other Score?",
-   "mercado_id": "5214935",
-   "monto": 9.92,
-   "precio": 0.855,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 07:01",
-   "bot": "cier-g5-6e6981",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Elon Musk post 300-319 tweets from December 15 to December 22, 2026?",
-   "mercado_id": "7760861",
-   "monto": 9.92,
-   "precio": 0.885,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 07:01",
-   "bot": "cier-g4-4f2d47",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Exact Score: Any Other Score?",
-   "mercado_id": "5214935",
-   "monto": 9.65,
-   "precio": 0.855,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 07:01",
-   "bot": "cier-g4-4f2d47",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Elon Musk post 300-319 tweets from December 15 to December 22, 2026?",
-   "mercado_id": "7760861",
-   "monto": 9.65,
-   "precio": 0.885,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 07:01",
-   "bot": "cier-g4-5e9953",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Exact Score: Any Other Score?",
-   "mercado_id": "5214935",
-   "monto": 20.96,
-   "precio": 0.855,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 07:01",
-   "bot": "cier-g5-b572f3",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Exact Score: Any Other Score?",
-   "mercado_id": "5214935",
-   "monto": 23.63,
-   "precio": 0.855,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-20 07:01",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "VENDER",
-   "lado": "NO",
-   "mercado": "Will the U.S. invade Cuba in 2026?",
-   "mercado_id": "1107878",
-   "monto": 11.96,
-   "precio": 0.938,
-   "motivo": "horas_max",
-   "graduado": false
-  },
-  {
    "hora": "2026-12-20 07:01",
    "bot": "favo-g1-c4c2e2",
    "accion": "COMPRAR",
@@ -6242,6 +6149,270 @@
    "mercado_id": "7774754",
    "monto": 11.58,
    "precio": 0.865,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "impu-g0-ce9ff5",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Valorant: Gentle Mates vs Eintracht Frankfurt (BO5) - Project Blender Phase 3 Playoffs",
+   "mercado_id": "7927500",
+   "monto": 12.87,
+   "precio": 0.685,
+   "motivo": "impulso",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "impu-g0-ce9ff5",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Dota 2: Zero Tenacity vs 4Pirates - Game 2 Winner",
+   "mercado_id": "7929265",
+   "monto": 12.86,
+   "precio": 0.995,
+   "motivo": "impulso",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "US x Iran effective ceasefire continues through December 22, 2026?",
+   "mercado_id": "7503886",
+   "monto": 11.96,
+   "precio": 0.945,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "Will Bitcoin dip to $44,000 December 14-20?",
+   "mercado_id": "7906392",
+   "monto": 11.95,
+   "precio": 0.925,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "7907110",
+   "monto": 11.94,
+   "precio": 0.905,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "7910398",
+   "monto": 11.94,
+   "precio": 0.9,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "5214935",
+   "monto": 12.05,
+   "precio": 0.865,
+   "motivo": "favorito",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "US x Iran effective ceasefire continues through December 25, 2026?",
+   "mercado_id": "7745903",
+   "monto": 12.05,
+   "precio": 0.875,
+   "motivo": "favorito",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "7779823",
+   "monto": 12.04,
+   "precio": 0.922,
+   "motivo": "favorito",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "7803205",
+   "monto": 12.03,
+   "precio": 0.875,
+   "motivo": "favorito",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "cier-g4-5e9953",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "US x Iran effective ceasefire continues through December 22, 2026?",
+   "mercado_id": "7503886",
+   "monto": 21.09,
+   "precio": 0.945,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "cier-g4-17d30f",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "7779823",
+   "monto": 9.54,
+   "precio": 0.922,
+   "motivo": "tomar_ganancia",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "cier-g4-17d30f",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will RC Deportivo A Coruña win on 2026-12-20?",
+   "mercado_id": "7780033",
+   "monto": 9.58,
+   "precio": 0.945,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "cier-g4-17d30f",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "7780638",
+   "monto": 9.58,
+   "precio": 0.88,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "cier-g6-cf8ebc",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "5214935",
+   "monto": 32.88,
+   "precio": 0.865,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "sorp-g12-160c55",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "US strike on Colombia by December 31?",
+   "mercado_id": "1107307",
+   "monto": 18.05,
+   "precio": 0.013,
+   "motivo": "cortar_perdida",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "sorp-g12-160c55",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "US strike on Cuba by December 31?",
+   "mercado_id": "1107582",
+   "monto": 16.52,
+   "precio": 0.117,
+   "motivo": "sorpresa",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "reve-g6-29a9b4",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+   "mercado_id": "678447",
+   "monto": 47.12,
+   "precio": 0.118,
+   "motivo": "reversion",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "cier-g6-c003ec",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will RC Deportivo A Coruña win on 2026-12-20?",
+   "mercado_id": "7780033",
+   "monto": 10.0,
+   "precio": 0.945,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "cier-g6-c003ec",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "7780638",
+   "monto": 9.99,
+   "precio": 0.88,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "cier-g6-45c34d",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will RC Deportivo A Coruña win on 2026-12-20?",
+   "mercado_id": "7780033",
+   "monto": 11.61,
+   "precio": 0.945,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-20 18:57",
+   "bot": "cier-g6-45c34d",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "7780638",
+   "monto": 11.6,
+   "precio": 0.88,
    "motivo": "cierre_cercano",
    "graduado": false
   }
