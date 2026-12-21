@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T11:45:11.530226+00:00",
+ "actualizado": "2026-12-21T12:54:54.266660+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -493,6 +493,14 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-21 12:54",
+   "bot": "radar",
+   "accion": "COMPRAR",
+   "tipo": "propuesto",
+   "pregunta": "Will Sara Nylund be the next Regional Board Chair of Region Västernorrland?",
+   "monto": 36.37
+  },
   {
    "t": "2026-12-21 09:55",
    "bot": "radar",
@@ -1080,21 +1088,11 @@
    "precio": 0.9,
    "monto": 433.03,
    "pregunta": "Guilherme Romão: 3+ goals + assists"
-  },
-  {
-   "t": "2026-12-20 22:43",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7949702",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 434.21,
-   "pregunta": "Guilherme Romão: 2+ goals + assists"
   }
  ],
  "radar": {
   "valor": 727.37,
-  "abiertas": 2,
+  "abiertas": 3,
   "cerradas": 99,
   "ganadas": 98,
   "perdidas": 1,
@@ -1187,6 +1185,23 @@
       "lado": "SI",
       "precio": 0.99,
       "acciones": 36.54745357074166,
+      "pago": null
+     }
+    ]
+   },
+   {
+    "tipo": "propuesto",
+    "clave": "3499485",
+    "titulo": "Will Sara Nylund be the next Regional Board Chair of Region Västernorrland?",
+    "monto": 36.368334500791455,
+    "pago_esperado": 36.7302,
+    "abre": "2026-12-21T12:54:54.266660+00:00",
+    "legs": [
+     {
+      "mercado_id": "3499485",
+      "lado": "SI",
+      "precio": 0.985,
+      "acciones": 36.7302097094009,
       "pago": null
      }
     ]
