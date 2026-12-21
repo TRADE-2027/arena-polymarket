@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T14:50:23.736346+00:00",
+ "actualizado": "2026-12-21T15:47:23.700377+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 20885.27,
-   "abiertas": 1,
+   "valor": 20858.6,
+   "abiertas": 2,
    "cerradas": 312,
    "ganadas": 311,
    "perdidas": 1,
    "suerte": {
-    "pnl": 20385.27,
+    "pnl": 20358.6,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 312,
@@ -181,13 +181,13 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 4406.17,
-   "abiertas": 1,
+   "valor": 4400.94,
+   "abiertas": 2,
    "cerradas": 298,
    "ganadas": 274,
    "perdidas": 24,
    "suerte": {
-    "pnl": 3906.17,
+    "pnl": 3900.94,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 298,
@@ -344,13 +344,13 @@
     "min_horas_desde_fin": 0.228,
     "horas_max_desde_fin": 19.8983
    },
-   "valor": 1129.38,
-   "abiertas": 0,
+   "valor": 1127.89,
+   "abiertas": 1,
    "cerradas": 61,
    "ganadas": 61,
    "perdidas": 0,
    "suerte": {
-    "pnl": 629.38,
+    "pnl": 627.89,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 61,
@@ -493,6 +493,36 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-21 15:47",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7943037",
+   "lado": "SI",
+   "precio": 0.925,
+   "monto": 164.44,
+   "pregunta": "M15 Bali: Dmitry Dolzhenkov vs Jake Dembo"
+  },
+  {
+   "t": "2026-12-21 15:47",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7943037",
+   "lado": "SI",
+   "precio": 0.925,
+   "monto": 576.33,
+   "pregunta": "M15 Bali: Dmitry Dolzhenkov vs Jake Dembo"
+  },
+  {
+   "t": "2026-12-21 15:47",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7943037",
+   "lado": "SI",
+   "precio": 0.925,
+   "monto": 2940.65,
+   "pregunta": "M15 Bali: Dmitry Dolzhenkov vs Jake Dembo"
+  },
   {
    "t": "2026-12-21 13:58",
    "bot": "caza-g2-4abd02",
@@ -1058,45 +1088,15 @@
    "precio": 0.9,
    "monto": 2246.27,
    "pregunta": "Kim Minsu: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-20 23:37",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7941936",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 2252.89,
-   "pregunta": "Kim Minsu: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-20 23:37",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7941744",
-   "lado": "SI",
-   "precio": 0.925,
-   "monto": 2255.78,
-   "pregunta": "Exact Margin: Suns by 6-10"
-  },
-  {
-   "t": "2026-12-20 23:37",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7935407",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 2255.77,
-   "pregunta": "Miles Bridges: Rebounds O/U 6.5"
   }
  ],
  "radar": {
-  "valor": 727.37,
-  "abiertas": 3,
-  "cerradas": 99,
-  "ganadas": 98,
+  "valor": 727.73,
+  "abiertas": 2,
+  "cerradas": 100,
+  "ganadas": 99,
   "perdidas": 1,
-  "pnl": 227.37,
+  "pnl": 227.73,
   "peor": -38.28,
   "abiertas_detalle": [
    {
@@ -1188,35 +1188,9 @@
       "pago": null
      }
     ]
-   },
-   {
-    "tipo": "propuesto",
-    "clave": "3499485",
-    "titulo": "Will Sara Nylund be the next Regional Board Chair of Region Västernorrland?",
-    "monto": 36.368334500791455,
-    "pago_esperado": 36.7302,
-    "abre": "2026-12-21T12:54:54.266660+00:00",
-    "legs": [
-     {
-      "mercado_id": "3499485",
-      "lado": "SI",
-      "precio": 0.985,
-      "acciones": 36.7302097094009,
-      "pago": null
-     }
-    ]
    }
   ],
   "cerradas_detalle": [
-   {
-    "tipo": "propuesto",
-    "titulo": "Giannis Antetokounmpo: Rebounds O/U 17.5",
-    "monto": 35.12,
-    "cobro": 38.41,
-    "pnl": 3.2921877401689414,
-    "abre": "2026-12-17T03:38:54.562380+00:00",
-    "cierra": "2026-12-17T04:43:16.403230+00:00"
-   },
    {
     "tipo": "propuesto",
     "titulo": "Giannis Antetokounmpo: Blocks O/U 0.5",
@@ -1387,6 +1361,15 @@
     "pnl": -38.28245736925417,
     "abre": "2026-12-17T06:53:53.610193+00:00",
     "cierra": "2026-12-21T01:20:20.143002+00:00"
+   },
+   {
+    "tipo": "propuesto",
+    "titulo": "Will Sara Nylund be the next Regional Board Chair of Region Västernorrland?",
+    "monto": 36.37,
+    "cobro": 36.73,
+    "pnl": 0.36187520860944744,
+    "abre": "2026-12-21T12:54:54.266660+00:00",
+    "cierra": "2026-12-21T15:47:23.700377+00:00"
    }
   ]
  },
