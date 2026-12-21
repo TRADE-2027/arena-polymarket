@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T12:54:54.266660+00:00",
+ "actualizado": "2026-12-21T13:58:39.291366+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 20316.41,
-   "abiertas": 1,
+   "valor": 20256.7,
+   "abiertas": 3,
    "cerradas": 310,
    "ganadas": 309,
    "perdidas": 1,
    "suerte": {
-    "pnl": 19816.41,
+    "pnl": 19756.7,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 310,
@@ -181,13 +181,13 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 4294.46,
-   "abiertas": 1,
+   "valor": 4282.74,
+   "abiertas": 3,
    "cerradas": 296,
    "ganadas": 272,
    "perdidas": 24,
    "suerte": {
-    "pnl": 3794.46,
+    "pnl": 3782.74,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 296,
@@ -344,13 +344,13 @@
     "min_horas_desde_fin": 0.228,
     "horas_max_desde_fin": 19.8983
    },
-   "valor": 1097.6,
-   "abiertas": 0,
+   "valor": 1094.27,
+   "abiertas": 2,
    "cerradas": 59,
    "ganadas": 59,
    "perdidas": 0,
    "suerte": {
-    "pnl": 597.6,
+    "pnl": 594.27,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 59,
@@ -493,6 +493,66 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-21 13:58",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7927166",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 159.57,
+   "pregunta": "M15 Monastir: David Simoncelli vs Julius Schliemann"
+  },
+  {
+   "t": "2026-12-21 13:58",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7927158",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 159.81,
+   "pregunta": "M15 Monastir: Strahinja Musicki vs Norbert Zielinski"
+  },
+  {
+   "t": "2026-12-21 13:58",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7927166",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 560.95,
+   "pregunta": "M15 Monastir: David Simoncelli vs Julius Schliemann"
+  },
+  {
+   "t": "2026-12-21 13:58",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7927158",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 561.72,
+   "pregunta": "M15 Monastir: Strahinja Musicki vs Norbert Zielinski"
+  },
+  {
+   "t": "2026-12-21 13:58",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7927166",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 2856.34,
+   "pregunta": "M15 Monastir: David Simoncelli vs Julius Schliemann"
+  },
+  {
+   "t": "2026-12-21 13:58",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7927158",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 2860.55,
+   "pregunta": "M15 Monastir: Strahinja Musicki vs Norbert Zielinski"
+  },
   {
    "t": "2026-12-21 12:54",
    "bot": "radar",
@@ -1028,66 +1088,6 @@
    "precio": 0.9,
    "monto": 2255.77,
    "pregunta": "Miles Bridges: Rebounds O/U 6.5"
-  },
-  {
-   "t": "2026-12-20 23:37",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7935404",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 2262.42,
-   "pregunta": "Dejounte Murray: Points O/U 14.5"
-  },
-  {
-   "t": "2026-12-20 22:43",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7949703",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 119.91,
-   "pregunta": "Guilherme Romão: 3+ goals + assists"
-  },
-  {
-   "t": "2026-12-20 22:43",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7949702",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 120.27,
-   "pregunta": "Guilherme Romão: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-20 22:43",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7949045",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 120.27,
-   "pregunta": "Noa Lang: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-20 22:43",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7908076",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 120.63,
-   "pregunta": "Rasmus Højlund: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-20 22:43",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7949703",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 433.03,
-   "pregunta": "Guilherme Romão: 3+ goals + assists"
   }
  ],
  "radar": {
