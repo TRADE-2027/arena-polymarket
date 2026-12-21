@@ -298,24 +298,6 @@
     "mov_7d": true
    }
   ],
-  "7745904": [
-   {
-    "t": "2026-12-13T09:02:01.116179+00:00",
-    "prob": 0.8,
-    "precio0": 0.78,
-    "pregunta": "US x Iran effective ceasefire continues through December 18, 2026?",
-    "mov_24h": false,
-    "mov_7d": true
-   },
-   {
-    "t": "2026-12-14T18:45:36.920700+00:00",
-    "prob": 0.55,
-    "precio0": 0.715,
-    "pregunta": "US x Iran effective ceasefire continues through December 18, 2026?",
-    "mov_24h": false,
-    "mov_7d": false
-   }
-  ],
   "2696747": [
    {
     "t": "2026-12-13T09:02:01.116179+00:00",
@@ -637,6 +619,26 @@
    "mov_7d": null,
    "mercado_id": "7485804",
    "resultado": 1.0
+  },
+  {
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.8,
+   "precio0": 0.78,
+   "pregunta": "US x Iran effective ceasefire continues through December 18, 2026?",
+   "mov_24h": false,
+   "mov_7d": true,
+   "mercado_id": "7745904",
+   "resultado": 1.0
+  },
+  {
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.55,
+   "precio0": 0.715,
+   "pregunta": "US x Iran effective ceasefire continues through December 18, 2026?",
+   "mov_24h": false,
+   "mov_7d": false,
+   "mercado_id": "7745904",
+   "resultado": 1.0
   }
  ],
  "brier": [
@@ -909,6 +911,26 @@
    "resultado": 1.0,
    "b_analista": 0.001225,
    "b_mercado": 0.000702
+  },
+  {
+   "mercado_id": "7745904",
+   "pregunta": "US x Iran effective ceasefire continues through December 18, 2026?",
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.8,
+   "precio": 0.78,
+   "resultado": 1.0,
+   "b_analista": 0.04,
+   "b_mercado": 0.0484
+  },
+  {
+   "mercado_id": "7745904",
+   "pregunta": "US x Iran effective ceasefire continues through December 18, 2026?",
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.55,
+   "precio": 0.715,
+   "resultado": 1.0,
+   "b_analista": 0.2025,
+   "b_mercado": 0.081225
   }
  ],
  "usados": [
@@ -919,7 +941,7 @@
   "2026-12-15-0206.json"
  ],
  "precios": {
-  "1105742": 0.105,
+  "1105742": 0.1045,
   "1105744": 0.8935,
   "1105755": 0.004,
   "2176270": 0.0045000000000000005,
@@ -929,7 +951,7 @@
   "3215013": 0.845,
   "3215014": 0.0115,
   "679018": 0.4685,
-  "679022": 0.2935,
+  "679022": 0.2945,
   "679030": 0.08499999999999999,
   "7745904": 0.9995,
   "2853074": 0.009000000000000001,
@@ -937,5 +959,5 @@
   "567621": 0.0025,
   "666861": 0.0045000000000000005
  },
- "actualizado": "2026-12-21T22:15:12.185224+00:00"
+ "actualizado": "2026-12-21T23:11:32.495769+00:00"
 }
