@@ -115,7 +115,7 @@
      "monto": 3133.9752939038704,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -4957,6 +4957,10 @@
     [
      1797882210,
      22192.2
+    ],
+    [
+     1797885542,
+     22175.06
     ]
    ],
    "muerto": null,
@@ -6041,7 +6045,7 @@
      "monto": 551.4251960030117,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -10714,6 +10718,10 @@
     [
      1797882210,
      4204.15
+    ],
+    [
+     1797885542,
+     4201.13
     ]
    ],
    "muerto": null,
@@ -11063,7 +11071,7 @@
      "monto": 175.6067684383528,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -12082,6 +12090,10 @@
     [
      1797882210,
      1202.38
+    ],
+    [
+     1797885542,
+     1201.42
     ]
    ],
    "muerto": null,
@@ -13315,7 +13327,7 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 5439.318273308634,
+   "efectivo": 2414.769865856592,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -13326,17 +13338,6 @@
      "event_id": "1543523",
      "ultimo": 0.4995,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1514.7689751591474,
-     "entrada": 0.91429875,
-     "monto": 1384.9513805267895,
-     "t_abre": 1797871540,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
     "7882052": {
@@ -13370,6 +13371,61 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Richard Ríos: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882051": {
+     "lado": "SI",
+     "acciones": 1596.9186498124081,
+     "entrada": 0.9095,
+     "monto": 1452.3975120043851,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "7882053": {
+     "lado": "SI",
+     "acciones": 65.74574304932382,
+     "entrada": 0.9095,
+     "monto": 59.795753303360016,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7965997": {
+     "lado": "NO",
+     "acciones": 143.79442919289733,
+     "entrada": 0.9095,
+     "monto": 130.7810333509401,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Richard Ríos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1594.4505841364487,
+     "entrada": 0.9095,
+     "monto": 1450.1528062721,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967073": {
+     "lado": "NO",
+     "acciones": 1590.0937632549796,
+     "entrada": 0.9095,
+     "monto": 1446.190277680404,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -17468,6 +17524,19 @@
      "motivo": "resolucion",
      "t_abre": 1797878690,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1384.9513805267895,
+     "pnl": 129.8175946323579,
+     "motivo": "resolucion",
+     "t_abre": 1797871540,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -18162,10 +18231,14 @@
     [
      1797882210,
      10573.79
+    ],
+    [
+     1797885542,
+     11056.54
     ]
    ],
    "muerto": null,
-   "n_entradas": 320,
+   "n_entradas": 325,
    "operados": [
     "7597213",
     "7611715",
@@ -18343,7 +18416,9 @@
     "7881520",
     "7881535",
     "7881549",
+    "7882051",
     "7882052",
+    "7882053",
     "7882615",
     "7882619",
     "7882633",
@@ -18486,11 +18561,14 @@
     "7964490",
     "7964638",
     "7965989",
-    "7965995"
+    "7965995",
+    "7965997",
+    "7967072",
+    "7967073"
    ]
   },
   "azar1": {
-   "efectivo": 3852.9001800413753,
+   "efectivo": 997.9745456058804,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -18501,17 +18579,6 @@
      "event_id": "1543523",
      "ultimo": 0.4995,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1452.7695712916495,
-     "entrada": 0.91429875,
-     "monto": 1328.2654030699912,
-     "t_abre": 1797871540,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
     "7948796": {
@@ -18532,7 +18599,7 @@
      "monto": 1337.2111798792203,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -18556,6 +18623,50 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Houssem Aouar: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882056": {
+     "lado": "SI",
+     "acciones": 1536.3821003585629,
+     "entrada": 0.9095,
+     "monto": 1397.3395202761128,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7966015": {
+     "lado": "NO",
+     "acciones": 135.9486088553397,
+     "entrada": 0.9095,
+     "monto": 123.64525975393144,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Youssef En-Nesyri: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967069": {
+     "lado": "NO",
+     "acciones": 1534.097286571571,
+     "entrada": 0.9095,
+     "monto": 1395.2614821368438,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1529.9053804950588,
+     "entrada": 0.9095,
+     "monto": 1391.4489435602559,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -22576,6 +22687,19 @@
      "motivo": "resolucion",
      "t_abre": 1797878690,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1328.2654030699912,
+     "pnl": 124.50416822165835,
+     "motivo": "resolucion",
+     "t_abre": 1797871540,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -23270,10 +23394,14 @@
     [
      1797882210,
      10181.87
+    ],
+    [
+     1797885542,
+     10638.03
     ]
    ],
    "muerto": null,
-   "n_entradas": 315,
+   "n_entradas": 319,
    "operados": [
     "7552648",
     "7625927",
@@ -23448,6 +23576,7 @@
     "7881517",
     "7881520",
     "7882055",
+    "7882056",
     "7882310",
     "7882593",
     "7882608",
@@ -23589,11 +23718,14 @@
     "7964502",
     "7964638",
     "7965995",
-    "7966027"
+    "7966015",
+    "7966027",
+    "7967069",
+    "7967072"
    ]
   },
   "azar2": {
-   "efectivo": 2710.000355396532,
+   "efectivo": 1616.6183585292395,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -23604,17 +23736,6 @@
      "event_id": "1543523",
      "ultimo": 0.4995,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1035.93791025394,
-     "entrada": 0.91429875,
-     "monto": 947.1567364227894,
-     "t_abre": 1797871540,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
     "7882052": {
@@ -23635,7 +23756,7 @@
      "monto": 931.9689890258741,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.9005000000000001,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
      "categoria": "deportes"
     },
@@ -23659,6 +23780,50 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Richard Ríos: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882053": {
+     "lado": "SI",
+     "acciones": 95.75670080957414,
+     "entrada": 0.9095,
+     "monto": 87.09071938630768,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7966018": {
+     "lado": "NO",
+     "acciones": 101.08748434343954,
+     "entrada": 0.9095,
+     "monto": 91.93906701035826,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Youssef En-Nesyri: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967075": {
+     "lado": "NO",
+     "acciones": 1073.6439475882974,
+     "entrada": 0.9095,
+     "monto": 976.4791703315564,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Sebastian Clemmensen: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967079": {
+     "lado": "NO",
+     "acciones": 1070.7102258306875,
+     "entrada": 0.9095,
+     "monto": 973.8109503930102,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Tamble: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -27445,6 +27610,19 @@
      "motivo": "resolucion",
      "t_abre": 1797878690,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 947.1567364227894,
+     "pnl": 88.78117383115045,
+     "motivo": "resolucion",
+     "t_abre": 1797871540,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -28139,10 +28317,14 @@
     [
      1797882210,
      7105.24
+    ],
+    [
+     1797885542,
+     7445.07
     ]
    ],
    "muerto": null,
-   "n_entradas": 297,
+   "n_entradas": 301,
    "operados": [
     "7597213",
     "7611715",
@@ -28294,6 +28476,7 @@
     "7881529",
     "7881547",
     "7882052",
+    "7882053",
     "7882056",
     "7882310",
     "7882587",
@@ -28440,11 +28623,14 @@
     "7964482",
     "7964638",
     "7965989",
-    "7965995"
+    "7965995",
+    "7966018",
+    "7967075",
+    "7967079"
    ]
   },
   "azar3": {
-   "efectivo": 3772.361381295971,
+   "efectivo": 952.9030854344401,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -28486,7 +28672,7 @@
      "monto": 1416.5826385088196,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -28510,6 +28696,28 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Richard Ríos: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967069": {
+     "lado": "NO",
+     "acciones": 1552.1251441835382,
+     "entrada": 0.9095,
+     "monto": 1411.657818634928,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967070": {
+     "lado": "NO",
+     "acciones": 1547.8839771595417,
+     "entrada": 0.9095,
+     "monto": 1407.800477226603,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -33211,10 +33419,14 @@
     [
      1797882210,
      10800.24
+    ],
+    [
+     1797885542,
+     10763.04
     ]
    ],
    "muerto": null,
-   "n_entradas": 314,
+   "n_entradas": 316,
    "operados": [
     "7493018",
     "7552648",
@@ -33529,11 +33741,13 @@
     "7964490",
     "7964638",
     "7965995",
-    "7965999"
+    "7965999",
+    "7967069",
+    "7967070"
    ]
   },
   "azar4": {
-   "efectivo": 3506.4668656490685,
+   "efectivo": 917.5017277957061,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -33575,7 +33789,7 @@
      "monto": 1300.775780713227,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -33599,6 +33813,28 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Daniel Podence: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967070": {
+     "lado": "NO",
+     "acciones": 1425.2375691369887,
+     "entrada": 0.9095,
+     "monto": 1296.2535691300911,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1421.3431211910627,
+     "entrada": 0.9095,
+     "monto": 1292.7115687232715,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -38261,10 +38497,14 @@
     [
      1797882210,
      9917.31
+    ],
+    [
+     1797885542,
+     9883.15
     ]
    ],
    "muerto": null,
-   "n_entradas": 311,
+   "n_entradas": 313,
    "operados": [
     "7626913",
     "7682318",
@@ -38576,11 +38816,13 @@
     "7964486",
     "7964487",
     "7966015",
-    "7966054"
+    "7966054",
+    "7967070",
+    "7967072"
    ]
   },
   "azar5": {
-   "efectivo": 4459.003080164343,
+   "efectivo": 2010.3154500364044,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -38635,6 +38877,28 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Richard Ríos: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967073": {
+     "lado": "NO",
+     "acciones": 1348.0141368118439,
+     "entrada": 0.9095,
+     "monto": 1226.018857430372,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967075": {
+     "lado": "NO",
+     "acciones": 1344.3307011518054,
+     "entrada": 0.9095,
+     "monto": 1222.668772697567,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Sebastian Clemmensen: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -43323,10 +43587,14 @@
     [
      1797882210,
      9373.23
+    ],
+    [
+     1797885542,
+     9347.66
     ]
    ],
    "muerto": null,
-   "n_entradas": 312,
+   "n_entradas": 314,
    "operados": [
     "7552648",
     "7626911",
@@ -43639,11 +43907,13 @@
     "7964484",
     "7964498",
     "7965989",
-    "7965999"
+    "7965999",
+    "7967073",
+    "7967075"
    ]
   },
   "azar6": {
-   "efectivo": 5750.786968956052,
+   "efectivo": 1046.4507547443204,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -43674,7 +43944,7 @@
      "monto": 1579.6556670168927,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.9005000000000001,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
      "categoria": "deportes"
     },
@@ -43698,6 +43968,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Richard Ríos: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882052": {
+     "lado": "SI",
+     "acciones": 1704.409591134354,
+     "entrada": 0.9190949999999999,
+     "monto": 1566.5143331636289,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9099999999999999,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1H Moneyline",
+     "categoria": "deportes"
+    },
+    "7967069": {
+     "lado": "NO",
+     "acciones": 1727.3858055261112,
+     "entrada": 0.9095,
+     "monto": 1571.0573901259982,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967070": {
+     "lado": "NO",
+     "acciones": 1722.6657404311209,
+     "entrada": 0.9095,
+     "monto": 1566.7644909221044,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -48490,10 +48793,14 @@
     [
      1797882210,
      12027.51
+    ],
+    [
+     1797885542,
+     11978.37
     ]
    ],
    "muerto": null,
-   "n_entradas": 320,
+   "n_entradas": 323,
    "operados": [
     "7626913",
     "7682311",
@@ -48666,6 +48973,7 @@
     "7881529",
     "7881537",
     "7881547",
+    "7882052",
     "7882056",
     "7882587",
     "7882592",
@@ -48814,11 +49122,13 @@
     "7964489",
     "7964638",
     "7965995",
-    "7965999"
+    "7965999",
+    "7967069",
+    "7967070"
    ]
   },
   "azar7": {
-   "efectivo": 4610.218972355939,
+   "efectivo": 2123.4716824039015,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -48829,17 +49139,6 @@
      "event_id": "1543523",
      "ultimo": 0.4995,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1266.91066503836,
-     "entrada": 0.91429875,
-     "monto": 1158.3348374062414,
-     "t_abre": 1797871540,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
     "7948796": {
@@ -48873,6 +49172,50 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882056": {
+     "lado": "SI",
+     "acciones": 1338.133593575997,
+     "entrada": 0.9095,
+     "monto": 1217.0325033573693,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7965989": {
+     "lado": "SI",
+     "acciones": 120.40217186129085,
+     "entrada": 0.9095,
+     "monto": 109.50577530784403,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Marwan Al Sahafi: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967070": {
+     "lado": "NO",
+     "acciones": 1336.1408761025145,
+     "entrada": 0.9095,
+     "monto": 1215.2201268152369,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1332.4898840131361,
+     "entrada": 0.9095,
+     "monto": 1211.8995495099473,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -52867,6 +53210,19 @@
      "motivo": "resolucion",
      "t_abre": 1797878690,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1158.3348374062414,
+     "pnl": 108.57582763211872,
+     "motivo": "resolucion",
+     "t_abre": 1797871540,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -53561,10 +53917,14 @@
     [
      1797882210,
      8861.11
+    ],
+    [
+     1797885542,
+     9265.32
     ]
    ],
    "muerto": null,
-   "n_entradas": 312,
+   "n_entradas": 316,
    "operados": [
     "7493018",
     "7552648",
@@ -53727,6 +54087,7 @@
     "7881455",
     "7881517",
     "7881532",
+    "7882056",
     "7882310",
     "7882612",
     "7882614",
@@ -53876,12 +54237,15 @@
     "7964490",
     "7964496",
     "7964638",
+    "7965989",
     "7966001",
-    "7966005"
+    "7966005",
+    "7967070",
+    "7967072"
    ]
   },
   "azar8": {
-   "efectivo": 4712.038357633216,
+   "efectivo": 1673.2707544975437,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -53925,6 +54289,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Youssef En-Nesyri: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882053": {
+     "lado": "SI",
+     "acciones": 1112.7373855146418,
+     "entrada": 0.9095,
+     "monto": 1012.0346521255666,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1115.726087676305,
+     "entrada": 0.9095,
+     "monto": 1014.7528767415995,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967076": {
+     "lado": "NO",
+     "acciones": 1112.6773768757632,
+     "entrada": 0.9095,
+     "monto": 1011.9800742685065,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Sebastian Clemmensen: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -58470,10 +58867,14 @@
     [
      1797882210,
      7768.62
+    ],
+    [
+     1797885542,
+     7736.88
     ]
    ],
    "muerto": null,
-   "n_entradas": 300,
+   "n_entradas": 303,
    "operados": [
     "7493018",
     "7552648",
@@ -58632,6 +59033,7 @@
     "7881523",
     "7881529",
     "7882052",
+    "7882053",
     "7882591",
     "7882592",
     "7882610",
@@ -58774,11 +59176,13 @@
     "7964487",
     "7964638",
     "7966001",
-    "7966015"
+    "7966015",
+    "7967072",
+    "7967076"
    ]
   },
   "azar9": {
-   "efectivo": 5011.528461614436,
+   "efectivo": 789.4156287102446,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -58822,6 +59226,50 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882051": {
+     "lado": "SI",
+     "acciones": 1163.7343289110927,
+     "entrada": 0.9095,
+     "monto": 1058.4163721446387,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "7882055": {
+     "lado": "SI",
+     "acciones": 1160.5544360532479,
+     "entrada": 0.9095,
+     "monto": 1055.524259590429,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7967069": {
+     "lado": "NO",
+     "acciones": 1160.5587805665684,
+     "entrada": 0.9095,
+     "monto": 1055.528210925294,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1157.3875648640244,
+     "entrada": 0.9095,
+     "monto": 1052.64399024383,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -63354,10 +63802,14 @@
     [
      1797882210,
      8091.87
+    ],
+    [
+     1797885542,
+     8047.77
     ]
    ],
    "muerto": null,
-   "n_entradas": 299,
+   "n_entradas": 303,
    "operados": [
     "7611715",
     "7625926",
@@ -63513,6 +63965,8 @@
     "7881536",
     "7881547",
     "7881549",
+    "7882051",
+    "7882055",
     "7882310",
     "7882317",
     "7882593",
@@ -63657,11 +64111,13 @@
     "7964486",
     "7964638",
     "7965995",
-    "7966005"
+    "7966005",
+    "7967069",
+    "7967072"
    ]
   },
   "azar10": {
-   "efectivo": 6571.645248854149,
+   "efectivo": 2342.26572985259,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -63681,7 +64137,7 @@
      "monto": 1420.2392249618063,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.9005000000000001,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
      "categoria": "deportes"
     },
@@ -63705,6 +64161,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Mukhtar Ali: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882051": {
+     "lado": "SI",
+     "acciones": 1548.5696475973095,
+     "entrada": 0.9095,
+     "monto": 1408.424094489753,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "7967070": {
+     "lado": "NO",
+     "acciones": 1552.9493205955748,
+     "entrada": 0.9095,
+     "monto": 1412.4074070816753,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967075": {
+     "lado": "NO",
+     "acciones": 1548.7059015174611,
+     "entrada": 0.9095,
+     "monto": 1408.5480174301308,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Sebastian Clemmensen: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -68523,10 +69012,14 @@
     [
      1797882210,
      10813.71
+    ],
+    [
+     1797885542,
+     10768.76
     ]
    ],
    "muerto": null,
-   "n_entradas": 321,
+   "n_entradas": 324,
    "operados": [
     "7493018",
     "7625927",
@@ -68697,6 +69190,7 @@
     "7881529",
     "7881535",
     "7881547",
+    "7882051",
     "7882056",
     "7882310",
     "7882593",
@@ -68848,11 +69342,13 @@
     "7964474",
     "7964476",
     "7966001",
-    "7966020"
+    "7966020",
+    "7967070",
+    "7967075"
    ]
   },
   "azar11": {
-   "efectivo": 5845.6692315609125,
+   "efectivo": 3330.0789322050246,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -68872,7 +69368,7 @@
      "monto": 1264.7768680818415,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.9005000000000001,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
      "categoria": "deportes"
     },
@@ -68896,6 +69392,28 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Houssem Aouar: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967070": {
+     "lado": "NO",
+     "acciones": 1384.8443730576203,
+     "entrada": 0.9095,
+     "monto": 1259.5159572959055,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967076": {
+     "lado": "NO",
+     "acciones": 1381.0602991313715,
+     "entrada": 0.9095,
+     "monto": 1256.0743420599824,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Sebastian Clemmensen: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -73506,10 +74024,14 @@
     [
      1797882210,
      9630.02
+    ],
+    [
+     1797885542,
+     9603.05
     ]
    ],
    "muerto": null,
-   "n_entradas": 305,
+   "n_entradas": 307,
    "operados": [
     "7625926",
     "7626919",
@@ -73815,11 +74337,13 @@
     "7964480",
     "7964492",
     "7965989",
-    "7966025"
+    "7966025",
+    "7967070",
+    "7967076"
    ]
   },
   "azar12": {
-   "efectivo": 5924.279687033503,
+   "efectivo": 818.861288757206,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -73863,6 +74387,50 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Houssem Aouar: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882052": {
+     "lado": "SI",
+     "acciones": 1392.4076585531677,
+     "entrada": 0.9190949999999999,
+     "monto": 1279.7549169379236,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9099999999999999,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1H Moneyline",
+     "categoria": "deportes"
+    },
+    "7882053": {
+     "lado": "SI",
+     "acciones": 1403.4546764502425,
+     "entrada": 0.9095,
+     "monto": 1276.4420282314954,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1403.3584824670177,
+     "entrada": 0.9095,
+     "monto": 1276.3545398037525,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967084": {
+     "lado": "NO",
+     "acciones": 1399.5238189149263,
+     "entrada": 0.9095,
+     "monto": 1272.8669133031256,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "João Tomé: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -78590,10 +79158,14 @@
     [
      1797882210,
      9784.06
+    ],
+    [
+     1797885542,
+     9731.43
     ]
    ],
    "muerto": null,
-   "n_entradas": 314,
+   "n_entradas": 318,
    "operados": [
     "7597213",
     "7625927",
@@ -78762,6 +79334,8 @@
     "7881538",
     "7881547",
     "7881548",
+    "7882052",
+    "7882053",
     "7882310",
     "7882587",
     "7882593",
@@ -78908,11 +79482,13 @@
     "7964474",
     "7964476",
     "7965999",
-    "7966025"
+    "7966025",
+    "7967072",
+    "7967084"
    ]
   },
   "azar13": {
-   "efectivo": 6212.791146282445,
+   "efectivo": 2212.298132954097,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -78932,7 +79508,7 @@
      "monto": 1343.3784012969963,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.9005000000000001,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
      "categoria": "deportes"
     },
@@ -78956,6 +79532,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Youssef En-Nesyri: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882054": {
+     "lado": "SI",
+     "acciones": 1464.7638094506733,
+     "entrada": 0.9095,
+     "monto": 1332.2026846953872,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7967070": {
+     "lado": "NO",
+     "acciones": 1468.906462327178,
+     "entrada": 0.9095,
+     "monto": 1335.9704274865683,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967082": {
+     "lado": "NO",
+     "acciones": 1464.8926895507348,
+     "entrada": 0.9095,
+     "monto": 1332.3199011463932,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Nelson Abbey: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -83683,10 +84292,14 @@
     [
      1797882210,
      10228.49
+    ],
+    [
+     1797885542,
+     10185.97
     ]
    ],
    "muerto": null,
-   "n_entradas": 314,
+   "n_entradas": 317,
    "operados": [
     "7626911",
     "7682315",
@@ -83851,6 +84464,7 @@
     "7881518",
     "7881520",
     "7881548",
+    "7882054",
     "7882056",
     "7882605",
     "7882613",
@@ -84001,11 +84615,13 @@
     "7964487",
     "7964492",
     "7965999",
-    "7966018"
+    "7966018",
+    "7967070",
+    "7967082"
    ]
   },
   "azar14": {
-   "efectivo": 3295.1093292790974,
+   "efectivo": 1967.0901854273193,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -84016,17 +84632,6 @@
      "event_id": "1543523",
      "ultimo": 0.4995,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1253.8433972938403,
-     "entrada": 0.91429875,
-     "monto": 1146.3874508415117,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
     "7882052": {
@@ -84047,7 +84652,7 @@
      "monto": 1130.3522803273847,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.9005000000000001,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
      "categoria": "deportes"
     },
@@ -84071,6 +84676,50 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Danilo Pereira: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882051": {
+     "lado": "SI",
+     "acciones": 115.8772597930399,
+     "entrada": 0.9095,
+     "monto": 105.39036778176978,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "7966001": {
+     "lado": "NO",
+     "acciones": 122.3434966393616,
+     "entrada": 0.9095,
+     "monto": 111.27141019349938,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Faris Abdi: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1302.0542211769205,
+     "entrada": 0.9095,
+     "monto": 1184.2183141604091,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967079": {
+     "lado": "NO",
+     "acciones": 1298.4963705441896,
+     "entrada": 0.9095,
+     "monto": 1180.9824490099404,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Tamble: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -87974,6 +88623,19 @@
      "motivo": "resolucion",
      "t_abre": 1797874799,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1146.3874508415117,
+     "pnl": 107.45594645232859,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -88668,10 +89330,14 @@
     [
      1797882210,
      8617.7
+    ],
+    [
+     1797885542,
+     9028.95
     ]
    ],
    "muerto": null,
-   "n_entradas": 306,
+   "n_entradas": 310,
    "operados": [
     "7597213",
     "7625926",
@@ -88835,6 +89501,7 @@
     "7881518",
     "7881529",
     "7881549",
+    "7882051",
     "7882052",
     "7882056",
     "7882317",
@@ -88977,12 +89644,15 @@
     "7964477",
     "7964481",
     "7964493",
+    "7966001",
     "7966005",
-    "7966034"
+    "7966034",
+    "7967072",
+    "7967079"
    ]
   },
   "azar15": {
-   "efectivo": 4040.2268358784936,
+   "efectivo": 799.6741811311967,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -89013,7 +89683,7 @@
      "monto": 1089.0801980626084,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -89037,6 +89707,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882051": {
+     "lado": "SI",
+     "acciones": 1186.0239914704975,
+     "entrada": 0.9095,
+     "monto": 1078.6888202424175,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1190.1162789892376,
+     "entrada": 0.9095,
+     "monto": 1082.4107557407115,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967073": {
+     "lado": "NO",
+     "acciones": 1186.8642977066168,
+     "entrada": 0.9095,
+     "monto": 1079.453078764168,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -93478,10 +94181,14 @@
     [
      1797882210,
      8292.53
+    ],
+    [
+     1797885542,
+     8252.73
     ]
    ],
    "muerto": null,
-   "n_entradas": 293,
+   "n_entradas": 296,
    "operados": [
     "7493018",
     "7597213",
@@ -93643,6 +94350,7 @@
     "7881536",
     "7881547",
     "7881548",
+    "7882051",
     "7882055",
     "7882317",
     "7882592",
@@ -93775,11 +94483,13 @@
     "7964474",
     "7964476",
     "7965995",
-    "7966001"
+    "7966001",
+    "7967072",
+    "7967073"
    ]
   },
   "azar16": {
-   "efectivo": 3176.2480019889954,
+   "efectivo": 798.8993202104957,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -93821,7 +94531,7 @@
      "monto": 1194.4531590456434,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -93845,6 +94555,28 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Youssef En-Nesyri: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1308.7417079004804,
+     "entrada": 0.9095,
+     "monto": 1190.3005833354869,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967099": {
+     "lado": "NO",
+     "acciones": 1305.1655837746155,
+     "entrada": 0.9095,
+     "monto": 1187.0480984430128,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -98325,10 +99057,14 @@
     [
      1797882210,
      9106.69
+    ],
+    [
+     1797885542,
+     9075.33
     ]
    ],
    "muerto": null,
-   "n_entradas": 297,
+   "n_entradas": 299,
    "operados": [
     "7611715",
     "7625926",
@@ -98626,11 +99362,13 @@
     "7964496",
     "7964638",
     "7965989",
-    "7966015"
+    "7966015",
+    "7967072",
+    "7967099"
    ]
   },
   "azar17": {
-   "efectivo": 6103.725423747579,
+   "efectivo": 4386.864314553934,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -98654,17 +99392,6 @@
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1734.8245667708566,
-     "entrada": 0.91429875,
-     "monto": 1586.1479328678859,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7965995": {
      "lado": "NO",
      "acciones": 1732.7282885957432,
@@ -98685,6 +99412,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7966001": {
+     "lado": "NO",
+     "acciones": 169.92427441027982,
+     "entrada": 0.9095,
+     "monto": 154.5461275761495,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Faris Abdi: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967070": {
+     "lado": "NO",
+     "acciones": 1815.0909358890729,
+     "entrada": 0.9095,
+     "monto": 1650.8252061911116,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967076": {
+     "lado": "NO",
+     "acciones": 1810.1312173691483,
+     "entrada": 0.9095,
+     "monto": 1646.3143421972404,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Sebastian Clemmensen: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -102874,6 +103634,19 @@
      "motivo": "resolucion",
      "t_abre": 1797878690,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1586.1479328678859,
+     "pnl": 148.6766339029707,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -103568,10 +104341,14 @@
     [
      1797882210,
      12015.41
+    ],
+    [
+     1797885542,
+     12586.55
     ]
    ],
    "muerto": null,
-   "n_entradas": 327,
+   "n_entradas": 330,
    "operados": [
     "7597213",
     "7611715",
@@ -103899,11 +104676,14 @@
     "7964482",
     "7964638",
     "7965995",
-    "7966003"
+    "7966001",
+    "7966003",
+    "7967070",
+    "7967076"
    ]
   },
   "azar18": {
-   "efectivo": 5918.986261556547,
+   "efectivo": 2107.011481547851,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -103923,7 +104703,7 @@
      "monto": 1280.0121610302892,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.9005000000000001,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
      "categoria": "deportes"
     },
@@ -103947,6 +104727,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Richard Ríos: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882052": {
+     "lado": "SI",
+     "acciones": 1381.1016220697077,
+     "entrada": 0.9190949999999999,
+     "monto": 1269.363595336158,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9099999999999999,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1H Moneyline",
+     "categoria": "deportes"
+    },
+    "7967073": {
+     "lado": "NO",
+     "acciones": 1399.7194983891889,
+     "entrada": 0.9095,
+     "monto": 1273.0448837849672,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967075": {
+     "lado": "NO",
+     "acciones": 1395.8947783260812,
+     "entrada": 0.9095,
+     "monto": 1269.5663008875708,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Sebastian Clemmensen: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -108570,10 +109383,14 @@
     [
      1797882210,
      9746.02
+    ],
+    [
+     1797885542,
+     9706.2
     ]
    ],
    "muerto": null,
-   "n_entradas": 306,
+   "n_entradas": 309,
    "operados": [
     "7552648",
     "7597213",
@@ -108741,6 +109558,7 @@
     "7881517",
     "7881520",
     "7881531",
+    "7882052",
     "7882056",
     "7882310",
     "7882592",
@@ -108880,11 +109698,13 @@
     "7964476",
     "7964482",
     "7965997",
-    "7965999"
+    "7965999",
+    "7967073",
+    "7967075"
    ]
   },
   "azar19": {
-   "efectivo": 3981.4596128763305,
+   "efectivo": 1056.9867647955177,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -108895,17 +109715,6 @@
      "event_id": "1543523",
      "ultimo": 0.4995,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1478.8607836318834,
-     "entrada": 0.91429875,
-     "monto": 1352.1205658986514,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
     "7948796": {
@@ -108941,15 +109750,70 @@
      "pregunta": "Marwan Al Sahafi: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7966014": {
+    "7882051": {
      "lado": "SI",
-     "acciones": 1483.686165275164,
+     "acciones": 1579.4683678222639,
      "entrada": 0.9095,
-     "monto": 1349.4125673177616,
-     "t_abre": 1797882210,
+     "monto": 1436.526480534349,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "7882053": {
+     "lado": "SI",
+     "acciones": 85.47289465201393,
+     "entrada": 0.9095,
+     "monto": 77.73759768600667,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7965995": {
+     "lado": "NO",
+     "acciones": 1577.1936498313341,
+     "entrada": 0.9095,
+     "monto": 1434.4576245215983,
+     "t_abre": 1797885542,
      "event_id": "1597445",
      "ultimo": 0.9,
-     "pregunta": "Youssef En-Nesyri: 1+ goals + assists",
+     "pregunta": "Richard Ríos: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7965999": {
+     "lado": "NO",
+     "acciones": 85.13255160757899,
+     "entrada": 0.9095,
+     "monto": 77.42805568709309,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Richard Ríos: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967079": {
+     "lado": "NO",
+     "acciones": 1574.9225046549645,
+     "entrada": 0.9095,
+     "monto": 1432.3920179836903,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Tamble: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967082": {
+     "lado": "NO",
+     "acciones": 1570.6190440628063,
+     "entrada": 0.9095,
+     "monto": 1428.4780205751224,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Nelson Abbey: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -112931,6 +113795,32 @@
      "motivo": "resolucion",
      "t_abre": 1797878690,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1352.1205658986514,
+     "pnl": 126.74021773323193,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797885542
+    },
+    {
+     "mercado_id": "7966014",
+     "pregunta": "Youssef En-Nesyri: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 1349.4125673177616,
+     "pnl": 134.27359795740244,
+     "motivo": "resolucion",
+     "t_abre": 1797882210,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -113625,10 +114515,14 @@
     [
      1797882210,
      10316.65
+    ],
+    [
+     1797885542,
+     10921.13
     ]
    ],
    "muerto": null,
-   "n_entradas": 312,
+   "n_entradas": 318,
    "operados": [
     "7493018",
     "7611715",
@@ -113787,7 +114681,9 @@
     "7881517",
     "7881537",
     "7881541",
+    "7882051",
     "7882052",
+    "7882053",
     "7882591",
     "7882593",
     "7882605",
@@ -113941,11 +114837,15 @@
     "7964481",
     "7964487",
     "7965989",
-    "7966014"
+    "7965995",
+    "7965999",
+    "7966014",
+    "7967079",
+    "7967082"
    ]
   },
   "azar20": {
-   "efectivo": 4504.100766535745,
+   "efectivo": 905.4366301469584,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -113976,7 +114876,7 @@
      "monto": 1208.4429739635232,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.9005000000000001,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
      "categoria": "deportes"
     },
@@ -114000,6 +114900,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882053": {
+     "lado": "SI",
+     "acciones": 1317.635844329298,
+     "entrada": 0.9095,
+     "monto": 1198.3898004174964,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7967094": {
+     "lado": "NO",
+     "acciones": 1321.362389104284,
+     "entrada": 0.9095,
+     "monto": 1201.7790928903462,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Brandon Aguilera: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967118": {
+     "lado": "NO",
+     "acciones": 1317.7517790884488,
+     "entrada": 0.9095,
+     "monto": 1198.4952430809442,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Fredrik Aursnes: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -118558,10 +119491,14 @@
     [
      1797882210,
      9201.1
+    ],
+    [
+     1797885542,
+     9162.84
     ]
    ],
    "muerto": null,
-   "n_entradas": 302,
+   "n_entradas": 305,
    "operados": [
     "7597213",
     "7611715",
@@ -118724,6 +119661,7 @@
     "7881541",
     "7881544",
     "7881548",
+    "7882053",
     "7882056",
     "7882310",
     "7882605",
@@ -118864,11 +119802,13 @@
     "7964499",
     "7964638",
     "7965999",
-    "7966005"
+    "7966005",
+    "7967094",
+    "7967118"
    ]
   },
   "azar21": {
-   "efectivo": 4913.12432371735,
+   "efectivo": 2799.06366505226,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -118888,7 +119828,7 @@
      "monto": 1063.5503611034496,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -118912,6 +119852,28 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Richard Ríos: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967075": {
+     "lado": "NO",
+     "acciones": 1163.8004043044903,
+     "entrada": 0.9095,
+     "monto": 1058.476467714934,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Sebastian Clemmensen: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967084": {
+     "lado": "NO",
+     "acciones": 1160.6203308962686,
+     "entrada": 0.9095,
+     "monto": 1055.5841909501562,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "João Tomé: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -123509,10 +124471,14 @@
     [
      1797882210,
      8098.14
+    ],
+    [
+     1797885542,
+     8070.25
     ]
    ],
    "muerto": null,
-   "n_entradas": 304,
+   "n_entradas": 306,
    "operados": [
     "7597213",
     "7625926",
@@ -123817,11 +124783,13 @@
     "7964480",
     "7964486",
     "7965995",
-    "7965999"
+    "7965999",
+    "7967075",
+    "7967084"
    ]
   },
   "azar22": {
-   "efectivo": 5216.611553571535,
+   "efectivo": 932.1847532038739,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -123852,7 +124820,7 @@
      "monto": 1438.724278826659,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.9005000000000001,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
      "categoria": "deportes"
     },
@@ -123876,6 +124844,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Richard Ríos: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882054": {
+     "lado": "SI",
+     "acciones": 1568.7249797738878,
+     "entrada": 0.9095,
+     "monto": 1426.7553691043508,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7967070": {
+     "lado": "NO",
+     "acciones": 1573.161656190916,
+     "entrada": 0.9095,
+     "monto": 1430.790526305638,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1568.8630071002449,
+     "entrada": 0.9095,
+     "monto": 1426.8809049576728,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -128564,10 +129565,14 @@
     [
      1797882210,
      10954.46
+    ],
+    [
+     1797885542,
+     10908.92
     ]
    ],
    "muerto": null,
-   "n_entradas": 312,
+   "n_entradas": 315,
    "operados": [
     "7552648",
     "7625926",
@@ -128726,6 +129731,7 @@
     "7881520",
     "7881523",
     "7881529",
+    "7882054",
     "7882056",
     "7882310",
     "7882587",
@@ -128880,11 +129886,13 @@
     "7964482",
     "7964492",
     "7965995",
-    "7965999"
+    "7965999",
+    "7967070",
+    "7967072"
    ]
   },
   "azar23": {
-   "efectivo": 4854.01330758456,
+   "efectivo": 2233.113395663224,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -128915,7 +129923,7 @@
      "monto": 1318.5331444084766,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -128939,6 +129947,28 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967075": {
+     "lado": "NO",
+     "acciones": 1442.8178134972177,
+     "entrada": 0.9095,
+     "monto": 1312.2428013757194,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Sebastian Clemmensen: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967082": {
+     "lado": "NO",
+     "acciones": 1438.875327702712,
+     "entrada": 0.9095,
+     "monto": 1308.6571105456164,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Nelson Abbey: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -133653,10 +134683,14 @@
     [
      1797882210,
      10039.65
+    ],
+    [
+     1797885542,
+     10005.06
     ]
    ],
    "muerto": null,
-   "n_entradas": 314,
+   "n_entradas": 316,
    "operados": [
     "7597213",
     "7625927",
@@ -133971,11 +135005,13 @@
     "7964480",
     "7964638",
     "7965997",
-    "7966003"
+    "7966003",
+    "7967075",
+    "7967082"
    ]
   },
   "azar24": {
-   "efectivo": 3508.3308072106793,
+   "efectivo": 901.8168515804546,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -133999,17 +135035,6 @@
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1372.422795886489,
-     "entrada": 0.91429875,
-     "monto": 1254.8044467505222,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7882056": {
      "lado": "SI",
      "acciones": 1353.3530627104055,
@@ -134017,7 +135042,7 @@
      "monto": 1231.5242030883016,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.9005000000000001,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
      "categoria": "deportes"
     },
@@ -134041,6 +135066,50 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882051": {
+     "lado": "SI",
+     "acciones": 1417.5163542994756,
+     "entrada": 0.9095,
+     "monto": 1289.231124235373,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "7965995": {
+     "lado": "NO",
+     "acciones": 130.40994069843256,
+     "entrada": 0.9095,
+     "monto": 118.60784106522442,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Richard Ríos: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967079": {
+     "lado": "NO",
+     "acciones": 1415.4015074449796,
+     "entrada": 0.9095,
+     "monto": 1287.307671021209,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Tamble: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967081": {
+     "lado": "NO",
+     "acciones": 1411.533936442998,
+     "entrada": 0.9095,
+     "monto": 1283.7901151949068,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Nelson Abbey: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -137996,6 +139065,19 @@
      "motivo": "resolucion",
      "t_abre": 1797874799,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1254.8044467505222,
+     "pnl": 117.61834913596681,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -138690,10 +139772,14 @@
     [
      1797882210,
      9376.84
+    ],
+    [
+     1797885542,
+     9814.95
     ]
    ],
    "muerto": null,
-   "n_entradas": 310,
+   "n_entradas": 314,
    "operados": [
     "7625926",
     "7626911",
@@ -138857,6 +139943,7 @@
     "7881523",
     "7881547",
     "7881548",
+    "7882051",
     "7882056",
     "7882310",
     "7882587",
@@ -139003,12 +140090,15 @@
     "7964479",
     "7964481",
     "7964492",
+    "7965995",
     "7965997",
-    "7966001"
+    "7966001",
+    "7967079",
+    "7967081"
    ]
   },
   "azar25": {
-   "efectivo": 7959.295852824123,
+   "efectivo": 2330.058404107616,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -139041,6 +140131,50 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Mukhtar Ali: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882053": {
+     "lado": "SI",
+     "acciones": 1551.5778767468933,
+     "entrada": 0.9095,
+     "monto": 1411.1600789012994,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7882055": {
+     "lado": "SI",
+     "acciones": 1547.3382051259023,
+     "entrada": 0.9095,
+     "monto": 1407.304097562008,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1547.34399755686,
+     "entrada": 0.9095,
+     "monto": 1407.309365777964,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967081": {
+     "lado": "NO",
+     "acciones": 1543.1158949700236,
+     "entrada": 0.9095,
+     "monto": 1403.4639064752364,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Nelson Abbey: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -143768,10 +144902,14 @@
     [
      1797882210,
      10788.69
+    ],
+    [
+     1797885542,
+     10729.89
     ]
    ],
    "muerto": null,
-   "n_entradas": 313,
+   "n_entradas": 317,
    "operados": [
     "7597213",
     "7626912",
@@ -143943,6 +145081,8 @@
     "7881536",
     "7881547",
     "7881548",
+    "7882053",
+    "7882055",
     "7882592",
     "7882593",
     "7882614",
@@ -144085,11 +145225,13 @@
     "7964490",
     "7964493",
     "7966015",
-    "7966024"
+    "7966024",
+    "7967072",
+    "7967081"
    ]
   },
   "azar26": {
-   "efectivo": 5459.539523952611,
+   "efectivo": 1938.7347246575237,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -144133,6 +145275,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882051": {
+     "lado": "SI",
+     "acciones": 1289.2499983323344,
+     "entrada": 0.9095,
+     "monto": 1172.572873483258,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "7967081": {
+     "lado": "NO",
+     "acciones": 1292.7127958505093,
+     "entrada": 0.9095,
+     "monto": 1175.7222878260382,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Nelson Abbey: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967085": {
+     "lado": "NO",
+     "acciones": 1289.180470572612,
+     "entrada": 0.9095,
+     "monto": 1172.5096379857905,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "João Tomé: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -148795,10 +149970,14 @@
     [
      1797882210,
      9000.95
+    ],
+    [
+     1797885542,
+     8964.17
     ]
    ],
    "muerto": null,
-   "n_entradas": 309,
+   "n_entradas": 312,
    "operados": [
     "7625926",
     "7682311",
@@ -148963,6 +150142,7 @@
     "7881514",
     "7881517",
     "7881520",
+    "7882051",
     "7882052",
     "7882310",
     "7882317",
@@ -149108,11 +150288,13 @@
     "7964480",
     "7964489",
     "7965999",
-    "7966005"
+    "7966005",
+    "7967081",
+    "7967085"
    ]
   },
   "azar27": {
-   "efectivo": 3576.306119411518,
+   "efectivo": 878.1880420580756,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -149143,7 +150325,7 @@
      "monto": 1359.3294291489365,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -149154,7 +150336,7 @@
      "monto": 1355.7128422501087,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.9005000000000001,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
      "categoria": "deportes"
     },
@@ -149178,6 +150360,28 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967070": {
+     "lado": "NO",
+     "acciones": 1485.3267792552215,
+     "entrada": 0.9095,
+     "monto": 1350.9047057326238,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1481.2681381207462,
+     "entrada": 0.9095,
+     "monto": 1347.2133716208186,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -153827,10 +155031,14 @@
     [
      1797882210,
      10336.2
+    ],
+    [
+     1797885542,
+     10299.83
     ]
    ],
    "muerto": null,
-   "n_entradas": 310,
+   "n_entradas": 312,
    "operados": [
     "7552648",
     "7597213",
@@ -154141,11 +155349,13 @@
     "7964486",
     "7964487",
     "7966003",
-    "7966005"
+    "7966005",
+    "7967070",
+    "7967072"
    ]
   },
   "azar28": {
-   "efectivo": 5815.470800148334,
+   "efectivo": 909.0159398758301,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -154189,6 +155399,50 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882052": {
+     "lado": "SI",
+     "acciones": 1338.1440639802233,
+     "entrada": 0.9190949999999999,
+     "monto": 1229.8815184839032,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9099999999999999,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1H Moneyline",
+     "categoria": "deportes"
+    },
+    "7882054": {
+     "lado": "SI",
+     "acciones": 1348.7605679421556,
+     "entrada": 0.9095,
+     "monto": 1226.6977365433904,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7967079": {
+     "lado": "NO",
+     "acciones": 1348.668122739881,
+     "entrada": 0.9095,
+     "monto": 1226.6136576319218,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Tamble: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967082": {
+     "lado": "NO",
+     "acciones": 1344.982900069586,
+     "entrada": 0.9095,
+     "monto": 1223.2619476132886,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Nelson Abbey: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -158877,10 +160131,14 @@
     [
      1797882210,
      9402.76
+    ],
+    [
+     1797885542,
+     9352.19
     ]
    ],
    "muerto": null,
-   "n_entradas": 311,
+   "n_entradas": 315,
    "operados": [
     "7625926",
     "7626911",
@@ -159047,6 +160305,8 @@
     "7881547",
     "7881548",
     "7881553",
+    "7882052",
+    "7882054",
     "7882310",
     "7882605",
     "7882608",
@@ -159192,11 +160452,13 @@
     "7964482",
     "7964483",
     "7965997",
-    "7966001"
+    "7966001",
+    "7967079",
+    "7967082"
    ]
   },
   "azar29": {
-   "efectivo": 4136.924703326034,
+   "efectivo": 1894.5193042448484,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -159209,17 +160471,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1189.654374315035,
-     "entrada": 0.91429875,
-     "monto": 1087.6995073682688,
-     "t_abre": 1797871540,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7882055": {
      "lado": "SI",
      "acciones": 1162.5538940302497,
@@ -159227,7 +160478,7 @@
      "monto": 1062.9215721194898,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -159251,6 +160502,50 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Houssem Aouar: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882051": {
+     "lado": "SI",
+     "acciones": 1222.9940140283788,
+     "entrada": 0.9095,
+     "monto": 1112.3130557588106,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "7966020": {
+     "lado": "NO",
+     "acciones": 111.56912125512692,
+     "entrada": 0.9095,
+     "monto": 101.47211578153792,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Mukhtar Ali: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967070": {
+     "lado": "NO",
+     "acciones": 1221.1706735644937,
+     "entrada": 0.9095,
+     "monto": 1110.654727606907,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967073": {
+     "lado": "NO",
+     "acciones": 1217.83383644746,
+     "entrada": 0.9095,
+     "monto": 1107.6198742489648,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -163024,6 +164319,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797878690
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1087.6995073682688,
+     "pnl": 101.95486694676629,
+     "motivo": "resolucion",
+     "t_abre": 1797871540,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -163718,10 +165026,14 @@
     [
      1797882210,
      8093.36
+    ],
+    [
+     1797885542,
+     8468.07
     ]
    ],
    "muerto": null,
-   "n_entradas": 295,
+   "n_entradas": 299,
    "operados": [
     "7552648",
     "7611715",
@@ -163878,6 +165190,7 @@
     "7881455",
     "7881523",
     "7881529",
+    "7882051",
     "7882055",
     "7882612",
     "7882614",
@@ -164016,12 +165329,15 @@
     "7960402",
     "7964480",
     "7964481",
+    "7966020",
     "7966021",
-    "7966025"
+    "7966025",
+    "7967070",
+    "7967073"
    ]
   },
   "azar30": {
-   "efectivo": 4522.292672974221,
+   "efectivo": 811.1238744629309,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -164052,7 +165368,7 @@
      "monto": 1247.244183551658,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -164076,6 +165392,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882053": {
+     "lado": "SI",
+     "acciones": 1358.2668453120289,
+     "entrada": 0.9095,
+     "monto": 1235.3436958112902,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7967069": {
+     "lado": "NO",
+     "acciones": 1362.9534439796473,
+     "entrada": 0.9095,
+     "monto": 1239.6061572994893,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967070": {
+     "lado": "NO",
+     "acciones": 1359.229186806499,
+     "entrada": 0.9095,
+     "monto": 1236.2189454005108,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -168595,10 +169944,14 @@
     [
      1797882210,
      9496.84
+    ],
+    [
+     1797885542,
+     9451.25
     ]
    ],
    "muerto": null,
-   "n_entradas": 299,
+   "n_entradas": 302,
    "operados": [
     "7493018",
     "7611715",
@@ -168764,6 +170117,7 @@
     "7881518",
     "7881520",
     "7881523",
+    "7882053",
     "7882055",
     "7882310",
     "7882587",
@@ -168898,11 +170252,13 @@
     "7964476",
     "7964480",
     "7965995",
-    "7966003"
+    "7966003",
+    "7967069",
+    "7967070"
    ]
   },
   "azar31": {
-   "efectivo": 6242.22005524612,
+   "efectivo": 2222.584805884532,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -168946,6 +170302,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Richard Ríos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882051": {
+     "lado": "SI",
+     "acciones": 1471.9119729595886,
+     "entrada": 0.9095,
+     "monto": 1338.7039394067458,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "7967069": {
+     "lado": "NO",
+     "acciones": 1475.8653824096791,
+     "entrada": 0.9095,
+     "monto": 1342.299565301603,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967073": {
+     "lado": "NO",
+     "acciones": 1471.8325944510595,
+     "entrada": 0.9095,
+     "monto": 1338.6317446532387,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -173608,10 +174997,14 @@
     [
      1797882210,
      10276.21
+    ],
+    [
+     1797885542,
+     10234.23
     ]
    ],
    "muerto": null,
-   "n_entradas": 309,
+   "n_entradas": 312,
    "operados": [
     "7493018",
     "7552648",
@@ -173779,6 +175172,7 @@
     "7881518",
     "7881520",
     "7881547",
+    "7882051",
     "7882052",
     "7882587",
     "7882611",
@@ -173921,11 +175315,13 @@
     "7964480",
     "7964487",
     "7965989",
-    "7965997"
+    "7965997",
+    "7967069",
+    "7967073"
    ]
   },
   "azar32": {
-   "efectivo": 4532.689280593968,
+   "efectivo": 2051.1444861054615,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -173956,7 +175352,7 @@
      "monto": 1246.0403112750032,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.9005000000000001,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
      "categoria": "deportes"
     },
@@ -173980,6 +175376,28 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Danilo Pereira: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1366.1021613963765,
+     "entrada": 0.9095,
+     "monto": 1242.4699157900043,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967081": {
+     "lado": "NO",
+     "acciones": 1362.36930038318,
+     "entrada": 0.9095,
+     "monto": 1239.074878698502,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Nelson Abbey: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -178642,10 +180060,14 @@
     [
      1797882210,
      9499.69
+    ],
+    [
+     1797885542,
+     9473.08
     ]
    ],
    "muerto": null,
-   "n_entradas": 310,
+   "n_entradas": 312,
    "operados": [
     "7611715",
     "7682315",
@@ -178956,11 +180378,13 @@
     "7964474",
     "7964476",
     "7965989",
-    "7966035"
+    "7966035",
+    "7967072",
+    "7967081"
    ]
   },
   "azar33": {
-   "efectivo": 4552.359799986754,
+   "efectivo": 818.8976484257087,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -178984,17 +180408,6 @@
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1296.1094187646827,
-     "entrada": 0.91429875,
-     "monto": 1185.031221439776,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7965995": {
      "lado": "NO",
      "acciones": 1294.5514140175655,
@@ -179015,6 +180428,61 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882052": {
+     "lado": "SI",
+     "acciones": 1342.100192663574,
+     "entrada": 0.9190949999999999,
+     "monto": 1233.5175765761273,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9099999999999999,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1H Moneyline",
+     "categoria": "deportes"
+    },
+    "7882053": {
+     "lado": "SI",
+     "acciones": 1352.7480835717781,
+     "entrada": 0.9095,
+     "monto": 1230.3243820085322,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7965999": {
+     "lado": "NO",
+     "acciones": 119.74525137276738,
+     "entrada": 0.9095,
+     "monto": 108.90830612353193,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Richard Ríos: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967069": {
+     "lado": "NO",
+     "acciones": 1352.4917636881007,
+     "entrada": 0.9095,
+     "monto": 1230.0912590743276,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967081": {
+     "lado": "NO",
+     "acciones": 1348.7960929557012,
+     "entrada": 0.9095,
+     "monto": 1226.7300465432102,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Nelson Abbey: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -183035,6 +184503,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1185.031221439776,
+     "pnl": 111.0781973249068,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -183729,10 +185210,14 @@
     [
      1797882210,
      8976.92
+    ],
+    [
+     1797885542,
+     9378.71
     ]
    ],
    "muerto": null,
-   "n_entradas": 314,
+   "n_entradas": 319,
    "operados": [
     "7626912",
     "7626917",
@@ -183901,6 +185386,8 @@
     "7881520",
     "7881537",
     "7881547",
+    "7882052",
+    "7882053",
     "7882310",
     "7882593",
     "7882608",
@@ -184047,11 +185534,14 @@
     "7964481",
     "7964486",
     "7965995",
-    "7966003"
+    "7965999",
+    "7966003",
+    "7967069",
+    "7967081"
    ]
   },
   "azar34": {
-   "efectivo": 3122.3220029958648,
+   "efectivo": 749.5070690269486,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -184073,17 +185563,6 @@
      "event_id": "1592936",
      "ultimo": 0.999,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
-     "categoria": "deportes"
-    },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1205.7178409638584,
-     "entrada": 0.91429875,
-     "monto": 1102.3863148459545,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
     "7882052": {
@@ -184117,6 +185596,61 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Youssef En-Nesyri: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882051": {
+     "lado": "SI",
+     "acciones": 1258.3327923502336,
+     "entrada": 0.9095,
+     "monto": 1144.4536746425374,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "7882055": {
+     "lado": "SI",
+     "acciones": 52.41840953933537,
+     "entrada": 0.9095,
+     "monto": 47.67454347602552,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7965999": {
+     "lado": "NO",
+     "acciones": 114.52630728295877,
+     "entrada": 0.9095,
+     "monto": 104.161676473851,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Richard Ríos: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1256.3855138093895,
+     "entrada": 0.9095,
+     "monto": 1142.6826248096397,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967073": {
+     "lado": "NO",
+     "acciones": 1252.9524524801768,
+     "entrada": 0.9095,
+     "monto": 1139.5602555307207,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -188124,6 +189658,19 @@
      "motivo": "resolucion",
      "t_abre": 1797878690,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1102.3863148459545,
+     "pnl": 103.33152611790388,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -188818,10 +190365,14 @@
     [
      1797882210,
      8327.64
+    ],
+    [
+     1797885542,
+     8712.27
     ]
    ],
    "muerto": null,
-   "n_entradas": 314,
+   "n_entradas": 319,
    "operados": [
     "7625927",
     "7626913",
@@ -188991,7 +190542,9 @@
     "7881514",
     "7881518",
     "7881535",
+    "7882051",
     "7882052",
+    "7882055",
     "7882310",
     "7882587",
     "7882591",
@@ -189135,12 +190688,15 @@
     "7964481",
     "7964489",
     "7964638",
+    "7965999",
     "7966005",
-    "7966018"
+    "7966018",
+    "7967072",
+    "7967073"
    ]
   },
   "azar35": {
-   "efectivo": 4594.012705224415,
+   "efectivo": 3285.090206067857,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -189151,17 +190707,6 @@
      "event_id": "1543523",
      "ultimo": 0.4995,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1268.9276371543515,
-     "entrada": 0.91429875,
-     "monto": 1160.1789524906771,
-     "t_abre": 1797871540,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
     "7948796": {
@@ -189195,6 +190740,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Youssef En-Nesyri: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7966021": {
+     "lado": "NO",
+     "acciones": 124.21011552193772,
+     "entrada": 0.9095,
+     "monto": 112.96910006720236,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Mukhtar Ali: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967079": {
+     "lado": "NO",
+     "acciones": 1356.9286835668536,
+     "entrada": 0.9095,
+     "monto": 1234.1266377040533,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Tamble: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967081": {
+     "lado": "NO",
+     "acciones": 1353.220888993571,
+     "entrada": 0.9095,
+     "monto": 1230.7543985396528,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Nelson Abbey: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -193150,6 +194728,19 @@
      "motivo": "resolucion",
      "t_abre": 1797878690,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1160.1789524906771,
+     "pnl": 108.74868466367434,
+     "motivo": "resolucion",
+     "t_abre": 1797871540,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -193844,10 +195435,14 @@
     [
      1797882210,
      8992.27
+    ],
+    [
+     1797885542,
+     9409.47
     ]
    ],
    "muerto": null,
-   "n_entradas": 309,
+   "n_entradas": 312,
    "operados": [
     "7625927",
     "7626911",
@@ -194157,11 +195752,14 @@
     "7964490",
     "7964638",
     "7965999",
-    "7966018"
+    "7966018",
+    "7966021",
+    "7967079",
+    "7967081"
    ]
   },
   "azar36": {
-   "efectivo": 6141.93171928168,
+   "efectivo": 2173.9204560559265,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -194172,17 +195770,6 @@
      "event_id": "1543523",
      "ultimo": 0.4995,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1383.7249759755432,
-     "entrada": 0.91429875,
-     "monto": 1265.1380158782192,
-     "t_abre": 1797871540,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
     "7965997": {
@@ -194205,6 +195792,61 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Richard Ríos: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882051": {
+     "lado": "SI",
+     "acciones": 1443.172829118396,
+     "entrada": 0.9095,
+     "monto": 1312.5656880831812,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "7882053": {
+     "lado": "SI",
+     "acciones": 1439.2293732471205,
+     "entrada": 0.9095,
+     "monto": 1308.979114968256,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7965989": {
+     "lado": "SI",
+     "acciones": 127.67130003899491,
+     "entrada": 0.9095,
+     "monto": 116.11704738546587,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Marwan Al Sahafi: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1439.0603306751989,
+     "entrada": 0.9095,
+     "monto": 1308.8253707490933,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967073": {
+     "lado": "NO",
+     "acciones": 1435.1281121663549,
+     "entrada": 0.9095,
+     "monto": 1305.2490180152997,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -198160,6 +199802,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1265.1380158782192,
+     "pnl": 118.58696009732398,
+     "motivo": "resolucion",
+     "t_abre": 1797871540,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -198854,10 +200509,14 @@
     [
      1797882210,
      9550.6
+    ],
+    [
+     1797885542,
+     9979.01
     ]
    ],
    "muerto": null,
-   "n_entradas": 308,
+   "n_entradas": 313,
    "operados": [
     "7493018",
     "7552648",
@@ -199019,6 +200678,8 @@
     "7881517",
     "7881523",
     "7881531",
+    "7882051",
+    "7882053",
     "7882591",
     "7882592",
     "7882613",
@@ -199165,12 +200826,15 @@
     "7960209",
     "7964476",
     "7964481",
+    "7965989",
     "7965997",
-    "7965999"
+    "7965999",
+    "7967072",
+    "7967073"
    ]
   },
   "azar37": {
-   "efectivo": 6664.534739965068,
+   "efectivo": 2375.936221274602,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -199190,7 +200854,7 @@
      "monto": 1440.1251552367612,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.9005000000000001,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
      "categoria": "deportes"
     },
@@ -199214,6 +200878,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882053": {
+     "lado": "SI",
+     "acciones": 1570.2524370153096,
+     "entrada": 0.9095,
+     "monto": 1428.1445914654241,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7967070": {
+     "lado": "NO",
+     "acciones": 1574.6934333951158,
+     "entrada": 0.9095,
+     "monto": 1432.1836776728578,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1570.3905987379708,
+     "entrada": 0.9095,
+     "monto": 1428.2702495521844,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -203928,10 +205625,14 @@
     [
      1797882210,
      10965.13
+    ],
+    [
+     1797885542,
+     10919.54
     ]
    ],
    "muerto": null,
-   "n_entradas": 313,
+   "n_entradas": 316,
    "operados": [
     "7493018",
     "7625926",
@@ -204097,6 +205798,7 @@
     "7881517",
     "7881520",
     "7881549",
+    "7882053",
     "7882056",
     "7882587",
     "7882614",
@@ -204245,11 +205947,13 @@
     "7964490",
     "7964638",
     "7965997",
-    "7966001"
+    "7966001",
+    "7967070",
+    "7967072"
    ]
   },
   "azar38": {
-   "efectivo": 3463.76769325822,
+   "efectivo": 2072.6243144449536,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -204262,17 +205966,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1313.892608573388,
-     "entrada": 0.91429875,
-     "monto": 1201.290369652888,
-     "t_abre": 1797871540,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7882055": {
      "lado": "SI",
      "acciones": 1301.4779924381558,
@@ -204280,7 +205973,7 @@
      "monto": 1189.9397016387154,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -204291,7 +205984,7 @@
      "monto": 1186.7737874437755,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.9005000000000001,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
      "categoria": "deportes"
     },
@@ -204315,6 +206008,50 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Mukhtar Ali: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882051": {
+     "lado": "SI",
+     "acciones": 119.53395258851148,
+     "entrada": 0.9095,
+     "monto": 108.71612987925118,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "7966001": {
+     "lado": "NO",
+     "acciones": 126.3288931833499,
+     "entrada": 0.9095,
+     "monto": 114.89612835025673,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Faris Abdi: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967070": {
+     "lado": "NO",
+     "acciones": 1366.0355143581253,
+     "entrada": 0.9095,
+     "monto": 1242.4093003087148,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967079": {
+     "lado": "NO",
+     "acciones": 1362.3028354573194,
+     "entrada": 0.9095,
+     "monto": 1239.0144288484319,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Tamble: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -208283,6 +210020,19 @@
      "motivo": "resolucion",
      "t_abre": 1797874799,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1201.290369652888,
+     "pnl": 112.60223892049999,
+     "motivo": "resolucion",
+     "t_abre": 1797871540,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -208977,10 +210727,14 @@
     [
      1797882210,
      9048.17
+    ],
+    [
+     1797885542,
+     9472.62
     ]
    ],
    "muerto": null,
-   "n_entradas": 311,
+   "n_entradas": 315,
    "operados": [
     "7625926",
     "7625927",
@@ -209141,6 +210895,7 @@
     "7881520",
     "7881523",
     "7881529",
+    "7882051",
     "7882055",
     "7882056",
     "7882587",
@@ -209292,11 +211047,14 @@
     "7964479",
     "7964481",
     "7965995",
-    "7966020"
+    "7966001",
+    "7966020",
+    "7967070",
+    "7967079"
    ]
   },
   "azar39": {
-   "efectivo": 5444.513508036566,
+   "efectivo": 4228.501783595398,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -209307,17 +211065,6 @@
      "event_id": "1543523",
      "ultimo": 0.4995,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1212.9967977187719,
-     "entrada": 0.91429875,
-     "monto": 1109.041455908276,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
     "7965989": {
@@ -209340,6 +211087,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7965995": {
+     "lado": "NO",
+     "acciones": 118.78832275041746,
+     "entrada": 0.9095,
+     "monto": 108.03797954150468,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Richard Ríos: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967073": {
+     "lado": "NO",
+     "acciones": 1277.7052752988498,
+     "entrada": 0.9095,
+     "monto": 1162.0729478843039,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967084": {
+     "lado": "NO",
+     "acciones": 1274.2139579264779,
+     "entrada": 0.9095,
+     "monto": 1158.8975947341316,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "João Tomé: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -213386,6 +215166,19 @@
      "motivo": "resolucion",
      "t_abre": 1797878690,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1109.041455908276,
+     "pnl": 103.95534181049584,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -214080,10 +215873,14 @@
     [
      1797882210,
      8460.93
+    ],
+    [
+     1797885542,
+     8860.11
     ]
    ],
    "muerto": null,
-   "n_entradas": 315,
+   "n_entradas": 318,
    "operados": [
     "7682323",
     "7682325",
@@ -214399,11 +216196,14 @@
     "7964482",
     "7964638",
     "7965989",
-    "7966001"
+    "7965995",
+    "7966001",
+    "7967073",
+    "7967084"
    ]
   },
   "azar40": {
-   "efectivo": 6038.627160026618,
+   "efectivo": 3441.6971477513653,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -214447,6 +216247,28 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1429.6222702260688,
+     "entrada": 0.9095,
+     "monto": 1300.2414547706096,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967075": {
+     "lado": "NO",
+     "acciones": 1425.7158411266012,
+     "entrada": 0.9095,
+     "monto": 1296.6885575046438,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Sebastian Clemmensen: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -219187,10 +221009,14 @@
     [
      1797882210,
      9940.68
+    ],
+    [
+     1797885542,
+     9913.56
     ]
    ],
    "muerto": null,
-   "n_entradas": 315,
+   "n_entradas": 317,
    "operados": [
     "7493018",
     "7552648",
@@ -219506,11 +221332,13 @@
     "7964476",
     "7964480",
     "7965995",
-    "7966003"
+    "7966003",
+    "7967072",
+    "7967075"
    ]
   },
   "azar41": {
-   "efectivo": 10541.846788350173,
+   "efectivo": 4949.266971473549,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -219543,6 +221371,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882053": {
+     "lado": "SI",
+     "acciones": 2053.428332367444,
+     "entrada": 0.9095,
+     "monto": 1867.5930682881904,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7967106": {
+     "lado": "NO",
+     "acciones": 2050.622845786026,
+     "entrada": 0.9095,
+     "monto": 1865.0414782423907,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Tomás Araújo: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967118": {
+     "lado": "NO",
+     "acciones": 2045.0195385882828,
+     "entrada": 0.9095,
+     "monto": 1859.9452703460431,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Fredrik Aursnes: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -224517,10 +226378,14 @@
     [
      1797882210,
      14278.23
+    ],
+    [
+     1797885542,
+     14219.82
     ]
    ],
    "muerto": null,
-   "n_entradas": 332,
+   "n_entradas": 335,
    "operados": [
     "7493018",
     "7597213",
@@ -224693,6 +226558,7 @@
     "7881518",
     "7881520",
     "7881548",
+    "7882053",
     "7882310",
     "7882587",
     "7882592",
@@ -224853,11 +226719,13 @@
     "7964487",
     "7964492",
     "7965999",
-    "7966003"
+    "7966003",
+    "7967106",
+    "7967118"
    ]
   },
   "azar42": {
-   "efectivo": 7512.448143301762,
+   "efectivo": 2233.9263540539664,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -224881,15 +226749,70 @@
      "pregunta": "Richard Ríos: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7966014": {
+    "7882051": {
      "lado": "SI",
-     "acciones": 1464.887402516475,
+     "acciones": 1485.9602059479944,
      "entrada": 0.9095,
-     "monto": 1332.315092588734,
-     "t_abre": 1797882210,
+     "monto": 1351.4808073097008,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "7882055": {
+     "lado": "SI",
+     "acciones": 1481.8998339811756,
+     "entrada": 0.9095,
+     "monto": 1347.7878990058791,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7965997": {
+     "lado": "NO",
+     "acciones": 1481.9053814448432,
+     "entrada": 0.9095,
+     "monto": 1347.792944424085,
+     "t_abre": 1797885542,
      "event_id": "1597445",
      "ultimo": 0.9,
-     "pregunta": "Youssef En-Nesyri: 1+ goals + assists",
+     "pregunta": "Richard Ríos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7966003": {
+     "lado": "NO",
+     "acciones": 8.954928440404721,
+     "entrada": 0.9095,
+     "monto": 8.144507416548095,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Faris Abdi: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967075": {
+     "lado": "NO",
+     "acciones": 1479.868500718001,
+     "entrada": 0.9095,
+     "monto": 1345.940401403022,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Sebastian Clemmensen: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967076": {
+     "lado": "NO",
+     "acciones": 1475.8247742771164,
+     "entrada": 0.9095,
+     "monto": 1342.2626322050373,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Sebastian Clemmensen: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -228858,6 +230781,19 @@
      "motivo": "resolucion",
      "t_abre": 1797874799,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7966014",
+     "pregunta": "Youssef En-Nesyri: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 1332.315092588734,
+     "pnl": 132.57230992774112,
+     "motivo": "resolucion",
+     "t_abre": 1797882210,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -229552,10 +231488,14 @@
     [
      1797882210,
      10185.93
+    ],
+    [
+     1797885542,
+     10261.99
     ]
    ],
    "muerto": null,
-   "n_entradas": 308,
+   "n_entradas": 314,
    "operados": [
     "7552648",
     "7625926",
@@ -229717,6 +231657,8 @@
     "7881517",
     "7881518",
     "7881535",
+    "7882051",
+    "7882055",
     "7882608",
     "7882612",
     "7882615",
@@ -229863,12 +231805,16 @@
     "7964475",
     "7964486",
     "7964487",
+    "7965997",
     "7965999",
-    "7966014"
+    "7966003",
+    "7966014",
+    "7967075",
+    "7967076"
    ]
   },
   "azar43": {
-   "efectivo": 5505.115962171704,
+   "efectivo": 2519.228795957498,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -229892,17 +231838,6 @@
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1566.9993394800802,
-     "entrada": 0.91429875,
-     "monto": 1432.705537337463,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7965995": {
      "lado": "NO",
      "acciones": 1564.8720042306227,
@@ -229914,15 +231849,59 @@
      "pregunta": "Richard Ríos: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7966014": {
+    "7882056": {
      "lado": "SI",
-     "acciones": 1560.5960065341808,
+     "acciones": 1661.9210630285215,
      "entrada": 0.9095,
-     "monto": 1419.3620679428375,
-     "t_abre": 1797882210,
+     "monto": 1511.5172068244403,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7965997": {
+     "lado": "NO",
+     "acciones": 1659.650471370556,
+     "entrada": 0.9095,
+     "monto": 1509.4521037115207,
+     "t_abre": 1797885542,
      "event_id": "1597445",
      "ultimo": 0.9,
-     "pregunta": "Youssef En-Nesyri: 1+ goals + assists",
+     "pregunta": "Richard Ríos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7966015": {
+     "lado": "NO",
+     "acciones": 90.24348819386424,
+     "entrada": 0.9095,
+     "monto": 82.07645251231952,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Youssef En-Nesyri: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967073": {
+     "lado": "NO",
+     "acciones": 1657.2596871658784,
+     "entrada": 0.9095,
+     "monto": 1507.2776854773663,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967076": {
+     "lado": "NO",
+     "acciones": 1652.731241014647,
+     "entrada": 0.9095,
+     "monto": 1503.1590637028214,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Sebastian Clemmensen: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -233878,6 +235857,32 @@
      "motivo": "resolucion",
      "t_abre": 1797874799,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1432.705537337463,
+     "pnl": 134.2938021426171,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797885542
+    },
+    {
+     "mercado_id": "7966014",
+     "pregunta": "Youssef En-Nesyri: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 1419.3620679428375,
+     "pnl": 141.2339385913433,
+     "motivo": "resolucion",
+     "t_abre": 1797882210,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -234572,10 +236577,14 @@
     [
      1797882210,
      10851.43
+    ],
+    [
+     1797885542,
+     11492.08
     ]
    ],
    "muerto": null,
-   "n_entradas": 309,
+   "n_entradas": 314,
    "operados": [
     "7552648",
     "7625926",
@@ -234741,6 +236750,7 @@
     "7881514",
     "7881520",
     "7881523",
+    "7882056",
     "7882310",
     "7882605",
     "7882608",
@@ -234885,11 +236895,15 @@
     "7964481",
     "7964482",
     "7965995",
-    "7966014"
+    "7965997",
+    "7966014",
+    "7966015",
+    "7967073",
+    "7967076"
    ]
   },
   "azar44": {
-   "efectivo": 5030.681432629427,
+   "efectivo": 915.1017730576023,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -234920,7 +236934,7 @@
      "monto": 1383.1579944311857,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -234944,6 +236958,39 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Richard Ríos: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882051": {
+     "lado": "SI",
+     "acciones": 1506.2789391523738,
+     "entrada": 0.9095,
+     "monto": 1369.960695159084,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "7967069": {
+     "lado": "NO",
+     "acciones": 1511.476242534738,
+     "entrada": 0.9095,
+     "monto": 1374.6876425853443,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967070": {
+     "lado": "NO",
+     "acciones": 1507.3461482434266,
+     "entrada": 0.9095,
+     "monto": 1370.9313218273965,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -239710,10 +241757,14 @@
     [
      1797882210,
      10531.72
+    ],
+    [
+     1797885542,
+     10481.17
     ]
    ],
    "muerto": null,
-   "n_entradas": 318,
+   "n_entradas": 321,
    "operados": [
     "7552648",
     "7611715",
@@ -239884,6 +241935,7 @@
     "7881518",
     "7881532",
     "7881548",
+    "7882051",
     "7882055",
     "7882310",
     "7882317",
@@ -240032,11 +242084,13 @@
     "7964487",
     "7964490",
     "7965997",
-    "7965999"
+    "7965999",
+    "7967069",
+    "7967070"
    ]
   },
   "azar45": {
-   "efectivo": 5070.87007880088,
+   "efectivo": 2299.5700040837614,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -240067,7 +242121,7 @@
      "monto": 1392.3864657635881,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -240091,6 +242145,28 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Richard Ríos: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967076": {
+     "lado": "NO",
+     "acciones": 1525.613815377182,
+     "entrada": 0.9095,
+     "monto": 1387.545765085547,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Sebastian Clemmensen: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967081": {
+     "lado": "NO",
+     "acciones": 1521.445090304092,
+     "entrada": 0.9095,
+     "monto": 1383.7543096315717,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Nelson Abbey: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -244727,10 +246803,14 @@
     [
      1797882210,
      10615.76
+    ],
+    [
+     1797885542,
+     10579.2
     ]
    ],
    "muerto": null,
-   "n_entradas": 308,
+   "n_entradas": 310,
    "operados": [
     "7493018",
     "7625926",
@@ -245039,11 +247119,13 @@
     "7964476",
     "7964638",
     "7965989",
-    "7965995"
+    "7965995",
+    "7967076",
+    "7967081"
    ]
   },
   "azar46": {
-   "efectivo": 3875.3083856850453,
+   "efectivo": 2320.8380858279565,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -245054,17 +247136,6 @@
      "event_id": "1543523",
      "ultimo": 0.4995,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1472.307682975969,
-     "entrada": 0.91429875,
-     "monto": 1346.129074160325,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
     "7882052": {
@@ -245085,7 +247156,7 @@
      "monto": 1327.3000074550735,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -245109,6 +247180,50 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882053": {
+     "lado": "SI",
+     "acciones": 134.2834049016725,
+     "entrada": 0.9095,
+     "monto": 122.13075675807113,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7966020": {
+     "lado": "NO",
+     "acciones": 141.7868306336595,
+     "entrada": 0.9095,
+     "monto": 128.9551224613133,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Mukhtar Ali: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967076": {
+     "lado": "NO",
+     "acciones": 1528.0316480843826,
+     "entrada": 0.9095,
+     "monto": 1389.744783932746,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Sebastian Clemmensen: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967079": {
+     "lado": "NO",
+     "acciones": 1523.856316306682,
+     "entrada": 0.9095,
+     "monto": 1385.9473196809272,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Tamble: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -249038,6 +251153,19 @@
      "motivo": "resolucion",
      "t_abre": 1797874799,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1346.129074160325,
+     "pnl": 126.17860881564411,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -249732,10 +251860,14 @@
     [
      1797882210,
      10119.53
+    ],
+    [
+     1797885542,
+     10595.97
     ]
    ],
    "muerto": null,
-   "n_entradas": 308,
+   "n_entradas": 312,
    "operados": [
     "7625927",
     "7626911",
@@ -249895,6 +252027,7 @@
     "7881514",
     "7881517",
     "7882052",
+    "7882053",
     "7882055",
     "7882310",
     "7882593",
@@ -250044,11 +252177,14 @@
     "7964481",
     "7964490",
     "7965995",
-    "7966001"
+    "7966001",
+    "7966020",
+    "7967076",
+    "7967079"
    ]
   },
   "azar47": {
-   "efectivo": 4381.799794955443,
+   "efectivo": 1984.446059636154,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -250079,7 +252215,7 @@
      "monto": 1204.5043137550142,
      "t_abre": 1797882210,
      "event_id": "1531240",
-     "ultimo": 0.905,
+     "ultimo": 0.9,
      "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
      "categoria": "deportes"
     },
@@ -250103,6 +252239,28 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Faris Abdi: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967072": {
+     "lado": "NO",
+     "acciones": 1319.7545846140583,
+     "entrada": 0.9095,
+     "monto": 1200.316794706486,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Diogo Bezerra: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967081": {
+     "lado": "NO",
+     "acciones": 1316.1483679085247,
+     "entrada": 0.9095,
+     "monto": 1197.0369406128032,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Nelson Abbey: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -254739,10 +256897,14 @@
     [
      1797882210,
      9183.32
+    ],
+    [
+     1797885542,
+     9151.69
     ]
    ],
    "muerto": null,
-   "n_entradas": 308,
+   "n_entradas": 310,
    "operados": [
     "7625927",
     "7626913",
@@ -255051,11 +257213,13 @@
     "7964482",
     "7964486",
     "7965995",
-    "7966003"
+    "7966003",
+    "7967072",
+    "7967081"
    ]
   },
   "azar48": {
-   "efectivo": 5270.641773408781,
+   "efectivo": 950.6099801761245,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -255079,17 +257243,6 @@
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
-    "7964481": {
-     "lado": "NO",
-     "acciones": 1502.5434096621016,
-     "entrada": 0.91429875,
-     "monto": 1373.7735612747974,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.65,
-     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "7965997": {
      "lado": "NO",
      "acciones": 1498.5034877452247,
@@ -255110,6 +257263,61 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Richard Ríos: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7882052": {
+     "lado": "SI",
+     "acciones": 1553.6548088483128,
+     "entrada": 0.9190949999999999,
+     "monto": 1427.9563665384399,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9099999999999999,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 1H Moneyline",
+     "categoria": "deportes"
+    },
+    "7882055": {
+     "lado": "SI",
+     "acciones": 1565.9811217451106,
+     "entrada": 0.9095,
+     "monto": 1424.259830227178,
+     "t_abre": 1797885542,
+     "event_id": "1531240",
+     "ultimo": 0.9,
+     "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline",
+     "categoria": "deportes"
+    },
+    "7965995": {
+     "lado": "NO",
+     "acciones": 138.83524699399362,
+     "entrada": 0.9095,
+     "monto": 126.27065714103719,
+     "t_abre": 1797885542,
+     "event_id": "1597445",
+     "ultimo": 0.9,
+     "pregunta": "Richard Ríos: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967069": {
+     "lado": "NO",
+     "acciones": 1565.684105072033,
+     "entrada": 0.9095,
+     "monto": 1423.9896935630138,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967070": {
+     "lado": "NO",
+     "acciones": 1561.4058883178545,
+     "entrada": 0.9095,
+     "monto": 1420.0986554250887,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Gustavo Mancha: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -259208,6 +261416,19 @@
      "motivo": "resolucion",
      "t_abre": 1797878690,
      "t_cierra": 1797882210
+    },
+    {
+     "mercado_id": "7964481",
+     "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1373.7735612747974,
+     "pnl": 128.76984838730414,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797885542
     }
    ],
    "curva": [
@@ -259902,10 +262123,14 @@
     [
      1797882210,
      10391.21
+    ],
+    [
+     1797885542,
+     10857.06
     ]
    ],
    "muerto": null,
-   "n_entradas": 320,
+   "n_entradas": 325,
    "operados": [
     "7611715",
     "7625927",
@@ -260079,6 +262304,8 @@
     "7881517",
     "7881535",
     "7881547",
+    "7882052",
+    "7882055",
     "7882310",
     "7882587",
     "7882605",
@@ -260225,12 +262452,15 @@
     "7964481",
     "7964489",
     "7964638",
+    "7965995",
     "7965997",
-    "7965999"
+    "7965999",
+    "7967069",
+    "7967070"
    ]
   },
   "azar49": {
-   "efectivo": 5802.271684157198,
+   "efectivo": 3305.8838524387006,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -260274,6 +262504,28 @@
      "event_id": "1597445",
      "ultimo": 0.9,
      "pregunta": "Mukhtar Ali: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967075": {
+     "lado": "NO",
+     "acciones": 1374.273323684727,
+     "entrada": 0.9095,
+     "monto": 1249.9015878912592,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Sebastian Clemmensen: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7967079": {
+     "lado": "NO",
+     "acciones": 1370.5181350491898,
+     "entrada": 0.9095,
+     "monto": 1246.486243827238,
+     "t_abre": 1797885542,
+     "event_id": "1597875",
+     "ultimo": 0.9,
+     "pregunta": "Tamble: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -264949,10 +267201,14 @@
     [
      1797882210,
      9555.82
+    ],
+    [
+     1797885542,
+     9529.75
     ]
    ],
    "muerto": null,
-   "n_entradas": 310,
+   "n_entradas": 312,
    "operados": [
     "7493018",
     "7611715",
@@ -265263,7 +267519,9 @@
     "7964482",
     "7964638",
     "7966015",
-    "7966021"
+    "7966021",
+    "7967075",
+    "7967079"
    ]
   }
  },
@@ -266413,56 +268671,8 @@
    "pregunta": "UTR: Koyu Yanagi vs. Kosuke Nakanishi",
    "evento": "1581465"
   },
-  "7964474": {
-   "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964476": {
-   "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
-   "evento": "1596910"
-  },
   "7964481": {
    "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964482": {
-   "pregunta": "Sulaiman Hazazi: 3+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964487": {
-   "pregunta": "Hussain Qassem: 2+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964490": {
-   "pregunta": "Kader Keita: 2+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964492": {
-   "pregunta": "Teddy Okou: 1+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964493": {
-   "pregunta": "Teddy Okou: 2+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964496": {
-   "pregunta": "Leandro Antunes: 2+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964498": {
-   "pregunta": "Bernard Mensah: 1+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964502": {
-   "pregunta": "Victor Lekhal: 2+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964510": {
-   "pregunta": "Ollie Watkins: 1+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964512": {
-   "pregunta": "Ollie Watkins: 3+ goals + assists",
    "evento": "1596910"
   },
   "7962795": {
@@ -266473,29 +268683,9 @@
    "pregunta": "Saint Peter's Peacocks vs. Sacred Heart Pioneers (W)",
    "evento": "1521129"
   },
-  "7964638": {
-   "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
-   "evento": "1596932"
-  },
-  "7948595": {
-   "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
-   "evento": "1592836"
-  },
-  "7651441": {
-   "pregunta": "Towson Tigers vs. Stetson Hatters (W)",
-   "evento": "1521127"
-  },
   "7651440": {
    "pregunta": "North Dakota State Bison vs. Temple Owls (W)",
    "evento": "1521126"
-  },
-  "7651439": {
-   "pregunta": "Quinnipiac Bobcats vs. Siena Saints (W)",
-   "evento": "1521125"
-  },
-  "7651437": {
-   "pregunta": "Delaware State Hornets vs. Hofstra Pride (W)",
-   "evento": "1521123"
   },
   "7953078": {
    "pregunta": "Washington State Cougars vs. Holy Cross Crusaders (W)",
@@ -266504,22 +268694,6 @@
   "7651390": {
    "pregunta": "Le Moyne Dolphins vs. St. Bonaventure Bonnies (W)",
    "evento": "1521106"
-  },
-  "7962799": {
-   "pregunta": "W15 Monastir: Jiyun Oh vs Nadya Zuyev",
-   "evento": "1596739"
-  },
-  "7962797": {
-   "pregunta": "W15 Monastir: Alexia Lavinia Puiac vs Maja Michna",
-   "evento": "1596737"
-  },
-  "7962796": {
-   "pregunta": "W15 Monastir: Victoria Kapcia vs Selima Bendhia",
-   "evento": "1596736"
-  },
-  "7927172": {
-   "pregunta": "M15 Monastir: Fedor Altukhov vs Ivan Dorokhov",
-   "evento": "1587706"
   },
   "7693872": {
    "pregunta": "Appalachian State vs. Middle Tennessee",
@@ -267657,10 +269831,6 @@
    "pregunta": "Carolina Bruins vs. UNCG Spartans",
    "evento": "1521066"
   },
-  "7966019": {
-   "pregunta": "Tim Jabol-Folcarelli: 1+ goals + assists",
-   "evento": "1597444"
-  },
   "7966044": {
    "pregunta": "Makana Baku: 1+ goals + assists",
    "evento": "1597444"
@@ -267716,6 +269886,906 @@
   "7651376": {
    "pregunta": "Radford Highlanders vs. Virginia Tech Hokies (W)",
    "evento": "1521102"
+  },
+  "7967068": {
+   "pregunta": "Gustavo Mancha: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967069": {
+   "pregunta": "Gustavo Mancha: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967070": {
+   "pregunta": "Gustavo Mancha: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967071": {
+   "pregunta": "Diogo Bezerra: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967072": {
+   "pregunta": "Diogo Bezerra: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967073": {
+   "pregunta": "Diogo Bezerra: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967074": {
+   "pregunta": "Sebastian Clemmensen: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967075": {
+   "pregunta": "Sebastian Clemmensen: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967076": {
+   "pregunta": "Sebastian Clemmensen: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967077": {
+   "pregunta": "Tamble: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967078": {
+   "pregunta": "Tamble: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967079": {
+   "pregunta": "Tamble: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967080": {
+   "pregunta": "Nelson Abbey: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967081": {
+   "pregunta": "Nelson Abbey: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967082": {
+   "pregunta": "Nelson Abbey: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967083": {
+   "pregunta": "João Tomé: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967084": {
+   "pregunta": "João Tomé: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967085": {
+   "pregunta": "João Tomé: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967086": {
+   "pregunta": "Andreas Ntoi: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967087": {
+   "pregunta": "Andreas Ntoi: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967088": {
+   "pregunta": "Andreas Ntoi: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967089": {
+   "pregunta": "Diogo Nascimento: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967090": {
+   "pregunta": "Diogo Nascimento: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967091": {
+   "pregunta": "Diogo Nascimento: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967092": {
+   "pregunta": "Brandon Aguilera: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967093": {
+   "pregunta": "Brandon Aguilera: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967094": {
+   "pregunta": "Brandon Aguilera: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967095": {
+   "pregunta": "Georgios Liavas: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967096": {
+   "pregunta": "Georgios Liavas: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967097": {
+   "pregunta": "Georgios Liavas: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967098": {
+   "pregunta": "Samuel Dahl: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967099": {
+   "pregunta": "Samuel Dahl: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967100": {
+   "pregunta": "Samuel Dahl: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967101": {
+   "pregunta": "Clément Lenglet: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967102": {
+   "pregunta": "Clément Lenglet: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967103": {
+   "pregunta": "Clément Lenglet: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967104": {
+   "pregunta": "Tomás Araújo: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967105": {
+   "pregunta": "Tomás Araújo: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967106": {
+   "pregunta": "Tomás Araújo: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967107": {
+   "pregunta": "Alexander Bah: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967108": {
+   "pregunta": "Alexander Bah: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967109": {
+   "pregunta": "Alexander Bah: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967110": {
+   "pregunta": "Andreas Schjelderup: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967111": {
+   "pregunta": "Andreas Schjelderup: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967112": {
+   "pregunta": "Andreas Schjelderup: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967113": {
+   "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967114": {
+   "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967115": {
+   "pregunta": "Vangelis Pavlidis: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967116": {
+   "pregunta": "Fredrik Aursnes: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967117": {
+   "pregunta": "Fredrik Aursnes: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967118": {
+   "pregunta": "Fredrik Aursnes: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967119": {
+   "pregunta": "Gianluca Prestianni: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967120": {
+   "pregunta": "Gianluca Prestianni: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967121": {
+   "pregunta": "Gianluca Prestianni: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967122": {
+   "pregunta": "Claudio Echeverri: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967123": {
+   "pregunta": "Claudio Echeverri: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967124": {
+   "pregunta": "Claudio Echeverri: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967125": {
+   "pregunta": "João Palhinha: 1+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967126": {
+   "pregunta": "João Palhinha: 2+ goals + assists",
+   "evento": "1597875"
+  },
+  "7967127": {
+   "pregunta": "João Palhinha: 3+ goals + assists",
+   "evento": "1597875"
+  },
+  "7814769": {
+   "pregunta": "Spread: Rio Ave FC (-1.5)",
+   "evento": "1559658"
+  },
+  "7814770": {
+   "pregunta": "Spread: Sport Lisboa e Benfica (-1.5)",
+   "evento": "1559658"
+  },
+  "7814771": {
+   "pregunta": "Spread: Rio Ave FC (-2.5)",
+   "evento": "1559658"
+  },
+  "7814772": {
+   "pregunta": "Spread: Sport Lisboa e Benfica (-2.5)",
+   "evento": "1559658"
+  },
+  "7814773": {
+   "pregunta": "Spread: Rio Ave FC (-3.5)",
+   "evento": "1559658"
+  },
+  "7814774": {
+   "pregunta": "Spread: Sport Lisboa e Benfica (-3.5)",
+   "evento": "1559658"
+  },
+  "7814775": {
+   "pregunta": "Spread: Rio Ave FC (-4.5)",
+   "evento": "1559658"
+  },
+  "7814776": {
+   "pregunta": "Spread: Sport Lisboa e Benfica (-4.5)",
+   "evento": "1559658"
+  },
+  "7814777": {
+   "pregunta": "Spread: Rio Ave FC (-5.5)",
+   "evento": "1559658"
+  },
+  "7814778": {
+   "pregunta": "Spread: Sport Lisboa e Benfica (-5.5)",
+   "evento": "1559658"
+  },
+  "7814779": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: O/U 0.5",
+   "evento": "1559658"
+  },
+  "7814780": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: O/U 1.5",
+   "evento": "1559658"
+  },
+  "7814781": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: O/U 2.5",
+   "evento": "1559658"
+  },
+  "7814782": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: O/U 3.5",
+   "evento": "1559658"
+  },
+  "7814783": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: O/U 4.5",
+   "evento": "1559658"
+  },
+  "7814784": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: O/U 5.5",
+   "evento": "1559658"
+  },
+  "7814785": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: O/U 6.5",
+   "evento": "1559658"
+  },
+  "7814786": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: O/U 7.5",
+   "evento": "1559658"
+  },
+  "7814787": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: O/U 8.5",
+   "evento": "1559658"
+  },
+  "7814788": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Both Teams to Score",
+   "evento": "1559658"
+  },
+  "7814789": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Both Teams to Score in First Half",
+   "evento": "1559658"
+  },
+  "7814790": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: 1st Half O/U 0.5",
+   "evento": "1559658"
+  },
+  "7814791": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: 1st Half O/U 1.5",
+   "evento": "1559658"
+  },
+  "7814792": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: 1st Half O/U 2.5",
+   "evento": "1559658"
+  },
+  "7814793": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: 1st Half O/U 3.5",
+   "evento": "1559658"
+  },
+  "7814794": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: 1st Half O/U 4.5",
+   "evento": "1559658"
+  },
+  "7814795": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Rio Ave FC O/U 0.5",
+   "evento": "1559658"
+  },
+  "7814796": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Rio Ave FC O/U 1.5",
+   "evento": "1559658"
+  },
+  "7814797": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Rio Ave FC O/U 2.5",
+   "evento": "1559658"
+  },
+  "7814798": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Rio Ave FC O/U 3.5",
+   "evento": "1559658"
+  },
+  "7814799": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Rio Ave FC O/U 4.5",
+   "evento": "1559658"
+  },
+  "7814800": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Rio Ave FC O/U 5.5",
+   "evento": "1559658"
+  },
+  "7814801": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Sport Lisboa e Benfica O/U 0.5",
+   "evento": "1559658"
+  },
+  "7814802": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Sport Lisboa e Benfica O/U 1.5",
+   "evento": "1559658"
+  },
+  "7814803": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Sport Lisboa e Benfica O/U 2.5",
+   "evento": "1559658"
+  },
+  "7814804": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Sport Lisboa e Benfica O/U 3.5",
+   "evento": "1559658"
+  },
+  "7814805": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Sport Lisboa e Benfica O/U 4.5",
+   "evento": "1559658"
+  },
+  "7814806": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Sport Lisboa e Benfica O/U 5.5",
+   "evento": "1559658"
+  },
+  "7814807": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Rio Ave FC 1st Half O/U 0.5",
+   "evento": "1559658"
+  },
+  "7814808": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Rio Ave FC 1st Half O/U 1.5",
+   "evento": "1559658"
+  },
+  "7814809": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Rio Ave FC 1st Half O/U 2.5",
+   "evento": "1559658"
+  },
+  "7814810": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Rio Ave FC 1st Half O/U 3.5",
+   "evento": "1559658"
+  },
+  "7814811": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Sport Lisboa e Benfica 1st Half O/U 0.5",
+   "evento": "1559658"
+  },
+  "7814812": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Sport Lisboa e Benfica 1st Half O/U 1.5",
+   "evento": "1559658"
+  },
+  "7814813": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Sport Lisboa e Benfica 1st Half O/U 2.5",
+   "evento": "1559658"
+  },
+  "7814814": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Sport Lisboa e Benfica 1st Half O/U 3.5",
+   "evento": "1559658"
+  },
+  "7802073": {
+   "pregunta": "Rio Ave FC to score first vs. Sport Lisboa e Benfica?",
+   "evento": "1556459"
+  },
+  "7802074": {
+   "pregunta": "Sport Lisboa e Benfica to score first vs. Rio Ave FC?",
+   "evento": "1556459"
+  },
+  "7802075": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Neither team to score first?",
+   "evento": "1556459"
+  },
+  "7802035": {
+   "pregunta": "Exact Score: Rio Ave FC 0 - 0 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802036": {
+   "pregunta": "Exact Score: Rio Ave FC 0 - 1 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802037": {
+   "pregunta": "Exact Score: Rio Ave FC 1 - 0 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802038": {
+   "pregunta": "Exact Score: Rio Ave FC 0 - 2 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802039": {
+   "pregunta": "Exact Score: Rio Ave FC 1 - 1 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802040": {
+   "pregunta": "Exact Score: Rio Ave FC 2 - 0 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802041": {
+   "pregunta": "Exact Score: Rio Ave FC 0 - 3 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802042": {
+   "pregunta": "Exact Score: Rio Ave FC 1 - 2 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802043": {
+   "pregunta": "Exact Score: Rio Ave FC 2 - 1 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802044": {
+   "pregunta": "Exact Score: Rio Ave FC 3 - 0 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802045": {
+   "pregunta": "Exact Score: Rio Ave FC 0 - 4 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802046": {
+   "pregunta": "Exact Score: Rio Ave FC 1 - 3 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802047": {
+   "pregunta": "Exact Score: Rio Ave FC 2 - 2 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802048": {
+   "pregunta": "Exact Score: Rio Ave FC 3 - 1 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802049": {
+   "pregunta": "Exact Score: Rio Ave FC 4 - 0 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802050": {
+   "pregunta": "Exact Score: Rio Ave FC 0 - 5 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802051": {
+   "pregunta": "Exact Score: Rio Ave FC 1 - 4 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802052": {
+   "pregunta": "Exact Score: Rio Ave FC 2 - 3 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802053": {
+   "pregunta": "Exact Score: Rio Ave FC 3 - 2 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802054": {
+   "pregunta": "Exact Score: Rio Ave FC 4 - 1 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802055": {
+   "pregunta": "Exact Score: Rio Ave FC 5 - 0 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802056": {
+   "pregunta": "Exact Score: Rio Ave FC 1 - 5 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802057": {
+   "pregunta": "Exact Score: Rio Ave FC 2 - 4 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802058": {
+   "pregunta": "Exact Score: Rio Ave FC 3 - 3 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802059": {
+   "pregunta": "Exact Score: Rio Ave FC 4 - 2 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802060": {
+   "pregunta": "Exact Score: Rio Ave FC 5 - 1 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802061": {
+   "pregunta": "Exact Score: Rio Ave FC 2 - 5 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802062": {
+   "pregunta": "Exact Score: Rio Ave FC 3 - 4 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802063": {
+   "pregunta": "Exact Score: Rio Ave FC 4 - 3 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802064": {
+   "pregunta": "Exact Score: Rio Ave FC 5 - 2 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802065": {
+   "pregunta": "Exact Score: Rio Ave FC 3 - 5 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802066": {
+   "pregunta": "Exact Score: Rio Ave FC 4 - 4 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802067": {
+   "pregunta": "Exact Score: Rio Ave FC 5 - 3 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802068": {
+   "pregunta": "Exact Score: Rio Ave FC 4 - 5 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802069": {
+   "pregunta": "Exact Score: Rio Ave FC 5 - 4 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802070": {
+   "pregunta": "Exact Score: Rio Ave FC 5 - 5 Sport Lisboa e Benfica?",
+   "evento": "1556457"
+  },
+  "7802071": {
+   "pregunta": "Exact Score: Any Other Score?",
+   "evento": "1556457"
+  },
+  "7802032": {
+   "pregunta": "Rio Ave FC leading at halftime?",
+   "evento": "1556456"
+  },
+  "7802033": {
+   "pregunta": "Rio Ave FC vs. Sport Lisboa e Benfica: Draw at halftime?",
+   "evento": "1556456"
+  },
+  "7802034": {
+   "pregunta": "Sport Lisboa e Benfica leading at halftime?",
+   "evento": "1556456"
+  },
+  "7801058": {
+   "pregunta": "Will Rio Ave FC win on 2026-12-21?",
+   "evento": "1556135"
+  },
+  "7801065": {
+   "pregunta": "Will Rio Ave FC vs. Sport Lisboa e Benfica end in a draw?",
+   "evento": "1556135"
+  },
+  "7801069": {
+   "pregunta": "Will Sport Lisboa e Benfica win on 2026-12-21?",
+   "evento": "1556135"
+  },
+  "7651405": {
+   "pregunta": "Albany Great Danes vs. Massachusetts Minutemen (W)",
+   "evento": "1521111"
+  },
+  "7953077": {
+   "pregunta": "Liberty Flames vs. Saint Joseph's Hawks (W)",
+   "evento": "1594037"
+  },
+  "7651471": {
+   "pregunta": "Ole Miss Rebels vs. South Dakota State Jackrabbits (W)",
+   "evento": "1521137"
+  },
+  "7651189": {
+   "pregunta": "Arlington Baptist Patriots vs. UT Arlington Mavericks",
+   "evento": "1521075"
+  },
+  "7651421": {
+   "pregunta": "Canisius Golden Griffins vs. Mount St. Mary's Mountaineers (W)",
+   "evento": "1521117"
+  },
+  "7651383": {
+   "pregunta": "Winthrop Eagles vs. East Carolina Pirates (W)",
+   "evento": "1521105"
+  },
+  "7651461": {
+   "pregunta": "Tennessee State Tigers vs. Vanderbilt Commodores (W)",
+   "evento": "1521134"
+  },
+  "7651470": {
+   "pregunta": "Southern Miss Golden Eagles vs. VCU Rams (W)",
+   "evento": "1521136"
+  },
+  "7651188": {
+   "pregunta": "William Carey Crusaders vs. Troy Trojans",
+   "evento": "1521074"
+  },
+  "7651152": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes",
+   "evento": "1521053"
+  },
+  "7953361": {
+   "pregunta": "Spread: Miami Hurricanes (-41.5)",
+   "evento": "1521053"
+  },
+  "7953362": {
+   "pregunta": "Spread: Miami Hurricanes (-43.5)",
+   "evento": "1521053"
+  },
+  "7953363": {
+   "pregunta": "Spread: Miami Hurricanes (-39.5)",
+   "evento": "1521053"
+  },
+  "7953364": {
+   "pregunta": "Spread: Miami Hurricanes (-45.5)",
+   "evento": "1521053"
+  },
+  "7953365": {
+   "pregunta": "Spread: Miami Hurricanes (-37.5)",
+   "evento": "1521053"
+  },
+  "7953366": {
+   "pregunta": "Spread: Miami Hurricanes (-47.5)",
+   "evento": "1521053"
+  },
+  "7953367": {
+   "pregunta": "Spread: Miami Hurricanes (-35.5)",
+   "evento": "1521053"
+  },
+  "7953368": {
+   "pregunta": "Spread: Miami Hurricanes (-49.5)",
+   "evento": "1521053"
+  },
+  "7953369": {
+   "pregunta": "Spread: Miami Hurricanes (-33.5)",
+   "evento": "1521053"
+  },
+  "7953370": {
+   "pregunta": "Spread: Miami Hurricanes (-51.5)",
+   "evento": "1521053"
+  },
+  "7953371": {
+   "pregunta": "Spread: Miami Hurricanes (-31.5)",
+   "evento": "1521053"
+  },
+  "7953372": {
+   "pregunta": "Spread: Miami Hurricanes (-53.5)",
+   "evento": "1521053"
+  },
+  "7953373": {
+   "pregunta": "Spread: Miami Hurricanes (-29.5)",
+   "evento": "1521053"
+  },
+  "7953374": {
+   "pregunta": "Spread: Miami Hurricanes (-55.5)",
+   "evento": "1521053"
+  },
+  "7953375": {
+   "pregunta": "Spread: Miami Hurricanes (-27.5)",
+   "evento": "1521053"
+  },
+  "7953376": {
+   "pregunta": "Spread: Miami Hurricanes (-57.5)",
+   "evento": "1521053"
+  },
+  "7953377": {
+   "pregunta": "Spread: Miami Hurricanes (-25.5)",
+   "evento": "1521053"
+  },
+  "7953378": {
+   "pregunta": "Spread: Miami Hurricanes (-60.5)",
+   "evento": "1521053"
+  },
+  "7953379": {
+   "pregunta": "Spread: Miami Hurricanes (-22.5)",
+   "evento": "1521053"
+  },
+  "7953380": {
+   "pregunta": "Spread: Miami Hurricanes (-63.5)",
+   "evento": "1521053"
+  },
+  "7953381": {
+   "pregunta": "Spread: Miami Hurricanes (-19.5)",
+   "evento": "1521053"
+  },
+  "7953382": {
+   "pregunta": "Spread: Miami Hurricanes (-66.5)",
+   "evento": "1521053"
+  },
+  "7953383": {
+   "pregunta": "Spread: Miami Hurricanes (-16.5)",
+   "evento": "1521053"
+  },
+  "7953384": {
+   "pregunta": "Spread: Miami Hurricanes (-69.5)",
+   "evento": "1521053"
+  },
+  "7953385": {
+   "pregunta": "Spread: Miami Hurricanes (-13.5)",
+   "evento": "1521053"
+  },
+  "7953386": {
+   "pregunta": "Spread: Miami Hurricanes (-72.5)",
+   "evento": "1521053"
+  },
+  "7953387": {
+   "pregunta": "Spread: Miami Hurricanes (-10.5)",
+   "evento": "1521053"
+  },
+  "7953735": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 149.5",
+   "evento": "1521053"
+  },
+  "7953738": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 151.5",
+   "evento": "1521053"
+  },
+  "7953741": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 147.5",
+   "evento": "1521053"
+  },
+  "7953744": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 153.5",
+   "evento": "1521053"
+  },
+  "7953747": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 145.5",
+   "evento": "1521053"
+  },
+  "7953750": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 155.5",
+   "evento": "1521053"
+  },
+  "7953752": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 143.5",
+   "evento": "1521053"
+  },
+  "7953756": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 157.5",
+   "evento": "1521053"
+  },
+  "7953759": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 141.5",
+   "evento": "1521053"
+  },
+  "7953762": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 159.5",
+   "evento": "1521053"
+  },
+  "7953765": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 139.5",
+   "evento": "1521053"
+  },
+  "7953768": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 161.5",
+   "evento": "1521053"
+  },
+  "7953771": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 137.5",
+   "evento": "1521053"
+  },
+  "7953773": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 163.5",
+   "evento": "1521053"
+  },
+  "7953777": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 135.5",
+   "evento": "1521053"
+  },
+  "7953780": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 165.5",
+   "evento": "1521053"
+  },
+  "7953782": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 133.5",
+   "evento": "1521053"
+  },
+  "7953786": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 168.5",
+   "evento": "1521053"
+  },
+  "7953789": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 130.5",
+   "evento": "1521053"
+  },
+  "7953792": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 171.5",
+   "evento": "1521053"
+  },
+  "7953795": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 127.5",
+   "evento": "1521053"
+  },
+  "7953798": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 174.5",
+   "evento": "1521053"
+  },
+  "7953801": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 124.5",
+   "evento": "1521053"
+  },
+  "7953804": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 177.5",
+   "evento": "1521053"
+  },
+  "7953807": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 121.5",
+   "evento": "1521053"
+  },
+  "7953810": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 180.5",
+   "evento": "1521053"
+  },
+  "7953814": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 118.5",
+   "evento": "1521053"
+  },
+  "7954263": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 148.5",
+   "evento": "1521053"
+  },
+  "7956624": {
+   "pregunta": "USC Upstate Spartans vs. Miami Hurricanes: O/U 150.5",
+   "evento": "1521053"
+  },
+  "7964635": {
+   "pregunta": "Spread: Miami Hurricanes (-40.5)",
+   "evento": "1521053"
+  },
+  "7885520": {
+   "pregunta": "Exact Score: Any Other Score?",
+   "evento": "1578550"
+  },
+  "7651486": {
+   "pregunta": "Florida Gulf Coast Eagles vs. Abilene Christian Wildcats (W)",
+   "evento": "1521142"
+  },
+  "7651468": {
+   "pregunta": "Buffalo Bulls vs. Drexel Dragons (W)",
+   "evento": "1521135"
+  },
+  "7651407": {
+   "pregunta": "West Georgia Wolves vs. Georgia Tech Yellow Jackets (W)",
+   "evento": "1521113"
+  },
+  "7651406": {
+   "pregunta": "Maine Black Bears vs. George Washington Revolutionaries (W)",
+   "evento": "1521112"
+  },
+  "7651125": {
+   "pregunta": "Kentucky Christian Knights vs. Morehead State Eagles",
+   "evento": "1521045"
   }
  },
  "senales": [
@@ -270736,5 +273806,5 @@
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2026-12-21T19:43:30.982240+00:00"
+ "actualizado": "2026-12-21T20:39:02.926033+00:00"
 }
