@@ -73,7 +73,7 @@
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 12134.47039664724,
+   "efectivo": 6656.872251956576,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -93,7 +93,7 @@
      "monto": 2970.156824754352,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
@@ -104,7 +104,7 @@
      "monto": 2967.221001487948,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -115,8 +115,30 @@
      "monto": 2958.4932284003385,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948595": {
+     "lado": "NO",
+     "acciones": 3013.5398876549702,
+     "entrada": 0.9095,
+     "monto": 2740.8145278221955,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 3009.1078800093114,
+     "entrada": 0.9095,
+     "monto": 2736.7836168684685,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -4875,10 +4897,14 @@
     [
      1797874799,
      21012.12
+    ],
+    [
+     1797878690,
+     19408.8
     ]
    ],
    "muerto": null,
-   "n_entradas": 317,
+   "n_entradas": 319,
    "operados": [
     "7626911",
     "7626912",
@@ -5188,6 +5214,7 @@
     "7946504",
     "7947971",
     "7947994",
+    "7948595",
     "7948796",
     "7949045",
     "7949048",
@@ -5196,7 +5223,8 @@
     "7949703",
     "7949719",
     "7964474",
-    "7964476"
+    "7964476",
+    "7964638"
    ]
   },
   "caza-g0-cac5b6": {
@@ -5911,7 +5939,7 @@
    ]
   },
   "caza-g1-0f844f": {
-   "efectivo": 2668.351569846055,
+   "efectivo": 2311.382180745289,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -5931,30 +5959,41 @@
      "monto": 581.7002637263698,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
-    "7964474": {
+    "7948595": {
      "lado": "NO",
-     "acciones": 638.9951885685568,
+     "acciones": 427.62442286497816,
      "entrada": 0.9095,
-     "monto": 581.1661240031025,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
+     "monto": 388.9244125956976,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
      "ultimo": 0.9,
-     "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
      "categoria": "deportes"
     },
-    "7964476": {
+    "7964487": {
      "lado": "NO",
-     "acciones": 637.2491403633553,
-     "entrada": 0.9095,
-     "monto": 579.5780931604717,
-     "t_abre": 1797874799,
+     "acciones": 424.95927662110364,
+     "entrada": 0.91429875,
+     "monto": 388.5397354155793,
+     "t_abre": 1797878690,
      "event_id": "1596910",
+     "ultimo": 0.905,
+     "pregunta": "Hussain Qassem: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 426.79005388562035,
+     "entrada": 0.9095,
+     "monto": 388.1655540089717,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
      "ultimo": 0.9,
-     "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -9845,6 +9884,32 @@
      "motivo": "resolucion",
      "t_abre": 1797868043,
      "t_cierra": 1797871540
+    },
+    {
+     "mercado_id": "7964474",
+     "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 0.633625,
+     "monto": 581.1661240031025,
+     "pnl": -176.28279764635067,
+     "motivo": "cortar_perdida",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
+    },
+    {
+     "mercado_id": "7964476",
+     "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 0.633625,
+     "monto": 579.5780931604717,
+     "pnl": -175.80110659774067,
+     "motivo": "cortar_perdida",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -10531,10 +10596,14 @@
     [
      1797874799,
      4431.04
+    ],
+    [
+     1797878690,
+     4095.22
     ]
    ],
    "muerto": null,
-   "n_entradas": 303,
+   "n_entradas": 306,
    "operados": [
     "7626911",
     "7626912",
@@ -10830,6 +10899,7 @@
     "7946504",
     "7947971",
     "7947994",
+    "7948595",
     "7948796",
     "7949045",
     "7949048",
@@ -10838,11 +10908,13 @@
     "7949703",
     "7949719",
     "7964474",
-    "7964476"
+    "7964476",
+    "7964487",
+    "7964638"
    ]
   },
   "caza-g2-4abd02": {
-   "efectivo": 643.5142543482185,
+   "efectivo": 337.98758239441446,
    "posiciones": {
     "7948796": {
      "lado": "NO",
@@ -10851,7 +10923,7 @@
      "monto": 166.14474108900436,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
@@ -10862,7 +10934,7 @@
      "monto": 165.9749183478519,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -10873,8 +10945,30 @@
      "monto": 165.47007721083426,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948595": {
+     "lado": "NO",
+     "acciones": 168.0919058152434,
+     "entrada": 0.9095,
+     "monto": 152.87958833896386,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 167.83626565677866,
+     "entrada": 0.9095,
+     "monto": 152.6470836148402,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -11810,10 +11904,14 @@
     [
      1797874799,
      1136.48
+    ],
+    [
+     1797878690,
+     1046.81
     ]
    ],
    "muerto": null,
-   "n_entradas": 65,
+   "n_entradas": 67,
    "operados": [
     "7626911",
     "7626912",
@@ -11872,6 +11970,7 @@
     "7946504",
     "7947971",
     "7947994",
+    "7948595",
     "7948796",
     "7949045",
     "7949048",
@@ -11879,7 +11978,8 @@
     "7949703",
     "7949719",
     "7964474",
-    "7964476"
+    "7964476",
+    "7964638"
    ]
   }
  },
@@ -13037,7 +13137,7 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 7909.318073515284,
+   "efectivo": 8074.801238003132,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -13057,19 +13157,8 @@
      "monto": 1384.9513805267895,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7964480": {
-     "lado": "NO",
-     "acciones": 1535.5217845285206,
-     "entrada": 0.91429875,
-     "monto": 1403.9256481921957,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
      "categoria": "deportes"
     },
     "7964490": {
@@ -13079,8 +13168,19 @@
      "monto": 15.239029541885884,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Kader Keita: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1506.3646179666548,
+     "entrada": 0.9095,
+     "monto": 1370.0386200406724,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -17140,6 +17240,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1403.9256481921957,
+     "pnl": 131.5961363363249,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -17826,10 +17939,14 @@
     [
      1797874799,
      10718.94
+    ],
+    [
+     1797878690,
+     10459.99
     ]
    ],
    "muerto": null,
-   "n_entradas": 316,
+   "n_entradas": 317,
    "operados": [
     "7597213",
     "7611715",
@@ -18146,11 +18263,12 @@
     "7964477",
     "7964480",
     "7964481",
-    "7964490"
+    "7964490",
+    "7964638"
    ]
   },
   "azar1": {
-   "efectivo": 6240.252162547426,
+   "efectivo": 6393.909156018715,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -18170,7 +18288,7 @@
      "monto": 1328.2654030699912,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -18181,19 +18299,8 @@
      "monto": 1346.464386615779,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
-     "categoria": "deportes"
-    },
-    "7964480": {
-     "lado": "NO",
-     "acciones": 1471.3221590207404,
-     "entrada": 0.91429875,
-     "monto": 1345.2280108399643,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
      "categoria": "deportes"
     },
     "7964502": {
@@ -18203,8 +18310,19 @@
      "monto": 13.383538638080609,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Victor Lekhal: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1448.7797312253456,
+     "entrada": 0.9095,
+     "monto": 1317.6651655494518,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -22186,6 +22304,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1345.2280108399643,
+     "pnl": 126.09414818077607,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -22872,10 +23003,14 @@
     [
      1797874799,
      10270.8
+    ],
+    [
+     1797878690,
+     10060.13
     ]
    ],
    "muerto": null,
-   "n_entradas": 311,
+   "n_entradas": 312,
    "operados": [
     "7552648",
     "7625927",
@@ -23187,11 +23322,12 @@
     "7964478",
     "7964480",
     "7964481",
-    "7964502"
+    "7964502",
+    "7964638"
    ]
   },
   "azar2": {
-   "efectivo": 5317.310074408845,
+   "efectivo": 4441.618675981284,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -23211,7 +23347,7 @@
      "monto": 947.1567364227894,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -23222,8 +23358,19 @@
      "monto": 944.6367625513876,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 962.8272660006176,
+     "entrada": 0.9095,
+     "monto": 875.6913984275617,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -27670,10 +27817,14 @@
     [
      1797874799,
      7222.51
+    ],
+    [
+     1797878690,
+     6685.74
     ]
    ],
    "muerto": null,
-   "n_entradas": 292,
+   "n_entradas": 293,
    "operados": [
     "7597213",
     "7611715",
@@ -27966,11 +28117,12 @@
     "7960209",
     "7960402",
     "7964481",
-    "7964482"
+    "7964482",
+    "7964638"
    ]
   },
   "azar3": {
-   "efectivo": 6237.528300149892,
+   "efectivo": 3737.5404660605886,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -27990,7 +28142,7 @@
      "monto": 1331.0236179895915,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -28001,7 +28153,7 @@
      "monto": 1345.572036113109,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
@@ -28012,7 +28164,7 @@
      "monto": 1344.336479728105,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -28023,8 +28175,30 @@
      "monto": 9.63947524107516,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Kader Keita: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948595": {
+     "lado": "NO",
+     "acciones": 1375.3143483774584,
+     "entrada": 0.9095,
+     "monto": 1250.8483998492984,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1373.4353317647112,
+     "entrada": 0.9095,
+     "monto": 1249.139434240005,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -32653,10 +32827,14 @@
     [
      1797874799,
      10263.66
+    ],
+    [
+     1797878690,
+     9536.95
     ]
    ],
    "muerto": null,
-   "n_entradas": 308,
+   "n_entradas": 310,
    "operados": [
     "7493018",
     "7552648",
@@ -32956,6 +33134,7 @@
     "7947164",
     "7947168",
     "7947971",
+    "7948595",
     "7948796",
     "7949063",
     "7949719",
@@ -32965,11 +33144,12 @@
     "7964474",
     "7964476",
     "7964478",
-    "7964490"
+    "7964490",
+    "7964638"
    ]
   },
   "azar4": {
-   "efectivo": 7063.635194119965,
+   "efectivo": 5987.141333200754,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -32989,19 +33169,8 @@
      "monto": 1240.7474029943658,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7964486": {
-     "lado": "NO",
-     "acciones": 1371.7866343506014,
-     "entrada": 0.91429875,
-     "monto": 1254.222805053462,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Hussain Qassem: 1+ goals + assists",
      "categoria": "deportes"
     },
     "7964487": {
@@ -33013,6 +33182,28 @@
      "event_id": "1596910",
      "ultimo": 0.905,
      "pregunta": "Hussain Qassem: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948595": {
+     "lado": "NO",
+     "acciones": 1346.8686719524903,
+     "entrada": 0.9095,
+     "monto": 1224.9770571407898,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
+     "categoria": "deportes"
+    },
+    "7948796": {
+     "lado": "NO",
+     "acciones": 1229.426612741614,
+     "entrada": 0.9950194875,
+     "monto": 1223.3034381290217,
+     "t_abre": 1797878690,
+     "event_id": "1592936",
+     "ultimo": 0.9895,
+     "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     }
    },
@@ -36929,6 +37120,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964486",
+     "pregunta": "Hussain Qassem: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1254.222805053462,
+     "pnl": 117.56382929713936,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -37615,10 +37819,14 @@
     [
      1797874799,
      9576.0
+    ],
+    [
+     1797878690,
+     9345.69
     ]
    ],
    "muerto": null,
-   "n_entradas": 305,
+   "n_entradas": 307,
    "operados": [
     "7626913",
     "7682318",
@@ -37916,6 +38124,8 @@
     "7946887",
     "7946890",
     "7946893",
+    "7948595",
+    "7948796",
     "7949045",
     "7949051",
     "7960198",
@@ -37948,7 +38158,7 @@
      "monto": 1196.011918314594,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
@@ -37959,7 +38169,7 @@
      "monto": 1194.9136938252657,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -37970,7 +38180,7 @@
      "monto": 1191.6486036527592,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Bernard Mensah: 1+ goals + assists",
      "categoria": "deportes"
     }
@@ -42626,6 +42836,10 @@
     [
      1797874799,
      9110.83
+    ],
+    [
+     1797878690,
+     8483.33
     ]
    ],
    "muerto": null,
@@ -42943,7 +43157,7 @@
    ]
   },
   "azar6": {
-   "efectivo": 7016.947546955472,
+   "efectivo": 8768.723458165881,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -42963,30 +43177,19 @@
      "monto": 1516.2140215516893,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
-    "7964480": {
-     "lado": "NO",
-     "acciones": 1656.8126939725241,
-     "entrada": 0.91429875,
-     "monto": 1514.8217750832114,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7964489": {
-     "lado": "NO",
-     "acciones": 1652.4046329430614,
-     "entrada": 0.91429875,
-     "monto": 1510.79149039405,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Kader Keita: 1+ goals + assists",
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1712.414970538951,
+     "entrada": 0.9095,
+     "monto": 1557.4414157051758,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -47046,6 +47249,32 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1514.8217750832114,
+     "pnl": 141.99091888931275,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
+    },
+    {
+     "mercado_id": "7964489",
+     "pregunta": "Kader Keita: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1510.79149039405,
+     "pnl": 141.6131425490114,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -47732,10 +47961,14 @@
     [
      1797874799,
      11550.43
+    ],
+    [
+     1797878690,
+     11890.78
     ]
    ],
    "muerto": null,
-   "n_entradas": 316,
+   "n_entradas": 317,
    "operados": [
     "7626913",
     "7682311",
@@ -48052,11 +48285,12 @@
     "7964475",
     "7964477",
     "7964480",
-    "7964489"
+    "7964489",
+    "7964638"
    ]
   },
   "azar7": {
-   "efectivo": 6610.92249454046,
+   "efectivo": 4435.796895865809,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -48076,7 +48310,7 @@
      "monto": 1158.3348374062414,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -48087,7 +48321,7 @@
      "monto": 1175.1660618504488,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Kader Keita: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -48098,8 +48332,30 @@
      "monto": 13.704616506427556,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Leandro Antunes: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948796": {
+     "lado": "NO",
+     "acciones": 1093.4031982876022,
+     "entrada": 0.9950194875,
+     "monto": 1087.9574899909908,
+     "t_abre": 1797878690,
+     "event_id": "1592936",
+     "ultimo": 0.9895,
+     "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1195.3470133959972,
+     "entrada": 0.9095,
+     "monto": 1087.1681086836595,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -52741,10 +52997,14 @@
     [
      1797874799,
      8972.36
+    ],
+    [
+     1797878690,
+     8300.33
     ]
    ],
    "muerto": null,
-   "n_entradas": 308,
+   "n_entradas": 310,
    "operados": [
     "7493018",
     "7552648",
@@ -53043,6 +53303,7 @@
     "7946504",
     "7947066",
     "7947068",
+    "7948796",
     "7949048",
     "7949051",
     "7949057",
@@ -53053,11 +53314,12 @@
     "7964475",
     "7964481",
     "7964490",
-    "7964496"
+    "7964496",
+    "7964638"
    ]
   },
   "azar8": {
-   "efectivo": 5521.309769055091,
+   "efectivo": 4611.184034096589,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -53077,7 +53339,7 @@
      "monto": 967.6043777494378,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -53088,7 +53350,7 @@
      "monto": 981.5617582217893,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -53101,6 +53363,17 @@
      "event_id": "1596910",
      "ultimo": 0.905,
      "pregunta": "Hussain Qassem: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1000.6879988548679,
+     "entrada": 0.9095,
+     "monto": 910.1257349585023,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -57586,10 +57859,14 @@
     [
      1797874799,
      7493.93
+    ],
+    [
+     1797878690,
+     6948.64
     ]
    ],
    "muerto": null,
-   "n_entradas": 296,
+   "n_entradas": 297,
    "operados": [
     "7493018",
     "7552648",
@@ -57886,11 +58163,12 @@
     "7964474",
     "7964475",
     "7964476",
-    "7964487"
+    "7964487",
+    "7964638"
    ]
   },
   "azar9": {
-   "efectivo": 5742.268768073642,
+   "efectivo": 3859.3344890871977,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -57910,7 +58188,7 @@
      "monto": 1009.5710245085876,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -57921,19 +58199,30 @@
      "monto": 1020.605834074042,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7964486": {
+    "7948796": {
      "lado": "NO",
-     "acciones": 9.01894915940755,
-     "entrada": 0.91429875,
-     "monto": 8.246013942759873,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Hussain Qassem: 1+ goals + assists",
+     "acciones": 951.0566709001586,
+     "entrada": 0.9950194875,
+     "monto": 946.3199212625319,
+     "t_abre": 1797878690,
+     "event_id": "1592936",
+     "ultimo": 0.9895,
+     "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1039.7287596298177,
+     "entrada": 0.9095,
+     "monto": 945.6333068833192,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -61720,6 +62009,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964486",
+     "pregunta": "Hussain Qassem: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 8.246013942759873,
+     "pnl": 0.7729352166476762,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -62406,10 +62708,14 @@
     [
      1797874799,
      7792.05
+    ],
+    [
+     1797878690,
+     7219.74
     ]
    ],
    "muerto": null,
-   "n_entradas": 295,
+   "n_entradas": 297,
    "operados": [
     "7611715",
     "7625926",
@@ -62699,13 +63005,15 @@
     "7947164",
     "7947166",
     "7947994",
+    "7948796",
     "7960205",
     "7960213",
     "7960402",
     "7964474",
     "7964476",
     "7964477",
-    "7964486"
+    "7964486",
+    "7964638"
    ]
   },
   "azar10": {
@@ -62729,7 +63037,7 @@
      "monto": 1384.1605042663634,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -62740,7 +63048,7 @@
      "monto": 1380.3782990050079,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
      "categoria": "deportes"
     }
@@ -67526,6 +67834,10 @@
     [
      1797874799,
      10554.14
+    ],
+    [
+     1797878690,
+     9794.23
     ]
    ],
    "muerto": null,
@@ -67852,7 +68164,7 @@
    ]
   },
   "azar11": {
-   "efectivo": 6934.64985505325,
+   "efectivo": 8282.163973038249,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -67872,19 +68184,8 @@
      "monto": 1214.5115372201783,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7964480": {
-     "lado": "NO",
-     "acciones": 1347.5141179849998,
-     "entrada": 0.91429875,
-     "monto": 1232.0304736810378,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
      "categoria": "deportes"
     },
     "7964492": {
@@ -67894,7 +68195,7 @@
      "monto": 14.241036950613307,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Teddy Okou: 1+ goals + assists",
      "categoria": "deportes"
     }
@@ -71773,6 +72074,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1232.0304736810378,
+     "pnl": 115.48364430396191,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -72459,6 +72773,10 @@
     [
      1797874799,
      9406.52
+    ],
+    [
+     1797878690,
+     9196.72
     ]
    ],
    "muerto": null,
@@ -72789,7 +73107,7 @@
      "monto": 1245.806445487382,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -72800,7 +73118,7 @@
      "monto": 1242.4022913605813,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -72811,7 +73129,7 @@
      "monto": 1242.4935133689007,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     }
@@ -77506,6 +77824,10 @@
     [
      1797874799,
      9490.46
+    ],
+    [
+     1797878690,
+     8841.12
     ]
    ],
    "muerto": null,
@@ -77826,7 +78148,7 @@
    ]
   },
   "azar13": {
-   "efectivo": 7285.908621828081,
+   "efectivo": 7464.847705814656,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -77846,19 +78168,8 @@
      "monto": 1278.8851327809655,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7964480": {
-     "lado": "NO",
-     "acciones": 1415.1022981136316,
-     "entrada": 0.91429875,
-     "monto": 1293.8262622874208,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
      "categoria": "deportes"
     },
     "7964492": {
@@ -77868,8 +78179,19 @@
      "monto": 11.498818165872308,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Teddy Okou: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7964487": {
+     "lado": "NO",
+     "acciones": 1352.0342384008036,
+     "entrada": 0.91429875,
+     "monto": 1236.1632141270568,
+     "t_abre": 1797878690,
+     "event_id": "1596910",
+     "ultimo": 0.905,
+     "pregunta": "Hussain Qassem: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -81851,6 +82173,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1293.8262622874208,
+     "pnl": 121.27603582621077,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -82537,10 +82872,14 @@
     [
      1797874799,
      9878.36
+    ],
+    [
+     1797878690,
+     9645.48
     ]
    ],
    "muerto": null,
-   "n_entradas": 310,
+   "n_entradas": 311,
    "operados": [
     "7626911",
     "7682315",
@@ -82851,11 +83190,12 @@
     "7964474",
     "7964480",
     "7964484",
+    "7964487",
     "7964492"
    ]
   },
   "azar14": {
-   "efectivo": 6453.49906629179,
+   "efectivo": 5391.582029545636,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -82875,7 +83215,7 @@
      "monto": 1133.9922613593653,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -82886,7 +83226,7 @@
      "monto": 1146.3874508415117,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -82897,8 +83237,19 @@
      "monto": 9.345148964528562,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Teddy Okou: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948595": {
+     "lado": "NO",
+     "acciones": 1167.5833279232036,
+     "entrada": 0.9095,
+     "monto": 1061.9170367461536,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
      "categoria": "deportes"
     }
    },
@@ -87449,10 +87800,14 @@
     [
      1797874799,
      8752.68
+    ],
+    [
+     1797878690,
+     8107.54
     ]
    ],
    "muerto": null,
-   "n_entradas": 301,
+   "n_entradas": 302,
    "operados": [
     "7597213",
     "7625926",
@@ -87746,6 +88101,7 @@
     "7946504",
     "7946891",
     "7947994",
+    "7948595",
     "7949063",
     "7949719",
     "7960198",
@@ -87758,7 +88114,7 @@
    ]
   },
   "azar15": {
-   "efectivo": 5953.735699625124,
+   "efectivo": 4971.826240050809,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -87778,7 +88134,7 @@
      "monto": 1060.9131375442294,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -87789,8 +88145,19 @@
      "monto": 1058.014202602586,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948796": {
+     "lado": "NO",
+     "acciones": 986.8243505877208,
+     "entrada": 0.9950194875,
+     "monto": 981.9094595743143,
+     "t_abre": 1797878690,
+     "event_id": "1592936",
+     "ultimo": 0.9895,
+     "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     }
    },
@@ -92198,10 +92565,14 @@
     [
      1797874799,
      8089.4
+    ],
+    [
+     1797878690,
+     7501.51
     ]
    ],
    "muerto": null,
-   "n_entradas": 289,
+   "n_entradas": 290,
    "operados": [
     "7493018",
     "7597213",
@@ -92486,6 +92857,7 @@
     "7946867",
     "7946868",
     "7946899",
+    "7948796",
     "7949045",
     "7960212",
     "7960213",
@@ -92495,7 +92867,7 @@
    ]
   },
   "azar16": {
-   "efectivo": 5253.666839750946,
+   "efectivo": 3064.5413306344108,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -92515,7 +92887,7 @@
      "monto": 1121.2826697872972,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -92526,7 +92898,7 @@
      "monto": 1134.3835870302594,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
@@ -92548,8 +92920,30 @@
      "monto": 9.043950180297088,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Leandro Antunes: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948595": {
+     "lado": "NO",
+     "acciones": 1204.3001497980617,
+     "entrada": 0.9095,
+     "monto": 1095.310986241337,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1202.6547805114876,
+     "entrada": 0.9095,
+     "monto": 1093.814522875198,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -96957,10 +97351,14 @@
     [
      1797874799,
      8653.08
+    ],
+    [
+     1797878690,
+     8351.07
     ]
    ],
    "muerto": null,
-   "n_entradas": 291,
+   "n_entradas": 293,
    "operados": [
     "7611715",
     "7625926",
@@ -97244,6 +97642,7 @@
     "7946869",
     "7947068",
     "7947971",
+    "7948595",
     "7948796",
     "7949703",
     "7960212",
@@ -97252,11 +97651,12 @@
     "7964474",
     "7964475",
     "7964487",
-    "7964496"
+    "7964496",
+    "7964638"
    ]
   },
   "azar17": {
-   "efectivo": 7365.210351280664,
+   "efectivo": 5890.151094616665,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -97276,7 +97676,7 @@
      "monto": 1569.3797829858963,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -97287,7 +97687,7 @@
      "monto": 1587.6057339731658,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
@@ -97298,7 +97698,7 @@
      "monto": 1586.1479328678859,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -97309,8 +97709,19 @@
      "monto": 12.54809717761691,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1621.8353564200104,
+     "entrada": 0.9095,
+     "monto": 1475.0592566639993,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -102147,10 +102558,14 @@
     [
      1797874799,
      12110.25
+    ],
+    [
+     1797878690,
+     11261.8
     ]
    ],
    "muerto": null,
-   "n_entradas": 324,
+   "n_entradas": 325,
    "operados": [
     "7597213",
     "7611715",
@@ -102475,7 +102890,8 @@
     "7964474",
     "7964475",
     "7964481",
-    "7964482"
+    "7964482",
+    "7964638"
    ]
   },
   "azar18": {
@@ -102499,7 +102915,7 @@
      "monto": 1248.4115014711258,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -102510,7 +102926,7 @@
      "monto": 1245.000229053912,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 3+ goals + assists",
      "categoria": "deportes"
     }
@@ -107101,6 +107517,10 @@
     [
      1797874799,
      9519.4
+    ],
+    [
+     1797878690,
+     8829.01
     ]
    ],
    "muerto": null,
@@ -107412,7 +107832,7 @@
    ]
   },
   "azar19": {
-   "efectivo": 7623.560359654937,
+   "efectivo": 5180.917657243257,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -107425,17 +107845,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7964480": {
-     "lado": "NO",
-     "acciones": 1482.8058879110436,
-     "entrada": 0.91429875,
-     "monto": 1355.7275698097073,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7964481": {
      "lado": "NO",
      "acciones": 1478.8607836318834,
@@ -107443,8 +107852,41 @@
      "monto": 1352.1205658986514,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948595": {
+     "lado": "NO",
+     "acciones": 1452.693554284993,
+     "entrada": 0.9095,
+     "monto": 1321.2247876222011,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
+     "categoria": "deportes"
+    },
+    "7948796": {
+     "lado": "NO",
+     "acciones": 1326.0239494672676,
+     "entrada": 0.9950194875,
+     "monto": 1319.4196706116466,
+     "t_abre": 1797878690,
+     "event_id": "1592936",
+     "ultimo": 0.9895,
+     "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
+     "categoria": "deportes"
+    },
+    "7964487": {
+     "lado": "NO",
+     "acciones": 1405.2344839024177,
+     "entrada": 0.91429875,
+     "monto": 1284.8041320888756,
+     "t_abre": 1797878690,
+     "event_id": "1596910",
+     "ultimo": 0.905,
+     "pregunta": "Hussain Qassem: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -111387,6 +111829,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1355.7275698097073,
+     "pnl": 127.07831810133621,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -112073,10 +112528,14 @@
     [
      1797874799,
      10337.35
+    ],
+    [
+     1797878690,
+     10066.92
     ]
    ],
    "muerto": null,
-   "n_entradas": 306,
+   "n_entradas": 309,
    "operados": [
     "7493018",
     "7611715",
@@ -112373,6 +112832,8 @@
     "7945406",
     "7946504",
     "7946892",
+    "7948595",
+    "7948796",
     "7949045",
     "7949048",
     "7949057",
@@ -112383,11 +112844,12 @@
     "7964475",
     "7964479",
     "7964480",
-    "7964481"
+    "7964481",
+    "7964487"
    ]
   },
   "azar20": {
-   "efectivo": 6546.247416903974,
+   "efectivo": 4401.941652007621,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -112407,7 +112869,7 @@
      "monto": 1150.3698281201011,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -112418,19 +112880,30 @@
      "monto": 1162.9437572801505,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7964499": {
+    "7948796": {
      "lado": "NO",
-     "acciones": 10.3684266016682,
-     "entrada": 0.91429875,
-     "monto": 9.479839481371982,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Bernard Mensah: 2+ goals + assists",
+     "acciones": 1083.122580915422,
+     "entrada": 0.9950194875,
+     "monto": 1077.7280753621405,
+     "t_abre": 1797878690,
+     "event_id": "1592936",
+     "ultimo": 0.9895,
+     "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1184.1078792038268,
+     "entrada": 0.9095,
+     "monto": 1076.9461161358804,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -116243,6 +116716,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964499",
+     "pregunta": "Bernard Mensah: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 9.479839481371982,
+     "pnl": 0.8885871202962168,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -116929,10 +117415,14 @@
     [
      1797874799,
      8879.08
+    ],
+    [
+     1797878690,
+     8222.28
     ]
    ],
    "muerto": null,
-   "n_entradas": 297,
+   "n_entradas": 299,
    "operados": [
     "7597213",
     "7611715",
@@ -117221,6 +117711,7 @@
     "7946869",
     "7946872",
     "7947994",
+    "7948796",
     "7949057",
     "7949063",
     "7949719",
@@ -117230,11 +117721,12 @@
     "7964474",
     "7964477",
     "7964482",
-    "7964499"
+    "7964499",
+    "7964638"
    ]
   },
   "azar21": {
-   "efectivo": 5828.91204565688,
+   "efectivo": 6971.265217030357,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -117254,30 +117746,8 @@
      "monto": 1024.8048347109013,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7964480": {
-     "lado": "NO",
-     "acciones": 1133.1161047393641,
-     "entrada": 0.91429875,
-     "monto": 1036.0066381680697,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7964486": {
-     "lado": "NO",
-     "acciones": 9.237066634112937,
-     "entrada": 0.91429875,
-     "monto": 8.445438477236166,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Hussain Qassem: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -121142,6 +121612,32 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1036.0066381680697,
+     "pnl": 97.10946657129443,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
+    },
+    {
+     "mercado_id": "7964486",
+     "pregunta": "Hussain Qassem: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 8.445438477236166,
+     "pnl": 0.7916281568767705,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -121828,6 +122324,10 @@
     [
      1797874799,
      7909.92
+    ],
+    [
+     1797878690,
+     7736.75
     ]
    ],
    "muerto": null,
@@ -122157,7 +122657,7 @@
      "monto": 1398.8936333110712,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
@@ -122168,7 +122668,7 @@
      "monto": 1397.609114969287,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -122179,7 +122679,7 @@
      "monto": 1393.8906824050446,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Teddy Okou: 1+ goals + assists",
      "categoria": "deportes"
     }
@@ -126835,6 +127335,10 @@
     [
      1797874799,
      10656.69
+    ],
+    [
+     1797878690,
+     9917.1
     ]
    ],
    "muerto": null,
@@ -127152,7 +127656,7 @@
    ]
   },
   "azar23": {
-   "efectivo": 7136.256304003498,
+   "efectivo": 6046.365855094558,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -127172,19 +127676,30 @@
      "monto": 1269.7348818965843,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7964480": {
+    "7948796": {
      "lado": "NO",
-     "acciones": 1384.957973033982,
-     "entrada": 0.91429875,
-     "monto": 1266.2653435475036,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "acciones": 1244.0693914311173,
+     "entrada": 0.9950194875,
+     "monto": 1237.8732882762272,
+     "t_abre": 1797878690,
+     "event_id": "1592936",
+     "ultimo": 0.9895,
+     "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1360.0606197544755,
+     "entrada": 0.9095,
+     "monto": 1236.9751336666955,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -131166,6 +131681,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1266.2653435475036,
+     "pnl": 118.69262948647838,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -131852,10 +132380,14 @@
     [
      1797874799,
      9681.31
+    ],
+    [
+     1797878690,
+     9444.08
     ]
    ],
    "muerto": null,
-   "n_entradas": 309,
+   "n_entradas": 311,
    "operados": [
     "7597213",
     "7625927",
@@ -132157,6 +132689,7 @@
     "7946891",
     "7947172",
     "7947994",
+    "7948796",
     "7949057",
     "7949719",
     "7960202",
@@ -132165,7 +132698,8 @@
     "7964474",
     "7964475",
     "7964478",
-    "7964480"
+    "7964480",
+    "7964638"
    ]
   },
   "azar24": {
@@ -132189,7 +132723,7 @@
      "monto": 1242.3770932955483,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -132200,7 +132734,7 @@
      "monto": 1255.957715794019,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
@@ -132211,7 +132745,7 @@
      "monto": 1254.8044467505222,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -132222,7 +132756,7 @@
      "monto": 9.088862265571606,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Teddy Okou: 1+ goals + assists",
      "categoria": "deportes"
     }
@@ -136839,6 +137373,10 @@
     [
      1797874799,
      9580.45
+    ],
+    [
+     1797878690,
+     8921.43
     ]
    ],
    "muerto": null,
@@ -137154,7 +137692,7 @@
    ]
   },
   "azar25": {
-   "efectivo": 7677.6073347653355,
+   "efectivo": 6415.54104720816,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -137174,7 +137712,7 @@
      "monto": 1365.1646166561015,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Kader Keita: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -137185,8 +137723,19 @@
      "monto": 1361.532504850479,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Teddy Okou: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948595": {
+     "lado": "NO",
+     "acciones": 1387.6484744993684,
+     "entrada": 0.9095,
+     "monto": 1262.0662875571754,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
      "categoria": "deportes"
     }
    },
@@ -141867,10 +142416,14 @@
     [
      1797874799,
      10409.31
+    ],
+    [
+     1797878690,
+     9635.64
     ]
    ],
    "muerto": null,
-   "n_entradas": 310,
+   "n_entradas": 311,
    "operados": [
     "7597213",
     "7626912",
@@ -142174,6 +142727,7 @@
     "7946504",
     "7946892",
     "7947059",
+    "7948595",
     "7949045",
     "7949057",
     "7949705",
@@ -142185,7 +142739,7 @@
    ]
   },
   "azar26": {
-   "efectivo": 6397.757471039511,
+   "efectivo": 6528.02222128094,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -142198,17 +142752,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7964489": {
-     "lado": "NO",
-     "acciones": 1227.306708003673,
-     "entrada": 0.91429875,
-     "monto": 1122.1249889943733,
-     "t_abre": 1797871540,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Kader Keita: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7964476": {
      "lado": "NO",
      "acciones": 1250.5994145575098,
@@ -142216,19 +142759,19 @@
      "monto": 1137.4201675400552,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7964480": {
+    "7948595": {
      "lado": "NO",
-     "acciones": 13.329547787989467,
-     "entrada": 0.91429875,
-     "monto": 12.187188880624035,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "acciones": 1220.8592694340105,
+     "entrada": 0.9095,
+     "monto": 1110.3715055502325,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
      "categoria": "deportes"
     }
    },
@@ -146145,6 +146688,32 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 12.187188880624035,
+     "pnl": 1.1423589073654323,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
+    },
+    {
+     "mercado_id": "7964489",
+     "pregunta": "Kader Keita: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1122.1249889943733,
+     "pnl": 105.18171900929974,
+     "motivo": "resolucion",
+     "t_abre": 1797871540,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -146831,10 +147400,14 @@
     [
      1797874799,
      8683.87
+    ],
+    [
+     1797878690,
+     8477.48
     ]
    ],
    "muerto": null,
-   "n_entradas": 305,
+   "n_entradas": 306,
    "operados": [
     "7625926",
     "7682311",
@@ -147131,6 +147704,7 @@
     "7946867",
     "7946887",
     "7947099",
+    "7948595",
     "7949048",
     "7949051",
     "7949063",
@@ -147144,7 +147718,7 @@
    ]
   },
   "azar27": {
-   "efectivo": 6110.680684252076,
+   "efectivo": 7541.3708710924075,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -147157,17 +147731,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7964486": {
-     "lado": "NO",
-     "acciones": 1430.6901868403306,
-     "entrada": 0.9095,
-     "monto": 1301.2127249312807,
-     "t_abre": 1797871540,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Hussain Qassem: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7948796": {
      "lado": "NO",
      "acciones": 1361.721488148759,
@@ -147175,7 +147738,7 @@
      "monto": 1319.9230215320677,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
@@ -147186,7 +147749,7 @@
      "monto": 1318.7110170661613,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -151115,6 +151678,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964486",
+     "pregunta": "Hussain Qassem: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 1301.2127249312807,
+     "pnl": 129.4774619090499,
+     "motivo": "resolucion",
+     "t_abre": 1797871540,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -151801,6 +152377,10 @@
     [
      1797874799,
      10068.33
+    ],
+    [
+     1797878690,
+     9873.23
     ]
    ],
    "muerto": null,
@@ -152115,7 +152695,7 @@
    ]
   },
   "azar28": {
-   "efectivo": 6761.390365841347,
+   "efectivo": 5660.220439784426,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -152135,7 +152715,7 @@
      "monto": 1186.8651629740016,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -152146,19 +152726,19 @@
      "monto": 1200.7753426287868,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "7964480": {
+    "7948796": {
      "lado": "NO",
-     "acciones": 11.62538238548005,
-     "entrada": 0.91429875,
-     "monto": 10.629072583316429,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "acciones": 1118.365341002833,
+     "entrada": 0.9950194875,
+     "monto": 1112.7953084424016,
+     "t_abre": 1797878690,
+     "event_id": "1592936",
+     "ultimo": 0.9895,
+     "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     }
    },
@@ -156114,6 +156694,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 10.629072583316429,
+     "pnl": 0.996309802163621,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -156800,10 +157393,14 @@
     [
      1797874799,
      9167.59
+    ],
+    [
+     1797878690,
+     8501.44
     ]
    ],
    "muerto": null,
-   "n_entradas": 308,
+   "n_entradas": 309,
    "operados": [
     "7625926",
     "7626911",
@@ -157105,6 +157702,7 @@
     "7947057",
     "7947971",
     "7947994",
+    "7948796",
     "7949057",
     "7960198",
     "7960202",
@@ -157116,7 +157714,7 @@
    ]
   },
   "azar29": {
-   "efectivo": 6127.132913508894,
+   "efectivo": 7319.960886457943,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -157129,17 +157727,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7964480": {
-     "lado": "NO",
-     "acciones": 1192.8279729490494,
-     "entrada": 0.91429875,
-     "monto": 1090.6011246323496,
-     "t_abre": 1797871540,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7964481": {
      "lado": "NO",
      "acciones": 1189.654374315035,
@@ -157147,7 +157734,7 @@
      "monto": 1087.6995073682688,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -160909,6 +161496,19 @@
      "motivo": "resolucion",
      "t_abre": 1797850253,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1090.6011246323496,
+     "pnl": 102.22684831669972,
+     "motivo": "resolucion",
+     "t_abre": 1797871540,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -161595,6 +162195,10 @@
     [
      1797874799,
      8316.35
+    ],
+    [
+     1797878690,
+     8126.31
     ]
    ],
    "muerto": null,
@@ -161895,7 +162499,7 @@
    ]
   },
   "azar30": {
-   "efectivo": 5603.310614807324,
+   "efectivo": 6924.999921273142,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -161915,19 +162519,8 @@
      "monto": 1211.7299211419297,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7964480": {
-     "lado": "NO",
-     "acciones": 1321.689306465818,
-     "entrada": 0.91429875,
-     "monto": 1208.4188807900643,
-     "t_abre": 1797871540,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
      "categoria": "deportes"
     },
     "7948796": {
@@ -161937,7 +162530,7 @@
      "monto": 1208.5514999156708,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     }
@@ -165738,6 +166331,19 @@
      "motivo": "resolucion",
      "t_abre": 1797864623,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1208.4188807900643,
+     "pnl": 113.27042567575359,
+     "motivo": "resolucion",
+     "t_abre": 1797871540,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -166424,6 +167030,10 @@
     [
      1797874799,
      9231.21
+    ],
+    [
+     1797878690,
+     9057.35
     ]
    ],
    "muerto": null,
@@ -166728,7 +167338,7 @@
    ]
   },
   "azar31": {
-   "efectivo": 7404.372022767123,
+   "efectivo": 8842.197902797405,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -166748,19 +167358,8 @@
      "monto": 1300.4782827981037,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7964480": {
-     "lado": "NO",
-     "acciones": 1437.8258800302815,
-     "entrada": 0.91429875,
-     "monto": 1314.6024048293364,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
      "categoria": "deportes"
     },
     "7964487": {
@@ -170701,6 +171300,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1314.6024048293364,
+     "pnl": 123.22347520094513,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -171387,6 +171999,10 @@
     [
      1797874799,
      10037.0
+    ],
+    [
+     1797878690,
+     9816.12
     ]
    ],
    "muerto": null,
@@ -171701,7 +172317,7 @@
    ]
   },
   "azar32": {
-   "efectivo": 6762.812034666436,
+   "efectivo": 5649.024968010911,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -171721,7 +172337,7 @@
      "monto": 1203.4932319868685,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -171732,8 +172348,19 @@
      "monto": 1200.2046983088762,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948595": {
+     "lado": "NO",
+     "acciones": 1224.6146967075597,
+     "entrada": 0.9095,
+     "monto": 1113.7870666555255,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
      "categoria": "deportes"
     }
    },
@@ -176349,10 +176976,14 @@
     [
      1797874799,
      9175.91
+    ],
+    [
+     1797878690,
+     8503.56
     ]
    ],
    "muerto": null,
-   "n_entradas": 305,
+   "n_entradas": 306,
    "operados": [
     "7611715",
     "7682315",
@@ -176650,6 +177281,7 @@
     "7947057",
     "7947066",
     "7947971",
+    "7948595",
     "7949051",
     "7949057",
     "7949708",
@@ -176662,7 +177294,7 @@
    ]
   },
   "azar33": {
-   "efectivo": 5494.798424192769,
+   "efectivo": 4401.634262670129,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -176682,7 +177314,7 @@
      "monto": 1173.3766554475326,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -176693,7 +177325,7 @@
      "monto": 1186.1203631198227,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
@@ -176704,19 +177336,19 @@
      "monto": 1185.031221439776,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7964486": {
+    "7948595": {
      "lado": "NO",
-     "acciones": 9.298613978526193,
-     "entrada": 0.91429875,
-     "monto": 8.501711137299026,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Hussain Qassem: 1+ goals + assists",
+     "acciones": 1212.1635794405347,
+     "entrada": 0.9095,
+     "monto": 1102.4627755011663,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
      "categoria": "deportes"
     }
    },
@@ -180698,6 +181330,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964486",
+     "pregunta": "Hussain Qassem: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 8.501711137299026,
+     "pnl": 0.7969028412271673,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -181384,10 +182029,14 @@
     [
      1797874799,
      9047.73
+    ],
+    [
+     1797878690,
+     8417.1
     ]
    ],
    "muerto": null,
-   "n_entradas": 311,
+   "n_entradas": 312,
    "operados": [
     "7626912",
     "7626917",
@@ -181688,6 +182337,7 @@
     "7946504",
     "7946867",
     "7946893",
+    "7948595",
     "7948796",
     "7949045",
     "7949057",
@@ -181703,7 +182353,7 @@
    ]
   },
   "azar34": {
-   "efectivo": 5087.665213952443,
+   "efectivo": 5211.970876280375,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -181723,7 +182373,7 @@
      "monto": 1103.399499023122,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
@@ -181734,19 +182384,19 @@
      "monto": 1102.3863148459545,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7964489": {
-     "lado": "NO",
-     "acciones": 1202.5099479735309,
-     "entrada": 0.91429875,
-     "monto": 1099.4533422947643,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Kader Keita: 1+ goals + assists",
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1185.491243150741,
+     "entrada": 0.9095,
+     "monto": 1078.204285645599,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -185728,6 +186378,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964489",
+     "pregunta": "Kader Keita: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1099.4533422947643,
+     "pnl": 103.05660567876657,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -186414,10 +187077,14 @@
     [
      1797874799,
      8405.64
+    ],
+    [
+     1797878690,
+     8231.89
     ]
    ],
    "muerto": null,
-   "n_entradas": 310,
+   "n_entradas": 311,
    "operados": [
     "7625927",
     "7626913",
@@ -186728,11 +187395,12 @@
     "7964477",
     "7964478",
     "7964481",
-    "7964489"
+    "7964489",
+    "7964638"
    ]
   },
   "azar35": {
-   "efectivo": 5436.841598231998,
+   "efectivo": 4444.519153539523,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -186752,7 +187420,7 @@
      "monto": 1160.1789524906771,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -186763,19 +187431,8 @@
      "monto": 1173.7772408270066,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
-     "categoria": "deportes"
-    },
-    "7964489": {
-     "lado": "NO",
-     "acciones": 1282.6217175514569,
-     "entrada": 0.91429875,
-     "monto": 1172.6994330801501,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Kader Keita: 1+ goals + assists",
      "categoria": "deportes"
     },
     "7964490": {
@@ -186785,8 +187442,30 @@
      "monto": 9.4004352825782,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Kader Keita: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7964487": {
+     "lado": "NO",
+     "acciones": 1233.4806479702868,
+     "entrada": 0.91429875,
+     "monto": 1127.7698145884233,
+     "t_abre": 1797878690,
+     "event_id": "1596910",
+     "ultimo": 0.905,
+     "pregunta": "Hussain Qassem: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1261.3241865371176,
+     "entrada": 0.9095,
+     "monto": 1147.1743476555084,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -190690,6 +191369,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964489",
+     "pregunta": "Kader Keita: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1172.6994330801501,
+     "pnl": 109.92228447130674,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -191376,10 +192068,14 @@
     [
      1797874799,
      8953.57
+    ],
+    [
+     1797878690,
+     8758.46
     ]
    ],
    "muerto": null,
-   "n_entradas": 305,
+   "n_entradas": 307,
    "operados": [
     "7625927",
     "7626911",
@@ -191684,12 +192380,14 @@
     "7960402",
     "7964481",
     "7964483",
+    "7964487",
     "7964489",
-    "7964490"
+    "7964490",
+    "7964638"
    ]
   },
   "azar36": {
-   "efectivo": 7132.175320316261,
+   "efectivo": 5958.667603568194,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -191709,7 +192407,7 @@
      "monto": 1268.6044653750307,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -191720,8 +192418,19 @@
      "monto": 1265.1380158782192,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948595": {
+     "lado": "NO",
+     "acciones": 1290.2778633843502,
+     "entrada": 0.9095,
+     "monto": 1173.5077167480665,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
      "categoria": "deportes"
     }
    },
@@ -196337,10 +197046,14 @@
     [
      1797874799,
      9673.33
+    ],
+    [
+     1797878690,
+     8959.51
     ]
    ],
    "muerto": null,
-   "n_entradas": 305,
+   "n_entradas": 306,
    "operados": [
     "7493018",
     "7552648",
@@ -196640,6 +197353,7 @@
     "7946504",
     "7946867",
     "7947059",
+    "7948595",
     "7949060",
     "7949063",
     "7949719",
@@ -196650,7 +197364,7 @@
    ]
   },
   "azar37": {
-   "efectivo": 7808.40219290867,
+   "efectivo": 6524.202240845513,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -196670,7 +197384,7 @@
      "monto": 1388.3654723107436,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -196681,8 +197395,19 @@
      "monto": 1384.5717770146618,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Kader Keita: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1411.9845542200737,
+     "entrada": 0.9095,
+     "monto": 1284.199952063157,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -201350,10 +202075,14 @@
     [
      1797874799,
      10585.83
+    ],
+    [
+     1797878690,
+     9804.63
     ]
    ],
    "muerto": null,
-   "n_entradas": 309,
+   "n_entradas": 310,
    "operados": [
     "7493018",
     "7625926",
@@ -201663,7 +202392,8 @@
     "7964474",
     "7964477",
     "7964478",
-    "7964490"
+    "7964490",
+    "7964638"
    ]
   },
   "azar38": {
@@ -201687,7 +202417,7 @@
      "monto": 1201.290369652888,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -201698,7 +202428,7 @@
      "monto": 1217.7431736119559,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -201709,7 +202439,7 @@
      "monto": 13.125332452678776,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
      "categoria": "deportes"
     }
@@ -206339,6 +207069,10 @@
     [
      1797874799,
      9297.11
+    ],
+    [
+     1797878690,
+     8623.73
     ]
    ],
    "muerto": null,
@@ -206654,7 +207388,7 @@
    ]
   },
   "azar39": {
-   "efectivo": 6240.512827561715,
+   "efectivo": 4187.273686639242,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -206674,7 +207408,7 @@
      "monto": 1096.2491260220572,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -206685,7 +207419,7 @@
      "monto": 1109.041455908276,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -206696,8 +207430,30 @@
      "monto": 9.841650886937714,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948595": {
+     "lado": "NO",
+     "acciones": 1129.5451972427527,
+     "entrada": 0.9095,
+     "monto": 1027.3213568922836,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1128.0019615505107,
+     "entrada": 0.9095,
+     "monto": 1025.9177840301895,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -211378,10 +212134,14 @@
     [
      1797874799,
      8467.53
+    ],
+    [
+     1797878690,
+     7832.69
     ]
    ],
    "muerto": null,
-   "n_entradas": 311,
+   "n_entradas": 313,
    "operados": [
     "7682323",
     "7682325",
@@ -211686,6 +212446,7 @@
     "7946906",
     "7947168",
     "7947170",
+    "7948595",
     "7949719",
     "7960213",
     "7960214",
@@ -211693,11 +212454,12 @@
     "7964474",
     "7964475",
     "7964481",
-    "7964482"
+    "7964482",
+    "7964638"
    ]
   },
   "azar40": {
-   "efectivo": 7162.703775890936,
+   "efectivo": 8533.695227716284,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -211710,17 +212472,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7964480": {
-     "lado": "NO",
-     "acciones": 1370.9914518253477,
-     "entrada": 0.91429875,
-     "monto": 1253.4957706646007,
-     "t_abre": 1797871540,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7964474": {
      "lado": "NO",
      "acciones": 1398.251269802023,
@@ -211728,7 +212479,7 @@
      "monto": 1271.70952988494,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -211739,7 +212490,7 @@
      "monto": 14.738825164627087,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
      "categoria": "deportes"
     }
@@ -215748,6 +216499,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1253.4957706646007,
+     "pnl": 117.49568116074693,
+     "motivo": "resolucion",
+     "t_abre": 1797871540,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -216434,6 +217198,10 @@
     [
      1797874799,
      9709.11
+    ],
+    [
+     1797878690,
+     9485.74
     ]
    ],
    "muerto": null,
@@ -216754,7 +217522,7 @@
    ]
   },
   "azar41": {
-   "efectivo": 10047.109910812398,
+   "efectivo": 8558.499814571944,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -216774,19 +217542,8 @@
      "monto": 1762.6053007741584,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7964480": {
-     "lado": "NO",
-     "acciones": 1948.8936259375478,
-     "entrada": 0.91429875,
-     "monto": 1781.8710060776675,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
      "categoria": "deportes"
     },
     "7964492": {
@@ -216796,8 +217553,30 @@
      "monto": 14.52491826705409,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Teddy Okou: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948595": {
+     "lado": "NO",
+     "acciones": 1912.9147579166533,
+     "entrada": 0.9095,
+     "monto": 1739.795972325196,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
+     "categoria": "deportes"
+    },
+    "7964487": {
+     "lado": "NO",
+     "acciones": 1856.8413769053109,
+     "entrada": 0.91429875,
+     "monto": 1697.7077498528047,
+     "t_abre": 1797878690,
+     "event_id": "1596910",
+     "ultimo": 0.905,
+     "pregunta": "Hussain Qassem: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -221013,6 +221792,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1781.8710060776675,
+     "pnl": 167.02261985988025,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -221699,10 +222491,14 @@
     [
      1797874799,
      13604.6
+    ],
+    [
+     1797878690,
+     13265.75
     ]
    ],
    "muerto": null,
-   "n_entradas": 328,
+   "n_entradas": 330,
    "operados": [
     "7493018",
     "7597213",
@@ -222022,6 +222818,7 @@
     "7946867",
     "7947068",
     "7947170",
+    "7948595",
     "7949045",
     "7949057",
     "7949060",
@@ -222031,11 +222828,12 @@
     "7964476",
     "7964478",
     "7964480",
+    "7964487",
     "7964492"
    ]
   },
   "azar42": {
-   "efectivo": 7330.388697107428,
+   "efectivo": 8753.740612727735,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -222055,19 +222853,8 @@
      "monto": 1286.3406376875967,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "7964486": {
-     "lado": "NO",
-     "acciones": 1423.351915620307,
-     "entrada": 0.91429875,
-     "monto": 1301.3688772617522,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Hussain Qassem: 1+ goals + assists",
      "categoria": "deportes"
     },
     "7964487": {
@@ -226008,6 +226795,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964486",
+     "pregunta": "Hussain Qassem: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1301.3688772617522,
+     "pnl": 121.98303835855472,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -226694,6 +227494,10 @@
     [
      1797874799,
      9935.95
+    ],
+    [
+     1797878690,
+     9717.58
     ]
    ],
    "muerto": null,
@@ -227008,7 +227812,7 @@
    ]
   },
   "azar43": {
-   "efectivo": 6645.348100393457,
+   "efectivo": 6790.1643404368515,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -227021,17 +227825,6 @@
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
      "categoria": "deportes"
     },
-    "7964480": {
-     "lado": "NO",
-     "acciones": 1547.2630761287223,
-     "entrada": 0.91429875,
-     "monto": 1414.6606964256457,
-     "t_abre": 1797871540,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "7948796": {
      "lado": "NO",
      "acciones": 1479.434001182881,
@@ -227039,7 +227832,7 @@
      "monto": 1434.022312193447,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
@@ -227050,7 +227843,7 @@
      "monto": 1432.705537337463,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -227061,8 +227854,19 @@
      "monto": 14.233031967567513,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948595": {
+     "lado": "NO",
+     "acciones": 1541.9976207645173,
+     "entrada": 0.9095,
+     "monto": 1402.4468360853284,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
      "categoria": "deportes"
     }
    },
@@ -230979,6 +231783,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1414.6606964256457,
+     "pnl": 132.60237970307662,
+     "motivo": "resolucion",
+     "t_abre": 1797871540,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -231665,10 +232482,14 @@
     [
      1797874799,
      10938.69
+    ],
+    [
+     1797878690,
+     10707.42
     ]
    ],
    "muerto": null,
-   "n_entradas": 306,
+   "n_entradas": 307,
    "operados": [
     "7552648",
     "7625926",
@@ -231968,6 +232789,7 @@
     "7946864",
     "7946894",
     "7947170",
+    "7948595",
     "7948796",
     "7960205",
     "7960208",
@@ -231979,7 +232801,7 @@
    ]
   },
   "azar44": {
-   "efectivo": 7592.0244970589665,
+   "efectivo": 7682.703756914709,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -231990,17 +232812,6 @@
      "event_id": "1543523",
      "ultimo": 0.4995,
      "pregunta": "T20 Series South Africa, Women: Western Province vs Warriors",
-     "categoria": "deportes"
-    },
-    "7964480": {
-     "lado": "NO",
-     "acciones": 1454.075476309627,
-     "entrada": 0.91429875,
-     "monto": 1329.4593903955467,
-     "t_abre": 1797871540,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
      "categoria": "deportes"
     },
     "7964487": {
@@ -232021,8 +232832,19 @@
      "monto": 14.628822060214134,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Kader Keita: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948796": {
+     "lado": "NO",
+     "acciones": 1370.2206173664356,
+     "entrada": 0.9950194875,
+     "monto": 1363.3962164538843,
+     "t_abre": 1797878690,
+     "event_id": "1592936",
+     "ultimo": 0.9895,
+     "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     }
    },
@@ -236056,6 +236878,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964480",
+     "pregunta": "Sulaiman Hazazi: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1329.4593903955467,
+     "pnl": 124.61608591408026,
+     "motivo": "resolucion",
+     "t_abre": 1797871540,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -236742,10 +237577,14 @@
     [
      1797874799,
      10289.46
+    ],
+    [
+     1797878690,
+     10415.96
     ]
    ],
    "muerto": null,
-   "n_entradas": 314,
+   "n_entradas": 315,
    "operados": [
     "7552648",
     "7611715",
@@ -237052,6 +237891,7 @@
     "7946504",
     "7946887",
     "7947994",
+    "7948796",
     "7949048",
     "7949719",
     "7960199",
@@ -237064,7 +237904,7 @@
    ]
   },
   "azar45": {
-   "efectivo": 7476.183998289624,
+   "efectivo": 5017.162037015396,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -237084,7 +237924,7 @@
      "monto": 1329.3519538109426,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -237095,8 +237935,30 @@
      "monto": 1325.7195123864117,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948595": {
+     "lado": "NO",
+     "acciones": 1352.7778576361331,
+     "entrada": 0.9095,
+     "monto": 1230.3514615200631,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1350.9296313954533,
+     "entrada": 0.9095,
+     "monto": 1228.6704997541647,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -241673,10 +242535,14 @@
     [
      1797874799,
      10136.17
+    ],
+    [
+     1797878690,
+     9380.67
     ]
    ],
    "muerto": null,
-   "n_entradas": 302,
+   "n_entradas": 304,
    "operados": [
     "7493018",
     "7625926",
@@ -241973,17 +242839,19 @@
     "7947057",
     "7947059",
     "7947994",
+    "7948595",
     "7949045",
     "7949048",
     "7949051",
     "7960208",
     "7960211",
     "7964474",
-    "7964476"
+    "7964476",
+    "7964638"
    ]
   },
   "azar46": {
-   "efectivo": 7584.0881797060465,
+   "efectivo": 6337.147279000726,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -242003,7 +242871,7 @@
      "monto": 1331.5756091597634,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -242014,7 +242882,7 @@
      "monto": 1346.129074160325,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -242025,8 +242893,19 @@
      "monto": 10.971998529415487,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Kader Keita: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7948595": {
+     "lado": "NO",
+     "acciones": 1371.0180326611558,
+     "entrada": 0.9095,
+     "monto": 1246.9409007053212,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
      "categoria": "deportes"
     }
    },
@@ -246603,10 +247482,14 @@
     [
      1797874799,
      10277.7
+    ],
+    [
+     1797878690,
+     9520.16
     ]
    ],
    "muerto": null,
-   "n_entradas": 303,
+   "n_entradas": 304,
    "operados": [
     "7625927",
     "7626911",
@@ -246901,6 +247784,7 @@
     "7946138",
     "7946504",
     "7946894",
+    "7948595",
     "7949048",
     "7949051",
     "7949709",
@@ -246914,7 +247798,7 @@
    ]
   },
   "azar47": {
-   "efectivo": 6545.742919842458,
+   "efectivo": 5479.504562643358,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -246934,7 +247818,7 @@
      "monto": 1149.2697578660207,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -246945,19 +247829,19 @@
      "monto": 1162.695886014858,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "7964486": {
+    "7948595": {
      "lado": "NO",
-     "acciones": 11.301227250114218,
-     "entrada": 0.91429875,
-     "monto": 10.332697948245368,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Hussain Qassem: 1+ goals + assists",
+     "acciones": 1184.7604007138139,
+     "entrada": 0.9095,
+     "monto": 1077.5395844492136,
+     "t_abre": 1797878690,
+     "event_id": "1592836",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
      "categoria": "deportes"
     }
    },
@@ -250848,6 +251732,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964486",
+     "pregunta": "Hussain Qassem: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 10.332697948245368,
+     "pnl": 0.9685293018688501,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -251534,10 +252431,14 @@
     [
      1797874799,
      8877.18
+    ],
+    [
+     1797878690,
+     8226.81
     ]
    ],
    "muerto": null,
-   "n_entradas": 303,
+   "n_entradas": 304,
    "operados": [
     "7625927",
     "7626913",
@@ -251831,6 +252732,7 @@
     "7946504",
     "7946887",
     "7947971",
+    "7948595",
     "7949045",
     "7949048",
     "7949060",
@@ -251845,7 +252747,7 @@
    ]
   },
   "azar48": {
-   "efectivo": 6360.450710091364,
+   "efectivo": 6515.35814147283,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -251865,7 +252767,7 @@
      "monto": 1375.0361727718287,
      "t_abre": 1797874799,
      "event_id": "1592936",
-     "ultimo": 0.9625,
+     "ultimo": 0.9895,
      "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
      "categoria": "deportes"
     },
@@ -251876,19 +252778,19 @@
      "monto": 1373.7735612747974,
      "t_abre": 1797874799,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "7964489": {
-     "lado": "NO",
-     "acciones": 1498.5457923856882,
-     "entrada": 0.91429875,
-     "monto": 1370.1185447959942,
-     "t_abre": 1797874799,
-     "event_id": "1596910",
-     "ultimo": 0.905,
-     "pregunta": "Kader Keita: 1+ goals + assists",
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1477.3373952767706,
+     "entrada": 0.9095,
+     "monto": 1343.6383610042228,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -255961,6 +256863,19 @@
      "motivo": "resolucion",
      "t_abre": 1797871540,
      "t_cierra": 1797874799
+    },
+    {
+     "mercado_id": "7964489",
+     "pregunta": "Kader Keita: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 1370.1185447959942,
+     "pnl": 128.42724758969393,
+     "motivo": "resolucion",
+     "t_abre": 1797874799,
+     "t_cierra": 1797878690
     }
    ],
    "curva": [
@@ -256647,10 +257562,14 @@
     [
      1797874799,
      10474.95
+    ],
+    [
+     1797878690,
+     10258.43
     ]
    ],
    "muerto": null,
-   "n_entradas": 317,
+   "n_entradas": 318,
    "operados": [
     "7611715",
     "7625927",
@@ -256968,11 +257887,12 @@
     "7964475",
     "7964477",
     "7964481",
-    "7964489"
+    "7964489",
+    "7964638"
    ]
   },
   "azar49": {
-   "efectivo": 6799.405394622127,
+   "efectivo": 5680.326781475287,
    "posiciones": {
     "7740424": {
      "lado": "SI",
@@ -256992,7 +257912,7 @@
      "monto": 1209.7593150110824,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -257003,8 +257923,19 @@
      "monto": 1206.4536593215107,
      "t_abre": 1797871540,
      "event_id": "1596910",
-     "ultimo": 0.905,
+     "ultimo": 0.65,
      "pregunta": "Sulaiman Hazazi: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7964638": {
+     "lado": "SI",
+     "acciones": 1230.432779710654,
+     "entrada": 0.9095,
+     "monto": 1119.0786131468396,
+     "t_abre": 1797878690,
+     "event_id": "1596932",
+     "ultimo": 0.9,
+     "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
      "categoria": "deportes"
     }
    },
@@ -261633,10 +262564,14 @@
     [
      1797874799,
      9224.66
+    ],
+    [
+     1797878690,
+     8543.96
     ]
    ],
    "muerto": null,
-   "n_entradas": 306,
+   "n_entradas": 307,
    "operados": [
     "7493018",
     "7611715",
@@ -261943,7 +262878,8 @@
     "7960208",
     "7960402",
     "7964474",
-    "7964482"
+    "7964482",
+    "7964638"
    ]
   }
  },
@@ -263057,10 +263993,6 @@
    "pregunta": "M15 Bali: Nicholas David Ionel vs Riku Takahata",
    "evento": "1595781"
   },
-  "7943036": {
-   "pregunta": "M15 Bali: Azuma Visaya vs Denis Vishenchuk Vishenko",
-   "evento": "1591777"
-  },
   "7944750": {
    "pregunta": "W15 Antalya: Anastasia Huijsegoms vs Justyna Anna Strykova",
    "evento": "1592069"
@@ -263101,24 +264033,8 @@
    "pregunta": "Hussain Al Shurafa: 1+ goals + assists",
    "evento": "1596910"
   },
-  "7964475": {
-   "pregunta": "Hussain Al Shurafa: 2+ goals + assists",
-   "evento": "1596910"
-  },
   "7964476": {
    "pregunta": "Hussain Al Shurafa: 3+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964477": {
-   "pregunta": "Awad Dahal: 1+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964478": {
-   "pregunta": "Awad Dahal: 2+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964479": {
-   "pregunta": "Awad Dahal: 3+ goals + assists",
    "evento": "1596910"
   },
   "7964480": {
@@ -263131,14 +264047,6 @@
   },
   "7964482": {
    "pregunta": "Sulaiman Hazazi: 3+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964483": {
-   "pregunta": "Mohammed Al Khaibari: 1+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964484": {
-   "pregunta": "Mohammed Al Khaibari: 2+ goals + assists",
    "evento": "1596910"
   },
   "7964486": {
@@ -263177,16 +264085,8 @@
    "pregunta": "Bernard Mensah: 2+ goals + assists",
    "evento": "1596910"
   },
-  "7964501": {
-   "pregunta": "Victor Lekhal: 1+ goals + assists",
-   "evento": "1596910"
-  },
   "7964502": {
    "pregunta": "Victor Lekhal: 2+ goals + assists",
-   "evento": "1596910"
-  },
-  "7964503": {
-   "pregunta": "Victor Lekhal: 3+ goals + assists",
    "evento": "1596910"
   },
   "7964504": {
@@ -263309,441 +264209,9 @@
    "pregunta": "Gabriel Martinelli: 3+ goals + assists",
    "evento": "1596910"
   },
-  "5220473": {
-   "pregunta": "Spread: Al Riyadh Saudi Club (-1.5)",
-   "evento": "1121548"
-  },
-  "5220474": {
-   "pregunta": "Spread: Al Hilal Saudi Club (-1.5)",
-   "evento": "1121548"
-  },
-  "5220475": {
-   "pregunta": "Spread: Al Riyadh Saudi Club (-2.5)",
-   "evento": "1121548"
-  },
-  "5220476": {
-   "pregunta": "Spread: Al Hilal Saudi Club (-2.5)",
-   "evento": "1121548"
-  },
-  "5220477": {
-   "pregunta": "Spread: Al Riyadh Saudi Club (-3.5)",
-   "evento": "1121548"
-  },
-  "5220478": {
-   "pregunta": "Spread: Al Hilal Saudi Club (-3.5)",
-   "evento": "1121548"
-  },
-  "5220479": {
-   "pregunta": "Spread: Al Riyadh Saudi Club (-4.5)",
-   "evento": "1121548"
-  },
-  "5220480": {
-   "pregunta": "Spread: Al Hilal Saudi Club (-4.5)",
-   "evento": "1121548"
-  },
-  "5220481": {
-   "pregunta": "Spread: Al Riyadh Saudi Club (-5.5)",
-   "evento": "1121548"
-  },
-  "5220482": {
-   "pregunta": "Spread: Al Hilal Saudi Club (-5.5)",
-   "evento": "1121548"
-  },
-  "5220483": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: O/U 0.5",
-   "evento": "1121548"
-  },
-  "5220484": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: O/U 1.5",
-   "evento": "1121548"
-  },
-  "5220485": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: O/U 2.5",
-   "evento": "1121548"
-  },
-  "5220486": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: O/U 3.5",
-   "evento": "1121548"
-  },
-  "5220487": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: O/U 4.5",
-   "evento": "1121548"
-  },
-  "5220488": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: O/U 5.5",
-   "evento": "1121548"
-  },
-  "5220489": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: O/U 6.5",
-   "evento": "1121548"
-  },
-  "5220490": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: O/U 7.5",
-   "evento": "1121548"
-  },
-  "5220491": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: O/U 8.5",
-   "evento": "1121548"
-  },
-  "5220492": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Both Teams to Score",
-   "evento": "1121548"
-  },
-  "5220493": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Both Teams to Score in First Half",
-   "evento": "1121548"
-  },
-  "5220494": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: 1st Half O/U 0.5",
-   "evento": "1121548"
-  },
-  "5220495": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: 1st Half O/U 1.5",
-   "evento": "1121548"
-  },
-  "5220496": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: 1st Half O/U 2.5",
-   "evento": "1121548"
-  },
-  "5220497": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: 1st Half O/U 3.5",
-   "evento": "1121548"
-  },
-  "5220498": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: 1st Half O/U 4.5",
-   "evento": "1121548"
-  },
-  "5220499": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Riyadh Saudi Club O/U 0.5",
-   "evento": "1121548"
-  },
-  "5220500": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Riyadh Saudi Club O/U 1.5",
-   "evento": "1121548"
-  },
-  "5220501": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Riyadh Saudi Club O/U 2.5",
-   "evento": "1121548"
-  },
-  "5220502": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Riyadh Saudi Club O/U 3.5",
-   "evento": "1121548"
-  },
-  "5220503": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Riyadh Saudi Club O/U 4.5",
-   "evento": "1121548"
-  },
-  "5220504": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Riyadh Saudi Club O/U 5.5",
-   "evento": "1121548"
-  },
-  "5220505": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Hilal Saudi Club O/U 0.5",
-   "evento": "1121548"
-  },
-  "5220506": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Hilal Saudi Club O/U 1.5",
-   "evento": "1121548"
-  },
-  "5220507": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Hilal Saudi Club O/U 2.5",
-   "evento": "1121548"
-  },
-  "5220508": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Hilal Saudi Club O/U 3.5",
-   "evento": "1121548"
-  },
-  "5220509": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Hilal Saudi Club O/U 4.5",
-   "evento": "1121548"
-  },
-  "5220510": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Hilal Saudi Club O/U 5.5",
-   "evento": "1121548"
-  },
-  "5220511": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Riyadh Saudi Club 1st Half O/U 0.5",
-   "evento": "1121548"
-  },
-  "5220512": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Riyadh Saudi Club 1st Half O/U 1.5",
-   "evento": "1121548"
-  },
-  "5220513": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Riyadh Saudi Club 1st Half O/U 2.5",
-   "evento": "1121548"
-  },
-  "5220514": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Riyadh Saudi Club 1st Half O/U 3.5",
-   "evento": "1121548"
-  },
-  "5220515": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Hilal Saudi Club 1st Half O/U 0.5",
-   "evento": "1121548"
-  },
-  "5220516": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Hilal Saudi Club 1st Half O/U 1.5",
-   "evento": "1121548"
-  },
-  "5220517": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Hilal Saudi Club 1st Half O/U 2.5",
-   "evento": "1121548"
-  },
-  "5220518": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Hilal Saudi Club 1st Half O/U 3.5",
-   "evento": "1121548"
-  },
-  "5220519": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Both Teams to Score in Second Half",
-   "evento": "1121548"
-  },
-  "5220520": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: 2nd Half O/U 0.5",
-   "evento": "1121548"
-  },
-  "5220521": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: 2nd Half O/U 1.5",
-   "evento": "1121548"
-  },
-  "5220522": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: 2nd Half O/U 2.5",
-   "evento": "1121548"
-  },
-  "5220523": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: 2nd Half O/U 3.5",
-   "evento": "1121548"
-  },
-  "5220524": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: 2nd Half O/U 4.5",
-   "evento": "1121548"
-  },
-  "5220525": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Riyadh Saudi Club 2nd Half O/U 0.5",
-   "evento": "1121548"
-  },
-  "5220526": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Riyadh Saudi Club 2nd Half O/U 1.5",
-   "evento": "1121548"
-  },
-  "5220527": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Riyadh Saudi Club 2nd Half O/U 2.5",
-   "evento": "1121548"
-  },
-  "5220528": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Riyadh Saudi Club 2nd Half O/U 3.5",
-   "evento": "1121548"
-  },
-  "5220529": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Hilal Saudi Club 2nd Half O/U 0.5",
-   "evento": "1121548"
-  },
-  "5220530": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Hilal Saudi Club 2nd Half O/U 1.5",
-   "evento": "1121548"
-  },
-  "5220531": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Hilal Saudi Club 2nd Half O/U 2.5",
-   "evento": "1121548"
-  },
-  "5220532": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Al Hilal Saudi Club 2nd Half O/U 3.5",
-   "evento": "1121548"
-  },
-  "5214887": {
-   "pregunta": "Al Riyadh Saudi Club to score first vs. Al Hilal Saudi Club?",
-   "evento": "1120580"
-  },
-  "5214888": {
-   "pregunta": "Al Hilal Saudi Club to score first vs. Al Riyadh Saudi Club?",
-   "evento": "1120580"
-  },
-  "5214890": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Neither team to score first?",
-   "evento": "1120580"
-  },
-  "5214831": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 0 - 0 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214832": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 0 - 1 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214834": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 1 - 0 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214835": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 0 - 2 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214836": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 1 - 1 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214838": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 2 - 0 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214839": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 0 - 3 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214841": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 1 - 2 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214842": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 2 - 1 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214843": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 3 - 0 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214845": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 0 - 4 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214846": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 1 - 3 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214847": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 2 - 2 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214849": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 3 - 1 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214850": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 4 - 0 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214852": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 0 - 5 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214853": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 1 - 4 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214854": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 2 - 3 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214856": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 3 - 2 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214857": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 4 - 1 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214858": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 5 - 0 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214860": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 1 - 5 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214861": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 2 - 4 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214863": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 3 - 3 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214864": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 4 - 2 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214865": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 5 - 1 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214867": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 2 - 5 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214868": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 3 - 4 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214870": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 4 - 3 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214871": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 5 - 2 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214872": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 3 - 5 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214874": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 4 - 4 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214875": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 5 - 3 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214876": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 4 - 5 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214878": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 5 - 4 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214879": {
-   "pregunta": "Exact Score: Al Riyadh Saudi Club 5 - 5 Al Hilal Saudi Club?",
-   "evento": "1120579"
-  },
-  "5214881": {
-   "pregunta": "Exact Score: Any Other Score?",
-   "evento": "1120579"
-  },
-  "5214824": {
-   "pregunta": "Al Riyadh Saudi Club to win the second half?",
-   "evento": "1120578"
-  },
-  "5214825": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Second half draw?",
-   "evento": "1120578"
-  },
-  "5214827": {
-   "pregunta": "Al Hilal Saudi Club to win the second half?",
-   "evento": "1120578"
-  },
   "5214818": {
    "pregunta": "Al Riyadh Saudi Club leading at halftime?",
    "evento": "1120577"
-  },
-  "5214819": {
-   "pregunta": "Al Riyadh Saudi Club vs. Al Hilal Saudi Club: Draw at halftime?",
-   "evento": "1120577"
-  },
-  "5214820": {
-   "pregunta": "Al Hilal Saudi Club leading at halftime?",
-   "evento": "1120577"
-  },
-  "5214735": {
-   "pregunta": "Will Al Riyadh Saudi Club win on 2026-10-16?",
-   "evento": "1120570"
-  },
-  "5214736": {
-   "pregunta": "Will Al Riyadh Saudi Club vs. Al Hilal Saudi Club end in a draw?",
-   "evento": "1120570"
-  },
-  "5214737": {
-   "pregunta": "Will Al Hilal Saudi Club win on 2026-10-16?",
-   "evento": "1120570"
   },
   "7651103": {
    "pregunta": "Massachusetts-Boston Beacons vs. Massachusetts Minutemen",
@@ -263753,118 +264221,76 @@
    "pregunta": "Binghamton Bearcats vs. St. Francis (PA) Red Flash (W)",
    "evento": "1521124"
   },
-  "7883191": {
-   "pregunta": "UTR: Abby Kelliher vs. Ema Baraniakova",
-   "evento": "1578211"
-  },
-  "7948898": {
-   "pregunta": "UTR: Hod'Abalo Isak Padio vs. Alexander Baez",
-   "evento": "1593004"
-  },
   "7962795": {
    "pregunta": "W15 Monastir: Sana Garakani vs Nadine Hamrouni",
    "evento": "1596735"
   },
-  "7963899": {
-   "pregunta": "UTR: Miguel Angel Machado vs. Arsene Pougault",
-   "evento": "1596829"
-  },
   "7965143": {
    "pregunta": "UTR: Peter Hatton vs. Marcel Volz",
    "evento": "1597190"
+  },
+  "7651446": {
+   "pregunta": "Saint Peter's Peacocks vs. Sacred Heart Pioneers (W)",
+   "evento": "1521129"
+  },
+  "7964638": {
+   "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal",
+   "evento": "1596932"
+  },
+  "7948598": {
+   "pregunta": "W15 Monastir: Elsa Goy vs Marija Semenistaja",
+   "evento": "1592839"
+  },
+  "7948595": {
+   "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva",
+   "evento": "1592836"
+  },
+  "7948594": {
+   "pregunta": "W15 Monastir: Yelena Lebeau vs Anna Brunet-Brady",
+   "evento": "1592835"
+  },
+  "7927178": {
+   "pregunta": "M15 Monastir: Liviu Popirlan vs Akhil Kumar Reddy Devarapalli",
+   "evento": "1587712"
+  },
+  "7927176": {
+   "pregunta": "M15 Monastir: Laurenz Grabia vs Ruslan Serazhetdinov",
+   "evento": "1587710"
+  },
+  "7927173": {
+   "pregunta": "M15 Monastir: Xing Dao Chen vs Mohamed Amin Oueslati",
+   "evento": "1587707"
+  },
+  "7927175": {
+   "pregunta": "M15 Monastir: Drexler Dy vs Miles Speer",
+   "evento": "1587709"
+  },
+  "7962794": {
+   "pregunta": "W15 Monastir: Abigayel Vosloo vs Min Young Choi",
+   "evento": "1596734"
+  },
+  "7651441": {
+   "pregunta": "Towson Tigers vs. Stetson Hatters (W)",
+   "evento": "1521127"
+  },
+  "7651440": {
+   "pregunta": "North Dakota State Bison vs. Temple Owls (W)",
+   "evento": "1521126"
+  },
+  "7651439": {
+   "pregunta": "Quinnipiac Bobcats vs. Siena Saints (W)",
+   "evento": "1521125"
+  },
+  "7651437": {
+   "pregunta": "Delaware State Hornets vs. Hofstra Pride (W)",
+   "evento": "1521123"
+  },
+  "7953078": {
+   "pregunta": "Washington State Cougars vs. Holy Cross Crusaders (W)",
+   "evento": "1594038"
   }
  },
  "senales": [
-  {
-   "t": "2026-12-19 14:30",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7919938",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 188.38,
-   "pregunta": "Arthur Masuaku: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-19 15:30",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7920897",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 735.2,
-   "pregunta": "Saba Kharebashvili: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-19 15:30",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7920912",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 733.04,
-   "pregunta": "Onur Bulut: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-19 15:30",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7920897",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 193.8,
-   "pregunta": "Saba Kharebashvili: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-19 15:30",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7920912",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 193.27,
-   "pregunta": "Onur Bulut: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-19 16:33",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7880830",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 755.77,
-   "pregunta": "Armand Lauriente: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-19 16:33",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7881005",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 754.69,
-   "pregunta": "Nadiem Amiri: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-19 16:33",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7881020",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 752.47,
-   "pregunta": "Said El Mala: 2+ goals"
-  },
-  {
-   "t": "2026-12-19 16:33",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7881049",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 752.47,
-   "pregunta": "Robin Fellhauer: Anytime Goalscorer"
-  },
   {
    "t": "2026-12-19 16:33",
    "bot": "caza-g0-1ca35c",
@@ -266766,6 +267192,92 @@
    "precio": 0.9,
    "monto": 165.47,
    "pregunta": "Hussain Al Shurafa: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7948595",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 2740.81,
+   "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7964638",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 2736.78,
+   "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7964474",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7964476",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7948595",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 388.92,
+   "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7964487",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 388.54,
+   "pregunta": "Hussain Qassem: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7964638",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 388.17,
+   "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7948595",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 152.88,
+   "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7964638",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 152.65,
+   "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal"
   }
  ],
  "cementerio": [
@@ -266796,5 +267308,5 @@
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2026-12-21T17:39:59.751201+00:00"
+ "actualizado": "2026-12-21T18:44:50.606720+00:00"
 }

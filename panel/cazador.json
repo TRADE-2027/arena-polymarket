@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T17:39:59.751201+00:00",
+ "actualizado": "2026-12-21T18:44:50.606720+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 21012.12,
-   "abiertas": 4,
+   "valor": 19408.8,
+   "abiertas": 6,
    "cerradas": 313,
    "ganadas": 312,
    "perdidas": 1,
    "suerte": {
-    "pnl": 20512.12,
+    "pnl": 18908.8,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 313,
@@ -181,47 +181,21 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 4431.04,
-   "abiertas": 4,
-   "cerradas": 299,
+   "valor": 4095.22,
+   "abiertas": 5,
+   "cerradas": 301,
    "ganadas": 275,
-   "perdidas": 24,
+   "perdidas": 26,
    "suerte": {
-    "pnl": 3931.04,
+    "pnl": 3595.22,
     "percentil": 0.0,
     "color": "rojo",
-    "n_cerradas": 299,
+    "n_cerradas": 301,
     "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Sorriso: 1+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 487.26,
-     "pnl": 48.48,
-     "motivo": "resolucion",
-     "abre": "2026-12-21 01:20",
-     "cierra": "2026-12-21 02:51"
-    },
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Daniss Jenkins: Assists O/U 4.5",
-     "lado": "NO",
-     "entrada": 0.9143,
-     "salida": 1.0,
-     "monto": 521.03,
-     "pnl": 48.84,
-     "motivo": "resolucion",
-     "abre": "2026-12-21 03:53",
-     "cierra": "2026-12-21 04:57"
-    },
     {
      "bot": "caza-g1-0f844f",
      "fase": "en vivo",
@@ -325,6 +299,32 @@
      "motivo": "resolucion",
      "abre": "2026-12-21 15:47",
      "cierra": "2026-12-21 16:45"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Hussain Al Shurafa: 1+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 0.6336,
+     "monto": 581.17,
+     "pnl": -176.28,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-21 17:39",
+     "cierra": "2026-12-21 18:44"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Hussain Al Shurafa: 3+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 0.6336,
+     "monto": 579.58,
+     "pnl": -175.8,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-21 17:39",
+     "cierra": "2026-12-21 18:44"
     }
    ]
   },
@@ -344,13 +344,13 @@
     "min_horas_desde_fin": 0.228,
     "horas_max_desde_fin": 19.8983
    },
-   "valor": 1136.48,
-   "abiertas": 3,
+   "valor": 1046.81,
+   "abiertas": 5,
    "cerradas": 62,
    "ganadas": 62,
    "perdidas": 0,
    "suerte": {
-    "pnl": 636.48,
+    "pnl": 546.81,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 62,
@@ -493,6 +493,92 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7964638",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 152.65,
+   "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7948595",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 152.88,
+   "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7964638",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 388.17,
+   "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7964487",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 388.54,
+   "pregunta": "Hussain Qassem: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7948595",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 388.92,
+   "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7964476",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7964474",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7964638",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 2736.78,
+   "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal"
+  },
+  {
+   "t": "2026-12-21 18:44",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7948595",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 2740.81,
+   "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva"
+  },
   {
    "t": "2026-12-21 17:39",
    "bot": "caza-g2-4abd02",
@@ -998,96 +1084,6 @@
    "precio": 0.9,
    "monto": 2462.81,
    "pregunta": "Michael Amir Murillo: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-21 01:20",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7944832",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 2470.08,
-   "pregunta": "Michael Amir Murillo: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-21 01:20",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7943392",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 2473.72,
-   "pregunta": "Álvaro Martínez: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-20 23:37",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7949048",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 117.42,
-   "pregunta": "Costantino Favasuli: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-20 23:37",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7941938",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 124.64,
-   "pregunta": "Kim Minsu: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-20 23:37",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7941936",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 125.02,
-   "pregunta": "Kim Minsu: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-20 23:37",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7941744",
-   "lado": "SI",
-   "precio": 0.925,
-   "monto": 125.19,
-   "pregunta": "Exact Margin: Suns by 6-10"
-  },
-  {
-   "t": "2026-12-20 23:37",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7935407",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 125.19,
-   "pregunta": "Miles Bridges: Rebounds O/U 6.5"
-  },
-  {
-   "t": "2026-12-20 23:37",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7935404",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 125.57,
-   "pregunta": "Dejounte Murray: Points O/U 14.5"
-  },
-  {
-   "t": "2026-12-20 23:37",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7949051",
-   "lado": "SI",
-   "precio": 0.905,
-   "monto": 11.85,
-   "pregunta": "Giovanni Di Lorenzo: 1+ goals + assists"
   }
  ],
  "radar": {
