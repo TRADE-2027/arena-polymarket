@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T01:58:46.172300+00:00",
+ "actualizado": "2026-12-22T02:49:33.505965+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 26436.2,
-   "abiertas": 2,
+   "valor": 25270.53,
+   "abiertas": 7,
    "cerradas": 332,
    "ganadas": 331,
    "perdidas": 1,
    "suerte": {
-    "pnl": 25936.2,
+    "pnl": 24770.53,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 332,
@@ -181,34 +181,21 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 4479.83,
-   "abiertas": 2,
-   "cerradas": 320,
+   "valor": 4286.53,
+   "abiertas": 8,
+   "cerradas": 321,
    "ganadas": 292,
-   "perdidas": 28,
+   "perdidas": 29,
    "suerte": {
-    "pnl": 3979.83,
+    "pnl": 3786.53,
     "percentil": 0.0,
     "color": "rojo",
-    "n_cerradas": 320,
+    "n_cerradas": 321,
     "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Tomás Araújo: 2+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 286.67,
-     "pnl": 28.53,
-     "motivo": "resolucion",
-     "abre": "2026-12-21 21:38",
-     "cierra": "2026-12-21 22:38"
-    },
     {
      "bot": "caza-g1-0f844f",
      "fase": "en vivo",
@@ -325,6 +312,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-22 00:55",
      "cierra": "2026-12-22 01:58"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Gabriel Veiga: 1+ goals + assists",
+     "lado": "SI",
+     "entrada": 0.9095,
+     "salida": 0.6336,
+     "monto": 564.04,
+     "pnl": -171.09,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-22 00:55",
+     "cierra": "2026-12-22 02:49"
     }
    ]
   },
@@ -344,13 +344,13 @@
     "min_horas_desde_fin": 0.228,
     "horas_max_desde_fin": 19.8983
    },
-   "valor": 1436.43,
-   "abiertas": 1,
+   "valor": 1371.03,
+   "abiertas": 6,
    "cerradas": 80,
    "ganadas": 80,
    "perdidas": 0,
    "suerte": {
-    "pnl": 936.43,
+    "pnl": 871.03,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 80,
@@ -493,6 +493,184 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7960689",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 199.93,
+   "pregunta": "Sam Merrill: Steals O/U 1.5"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7959035",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 199.92,
+   "pregunta": "Anthony Black: Assists O/U 3.5"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7958915",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 200.53,
+   "pregunta": "Tristan da Silva: Points O/U 13.5"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7956956",
+   "lado": "NO",
+   "precio": 0.915,
+   "monto": 200.51,
+   "pregunta": "Jaylen Brown: Rebounds O/U 3.5"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7956935",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 201.12,
+   "pregunta": "Brandon Miller: Assists O/U 3.5"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7960689",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 483.86,
+   "pregunta": "Sam Merrill: Steals O/U 1.5"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7959271",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 153.31,
+   "pregunta": "Nikola Vučević: 3-Pointers Made O/U 2.5"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7959035",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 484.6,
+   "pregunta": "Anthony Black: Assists O/U 3.5"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7958915",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 485.18,
+   "pregunta": "Tristan da Silva: Points O/U 13.5"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7956968",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 153.82,
+   "pregunta": "Tyrese Maxey: Rebounds O/U 1.5"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7956956",
+   "lado": "NO",
+   "precio": 0.915,
+   "monto": 485.88,
+   "pregunta": "Jaylen Brown: Rebounds O/U 3.5"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7956935",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 486.46,
+   "pregunta": "Brandon Miller: Assists O/U 3.5"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "7968930",
+   "lado": "SI",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7960689",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 3563.33,
+   "pregunta": "Sam Merrill: Steals O/U 1.5"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7959035",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 3563.32,
+   "pregunta": "Anthony Black: Assists O/U 3.5"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7958915",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 3573.83,
+   "pregunta": "Tristan da Silva: Points O/U 13.5"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7956956",
+   "lado": "NO",
+   "precio": 0.915,
+   "monto": 3573.4,
+   "pregunta": "Jaylen Brown: Rebounds O/U 3.5"
+  },
+  {
+   "t": "2026-12-22 02:49",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7956935",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 3583.94,
+   "pregunta": "Brandon Miller: Assists O/U 3.5"
+  },
   {
    "t": "2026-12-22 00:55",
    "bot": "caza-g2-4abd02",
@@ -908,182 +1086,6 @@
    "precio": 0.905,
    "monto": 551.43,
    "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline"
-  },
-  {
-   "t": "2026-12-21 19:43",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7882052",
-   "lado": "SI",
-   "precio": 0.91,
-   "monto": 552.86,
-   "pregunta": "Appalachian State vs. Middle Tennessee: 1H Moneyline"
-  },
-  {
-   "t": "2026-12-21 19:43",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7965995",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 3124.65,
-   "pregunta": "Richard Ríos: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-21 19:43",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7965989",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 3133.87,
-   "pregunta": "Marwan Al Sahafi: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-21 19:43",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7882055",
-   "lado": "SI",
-   "precio": 0.905,
-   "monto": 3133.98,
-   "pregunta": "Appalachian State vs. Middle Tennessee: 3Q Moneyline"
-  },
-  {
-   "t": "2026-12-21 19:43",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7882052",
-   "lado": "SI",
-   "precio": 0.91,
-   "monto": 3142.73,
-   "pregunta": "Appalachian State vs. Middle Tennessee: 1H Moneyline"
-  },
-  {
-   "t": "2026-12-21 18:44",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7964638",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 152.65,
-   "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal"
-  },
-  {
-   "t": "2026-12-21 18:44",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7948595",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 152.88,
-   "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva"
-  },
-  {
-   "t": "2026-12-21 18:44",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7964638",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 388.17,
-   "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal"
-  },
-  {
-   "t": "2026-12-21 18:44",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7964487",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 388.54,
-   "pregunta": "Hussain Qassem: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-21 18:44",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7948595",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 388.92,
-   "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva"
-  },
-  {
-   "t": "2026-12-21 18:44",
-   "bot": "caza-g1-0f844f",
-   "accion": "VENDER",
-   "mercado_id": "7964476",
-   "lado": "NO",
-   "motivo": "cortar_perdida"
-  },
-  {
-   "t": "2026-12-21 18:44",
-   "bot": "caza-g1-0f844f",
-   "accion": "VENDER",
-   "mercado_id": "7964474",
-   "lado": "NO",
-   "motivo": "cortar_perdida"
-  },
-  {
-   "t": "2026-12-21 18:44",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7964638",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 2736.78,
-   "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal"
-  },
-  {
-   "t": "2026-12-21 18:44",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7948595",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 2740.81,
-   "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva"
-  },
-  {
-   "t": "2026-12-21 17:39",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7964476",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 165.47,
-   "pregunta": "Hussain Al Shurafa: 3+ goals + assists"
-  },
-  {
-   "t": "2026-12-21 17:39",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7964474",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 165.97,
-   "pregunta": "Hussain Al Shurafa: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-21 17:39",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7948796",
-   "lado": "NO",
-   "precio": 0.9625,
-   "monto": 166.14,
-   "pregunta": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina"
-  },
-  {
-   "t": "2026-12-21 17:39",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7964476",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 579.58,
-   "pregunta": "Hussain Al Shurafa: 3+ goals + assists"
   }
  ],
  "radar": {
