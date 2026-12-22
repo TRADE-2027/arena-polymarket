@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T09:49:22.560871+00:00",
+ "actualizado": "2026-12-22T10:46:41.622562+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 30086.46,
-   "abiertas": 1,
+   "valor": 30034.03,
+   "abiertas": 2,
    "cerradas": 342,
    "ganadas": 341,
    "perdidas": 1,
    "suerte": {
-    "pnl": 29586.46,
+    "pnl": 29534.03,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 342,
@@ -344,13 +344,13 @@
     "min_horas_desde_fin": 0.228,
     "horas_max_desde_fin": 19.8983
    },
-   "valor": 1597.5,
-   "abiertas": 0,
+   "valor": 1594.62,
+   "abiertas": 1,
    "cerradas": 88,
    "ganadas": 88,
    "perdidas": 0,
    "suerte": {
-    "pnl": 1097.5,
+    "pnl": 1094.62,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 88,
@@ -493,6 +493,26 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-22 10:46",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7967854",
+   "lado": "SI",
+   "precio": 0.865,
+   "monto": 232.6,
+   "pregunta": "UTR: Olivia Rook vs. Jinte de Boer"
+  },
+  {
+   "t": "2026-12-22 10:46",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7967854",
+   "lado": "SI",
+   "precio": 0.865,
+   "monto": 4236.17,
+   "pregunta": "UTR: Olivia Rook vs. Jinte de Boer"
+  },
   {
    "t": "2026-12-22 04:50",
    "bot": "caza-g2-4abd02",
@@ -1068,24 +1088,6 @@
    "mercado_id": "7965995",
    "lado": "NO",
    "motivo": "cortar_perdida"
-  },
-  {
-   "t": "2026-12-21 21:38",
-   "bot": "caza-g1-0f844f",
-   "accion": "VENDER",
-   "mercado_id": "7965989",
-   "lado": "SI",
-   "motivo": "cortar_perdida"
-  },
-  {
-   "t": "2026-12-21 21:38",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7967099",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 2962.88,
-   "pregunta": "Samuel Dahl: 2+ goals + assists"
   }
  ],
  "radar": {
