@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T11:41:23.581867+00:00",
+ "actualizado": "2026-12-22T12:52:37.021278+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,34 +18,21 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 30684.57,
+   "valor": 30643.05,
    "abiertas": 2,
-   "cerradas": 342,
-   "ganadas": 341,
+   "cerradas": 343,
+   "ganadas": 342,
    "perdidas": 1,
    "suerte": {
-    "pnl": 30184.57,
+    "pnl": 30143.05,
     "percentil": 1.0,
     "color": "verde",
-    "n_cerradas": 342,
+    "n_cerradas": 343,
     "le_gano_a": 50,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g0-1ca35c",
-     "fase": "en vivo",
-     "mercado": "Brandon Miller: Assists O/U 3.5",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 3583.94,
-     "pnl": 356.62,
-     "motivo": "resolucion",
-     "abre": "2026-12-22 02:49",
-     "cierra": "2026-12-22 03:48"
-    },
     {
      "bot": "caza-g0-1ca35c",
      "fase": "en vivo",
@@ -162,6 +149,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-22 00:55",
      "cierra": "2026-12-22 08:52"
+    },
+    {
+     "bot": "caza-g0-1ca35c",
+     "fase": "en vivo",
+     "mercado": "UTR: Olivia Rook vs. Jinte de Boer",
+     "lado": "SI",
+     "entrada": 0.8758,
+     "salida": 1.0,
+     "monto": 4236.17,
+     "pnl": 600.53,
+     "motivo": "resolucion",
+     "abre": "2026-12-22 10:46",
+     "cierra": "2026-12-22 12:52"
     }
    ]
   },
@@ -181,13 +181,13 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 4696.38,
-   "abiertas": 1,
+   "valor": 4690.13,
+   "abiertas": 2,
    "cerradas": 330,
    "ganadas": 301,
    "perdidas": 29,
    "suerte": {
-    "pnl": 4196.38,
+    "pnl": 4190.13,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 330,
@@ -344,34 +344,21 @@
     "min_horas_desde_fin": 0.228,
     "horas_max_desde_fin": 19.8983
    },
-   "valor": 1630.34,
+   "valor": 1628.06,
    "abiertas": 1,
-   "cerradas": 88,
-   "ganadas": 88,
+   "cerradas": 89,
+   "ganadas": 89,
    "perdidas": 0,
    "suerte": {
-    "pnl": 1130.34,
+    "pnl": 1128.06,
     "percentil": 0.0,
     "color": "rojo",
-    "n_cerradas": 88,
+    "n_cerradas": 89,
     "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g2-4abd02",
-     "fase": "en vivo",
-     "mercado": "UTR: Michelle Dzjachangirov vs. Noemi La Cagnina",
-     "lado": "NO",
-     "entrada": 0.9693,
-     "salida": 1.0,
-     "monto": 166.14,
-     "pnl": 5.26,
-     "motivo": "resolucion",
-     "abre": "2026-12-21 17:39",
-     "cierra": "2026-12-22 01:58"
-    },
     {
      "bot": "caza-g2-4abd02",
      "fase": "en vivo",
@@ -488,11 +475,54 @@
      "motivo": "resolucion",
      "abre": "2026-12-22 00:55",
      "cierra": "2026-12-22 08:52"
+    },
+    {
+     "bot": "caza-g2-4abd02",
+     "fase": "en vivo",
+     "mercado": "UTR: Olivia Rook vs. Jinte de Boer",
+     "lado": "SI",
+     "entrada": 0.8758,
+     "salida": 1.0,
+     "monto": 232.6,
+     "pnl": 32.97,
+     "motivo": "resolucion",
+     "abre": "2026-12-22 10:46",
+     "cierra": "2026-12-22 12:52"
     }
    ]
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-22 12:52",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7967975",
+   "lado": "SI",
+   "precio": 0.905,
+   "monto": 237.4,
+   "pregunta": "M15 Monastir: Thomas Coppi vs Thomas George Brun"
+  },
+  {
+   "t": "2026-12-22 12:52",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7967975",
+   "lado": "SI",
+   "precio": 0.905,
+   "monto": 614.29,
+   "pregunta": "M15 Monastir: Thomas Coppi vs Thomas George Brun"
+  },
+  {
+   "t": "2026-12-22 12:52",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7967975",
+   "lado": "SI",
+   "precio": 0.905,
+   "monto": 4320.73,
+   "pregunta": "M15 Monastir: Thomas Coppi vs Thomas George Brun"
+  },
   {
    "t": "2026-12-22 10:46",
    "bot": "caza-g2-4abd02",
@@ -1060,34 +1090,6 @@
    "precio": 0.9,
    "monto": 286.67,
    "pregunta": "Tomás Araújo: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-21 21:38",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7967099",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 377.73,
-   "pregunta": "Samuel Dahl: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-21 21:38",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7967069",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 378.11,
-   "pregunta": "Gustavo Mancha: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-21 21:38",
-   "bot": "caza-g1-0f844f",
-   "accion": "VENDER",
-   "mercado_id": "7965995",
-   "lado": "NO",
-   "motivo": "cortar_perdida"
   }
  ],
  "radar": {
