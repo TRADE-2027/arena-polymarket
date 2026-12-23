@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T12:53:42.147845+00:00",
+ "actualizado": "2026-12-23T13:57:33.630439+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 36530.33,
-   "abiertas": 1,
+   "valor": 36480.14,
+   "abiertas": 2,
    "cerradas": 357,
    "ganadas": 356,
    "perdidas": 1,
    "suerte": {
-    "pnl": 36030.33,
+    "pnl": 35980.14,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 357,
@@ -181,13 +181,13 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 5384.4,
-   "abiertas": 1,
+   "valor": 5377.53,
+   "abiertas": 2,
    "cerradas": 342,
    "ganadas": 313,
    "perdidas": 29,
    "suerte": {
-    "pnl": 4884.4,
+    "pnl": 4877.53,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 342,
@@ -344,13 +344,13 @@
     "min_horas_desde_fin": 0.228,
     "horas_max_desde_fin": 19.8983
    },
-   "valor": 1897.06,
-   "abiertas": 0,
+   "valor": 1894.36,
+   "abiertas": 1,
    "cerradas": 100,
    "ganadas": 100,
    "perdidas": 0,
    "suerte": {
-    "pnl": 1397.06,
+    "pnl": 1394.36,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 100,
@@ -493,6 +493,36 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-23 13:57",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "7976644",
+   "lado": "SI",
+   "precio": 0.9125,
+   "monto": 276.21,
+   "pregunta": "Fairleigh Dickinson Knights vs. Indiana Hoosiers: O/U 126.5"
+  },
+  {
+   "t": "2026-12-23 13:57",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7976644",
+   "lado": "SI",
+   "precio": 0.9125,
+   "monto": 704.28,
+   "pregunta": "Fairleigh Dickinson Knights vs. Indiana Hoosiers: O/U 126.5"
+  },
+  {
+   "t": "2026-12-23 13:57",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7976644",
+   "lado": "SI",
+   "precio": 0.9125,
+   "monto": 5143.47,
+   "pregunta": "Fairleigh Dickinson Knights vs. Indiana Hoosiers: O/U 126.5"
+  },
   {
    "t": "2026-12-23 03:49",
    "bot": "caza-g0-1ca35c",
@@ -1062,34 +1092,6 @@
    "precio": 0.9,
    "monto": 153.82,
    "pregunta": "Tyrese Maxey: Rebounds O/U 1.5"
-  },
-  {
-   "t": "2026-12-22 02:49",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7956956",
-   "lado": "NO",
-   "precio": 0.915,
-   "monto": 485.88,
-   "pregunta": "Jaylen Brown: Rebounds O/U 3.5"
-  },
-  {
-   "t": "2026-12-22 02:49",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7956935",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 486.46,
-   "pregunta": "Brandon Miller: Assists O/U 3.5"
-  },
-  {
-   "t": "2026-12-22 02:49",
-   "bot": "caza-g1-0f844f",
-   "accion": "VENDER",
-   "mercado_id": "7968930",
-   "lado": "SI",
-   "motivo": "cortar_perdida"
   }
  ],
  "radar": {
