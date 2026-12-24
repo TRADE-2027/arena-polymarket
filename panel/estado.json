@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T13:10:24+00:00",
+ "actualizado": "2026-12-24T18:58:30+00:00",
  "fase": "en_vivo",
  "inicio_vivo": "2026-12-13T05:08",
  "aviso_sesgos": [
@@ -27,7 +27,7 @@
    "generacion": 6,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 520.01,
+   "valor": 520.65,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -98,21 +98,25 @@
     [
      1798117824,
      520.01
+    ],
+    [
+     1798138710,
+     520.65
     ]
    ],
    "suerte": {
     "percentil": 0.99,
     "color": "gris",
-    "n_cerradas": 23,
-    "pnl": 20.01,
-    "pnl_sin_top3": 12.6,
+    "n_cerradas": 24,
+    "pnl": 20.65,
+    "pnl_sin_top3": 13.08,
     "sigue_ganando_sin_top3": true,
     "le_gano_a": 99,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 29,
+   "n_entradas": 30,
    "abiertas": [
     {
      "mercado": "US x Iran effective ceasefire continues through December 22, 2026?",
@@ -127,13 +131,6 @@
      "entrada": 0.989,
      "monto": 9.14,
      "abre": "2026-12-22 07:20"
-    },
-    {
-     "mercado": "Will the price of Bitcoin be above $42,000 on December 24?",
-     "lado": "SI",
-     "entrada": 0.955,
-     "monto": 10.2,
-     "abre": "2026-12-23 01:17"
     },
     {
      "mercado": "Israel x Iran ceasefire continues through December 25?",
@@ -155,22 +152,16 @@
      "entrada": 0.986,
      "monto": 10.42,
      "abre": "2026-12-24 07:20"
+    },
+    {
+     "mercado": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?",
+     "lado": "NO",
+     "entrada": 0.825,
+     "monto": 10.42,
+     "abre": "2026-12-24 18:58"
     }
    ],
    "ultimas_cerradas": [
-    {
-     "bot": "cier-g6-c003ec",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 300-319 tweets from December 15 to December 22, 2026?",
-     "lado": "NO",
-     "entrada": 0.91,
-     "salida": 1.0,
-     "monto": 9.99,
-     "pnl": 0.99,
-     "motivo": "resolucion",
-     "abre": "2026-12-20 12:59",
-     "cierra": "2026-12-22 13:10"
-    },
     {
      "bot": "cier-g6-c003ec",
      "fase": "en vivo",
@@ -287,282 +278,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-23 19:02",
      "cierra": "2026-12-24 07:20"
-    }
-   ]
-  },
-  {
-   "id": "cier-g6-45c34d",
-   "familia": "cierre_cercano",
-   "params": {
-    "tam_pct": 0.0232,
-    "max_abiertas": 5,
-    "tomar_ganancia": 0.2666,
-    "cortar_perdida": 0.8041,
-    "horas_max": 2000,
-    "memoria": 0.5035,
-    "freno_racha": 0.581,
-    "horas_cierre": 110.4771,
-    "p_min": 0.7545
-   },
-   "padres": [
-    "cier-g5-6e6981"
-   ],
-   "generacion": 6,
-   "nacido": "2026-12-20 07:01",
-   "etiqueta": "nació en vivo",
-   "valor": 515.09,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797771578,
-     498.74
-    ],
-    [
-     1797793020,
-     499.77
-    ],
-    [
-     1797817135,
-     501.24
-    ],
-    [
-     1797838614,
-     500.23
-    ],
-    [
-     1797858925,
-     500.28
-    ],
-    [
-     1797879561,
-     499.68
-    ],
-    [
-     1797902080,
-     503.37
-    ],
-    [
-     1797924032,
-     502.73
-    ],
-    [
-     1797945011,
-     503.35
-    ],
-    [
-     1797966174,
-     504.01
-    ],
-    [
-     1797988664,
-     506.62
-    ],
-    [
-     1798010403,
-     513.24
-    ],
-    [
-     1798031512,
-     513.2
-    ],
-    [
-     1798052536,
-     513.1
-    ],
-    [
-     1798074980,
-     512.96
-    ],
-    [
-     1798096806,
-     518.12
-    ],
-    [
-     1798117824,
-     515.09
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.99,
-    "color": "gris",
-    "n_cerradas": 19,
-    "pnl": 15.09,
-    "pnl_sin_top3": 9.39,
-    "sigue_ganando_sin_top3": true,
-    "le_gano_a": 99,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 24,
-   "abiertas": [
+    },
     {
-     "mercado": "US x Iran effective ceasefire continues through December 22, 2026?",
+     "bot": "cier-g6-c003ec",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $42,000 on December 24?",
      "lado": "SI",
      "entrada": 0.955,
-     "monto": 11.59,
-     "abre": "2026-12-20 12:59"
-    },
-    {
-     "mercado": "Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for Christmas 2026?",
-     "lado": "SI",
-     "entrada": 0.989,
-     "monto": 10.66,
-     "abre": "2026-12-22 07:20"
-    },
-    {
-     "mercado": "Israel x Iran ceasefire continues through December 25?",
-     "lado": "SI",
-     "entrada": 0.989,
-     "monto": 11.91,
-     "abre": "2026-12-23 07:20"
-    },
-    {
-     "mercado": "Will Elon Musk post 340-359 tweets from December 18 to December 25, 2026?",
-     "lado": "NO",
-     "entrada": 0.988,
-     "monto": 12.03,
-     "abre": "2026-12-24 07:20"
-    },
-    {
-     "mercado": "Will the price of Bitcoin be above $48,000 on December 24?",
-     "lado": "NO",
-     "entrada": 0.82,
-     "monto": 12.03,
-     "abre": "2026-12-24 07:20"
-    }
-   ],
-   "ultimas_cerradas": [
-    {
-     "bot": "cier-g6-45c34d",
-     "fase": "en vivo",
-     "mercado": "Patriots vs. Chiefs",
-     "lado": "NO",
-     "entrada": 0.855,
-     "salida": 0.0,
-     "monto": 11.68,
-     "pnl": -11.68,
-     "motivo": "resolucion",
-     "abre": "2026-12-22 01:14",
-     "cierra": "2026-12-22 07:20"
-    },
-    {
-     "bot": "cier-g6-45c34d",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 300-319 tweets from December 15 to December 22, 2026?",
-     "lado": "NO",
-     "entrada": 0.91,
      "salida": 1.0,
-     "monto": 11.59,
-     "pnl": 1.15,
-     "motivo": "resolucion",
-     "abre": "2026-12-20 12:59",
-     "cierra": "2026-12-22 13:10"
-    },
-    {
-     "bot": "cier-g6-45c34d",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 360-379 tweets from December 15 to December 22, 2026?",
-     "lado": "NO",
-     "entrada": 0.9415,
-     "salida": 1.0,
-     "monto": 11.68,
-     "pnl": 0.73,
-     "motivo": "resolucion",
-     "abre": "2026-12-22 13:10",
-     "cierra": "2026-12-23 01:17"
-    },
-    {
-     "bot": "cier-g6-45c34d",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.925,
-     "salida": 1.0,
-     "monto": 10.66,
-     "pnl": 0.86,
-     "motivo": "resolucion",
-     "abre": "2026-12-22 07:20",
-     "cierra": "2026-12-23 01:17"
-    },
-    {
-     "bot": "cier-g6-45c34d",
-     "fase": "en vivo",
-     "mercado": "Will Sporting CP win on 2026-12-22?",
-     "lado": "SI",
-     "entrada": 0.855,
-     "salida": 1.0,
-     "monto": 10.65,
-     "pnl": 1.81,
-     "motivo": "resolucion",
-     "abre": "2026-12-22 07:20",
-     "cierra": "2026-12-23 01:17"
-    },
-    {
-     "bot": "cier-g6-45c34d",
-     "fase": "en vivo",
-     "mercado": "Arizona State vs. Washington",
-     "lado": "NO",
-     "entrada": 0.795,
-     "salida": 1.0,
-     "monto": 11.77,
-     "pnl": 3.04,
+     "monto": 10.2,
+     "pnl": 0.48,
      "motivo": "resolucion",
      "abre": "2026-12-23 01:17",
-     "cierra": "2026-12-23 07:20"
-    },
-    {
-     "bot": "cier-g6-45c34d",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 280-299 tweets from December 18 to December 25, 2026?",
-     "lado": "NO",
-     "entrada": 0.988,
-     "salida": 1.0,
-     "monto": 11.77,
-     "pnl": 0.14,
-     "motivo": "resolucion",
-     "abre": "2026-12-23 01:17",
-     "cierra": "2026-12-23 19:02"
-    },
-    {
-     "bot": "cier-g6-45c34d",
-     "fase": "en vivo",
-     "mercado": "Will the price of Bitcoin be above $44,000 on December 23?",
-     "lado": "SI",
-     "entrada": 0.79,
-     "salida": 1.0,
-     "monto": 11.76,
-     "pnl": 3.13,
-     "motivo": "resolucion",
-     "abre": "2026-12-23 01:17",
-     "cierra": "2026-12-23 19:02"
-    },
-    {
-     "bot": "cier-g6-45c34d",
-     "fase": "en vivo",
-     "mercado": "Spurs vs. Nets",
-     "lado": "SI",
-     "entrada": 0.845,
-     "salida": 1.0,
-     "monto": 11.92,
-     "pnl": 2.19,
-     "motivo": "resolucion",
-     "abre": "2026-12-23 19:02",
-     "cierra": "2026-12-24 07:20"
-    },
-    {
-     "bot": "cier-g6-45c34d",
-     "fase": "en vivo",
-     "mercado": "Timberwolves vs. Bucks",
-     "lado": "SI",
-     "entrada": 0.815,
-     "salida": 1.0,
-     "monto": 11.91,
-     "pnl": 2.7,
-     "motivo": "resolucion",
-     "abre": "2026-12-23 19:02",
-     "cierra": "2026-12-24 07:20"
+     "cierra": "2026-12-24 18:58"
     }
    ]
   },
@@ -582,7 +310,7 @@
    "generacion": 0,
    "nacido": "",
    "etiqueta": "variedad: mejor de impulso en el historial (397 USD)",
-   "valor": 511.59,
+   "valor": 507.29,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -777,21 +505,25 @@
     [
      1798117824,
      511.59
+    ],
+    [
+     1798138710,
+     507.29
     ]
    ],
    "suerte": {
     "percentil": 0.98,
     "color": "verde",
-    "n_cerradas": 85,
-    "pnl": 11.59,
-    "pnl_sin_top3": -57.47,
+    "n_cerradas": 87,
+    "pnl": 7.29,
+    "pnl_sin_top3": -56.88,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 98,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 94,
+   "n_entradas": 96,
    "abiertas": [
     {
      "mercado": "Will there be at least 10000 measles cases in the U.S. in 2026?",
@@ -822,20 +554,6 @@
      "abre": "2026-12-22 07:20"
     },
     {
-     "mercado": "Will Elon Musk post 320-339 tweets from December 18 to December 25, 2026?",
-     "lado": "NO",
-     "entrada": 0.99,
-     "monto": 13.15,
-     "abre": "2026-12-23 01:17"
-    },
-    {
-     "mercado": "Will the price of Bitcoin be above $44,000 on December 24?",
-     "lado": "SI",
-     "entrada": 0.967,
-     "monto": 13.14,
-     "abre": "2026-12-23 07:20"
-    },
-    {
      "mercado": "Exact Score: Any Other Score?",
      "lado": "NO",
      "entrada": 0.919,
@@ -855,35 +573,23 @@
      "entrada": 0.99,
      "monto": 13.1,
      "abre": "2026-12-24 13:10"
+    },
+    {
+     "mercado": "Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026?",
+     "lado": "SI",
+     "entrada": 0.435,
+     "monto": 13.02,
+     "abre": "2026-12-24 18:58"
+    },
+    {
+     "mercado": "Will \"Avengers: Doomsday\" gross at least $130M on its 2nd weekend?",
+     "lado": "NO",
+     "entrada": 0.495,
+     "monto": 13.0,
+     "abre": "2026-12-24 18:58"
     }
    ],
    "ultimas_cerradas": [
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 65-89 tweets from December 21 to December 23, 2026?",
-     "lado": "NO",
-     "entrada": 0.95,
-     "salida": 1.0,
-     "monto": 13.0,
-     "pnl": 0.68,
-     "motivo": "resolucion",
-     "abre": "2026-12-22 19:02",
-     "cierra": "2026-12-23 01:17"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Bitcoin Up or Down - December 22, 2:00PM-2:05PM ET",
-     "lado": "SI",
-     "entrada": 0.52,
-     "salida": 0.0,
-     "monto": 13.0,
-     "pnl": -13.0,
-     "motivo": "resolucion",
-     "abre": "2026-12-22 19:02",
-     "cierra": "2026-12-23 01:17"
-    },
     {
      "bot": "impu-g0-ce9ff5",
      "fase": "en vivo",
@@ -987,412 +693,312 @@
      "motivo": "tomar_ganancia",
      "abre": "2026-12-24 07:20",
      "cierra": "2026-12-24 13:10"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will Elon Musk post 320-339 tweets from December 18 to December 25, 2026?",
+     "lado": "NO",
+     "entrada": 0.99,
+     "salida": 1.0,
+     "monto": 13.15,
+     "pnl": 0.13,
+     "motivo": "resolucion",
+     "abre": "2026-12-23 01:17",
+     "cierra": "2026-12-24 18:58"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $44,000 on December 24?",
+     "lado": "SI",
+     "entrada": 0.9665,
+     "salida": 1.0,
+     "monto": 13.14,
+     "pnl": 0.46,
+     "motivo": "resolucion",
+     "abre": "2026-12-23 07:20",
+     "cierra": "2026-12-24 18:58"
     }
    ]
   },
   {
-   "id": "cier-g5-6e6981",
+   "id": "cier-g6-45c34d",
    "familia": "cierre_cercano",
    "params": {
-    "tam_pct": 0.02,
+    "tam_pct": 0.0232,
     "max_abiertas": 5,
-    "tomar_ganancia": 0.3527,
-    "cortar_perdida": 0.7081,
+    "tomar_ganancia": 0.2666,
+    "cortar_perdida": 0.8041,
     "horas_max": 2000,
-    "horas_cierre": 115.0574,
-    "p_min": 0.7707
+    "memoria": 0.5035,
+    "freno_racha": 0.581,
+    "horas_cierre": 110.4771,
+    "p_min": 0.7545
    },
    "padres": [
-    "cier-g4-40497b"
+    "cier-g5-6e6981"
    ],
-   "generacion": 5,
-   "nacido": "2026-05-31 15:00",
-   "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 510.99,
+   "generacion": 6,
+   "nacido": "2026-12-20 07:01",
+   "etiqueta": "nació en vivo",
+   "valor": 506.38,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
     [
-     1797138516,
-     500.0
-    ],
-    [
-     1797138708,
-     498.87
-    ],
-    [
-     1797139235,
-     499.3
-    ],
-    [
-     1797143505,
-     497.5
-    ],
-    [
-     1797149570,
-     497.44
-    ],
-    [
-     1797169174,
-     498.33
-    ],
-    [
-     1797189991,
-     498.93
-    ],
-    [
-     1797213415,
-     493.02
-    ],
-    [
-     1797237544,
-     501.59
-    ],
-    [
-     1797257111,
-     501.68
-    ],
-    [
-     1797277102,
-     499.96
-    ],
-    [
-     1797299682,
-     500.17
-    ],
-    [
-     1797322235,
-     500.56
-    ],
-    [
-     1797342879,
-     500.14
-    ],
-    [
-     1797363555,
-     502.68
-    ],
-    [
-     1797384315,
-     493.18
-    ],
-    [
-     1797405046,
-     493.13
-    ],
-    [
-     1797426524,
-     493.48
-    ],
-    [
-     1797447340,
-     491.85
-    ],
-    [
-     1797469907,
-     492.6
-    ],
-    [
-     1797491530,
-     492.32
-    ],
-    [
-     1797512613,
-     491.99
-    ],
-    [
-     1797533783,
-     481.24
-    ],
-    [
-     1797556178,
-     479.12
-    ],
-    [
-     1797578166,
-     483.65
-    ],
-    [
-     1797599089,
-     484.2
-    ],
-    [
-     1797620285,
-     484.35
-    ],
-    [
-     1797642598,
-     484.91
-    ],
-    [
-     1797663562,
-     488.2
-    ],
-    [
-     1797685006,
-     489.19
-    ],
-    [
-     1797706278,
-     491.17
-    ],
-    [
-     1797728815,
-     490.14
-    ],
-    [
-     1797750119,
-     495.72
-    ],
-    [
      1797771578,
-     495.61
+     498.74
     ],
     [
      1797793020,
-     495.58
+     499.77
     ],
     [
      1797817135,
-     495.65
+     501.24
     ],
     [
      1797838614,
-     495.28
+     500.23
     ],
     [
      1797858925,
-     494.53
+     500.28
     ],
     [
      1797879561,
-     494.26
+     499.68
     ],
     [
      1797902080,
-     495.28
+     503.37
     ],
     [
      1797924032,
-     504.58
+     502.73
     ],
     [
      1797945011,
-     505.17
+     503.35
     ],
     [
      1797966174,
-     505.9
+     504.01
     ],
     [
      1797988664,
-     506.59
+     506.62
     ],
     [
      1798010403,
-     509.31
+     513.24
     ],
     [
      1798031512,
-     509.32
+     513.2
     ],
     [
      1798052536,
-     509.26
+     513.1
     ],
     [
      1798074980,
-     509.14
+     512.96
     ],
     [
      1798096806,
-     513.54
+     518.12
     ],
     [
      1798117824,
-     510.99
+     515.09
+    ],
+    [
+     1798138710,
+     506.38
     ]
    ],
    "suerte": {
     "percentil": 0.98,
     "color": "gris",
-    "n_cerradas": 27,
-    "pnl": 10.99,
-    "pnl_sin_top3": 4.95,
-    "sigue_ganando_sin_top3": true,
+    "n_cerradas": 20,
+    "pnl": 6.38,
+    "pnl_sin_top3": -2.64,
+    "sigue_ganando_sin_top3": false,
     "le_gano_a": 98,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 32,
+   "n_entradas": 25,
    "abiertas": [
     {
      "mercado": "US x Iran effective ceasefire continues through December 22, 2026?",
      "lado": "SI",
-     "entrada": 0.835,
-     "monto": 9.69,
-     "abre": "2026-12-18 13:04"
+     "entrada": 0.955,
+     "monto": 11.59,
+     "abre": "2026-12-20 12:59"
     },
     {
      "mercado": "Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for Christmas 2026?",
      "lado": "SI",
      "entrada": 0.989,
-     "monto": 10.1,
+     "monto": 10.66,
      "abre": "2026-12-22 07:20"
     },
     {
      "mercado": "Israel x Iran ceasefire continues through December 25?",
      "lado": "SI",
      "entrada": 0.989,
-     "monto": 10.2,
+     "monto": 11.91,
      "abre": "2026-12-23 07:20"
     },
     {
      "mercado": "Will Elon Musk post 340-359 tweets from December 18 to December 25, 2026?",
      "lado": "NO",
      "entrada": 0.988,
-     "monto": 10.28,
+     "monto": 12.03,
      "abre": "2026-12-24 07:20"
     },
     {
-     "mercado": "Will the price of Bitcoin be above $48,000 on December 24?",
+     "mercado": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?",
      "lado": "NO",
-     "entrada": 0.82,
-     "monto": 10.28,
-     "abre": "2026-12-24 07:20"
+     "entrada": 0.825,
+     "monto": 10.73,
+     "abre": "2026-12-24 18:58"
     }
    ],
    "ultimas_cerradas": [
     {
-     "bot": "cier-g5-6e6981",
-     "fase": "en vivo",
-     "mercado": "Pacers vs. Lakers",
-     "lado": "NO",
-     "entrada": 0.805,
-     "salida": 1.0,
-     "monto": 9.92,
-     "pnl": 2.4,
-     "motivo": "resolucion",
-     "abre": "2026-12-22 01:14",
-     "cierra": "2026-12-22 07:20"
-    },
-    {
-     "bot": "cier-g5-6e6981",
-     "fase": "en vivo",
-     "mercado": "Nuggets vs. Clippers",
-     "lado": "SI",
-     "entrada": 0.795,
-     "salida": 1.0,
-     "monto": 9.91,
-     "pnl": 2.56,
-     "motivo": "resolucion",
-     "abre": "2026-12-22 01:14",
-     "cierra": "2026-12-22 07:20"
-    },
-    {
-     "bot": "cier-g5-6e6981",
+     "bot": "cier-g6-45c34d",
      "fase": "en vivo",
      "mercado": "Will Elon Musk post 300-319 tweets from December 15 to December 22, 2026?",
      "lado": "NO",
-     "entrada": 0.905,
+     "entrada": 0.91,
      "salida": 1.0,
-     "monto": 9.92,
-     "pnl": 1.04,
+     "monto": 11.59,
+     "pnl": 1.15,
      "motivo": "resolucion",
-     "abre": "2026-12-20 07:01",
+     "abre": "2026-12-20 12:59",
      "cierra": "2026-12-22 13:10"
     },
     {
-     "bot": "cier-g5-6e6981",
+     "bot": "cier-g6-45c34d",
      "fase": "en vivo",
      "mercado": "Will Elon Musk post 360-379 tweets from December 15 to December 22, 2026?",
      "lado": "NO",
      "entrada": 0.9415,
      "salida": 1.0,
-     "monto": 10.11,
-     "pnl": 0.63,
+     "monto": 11.68,
+     "pnl": 0.73,
      "motivo": "resolucion",
      "abre": "2026-12-22 13:10",
      "cierra": "2026-12-23 01:17"
     },
     {
-     "bot": "cier-g5-6e6981",
+     "bot": "cier-g6-45c34d",
      "fase": "en vivo",
      "mercado": "Exact Score: Any Other Score?",
      "lado": "NO",
      "entrada": 0.925,
      "salida": 1.0,
-     "monto": 10.1,
-     "pnl": 0.82,
+     "monto": 10.66,
+     "pnl": 0.86,
      "motivo": "resolucion",
      "abre": "2026-12-22 07:20",
      "cierra": "2026-12-23 01:17"
     },
     {
-     "bot": "cier-g5-6e6981",
+     "bot": "cier-g6-45c34d",
      "fase": "en vivo",
-     "mercado": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+     "mercado": "Will Sporting CP win on 2026-12-22?",
      "lado": "SI",
-     "entrada": 0.946,
+     "entrada": 0.855,
      "salida": 1.0,
-     "monto": 9.63,
-     "pnl": 0.55,
+     "monto": 10.65,
+     "pnl": 1.81,
      "motivo": "resolucion",
-     "abre": "2026-12-17 18:56",
-     "cierra": "2026-12-23 07:20"
+     "abre": "2026-12-22 07:20",
+     "cierra": "2026-12-23 01:17"
     },
     {
-     "bot": "cier-g5-6e6981",
+     "bot": "cier-g6-45c34d",
      "fase": "en vivo",
      "mercado": "Arizona State vs. Washington",
      "lado": "NO",
      "entrada": 0.795,
      "salida": 1.0,
-     "monto": 10.14,
-     "pnl": 2.61,
+     "monto": 11.77,
+     "pnl": 3.04,
      "motivo": "resolucion",
      "abre": "2026-12-23 01:17",
      "cierra": "2026-12-23 07:20"
     },
     {
-     "bot": "cier-g5-6e6981",
+     "bot": "cier-g6-45c34d",
      "fase": "en vivo",
      "mercado": "Will Elon Musk post 280-299 tweets from December 18 to December 25, 2026?",
      "lado": "NO",
      "entrada": 0.988,
      "salida": 1.0,
-     "monto": 10.14,
-     "pnl": 0.12,
+     "monto": 11.77,
+     "pnl": 0.14,
      "motivo": "resolucion",
      "abre": "2026-12-23 01:17",
      "cierra": "2026-12-23 19:02"
     },
     {
-     "bot": "cier-g5-6e6981",
+     "bot": "cier-g6-45c34d",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $44,000 on December 23?",
+     "lado": "SI",
+     "entrada": 0.79,
+     "salida": 1.0,
+     "monto": 11.76,
+     "pnl": 3.13,
+     "motivo": "resolucion",
+     "abre": "2026-12-23 01:17",
+     "cierra": "2026-12-23 19:02"
+    },
+    {
+     "bot": "cier-g6-45c34d",
      "fase": "en vivo",
      "mercado": "Spurs vs. Nets",
      "lado": "SI",
      "entrada": 0.845,
      "salida": 1.0,
-     "monto": 10.19,
-     "pnl": 1.87,
+     "monto": 11.92,
+     "pnl": 2.19,
      "motivo": "resolucion",
-     "abre": "2026-12-23 07:20",
+     "abre": "2026-12-23 19:02",
      "cierra": "2026-12-24 07:20"
     },
     {
-     "bot": "cier-g5-6e6981",
+     "bot": "cier-g6-45c34d",
      "fase": "en vivo",
      "mercado": "Timberwolves vs. Bucks",
      "lado": "SI",
      "entrada": 0.815,
      "salida": 1.0,
-     "monto": 10.19,
-     "pnl": 2.31,
+     "monto": 11.91,
+     "pnl": 2.7,
      "motivo": "resolucion",
      "abre": "2026-12-23 19:02",
      "cierra": "2026-12-24 07:20"
+    },
+    {
+     "bot": "cier-g6-45c34d",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $48,000 on December 24?",
+     "lado": "NO",
+     "entrada": 0.82,
+     "salida": 0.0,
+     "monto": 12.03,
+     "pnl": -12.03,
+     "motivo": "resolucion",
+     "abre": "2026-12-24 07:20",
+     "cierra": "2026-12-24 18:58"
     }
    ]
   },
@@ -1614,6 +1220,10 @@
     [
      1798117824,
      503.9
+    ],
+    [
+     1798138710,
+     503.9
     ]
    ],
    "suerte": {
@@ -1647,6 +1257,416 @@
    ]
   },
   {
+   "id": "cier-g5-6e6981",
+   "familia": "cierre_cercano",
+   "params": {
+    "tam_pct": 0.02,
+    "max_abiertas": 5,
+    "tomar_ganancia": 0.3527,
+    "cortar_perdida": 0.7081,
+    "horas_max": 2000,
+    "horas_cierre": 115.0574,
+    "p_min": 0.7707
+   },
+   "padres": [
+    "cier-g4-40497b"
+   ],
+   "generacion": 5,
+   "nacido": "2026-05-31 15:00",
+   "etiqueta": "en prueba (no aprobó historial)",
+   "valor": 503.52,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797138516,
+     500.0
+    ],
+    [
+     1797138708,
+     498.87
+    ],
+    [
+     1797139235,
+     499.3
+    ],
+    [
+     1797143505,
+     497.5
+    ],
+    [
+     1797149570,
+     497.44
+    ],
+    [
+     1797169174,
+     498.33
+    ],
+    [
+     1797189991,
+     498.93
+    ],
+    [
+     1797213415,
+     493.02
+    ],
+    [
+     1797237544,
+     501.59
+    ],
+    [
+     1797257111,
+     501.68
+    ],
+    [
+     1797277102,
+     499.96
+    ],
+    [
+     1797299682,
+     500.17
+    ],
+    [
+     1797322235,
+     500.56
+    ],
+    [
+     1797342879,
+     500.14
+    ],
+    [
+     1797363555,
+     502.68
+    ],
+    [
+     1797384315,
+     493.18
+    ],
+    [
+     1797405046,
+     493.13
+    ],
+    [
+     1797426524,
+     493.48
+    ],
+    [
+     1797447340,
+     491.85
+    ],
+    [
+     1797469907,
+     492.6
+    ],
+    [
+     1797491530,
+     492.32
+    ],
+    [
+     1797512613,
+     491.99
+    ],
+    [
+     1797533783,
+     481.24
+    ],
+    [
+     1797556178,
+     479.12
+    ],
+    [
+     1797578166,
+     483.65
+    ],
+    [
+     1797599089,
+     484.2
+    ],
+    [
+     1797620285,
+     484.35
+    ],
+    [
+     1797642598,
+     484.91
+    ],
+    [
+     1797663562,
+     488.2
+    ],
+    [
+     1797685006,
+     489.19
+    ],
+    [
+     1797706278,
+     491.17
+    ],
+    [
+     1797728815,
+     490.14
+    ],
+    [
+     1797750119,
+     495.72
+    ],
+    [
+     1797771578,
+     495.61
+    ],
+    [
+     1797793020,
+     495.58
+    ],
+    [
+     1797817135,
+     495.65
+    ],
+    [
+     1797838614,
+     495.28
+    ],
+    [
+     1797858925,
+     494.53
+    ],
+    [
+     1797879561,
+     494.26
+    ],
+    [
+     1797902080,
+     495.28
+    ],
+    [
+     1797924032,
+     504.58
+    ],
+    [
+     1797945011,
+     505.17
+    ],
+    [
+     1797966174,
+     505.9
+    ],
+    [
+     1797988664,
+     506.59
+    ],
+    [
+     1798010403,
+     509.31
+    ],
+    [
+     1798031512,
+     509.32
+    ],
+    [
+     1798052536,
+     509.26
+    ],
+    [
+     1798074980,
+     509.14
+    ],
+    [
+     1798096806,
+     513.54
+    ],
+    [
+     1798117824,
+     510.99
+    ],
+    [
+     1798138710,
+     503.52
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.97,
+    "color": "gris",
+    "n_cerradas": 28,
+    "pnl": 3.52,
+    "pnl_sin_top3": -5.32,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 97,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 33,
+   "abiertas": [
+    {
+     "mercado": "US x Iran effective ceasefire continues through December 22, 2026?",
+     "lado": "SI",
+     "entrada": 0.835,
+     "monto": 9.69,
+     "abre": "2026-12-18 13:04"
+    },
+    {
+     "mercado": "Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for Christmas 2026?",
+     "lado": "SI",
+     "entrada": 0.989,
+     "monto": 10.1,
+     "abre": "2026-12-22 07:20"
+    },
+    {
+     "mercado": "Israel x Iran ceasefire continues through December 25?",
+     "lado": "SI",
+     "entrada": 0.989,
+     "monto": 10.2,
+     "abre": "2026-12-23 07:20"
+    },
+    {
+     "mercado": "Will Elon Musk post 340-359 tweets from December 18 to December 25, 2026?",
+     "lado": "NO",
+     "entrada": 0.988,
+     "monto": 10.28,
+     "abre": "2026-12-24 07:20"
+    },
+    {
+     "mercado": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?",
+     "lado": "NO",
+     "entrada": 0.825,
+     "monto": 10.08,
+     "abre": "2026-12-24 18:58"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Nuggets vs. Clippers",
+     "lado": "SI",
+     "entrada": 0.795,
+     "salida": 1.0,
+     "monto": 9.91,
+     "pnl": 2.56,
+     "motivo": "resolucion",
+     "abre": "2026-12-22 01:14",
+     "cierra": "2026-12-22 07:20"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Will Elon Musk post 300-319 tweets from December 15 to December 22, 2026?",
+     "lado": "NO",
+     "entrada": 0.905,
+     "salida": 1.0,
+     "monto": 9.92,
+     "pnl": 1.04,
+     "motivo": "resolucion",
+     "abre": "2026-12-20 07:01",
+     "cierra": "2026-12-22 13:10"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Will Elon Musk post 360-379 tweets from December 15 to December 22, 2026?",
+     "lado": "NO",
+     "entrada": 0.9415,
+     "salida": 1.0,
+     "monto": 10.11,
+     "pnl": 0.63,
+     "motivo": "resolucion",
+     "abre": "2026-12-22 13:10",
+     "cierra": "2026-12-23 01:17"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.925,
+     "salida": 1.0,
+     "monto": 10.1,
+     "pnl": 0.82,
+     "motivo": "resolucion",
+     "abre": "2026-12-22 07:20",
+     "cierra": "2026-12-23 01:17"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+     "lado": "SI",
+     "entrada": 0.946,
+     "salida": 1.0,
+     "monto": 9.63,
+     "pnl": 0.55,
+     "motivo": "resolucion",
+     "abre": "2026-12-17 18:56",
+     "cierra": "2026-12-23 07:20"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Arizona State vs. Washington",
+     "lado": "NO",
+     "entrada": 0.795,
+     "salida": 1.0,
+     "monto": 10.14,
+     "pnl": 2.61,
+     "motivo": "resolucion",
+     "abre": "2026-12-23 01:17",
+     "cierra": "2026-12-23 07:20"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Will Elon Musk post 280-299 tweets from December 18 to December 25, 2026?",
+     "lado": "NO",
+     "entrada": 0.988,
+     "salida": 1.0,
+     "monto": 10.14,
+     "pnl": 0.12,
+     "motivo": "resolucion",
+     "abre": "2026-12-23 01:17",
+     "cierra": "2026-12-23 19:02"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Spurs vs. Nets",
+     "lado": "SI",
+     "entrada": 0.845,
+     "salida": 1.0,
+     "monto": 10.19,
+     "pnl": 1.87,
+     "motivo": "resolucion",
+     "abre": "2026-12-23 07:20",
+     "cierra": "2026-12-24 07:20"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Timberwolves vs. Bucks",
+     "lado": "SI",
+     "entrada": 0.815,
+     "salida": 1.0,
+     "monto": 10.19,
+     "pnl": 2.31,
+     "motivo": "resolucion",
+     "abre": "2026-12-23 19:02",
+     "cierra": "2026-12-24 07:20"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $48,000 on December 24?",
+     "lado": "NO",
+     "entrada": 0.82,
+     "salida": 0.0,
+     "monto": 10.28,
+     "pnl": -10.28,
+     "motivo": "resolucion",
+     "abre": "2026-12-24 07:20",
+     "cierra": "2026-12-24 18:58"
+    }
+   ]
+  },
+  {
    "id": "volu-g7-81f9a5",
    "familia": "volumen",
    "params": {
@@ -1666,7 +1686,7 @@
    "generacion": 7,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 503.1,
+   "valor": 502.92,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -1737,13 +1757,17 @@
     [
      1798117824,
      503.1
+    ],
+    [
+     1798138710,
+     502.92
     ]
    ],
    "suerte": {
     "percentil": 0.97,
     "color": "gris",
     "n_cerradas": 2,
-    "pnl": 3.1,
+    "pnl": 2.92,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 97,
@@ -2008,6 +2032,10 @@
     [
      1798117824,
      501.78
+    ],
+    [
+     1798138710,
+     501.78
     ]
    ],
    "suerte": {
@@ -2177,7 +2205,7 @@
    "generacion": 7,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 501.37,
+   "valor": 501.19,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -2248,13 +2276,17 @@
     [
      1798117824,
      501.37
+    ],
+    [
+     1798138710,
+     501.19
     ]
    ],
    "suerte": {
     "percentil": 0.97,
     "color": "gris",
     "n_cerradas": 7,
-    "pnl": 1.37,
+    "pnl": 1.19,
     "pnl_sin_top3": -1.37,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 97,
@@ -2262,7 +2294,7 @@
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 8,
+   "n_entradas": 9,
    "abiertas": [
     {
      "mercado": "US x Iran effective ceasefire continues through December 25, 2026?",
@@ -2270,6 +2302,13 @@
      "entrada": 0.935,
      "monto": 15.32,
      "abre": "2026-12-24 01:16"
+    },
+    {
+     "mercado": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+     "lado": "NO",
+     "entrada": 0.905,
+     "monto": 15.33,
+     "abre": "2026-12-24 18:58"
     }
    ],
    "ultimas_cerradas": [
@@ -2386,7 +2425,7 @@
    "generacion": 7,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 500.31,
+   "valor": 500.54,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -2457,13 +2496,17 @@
     [
      1798117824,
      500.31
+    ],
+    [
+     1798138710,
+     500.54
     ]
    ],
    "suerte": {
     "percentil": 0.97,
     "color": "gris",
     "n_cerradas": 6,
-    "pnl": 0.31,
+    "pnl": 0.54,
     "pnl_sin_top3": -3.49,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 97,
@@ -2660,6 +2703,10 @@
     [
      1798117824,
      500.0
+    ],
+    [
+     1798138710,
+     500.0
     ]
    ],
    "suerte": {
@@ -2775,6 +2822,10 @@
     ],
     [
      1798117824,
+     500.0
+    ],
+    [
+     1798138710,
      500.0
     ]
    ],
@@ -2892,6 +2943,10 @@
     [
      1798117824,
      500.0
+    ],
+    [
+     1798138710,
+     500.0
     ]
    ],
    "suerte": {
@@ -2911,374 +2966,6 @@
    "ultimas_cerradas": []
   },
   {
-   "id": "cier-g4-17d30f",
-   "familia": "cierre_cercano",
-   "params": {
-    "tam_pct": 0.02,
-    "max_abiertas": 6,
-    "tomar_ganancia": 0.05,
-    "cortar_perdida": 0.6016,
-    "horas_max": 1478.2284,
-    "memoria": 0.7411,
-    "freno_racha": 0.2431,
-    "horas_cierre": 12,
-    "p_min": 0.7765
-   },
-   "padres": [
-    "cier-g3-b87b63"
-   ],
-   "generacion": 4,
-   "nacido": "2025-04-08 00:00",
-   "etiqueta": "entrenado 4 años: mejor de cierre_cercano en el examen (472 USD)",
-   "valor": 497.16,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797143505,
-     499.13
-    ],
-    [
-     1797149570,
-     498.93
-    ],
-    [
-     1797169174,
-     496.5
-    ],
-    [
-     1797189991,
-     502.21
-    ],
-    [
-     1797213415,
-     505.2
-    ],
-    [
-     1797237544,
-     505.3
-    ],
-    [
-     1797257111,
-     506.02
-    ],
-    [
-     1797277102,
-     505.5
-    ],
-    [
-     1797299682,
-     496.61
-    ],
-    [
-     1797322235,
-     500.59
-    ],
-    [
-     1797342879,
-     498.33
-    ],
-    [
-     1797363555,
-     493.27
-    ],
-    [
-     1797384315,
-     485.99
-    ],
-    [
-     1797405046,
-     485.75
-    ],
-    [
-     1797426524,
-     486.06
-    ],
-    [
-     1797447340,
-     479.85
-    ],
-    [
-     1797469907,
-     469.22
-    ],
-    [
-     1797491530,
-     474.88
-    ],
-    [
-     1797512613,
-     476.52
-    ],
-    [
-     1797533783,
-     467.71
-    ],
-    [
-     1797556178,
-     471.82
-    ],
-    [
-     1797578166,
-     476.47
-    ],
-    [
-     1797599089,
-     472.61
-    ],
-    [
-     1797620285,
-     474.32
-    ],
-    [
-     1797642598,
-     469.54
-    ],
-    [
-     1797663562,
-     465.89
-    ],
-    [
-     1797685006,
-     465.36
-    ],
-    [
-     1797706278,
-     469.43
-    ],
-    [
-     1797728815,
-     472.03
-    ],
-    [
-     1797750119,
-     476.99
-    ],
-    [
-     1797771578,
-     477.11
-    ],
-    [
-     1797793020,
-     478.7
-    ],
-    [
-     1797817135,
-     481.26
-    ],
-    [
-     1797838614,
-     483.72
-    ],
-    [
-     1797858925,
-     484.23
-    ],
-    [
-     1797879561,
-     486.69
-    ],
-    [
-     1797902080,
-     489.68
-    ],
-    [
-     1797924032,
-     482.84
-    ],
-    [
-     1797945011,
-     481.45
-    ],
-    [
-     1797966174,
-     485.28
-    ],
-    [
-     1797988664,
-     489.66
-    ],
-    [
-     1798010403,
-     491.91
-    ],
-    [
-     1798031512,
-     492.79
-    ],
-    [
-     1798052536,
-     494.93
-    ],
-    [
-     1798074980,
-     495.32
-    ],
-    [
-     1798096806,
-     499.72
-    ],
-    [
-     1798117824,
-     497.16
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.96,
-    "color": "verde",
-    "n_cerradas": 99,
-    "pnl": -2.84,
-    "pnl_sin_top3": -7.22,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 96,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 100,
-   "abiertas": [
-    {
-     "mercado": "Will the price of Bitcoin be above $48,000 on December 24?",
-     "lado": "NO",
-     "entrada": 0.82,
-     "monto": 10.0,
-     "abre": "2026-12-24 07:20"
-    }
-   ],
-   "ultimas_cerradas": [
-    {
-     "bot": "cier-g4-17d30f",
-     "fase": "en vivo",
-     "mercado": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-     "lado": "SI",
-     "entrada": 0.983,
-     "salida": 1.0,
-     "monto": 9.45,
-     "pnl": 0.16,
-     "motivo": "resolucion",
-     "abre": "2026-12-20 01:06",
-     "cierra": "2026-12-23 07:20"
-    },
-    {
-     "bot": "cier-g4-17d30f",
-     "fase": "en vivo",
-     "mercado": "Toledo vs. Georgia Southern",
-     "lado": "NO",
-     "entrada": 0.805,
-     "salida": 1.0,
-     "monto": 9.72,
-     "pnl": 2.35,
-     "motivo": "resolucion",
-     "abre": "2026-12-22 19:02",
-     "cierra": "2026-12-23 07:20"
-    },
-    {
-     "bot": "cier-g4-17d30f",
-     "fase": "en vivo",
-     "mercado": "Will Bitcoin dip to $43,000 on December 22?",
-     "lado": "NO",
-     "entrada": 0.96,
-     "salida": 1.0,
-     "monto": 9.8,
-     "pnl": 0.41,
-     "motivo": "resolucion",
-     "abre": "2026-12-23 01:17",
-     "cierra": "2026-12-23 07:20"
-    },
-    {
-     "bot": "cier-g4-17d30f",
-     "fase": "en vivo",
-     "mercado": "Will the price of Ethereum be above $1,600 on December 23?",
-     "lado": "NO",
-     "entrada": 0.856,
-     "salida": 0.945,
-     "monto": 9.86,
-     "pnl": 1.02,
-     "motivo": "tomar_ganancia",
-     "abre": "2026-12-23 07:20",
-     "cierra": "2026-12-23 13:11"
-    },
-    {
-     "bot": "cier-g4-17d30f",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 190-214 tweets from December 21 to December 23, 2026?",
-     "lado": "NO",
-     "entrada": 0.9325,
-     "salida": 0.9715,
-     "monto": 9.85,
-     "pnl": 0.41,
-     "motivo": "tomar_ganancia",
-     "abre": "2026-12-23 07:20",
-     "cierra": "2026-12-23 13:11"
-    },
-    {
-     "bot": "cier-g4-17d30f",
-     "fase": "en vivo",
-     "mercado": "Will the price of Bitcoin be above $46,000 on December 23?",
-     "lado": "SI",
-     "entrada": 0.9165,
-     "salida": 1.0,
-     "monto": 9.85,
-     "pnl": 0.9,
-     "motivo": "resolucion",
-     "abre": "2026-12-23 07:20",
-     "cierra": "2026-12-23 19:02"
-    },
-    {
-     "bot": "cier-g4-17d30f",
-     "fase": "en vivo",
-     "mercado": "Bitcoin Up or Down on December 23?",
-     "lado": "SI",
-     "entrada": 0.95,
-     "salida": 1.0,
-     "monto": 9.84,
-     "pnl": 0.52,
-     "motivo": "resolucion",
-     "abre": "2026-12-23 07:20",
-     "cierra": "2026-12-23 19:02"
-    },
-    {
-     "bot": "cier-g4-17d30f",
-     "fase": "en vivo",
-     "mercado": "Will Bitcoin reach $50,000 on December 23?",
-     "lado": "NO",
-     "entrada": 0.935,
-     "salida": 0.9625,
-     "monto": 9.9,
-     "pnl": 0.29,
-     "motivo": "tomar_ganancia",
-     "abre": "2026-12-23 19:02",
-     "cierra": "2026-12-24 01:16"
-    },
-    {
-     "bot": "cier-g4-17d30f",
-     "fase": "en vivo",
-     "mercado": "Spurs vs. Nets",
-     "lado": "SI",
-     "entrada": 0.845,
-     "salida": 1.0,
-     "monto": 9.87,
-     "pnl": 1.81,
-     "motivo": "resolucion",
-     "abre": "2026-12-23 13:11",
-     "cierra": "2026-12-24 07:20"
-    },
-    {
-     "bot": "cier-g4-17d30f",
-     "fase": "en vivo",
-     "mercado": "Timberwolves vs. Bucks",
-     "lado": "SI",
-     "entrada": 0.815,
-     "salida": 1.0,
-     "monto": 9.86,
-     "pnl": 2.24,
-     "motivo": "resolucion",
-     "abre": "2026-12-23 13:11",
-     "cierra": "2026-12-24 07:20"
-    }
-   ]
-  },
-  {
    "id": "cier-g4-4f2d47",
    "familia": "cierre_cercano",
    "params": {
@@ -3296,7 +2983,7 @@
    "generacion": 4,
    "nacido": "2026-05-31 15:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 490.8,
+   "valor": 491.94,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -3499,21 +3186,25 @@
     [
      1798117824,
      490.8
+    ],
+    [
+     1798138710,
+     491.94
     ]
    ],
    "suerte": {
     "percentil": 0.96,
     "color": "verde",
-    "n_cerradas": 43,
-    "pnl": -9.2,
-    "pnl_sin_top3": -17.05,
+    "n_cerradas": 44,
+    "pnl": -8.06,
+    "pnl_sin_top3": -16.59,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 96,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 50,
+   "n_entradas": 51,
    "abiertas": [
     {
      "mercado": "US x Iran effective ceasefire continues through December 22, 2026?",
@@ -3528,13 +3219,6 @@
      "entrada": 0.989,
      "monto": 9.62,
      "abre": "2026-12-22 07:20"
-    },
-    {
-     "mercado": "Will the price of Bitcoin be above $42,000 on December 24?",
-     "lado": "SI",
-     "entrada": 0.955,
-     "monto": 9.69,
-     "abre": "2026-12-23 01:17"
     },
     {
      "mercado": "Exact Score: Any Other Score?",
@@ -3563,22 +3247,16 @@
      "entrada": 0.98,
      "monto": 9.84,
      "abre": "2026-12-24 07:20"
+    },
+    {
+     "mercado": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?",
+     "lado": "NO",
+     "entrada": 0.825,
+     "monto": 9.84,
+     "abre": "2026-12-24 18:58"
     }
    ],
    "ultimas_cerradas": [
-    {
-     "bot": "cier-g4-4f2d47",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 300-319 tweets from December 15 to December 22, 2026?",
-     "lado": "NO",
-     "entrada": 0.905,
-     "salida": 1.0,
-     "monto": 9.65,
-     "pnl": 1.01,
-     "motivo": "resolucion",
-     "abre": "2026-12-20 07:01",
-     "cierra": "2026-12-22 13:10"
-    },
     {
      "bot": "cier-g4-4f2d47",
      "fase": "en vivo",
@@ -3695,6 +3373,391 @@
      "motivo": "resolucion",
      "abre": "2026-12-23 19:02",
      "cierra": "2026-12-24 07:20"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $42,000 on December 24?",
+     "lado": "SI",
+     "entrada": 0.955,
+     "salida": 1.0,
+     "monto": 9.69,
+     "pnl": 0.46,
+     "motivo": "resolucion",
+     "abre": "2026-12-23 01:17",
+     "cierra": "2026-12-24 18:58"
+    }
+   ]
+  },
+  {
+   "id": "cier-g4-17d30f",
+   "familia": "cierre_cercano",
+   "params": {
+    "tam_pct": 0.02,
+    "max_abiertas": 6,
+    "tomar_ganancia": 0.05,
+    "cortar_perdida": 0.6016,
+    "horas_max": 1478.2284,
+    "memoria": 0.7411,
+    "freno_racha": 0.2431,
+    "horas_cierre": 12,
+    "p_min": 0.7765
+   },
+   "padres": [
+    "cier-g3-b87b63"
+   ],
+   "generacion": 4,
+   "nacido": "2025-04-08 00:00",
+   "etiqueta": "entrenado 4 años: mejor de cierre_cercano en el examen (472 USD)",
+   "valor": 489.74,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797143505,
+     499.13
+    ],
+    [
+     1797149570,
+     498.93
+    ],
+    [
+     1797169174,
+     496.5
+    ],
+    [
+     1797189991,
+     502.21
+    ],
+    [
+     1797213415,
+     505.2
+    ],
+    [
+     1797237544,
+     505.3
+    ],
+    [
+     1797257111,
+     506.02
+    ],
+    [
+     1797277102,
+     505.5
+    ],
+    [
+     1797299682,
+     496.61
+    ],
+    [
+     1797322235,
+     500.59
+    ],
+    [
+     1797342879,
+     498.33
+    ],
+    [
+     1797363555,
+     493.27
+    ],
+    [
+     1797384315,
+     485.99
+    ],
+    [
+     1797405046,
+     485.75
+    ],
+    [
+     1797426524,
+     486.06
+    ],
+    [
+     1797447340,
+     479.85
+    ],
+    [
+     1797469907,
+     469.22
+    ],
+    [
+     1797491530,
+     474.88
+    ],
+    [
+     1797512613,
+     476.52
+    ],
+    [
+     1797533783,
+     467.71
+    ],
+    [
+     1797556178,
+     471.82
+    ],
+    [
+     1797578166,
+     476.47
+    ],
+    [
+     1797599089,
+     472.61
+    ],
+    [
+     1797620285,
+     474.32
+    ],
+    [
+     1797642598,
+     469.54
+    ],
+    [
+     1797663562,
+     465.89
+    ],
+    [
+     1797685006,
+     465.36
+    ],
+    [
+     1797706278,
+     469.43
+    ],
+    [
+     1797728815,
+     472.03
+    ],
+    [
+     1797750119,
+     476.99
+    ],
+    [
+     1797771578,
+     477.11
+    ],
+    [
+     1797793020,
+     478.7
+    ],
+    [
+     1797817135,
+     481.26
+    ],
+    [
+     1797838614,
+     483.72
+    ],
+    [
+     1797858925,
+     484.23
+    ],
+    [
+     1797879561,
+     486.69
+    ],
+    [
+     1797902080,
+     489.68
+    ],
+    [
+     1797924032,
+     482.84
+    ],
+    [
+     1797945011,
+     481.45
+    ],
+    [
+     1797966174,
+     485.28
+    ],
+    [
+     1797988664,
+     489.66
+    ],
+    [
+     1798010403,
+     491.91
+    ],
+    [
+     1798031512,
+     492.79
+    ],
+    [
+     1798052536,
+     494.93
+    ],
+    [
+     1798074980,
+     495.32
+    ],
+    [
+     1798096806,
+     499.72
+    ],
+    [
+     1798117824,
+     497.16
+    ],
+    [
+     1798138710,
+     489.74
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.96,
+    "color": "verde",
+    "n_cerradas": 100,
+    "pnl": -10.26,
+    "pnl_sin_top3": -17.22,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 96,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 101,
+   "abiertas": [
+    {
+     "mercado": "Will Doumbe win by KO/TKO/DQ?",
+     "lado": "NO",
+     "entrada": 0.87,
+     "monto": 9.44,
+     "abre": "2026-12-24 18:58"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "cier-g4-17d30f",
+     "fase": "en vivo",
+     "mercado": "Toledo vs. Georgia Southern",
+     "lado": "NO",
+     "entrada": 0.805,
+     "salida": 1.0,
+     "monto": 9.72,
+     "pnl": 2.35,
+     "motivo": "resolucion",
+     "abre": "2026-12-22 19:02",
+     "cierra": "2026-12-23 07:20"
+    },
+    {
+     "bot": "cier-g4-17d30f",
+     "fase": "en vivo",
+     "mercado": "Will Bitcoin dip to $43,000 on December 22?",
+     "lado": "NO",
+     "entrada": 0.96,
+     "salida": 1.0,
+     "monto": 9.8,
+     "pnl": 0.41,
+     "motivo": "resolucion",
+     "abre": "2026-12-23 01:17",
+     "cierra": "2026-12-23 07:20"
+    },
+    {
+     "bot": "cier-g4-17d30f",
+     "fase": "en vivo",
+     "mercado": "Will the price of Ethereum be above $1,600 on December 23?",
+     "lado": "NO",
+     "entrada": 0.856,
+     "salida": 0.945,
+     "monto": 9.86,
+     "pnl": 1.02,
+     "motivo": "tomar_ganancia",
+     "abre": "2026-12-23 07:20",
+     "cierra": "2026-12-23 13:11"
+    },
+    {
+     "bot": "cier-g4-17d30f",
+     "fase": "en vivo",
+     "mercado": "Will Elon Musk post 190-214 tweets from December 21 to December 23, 2026?",
+     "lado": "NO",
+     "entrada": 0.9325,
+     "salida": 0.9715,
+     "monto": 9.85,
+     "pnl": 0.41,
+     "motivo": "tomar_ganancia",
+     "abre": "2026-12-23 07:20",
+     "cierra": "2026-12-23 13:11"
+    },
+    {
+     "bot": "cier-g4-17d30f",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $46,000 on December 23?",
+     "lado": "SI",
+     "entrada": 0.9165,
+     "salida": 1.0,
+     "monto": 9.85,
+     "pnl": 0.9,
+     "motivo": "resolucion",
+     "abre": "2026-12-23 07:20",
+     "cierra": "2026-12-23 19:02"
+    },
+    {
+     "bot": "cier-g4-17d30f",
+     "fase": "en vivo",
+     "mercado": "Bitcoin Up or Down on December 23?",
+     "lado": "SI",
+     "entrada": 0.95,
+     "salida": 1.0,
+     "monto": 9.84,
+     "pnl": 0.52,
+     "motivo": "resolucion",
+     "abre": "2026-12-23 07:20",
+     "cierra": "2026-12-23 19:02"
+    },
+    {
+     "bot": "cier-g4-17d30f",
+     "fase": "en vivo",
+     "mercado": "Will Bitcoin reach $50,000 on December 23?",
+     "lado": "NO",
+     "entrada": 0.935,
+     "salida": 0.9625,
+     "monto": 9.9,
+     "pnl": 0.29,
+     "motivo": "tomar_ganancia",
+     "abre": "2026-12-23 19:02",
+     "cierra": "2026-12-24 01:16"
+    },
+    {
+     "bot": "cier-g4-17d30f",
+     "fase": "en vivo",
+     "mercado": "Spurs vs. Nets",
+     "lado": "SI",
+     "entrada": 0.845,
+     "salida": 1.0,
+     "monto": 9.87,
+     "pnl": 1.81,
+     "motivo": "resolucion",
+     "abre": "2026-12-23 13:11",
+     "cierra": "2026-12-24 07:20"
+    },
+    {
+     "bot": "cier-g4-17d30f",
+     "fase": "en vivo",
+     "mercado": "Timberwolves vs. Bucks",
+     "lado": "SI",
+     "entrada": 0.815,
+     "salida": 1.0,
+     "monto": 9.86,
+     "pnl": 2.24,
+     "motivo": "resolucion",
+     "abre": "2026-12-23 13:11",
+     "cierra": "2026-12-24 07:20"
+    },
+    {
+     "bot": "cier-g4-17d30f",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $48,000 on December 24?",
+     "lado": "NO",
+     "entrada": 0.82,
+     "salida": 0.0,
+     "monto": 10.0,
+     "pnl": -10.0,
+     "motivo": "resolucion",
+     "abre": "2026-12-24 07:20",
+     "cierra": "2026-12-24 18:58"
     }
    ]
   },
@@ -3716,7 +3779,7 @@
    "generacion": 1,
    "nacido": "",
    "etiqueta": "variedad: mejor de favorito en el historial (384 USD)",
-   "valor": 485.17,
+   "valor": 485.69,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -3911,43 +3974,26 @@
     [
      1798117824,
      485.17
+    ],
+    [
+     1798138710,
+     485.69
     ]
    ],
    "suerte": {
     "percentil": 0.96,
     "color": "verde",
-    "n_cerradas": 172,
-    "pnl": -14.83,
-    "pnl_sin_top3": -19.53,
+    "n_cerradas": 176,
+    "pnl": -14.31,
+    "pnl_sin_top3": -18.93,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 96,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 178,
+   "n_entradas": 181,
    "abiertas": [
-    {
-     "mercado": "Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026?",
-     "lado": "NO",
-     "entrada": 0.888,
-     "monto": 12.03,
-     "abre": "2026-12-24 01:16"
-    },
-    {
-     "mercado": "Will Bitcoin dip to $42,000 December 21-27?",
-     "lado": "NO",
-     "entrada": 0.925,
-     "monto": 12.03,
-     "abre": "2026-12-24 01:16"
-    },
-    {
-     "mercado": "Will Max Martin attend Taylor Swift's wedding?",
-     "lado": "NO",
-     "entrada": 0.953,
-     "monto": 12.02,
-     "abre": "2026-12-24 01:16"
-    },
     {
      "mercado": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
      "lado": "SI",
@@ -3963,66 +4009,28 @@
      "abre": "2026-12-24 07:20"
     },
     {
-     "mercado": "Will the price of Bitcoin be above $50,000 on December 24?",
+     "mercado": "Will Bitcoin dip to $44,000 December 21-27?",
      "lado": "NO",
-     "entrada": 0.957,
-     "monto": 12.04,
-     "abre": "2026-12-24 13:10"
+     "entrada": 0.935,
+     "monto": 12.06,
+     "abre": "2026-12-24 18:58"
+    },
+    {
+     "mercado": "Will Ethereum dip to $1,400 December 21-27?",
+     "lado": "NO",
+     "entrada": 0.92,
+     "monto": 12.06,
+     "abre": "2026-12-24 18:58"
+    },
+    {
+     "mercado": "Will Cedric Doumbe win by decision?",
+     "lado": "NO",
+     "entrada": 0.925,
+     "monto": 12.05,
+     "abre": "2026-12-24 18:58"
     }
    ],
    "ultimas_cerradas": [
-    {
-     "bot": "favo-g1-c4c2e2",
-     "fase": "en vivo",
-     "mercado": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.8895,
-     "salida": 0.8405,
-     "monto": 12.01,
-     "pnl": -0.66,
-     "motivo": "horas_max",
-     "abre": "2026-12-23 07:20",
-     "cierra": "2026-12-24 01:16"
-    },
-    {
-     "bot": "favo-g1-c4c2e2",
-     "fase": "en vivo",
-     "mercado": "Will Anthropic have the best AI model at the end of December 2026?",
-     "lado": "NO",
-     "entrada": 0.885,
-     "salida": 0.895,
-     "monto": 11.99,
-     "pnl": 0.14,
-     "motivo": "horas_max",
-     "abre": "2026-12-23 13:11",
-     "cierra": "2026-12-24 01:16"
-    },
-    {
-     "bot": "favo-g1-c4c2e2",
-     "fase": "en vivo",
-     "mercado": "Israel x Iran ceasefire continues through December 28?",
-     "lado": "SI",
-     "entrada": 0.963,
-     "salida": 0.9335,
-     "monto": 12.0,
-     "pnl": -0.37,
-     "motivo": "horas_max",
-     "abre": "2026-12-23 07:20",
-     "cierra": "2026-12-24 01:16"
-    },
-    {
-     "bot": "favo-g1-c4c2e2",
-     "fase": "en vivo",
-     "mercado": "Will the price of Bitcoin be above $52,000 on December 24?",
-     "lado": "NO",
-     "entrada": 0.958,
-     "salida": 0.972,
-     "monto": 11.99,
-     "pnl": 0.18,
-     "motivo": "horas_max",
-     "abre": "2026-12-23 07:20",
-     "cierra": "2026-12-24 01:16"
-    },
     {
      "bot": "favo-g1-c4c2e2",
      "fase": "en vivo",
@@ -4100,6 +4108,58 @@
      "motivo": "horas_max",
      "abre": "2026-12-23 19:02",
      "cierra": "2026-12-24 07:20"
+    },
+    {
+     "bot": "favo-g1-c4c2e2",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $50,000 on December 24?",
+     "lado": "NO",
+     "entrada": 0.957,
+     "salida": 1.0,
+     "monto": 12.04,
+     "pnl": 0.54,
+     "motivo": "resolucion",
+     "abre": "2026-12-24 13:10",
+     "cierra": "2026-12-24 18:58"
+    },
+    {
+     "bot": "favo-g1-c4c2e2",
+     "fase": "en vivo",
+     "mercado": "Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026?",
+     "lado": "NO",
+     "entrada": 0.888,
+     "salida": 0.8895,
+     "monto": 12.03,
+     "pnl": 0.02,
+     "motivo": "horas_max",
+     "abre": "2026-12-24 01:16",
+     "cierra": "2026-12-24 18:58"
+    },
+    {
+     "bot": "favo-g1-c4c2e2",
+     "fase": "en vivo",
+     "mercado": "Will Bitcoin dip to $42,000 December 21-27?",
+     "lado": "NO",
+     "entrada": 0.925,
+     "salida": 0.9495,
+     "monto": 12.03,
+     "pnl": 0.32,
+     "motivo": "horas_max",
+     "abre": "2026-12-24 01:16",
+     "cierra": "2026-12-24 18:58"
+    },
+    {
+     "bot": "favo-g1-c4c2e2",
+     "fase": "en vivo",
+     "mercado": "Will Max Martin attend Taylor Swift's wedding?",
+     "lado": "NO",
+     "entrada": 0.9525,
+     "salida": 0.9305,
+     "monto": 12.02,
+     "pnl": -0.28,
+     "motivo": "horas_max",
+     "abre": "2026-12-24 01:16",
+     "cierra": "2026-12-24 18:58"
     }
    ]
   },
@@ -4123,7 +4183,7 @@
    "generacion": 8,
    "nacido": "2025-07-27 12:00",
    "etiqueta": "entrenado 4 años: mejor de favorito en el examen (508 USD)",
-   "valor": 479.02,
+   "valor": 479.92,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -4314,16 +4374,20 @@
     [
      1798117824,
      479.02
+    ],
+    [
+     1798138710,
+     479.92
     ]
    ],
    "suerte": {
-    "percentil": 0.94,
+    "percentil": 0.95,
     "color": "gris",
     "n_cerradas": 1,
-    "pnl": -20.98,
+    "pnl": -20.08,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 94,
+    "le_gano_a": 95,
     "de": 100
    },
    "aprobado": false,
@@ -4442,7 +4506,7 @@
    "generacion": 4,
    "nacido": "2026-01-27 00:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 470.1,
+   "valor": 469.88,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -4645,21 +4709,25 @@
     [
      1798117824,
      470.1
+    ],
+    [
+     1798138710,
+     469.88
     ]
    ],
    "suerte": {
-    "percentil": 0.9,
+    "percentil": 0.91,
     "color": "gris",
-    "n_cerradas": 23,
-    "pnl": -29.9,
-    "pnl_sin_top3": -40.57,
+    "n_cerradas": 24,
+    "pnl": -30.12,
+    "pnl_sin_top3": -39.6,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 90,
+    "le_gano_a": 91,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 28,
+   "n_entradas": 29,
    "abiertas": [
     {
      "mercado": "US x Iran effective ceasefire continues through December 22, 2026?",
@@ -4676,13 +4744,6 @@
      "abre": "2026-12-22 01:14"
     },
     {
-     "mercado": "Will the price of Bitcoin be above $42,000 on December 24?",
-     "lado": "SI",
-     "entrada": 0.955,
-     "monto": 20.51,
-     "abre": "2026-12-23 01:17"
-    },
-    {
      "mercado": "Israel x Iran ceasefire continues through December 25?",
      "lado": "SI",
      "entrada": 0.989,
@@ -4695,22 +4756,16 @@
      "entrada": 0.872,
      "monto": 20.56,
      "abre": "2026-12-23 19:02"
+    },
+    {
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.986,
+     "monto": 20.65,
+     "abre": "2026-12-24 18:58"
     }
    ],
    "ultimas_cerradas": [
-    {
-     "bot": "cier-g4-5e9953",
-     "fase": "en vivo",
-     "mercado": "Boise State vs. Texas",
-     "lado": "NO",
-     "entrada": 0.895,
-     "salida": 1.0,
-     "monto": 20.82,
-     "pnl": 2.44,
-     "motivo": "resolucion",
-     "abre": "2026-12-19 18:51",
-     "cierra": "2026-12-20 07:01"
-    },
     {
      "bot": "cier-g4-5e9953",
      "fase": "en vivo",
@@ -4827,6 +4882,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-23 01:17",
      "cierra": "2026-12-23 19:02"
+    },
+    {
+     "bot": "cier-g4-5e9953",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $42,000 on December 24?",
+     "lado": "SI",
+     "entrada": 0.955,
+     "salida": 1.0,
+     "monto": 20.51,
+     "pnl": 0.97,
+     "motivo": "resolucion",
+     "abre": "2026-12-23 01:17",
+     "cierra": "2026-12-24 18:58"
     }
    ]
   },
@@ -4850,7 +4918,7 @@
    "generacion": 21,
    "nacido": "2025-06-07 00:00",
    "etiqueta": "entrenado 4 años: mejor de impulso en el examen (466 USD)",
-   "valor": 464.17,
+   "valor": 464.22,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -5041,21 +5109,25 @@
     [
      1798117824,
      464.17
+    ],
+    [
+     1798138710,
+     464.22
     ]
    ],
    "suerte": {
-    "percentil": 0.86,
+    "percentil": 0.85,
     "color": "gris",
-    "n_cerradas": 23,
-    "pnl": -35.83,
-    "pnl_sin_top3": -56.85,
+    "n_cerradas": 24,
+    "pnl": -35.78,
+    "pnl_sin_top3": -56.79,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 86,
+    "le_gano_a": 85,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 26,
+   "n_entradas": 27,
    "abiertas": [
     {
      "mercado": "Will Ethereum dip to $1,000 by December 31, 2026?",
@@ -5072,27 +5144,14 @@
      "abre": "2026-12-19 06:59"
     },
     {
-     "mercado": "Will the price of Bitcoin be above $44,000 on December 24?",
-     "lado": "SI",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
      "entrada": 0.99,
-     "monto": 5.71,
-     "abre": "2026-12-24 07:20"
+     "monto": 9.29,
+     "abre": "2026-12-24 18:58"
     }
    ],
    "ultimas_cerradas": [
-    {
-     "bot": "impu-g21-bd90b8",
-     "fase": "en vivo",
-     "mercado": "Nicholls Colonels vs. Houston Christian Huskies",
-     "lado": "NO",
-     "entrada": 0.835,
-     "salida": 1.0,
-     "monto": 9.38,
-     "pnl": 1.85,
-     "motivo": "resolucion",
-     "abre": "2026-12-18 01:09",
-     "cierra": "2026-12-18 07:16"
-    },
     {
      "bot": "impu-g21-bd90b8",
      "fase": "en vivo",
@@ -5209,6 +5268,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-24 01:16",
      "cierra": "2026-12-24 07:20"
+    },
+    {
+     "bot": "impu-g21-bd90b8",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $44,000 on December 24?",
+     "lado": "SI",
+     "entrada": 0.99,
+     "salida": 1.0,
+     "monto": 5.71,
+     "pnl": 0.06,
+     "motivo": "resolucion",
+     "abre": "2026-12-24 07:20",
+     "cierra": "2026-12-24 18:58"
     }
    ]
   },
@@ -5232,7 +5304,7 @@
    "generacion": 11,
    "nacido": "2025-07-07 00:00",
    "etiqueta": "entrenado 4 años: mejor de sorpresa en el examen (442 USD)",
-   "valor": 445.25,
+   "valor": 442.64,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -5423,16 +5495,20 @@
     [
      1798117824,
      445.25
+    ],
+    [
+     1798138710,
+     442.64
     ]
    ],
    "suerte": {
-    "percentil": 0.71,
+    "percentil": 0.67,
     "color": "gris",
     "n_cerradas": 9,
-    "pnl": -54.75,
+    "pnl": -57.36,
     "pnl_sin_top3": -38.71,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 71,
+    "le_gano_a": 67,
     "de": 100
    },
    "aprobado": false,
@@ -5606,7 +5682,7 @@
    "generacion": 6,
    "nacido": "2026-04-27 00:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 435.68,
+   "valor": 435.92,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -5809,16 +5885,20 @@
     [
      1798117824,
      435.68
+    ],
+    [
+     1798138710,
+     435.92
     ]
    ],
    "suerte": {
-    "percentil": 0.61,
+    "percentil": 0.62,
     "color": "gris",
     "n_cerradas": 19,
-    "pnl": -64.32,
+    "pnl": -64.08,
     "pnl_sin_top3": -78.6,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 61,
+    "le_gano_a": 62,
     "de": 100
    },
    "aprobado": false,
@@ -6005,7 +6085,7 @@
    "generacion": 5,
    "nacido": "2026-05-31 15:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 433.54,
+   "valor": 433.92,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -6208,16 +6288,20 @@
     [
      1798117824,
      433.54
+    ],
+    [
+     1798138710,
+     433.92
     ]
    ],
    "suerte": {
-    "percentil": 0.6,
+    "percentil": 0.59,
     "color": "gris",
     "n_cerradas": 19,
-    "pnl": -66.46,
+    "pnl": -66.08,
     "pnl_sin_top3": -80.29,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 60,
+    "le_gano_a": 59,
     "de": 100
    },
    "aprobado": false,
@@ -6406,7 +6490,7 @@
    "generacion": 12,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 420.1,
+   "valor": 416.44,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -6477,16 +6561,20 @@
     [
      1798117824,
      420.1
+    ],
+    [
+     1798138710,
+     416.44
     ]
    ],
    "suerte": {
-    "percentil": 0.46,
+    "percentil": 0.43,
     "color": "gris",
     "n_cerradas": 5,
-    "pnl": -79.9,
+    "pnl": -83.56,
     "pnl_sin_top3": -29.6,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 46,
+    "le_gano_a": 43,
     "de": 100
    },
    "aprobado": false,
@@ -6610,7 +6698,7 @@
    "generacion": 6,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 371.15,
+   "valor": 314.01,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -6681,16 +6769,20 @@
     [
      1798117824,
      371.15
+    ],
+    [
+     1798138710,
+     314.01
     ]
    ],
    "suerte": {
-    "percentil": 0.11,
+    "percentil": 0.01,
     "color": "gris",
     "n_cerradas": 2,
-    "pnl": -128.85,
+    "pnl": -185.99,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 11,
+    "le_gano_a": 1,
     "de": 100
    },
    "aprobado": false,
@@ -6768,8 +6860,8 @@
    "generacion": 6,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 341.79,
-   "nivel_vida": "normal",
+   "valor": 272.47,
+   "nivel_vida": "apretado",
    "vivo": true,
    "curva": [
     [
@@ -6839,21 +6931,25 @@
     [
      1798117824,
      341.79
+    ],
+    [
+     1798138710,
+     272.47
     ]
    ],
    "suerte": {
-    "percentil": 0.03,
+    "percentil": 0.0,
     "color": "gris",
-    "n_cerradas": 2,
-    "pnl": -158.21,
+    "n_cerradas": 3,
+    "pnl": -227.53,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 3,
+    "le_gano_a": 0,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 7,
+   "n_entradas": 8,
    "abiertas": [
     {
      "mercado": "Exact Score: Any Other Score?",
@@ -6884,11 +6980,11 @@
      "abre": "2026-12-21 01:38"
     },
     {
-     "mercado": "Exact Score: Any Other Score?",
+     "mercado": "Will Edmundo González be the leader of Venezuela end of 2026?",
      "lado": "SI",
-     "entrada": 0.225,
-     "monto": 33.32,
-     "abre": "2026-12-22 07:20"
+     "entrada": 0.021,
+     "monto": 12.22,
+     "abre": "2026-12-24 18:58"
     }
    ],
    "ultimas_cerradas": [
@@ -6917,6 +7013,19 @@
      "motivo": "cortar_perdida",
      "abre": "2026-12-20 12:59",
      "cierra": "2026-12-22 07:20"
+    },
+    {
+     "bot": "reve-g6-958ada",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "SI",
+     "entrada": 0.225,
+     "salida": 0.01,
+     "monto": 33.32,
+     "pnl": -31.84,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-22 07:20",
+     "cierra": "2026-12-24 18:58"
     }
    ]
   }
@@ -7628,222 +7737,6 @@
  "aprobados": [],
  "senales": [
   {
-   "hora": "2026-12-23 19:02",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "VENDER",
-   "lado": "NO",
-   "mercado": "Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026?",
-   "mercado_id": "7829912",
-   "monto": 12.2,
-   "precio": 0.78,
-   "motivo": "horas_max",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "VENDER",
-   "lado": "NO",
-   "mercado": "Exact Score: Any Other Score?",
-   "mercado_id": "7971147",
-   "monto": 12.18,
-   "precio": 0.91,
-   "motivo": "horas_max",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-   "mercado_id": "3215012",
-   "monto": 12.04,
-   "precio": 0.885,
-   "motivo": "favorito",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Elon Musk post 440-459 tweets from December 18 to December 25, 2026?",
-   "mercado_id": "7829914",
-   "monto": 12.03,
-   "precio": 0.918,
-   "motivo": "favorito",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Bitcoin reach $50,000 on December 23?",
-   "mercado_id": "8000641",
-   "monto": 12.03,
-   "precio": 0.915,
-   "motivo": "favorito",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "cier-g4-4f2d47",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Timberwolves vs. Bucks",
-   "mercado_id": "7697928",
-   "monto": 9.75,
-   "precio": 0.795,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "cier-g4-5e9953",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026?",
-   "mercado_id": "7829913",
-   "monto": 20.56,
-   "precio": 0.852,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "cier-g4-17d30f",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Bitcoin reach $50,000 on December 23?",
-   "mercado_id": "8000641",
-   "monto": 9.9,
-   "precio": 0.915,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "impu-g21-bd90b8",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Thunder vs. Pelicans",
-   "mercado_id": "7697932",
-   "monto": 9.49,
-   "precio": 0.505,
-   "motivo": "impulso",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "cier-g6-cf8ebc",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Elon Musk post 440-459 tweets from December 18 to December 25, 2026?",
-   "mercado_id": "7829914",
-   "monto": 30.92,
-   "precio": 0.918,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "cier-g5-b572f3",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Spurs vs. Nets",
-   "mercado_id": "7697910",
-   "monto": 22.68,
-   "precio": 0.825,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "sorp-g12-160c55",
-   "accion": "VENDER",
-   "lado": "SI",
-   "mercado": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
-   "mercado_id": "1105742",
-   "monto": 18.13,
-   "precio": 0.005,
-   "motivo": "cortar_perdida",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "sorp-g12-160c55",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Will Satoshi move any Bitcoin in 2026?",
-   "mercado_id": "1144471",
-   "monto": 13.58,
-   "precio": 0.015,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "volu-g7-a40110",
-   "accion": "VENDER",
-   "lado": "NO",
-   "mercado": "Russia military action against an EU country by December 31, 2026?",
-   "mercado_id": "4713962",
-   "monto": 17.9,
-   "precio": 0.959,
-   "motivo": "horas_max",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "cier-g6-c003ec",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Spurs vs. Nets",
-   "mercado_id": "7697910",
-   "monto": 10.33,
-   "precio": 0.825,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "cier-g6-c003ec",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Timberwolves vs. Bucks",
-   "mercado_id": "7697928",
-   "monto": 10.33,
-   "precio": 0.795,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "cier-g6-45c34d",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Spurs vs. Nets",
-   "mercado_id": "7697910",
-   "monto": 11.92,
-   "precio": 0.825,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-23 19:02",
-   "bot": "cier-g6-45c34d",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Timberwolves vs. Bucks",
-   "mercado_id": "7697928",
-   "monto": 11.91,
-   "precio": 0.795,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
    "hora": "2026-12-24 01:16",
    "bot": "favo-g1-c4c2e2",
    "accion": "VENDER",
@@ -8345,6 +8238,222 @@
    "monto": 12.04,
    "precio": 0.937,
    "motivo": "favorito",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "cier-g5-6e6981",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?",
+   "mercado_id": "7657955",
+   "monto": 10.08,
+   "precio": 0.805,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "impu-g0-ce9ff5",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026?",
+   "mercado_id": "7829911",
+   "monto": 13.02,
+   "precio": 0.415,
+   "motivo": "impulso",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "impu-g0-ce9ff5",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will \"Avengers: Doomsday\" gross at least $130M on its 2nd weekend?",
+   "mercado_id": "7967464",
+   "monto": 13.0,
+   "precio": 0.475,
+   "motivo": "impulso",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026?",
+   "mercado_id": "7829913",
+   "monto": 12.03,
+   "precio": 0.909,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "Will Bitcoin dip to $42,000 December 21-27?",
+   "mercado_id": "7957378",
+   "monto": 12.03,
+   "precio": 0.97,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "Will Max Martin attend Taylor Swift's wedding?",
+   "mercado_id": "941765",
+   "monto": 12.02,
+   "precio": 0.951,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will Bitcoin dip to $44,000 December 21-27?",
+   "mercado_id": "7957375",
+   "monto": 12.06,
+   "precio": 0.915,
+   "motivo": "favorito",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will Ethereum dip to $1,400 December 21-27?",
+   "mercado_id": "7957410",
+   "monto": 12.06,
+   "precio": 0.9,
+   "motivo": "favorito",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will Cedric Doumbe win by decision?",
+   "mercado_id": "7966118",
+   "monto": 12.05,
+   "precio": 0.905,
+   "motivo": "favorito",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?",
+   "mercado_id": "7657955",
+   "monto": 9.84,
+   "precio": 0.805,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "cier-g4-5e9953",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "7905494",
+   "monto": 20.65,
+   "precio": 0.966,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "cier-g4-17d30f",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will Doumbe win by KO/TKO/DQ?",
+   "mercado_id": "7966116",
+   "monto": 9.44,
+   "precio": 0.85,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "impu-g21-bd90b8",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "7949922",
+   "monto": 9.29,
+   "precio": 0.985,
+   "motivo": "impulso",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "reve-g6-958ada",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "7949922",
+   "monto": 33.32,
+   "precio": 0.015,
+   "motivo": "cortar_perdida",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "reve-g6-958ada",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will Edmundo González be the leader of Venezuela end of 2026?",
+   "mercado_id": "1105740",
+   "monto": 12.22,
+   "precio": 0.001,
+   "motivo": "reversion",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "volu-g7-a40110",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+   "mercado_id": "3215012",
+   "monto": 15.33,
+   "precio": 0.885,
+   "motivo": "volumen",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "cier-g6-c003ec",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?",
+   "mercado_id": "7657955",
+   "monto": 10.42,
+   "precio": 0.805,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-24 18:58",
+   "bot": "cier-g6-45c34d",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?",
+   "mercado_id": "7657955",
+   "monto": 10.73,
+   "precio": 0.805,
+   "motivo": "cierre_cercano",
    "graduado": false
   }
  ],
