@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T22:31:35.828489+00:00",
+ "actualizado": "2026-12-26T23:29:03.413463+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 40293.3,
-   "abiertas": 4,
+   "valor": 40219.47,
+   "abiertas": 6,
    "cerradas": 394,
    "ganadas": 390,
    "perdidas": 4,
    "suerte": {
-    "pnl": 39793.3,
+    "pnl": 39719.47,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 394,
@@ -181,13 +181,13 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 5191.05,
-   "abiertas": 3,
+   "valor": 5182.27,
+   "abiertas": 5,
    "cerradas": 374,
    "ganadas": 340,
    "perdidas": 34,
    "suerte": {
-    "pnl": 4691.05,
+    "pnl": 4682.27,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 374,
@@ -344,13 +344,13 @@
     "min_horas_desde_fin": 0.228,
     "horas_max_desde_fin": 19.8983
    },
-   "valor": 1899.67,
-   "abiertas": 4,
+   "valor": 1896.11,
+   "abiertas": 6,
    "cerradas": 129,
    "ganadas": 126,
    "perdidas": 3,
    "suerte": {
-    "pnl": 1399.67,
+    "pnl": 1396.11,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 129,
@@ -493,6 +493,66 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-26 23:29",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "8057993",
+   "lado": "NO",
+   "precio": 0.935,
+   "monto": 276.08,
+   "pregunta": "Hawks 2H Team Total: O/U 50.5"
+  },
+  {
+   "t": "2026-12-26 23:29",
+   "bot": "caza-g2-4abd02",
+   "accion": "COMPRAR",
+   "mercado_id": "8046048",
+   "lado": "SI",
+   "precio": 0.94,
+   "monto": 276.75,
+   "pregunta": "Nickeil Alexander-Walker: Steals O/U 1.5"
+  },
+  {
+   "t": "2026-12-26 23:29",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8057993",
+   "lado": "NO",
+   "precio": 0.935,
+   "monto": 491.11,
+   "pregunta": "Hawks 2H Team Total: O/U 50.5"
+  },
+  {
+   "t": "2026-12-26 23:29",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8046048",
+   "lado": "SI",
+   "precio": 0.94,
+   "monto": 491.5,
+   "pregunta": "Nickeil Alexander-Walker: Steals O/U 1.5"
+  },
+  {
+   "t": "2026-12-26 23:29",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8057993",
+   "lado": "NO",
+   "precio": 0.935,
+   "monto": 5663.11,
+   "pregunta": "Hawks 2H Team Total: O/U 50.5"
+  },
+  {
+   "t": "2026-12-26 23:29",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8046048",
+   "lado": "SI",
+   "precio": 0.94,
+   "monto": 5676.29,
+   "pregunta": "Nickeil Alexander-Walker: Steals O/U 1.5"
+  },
   {
    "t": "2026-12-26 22:31",
    "bot": "caza-g2-4abd02",
@@ -1028,58 +1088,6 @@
    "precio": 0.905,
    "monto": 147.9,
    "pregunta": "San Diego State vs. UNLV: 1Q Moneyline"
-  },
-  {
-   "t": "2026-12-25 03:49",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7989621",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 380.57,
-   "pregunta": "San Diego State vs. UNLV: 1Q Moneyline"
-  },
-  {
-   "t": "2026-12-25 03:49",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7989621",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 3554.55,
-   "pregunta": "San Diego State vs. UNLV: 1Q Moneyline"
-  },
-  {
-   "t": "2026-12-25 01:58",
-   "bot": "caza-g2-4abd02",
-   "accion": "VENDER",
-   "mercado_id": "8019017",
-   "lado": "NO",
-   "motivo": "cortar_perdida"
-  },
-  {
-   "t": "2026-12-25 01:58",
-   "bot": "caza-g1-0f844f",
-   "accion": "VENDER",
-   "mercado_id": "8019017",
-   "lado": "NO",
-   "motivo": "cortar_perdida"
-  },
-  {
-   "t": "2026-12-25 01:58",
-   "bot": "caza-g0-1ca35c",
-   "accion": "VENDER",
-   "mercado_id": "8019017",
-   "lado": "NO",
-   "motivo": "cortar_perdida"
-  },
-  {
-   "t": "2026-12-24 23:36",
-   "bot": "caza-g2-4abd02",
-   "accion": "VENDER",
-   "mercado_id": "8019369",
-   "lado": "NO",
-   "motivo": "cortar_perdida"
   }
  ],
  "radar": {
