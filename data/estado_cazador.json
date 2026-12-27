@@ -73,8 +73,20 @@
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 57020.90090262027,
-   "posiciones": {},
+   "efectivo": 50132.69213881761,
+   "posiciones": {
+    "8035990": {
+     "lado": "NO",
+     "acciones": 7821.688134175878,
+     "entrada": 0.880655,
+     "monto": 6888.208763802658,
+     "t_abre": 1798392579,
+     "event_id": "1616309",
+     "ultimo": 0.87,
+     "pregunta": "Jack Rudoni: Anytime Goalscorer",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7785630",
@@ -6798,10 +6810,14 @@
     [
      1798389270,
      57020.9
+    ],
+    [
+     1798392579,
+     56937.56
     ]
    ],
    "muerto": null,
-   "n_entradas": 421,
+   "n_entradas": 422,
    "operados": [
     "7626911",
     "7626912",
@@ -7201,6 +7217,7 @@
     "8023578",
     "8024645",
     "8024646",
+    "8035990",
     "8046048",
     "8046293",
     "8046297",
@@ -13523,6 +13540,10 @@
     [
      1798389270,
      6259.46
+    ],
+    [
+     1798392579,
+     6259.46
     ]
    ],
    "muerto": null,
@@ -16603,7 +16624,7 @@
    ]
   },
   "caza-g2-778514": {
-   "efectivo": 443.1975674796588,
+   "efectivo": 311.02158384411115,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -16612,8 +16633,41 @@
      "monto": 56.83268889405134,
      "t_abre": 1798389270,
      "event_id": "1616309",
-     "ultimo": 0.86,
+     "ultimo": 0.87,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "8075352": {
+     "lado": "NO",
+     "acciones": 62.47952120331042,
+     "entrada": 0.9095,
+     "monto": 56.825124534410826,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075355": {
+     "lado": "NO",
+     "acciones": 62.40534569778374,
+     "entrada": 0.9095,
+     "monto": 56.75766191213431,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075358": {
+     "lado": "NO",
+     "acciones": 20.443317415065998,
+     "entrada": 0.9095,
+     "monto": 18.593197189002524,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -16677,14 +16731,21 @@
     [
      1798389270,
      499.31
+    ],
+    [
+     1798392579,
+     498.58
     ]
    ],
    "muerto": null,
-   "n_entradas": 3,
+   "n_entradas": 6,
    "operados": [
     "8023561",
     "8035990",
-    "8065243"
+    "8065243",
+    "8075352",
+    "8075355",
+    "8075358"
    ]
   }
  },
@@ -17842,17 +17903,28 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 25577.864500752134,
+   "efectivo": 21550.463619478844,
    "posiciones": {
-    "8035993": {
+    "8075358": {
      "lado": "NO",
-     "acciones": 3743.0909027893163,
-     "entrada": 0.8637871875,
-     "monto": 3233.2339634772197,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "acciones": 4195.26895566776,
+     "entrada": 0.9095,
+     "monto": 3815.5971151798276,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075361": {
+     "lado": "NO",
+     "acciones": 4183.805423607699,
+     "entrada": 0.9095,
+     "monto": 3805.1710327712017,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -23433,6 +23505,19 @@
      "motivo": "resolucion",
      "t_abre": 1798336443,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 3233.2339634772197,
+     "pnl": 360.13330320052364,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -24683,10 +24768,14 @@
     [
      1798389270,
      28768.85
+    ],
+    [
+     1798392579,
+     29091.63
     ]
    ],
    "muerto": null,
-   "n_entradas": 430,
+   "n_entradas": 432,
    "operados": [
     "7597213",
     "7611715",
@@ -25117,11 +25206,13 @@
     "8054072",
     "8056896",
     "8062834",
-    "8065243"
+    "8065243",
+    "8075358",
+    "8075361"
    ]
   },
   "azar1": {
-   "efectivo": 23014.426533403584,
+   "efectivo": 16249.585343876839,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -25130,8 +25221,41 @@
      "monto": 2909.196172947263,
      "t_abre": 1798389270,
      "event_id": "1616309",
-     "ultimo": 0.86,
+     "ultimo": 0.87,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "8075360": {
+     "lado": "NO",
+     "acciones": 3198.2560275323167,
+     "entrada": 0.9095,
+     "monto": 2908.813857040642,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075361": {
+     "lado": "NO",
+     "acciones": 3194.5070620270876,
+     "entrada": 0.9095,
+     "monto": 2905.404172913636,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075372": {
+     "lado": "NO",
+     "acciones": 1045.2151287217905,
+     "entrada": 0.9095,
+     "monto": 950.6231595724685,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -31871,10 +31995,14 @@
     [
      1798389270,
      25886.82
+    ],
+    [
+     1798392579,
+     25849.56
     ]
    ],
    "muerto": null,
-   "n_entradas": 423,
+   "n_entradas": 426,
    "operados": [
     "7552648",
     "7625927",
@@ -32298,12 +32426,49 @@
     "8054080",
     "8054088",
     "8056894",
-    "8065243"
+    "8065243",
+    "8075360",
+    "8075361",
+    "8075372"
    ]
   },
   "azar2": {
-   "efectivo": 18811.539502761327,
-   "posiciones": {},
+   "efectivo": 13901.970938002141,
+   "posiciones": {
+    "8075352": {
+     "lado": "NO",
+     "acciones": 2321.1272541229796,
+     "entrada": 0.9095,
+     "monto": 2111.06523762485,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075355": {
+     "lado": "NO",
+     "acciones": 2318.4064506807154,
+     "entrada": 0.9095,
+     "monto": 2108.5906668941107,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075358": {
+     "lado": "NO",
+     "acciones": 758.5625731063484,
+     "entrada": 0.9095,
+     "monto": 689.9126602402239,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7733542",
@@ -38819,10 +38984,14 @@
     [
      1798389270,
      18811.54
+    ],
+    [
+     1798392579,
+     18760.26
     ]
    ],
    "muerto": null,
-   "n_entradas": 405,
+   "n_entradas": 408,
    "operados": [
     "7597213",
     "7611715",
@@ -39228,11 +39397,14 @@
     "8053788",
     "8053797",
     "8053801",
-    "8054099"
+    "8054099",
+    "8075352",
+    "8075355",
+    "8075358"
    ]
   },
   "azar3": {
-   "efectivo": 21045.139830097254,
+   "efectivo": 17000.247930698322,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -39241,19 +39413,41 @@
      "monto": 3044.574148527538,
      "t_abre": 1798389270,
      "event_id": "1616309",
-     "ultimo": 0.86,
+     "ultimo": 0.87,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8035994": {
+    "8075360": {
      "lado": "NO",
-     "acciones": 3067.19833552684,
-     "entrada": 0.9912144875000001,
-     "monto": 3040.25142621009,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 2792.5960670408535,
+     "entrada": 0.9095,
+     "monto": 2539.8661229736563,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075361": {
+     "lado": "NO",
+     "acciones": 2789.8645285214375,
+     "entrada": 0.9095,
+     "monto": 2537.3817886902475,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075376": {
+     "lado": "NO",
+     "acciones": 2203.595755807146,
+     "entrada": 0.9095,
+     "monto": 2004.170339906599,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Brenner: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -44717,6 +44911,19 @@
      "motivo": "resolucion",
      "t_abre": 1798350102,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 3040.25142621009,
+     "pnl": -3.7250740385184145,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -45967,10 +46174,14 @@
     [
      1798389270,
      27073.92
+    ],
+    [
+     1798392579,
+     27048.71
     ]
    ],
    "muerto": null,
-   "n_entradas": 422,
+   "n_entradas": 425,
    "operados": [
     "7493018",
     "7552648",
@@ -46393,11 +46604,14 @@
     "8054007",
     "8054088",
     "8057993",
-    "8065243"
+    "8065243",
+    "8075360",
+    "8075361",
+    "8075376"
    ]
   },
   "azar4": {
-   "efectivo": 19165.588937618202,
+   "efectivo": 15481.948150869228,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -46406,19 +46620,41 @@
      "monto": 2772.661863587536,
      "t_abre": 1798389270,
      "event_id": "1616309",
-     "ultimo": 0.86,
+     "ultimo": 0.87,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8035994": {
+    "8075355": {
      "lado": "NO",
-     "acciones": 2793.2654742823115,
-     "entrada": 0.9912144875000001,
-     "monto": 2768.725205542186,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 2543.1880577562765,
+     "entrada": 0.9095,
+     "monto": 2313.0295385293334,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075360": {
+     "lado": "NO",
+     "acciones": 2540.700474169137,
+     "entrada": 0.9095,
+     "monto": 2310.7670812568304,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075361": {
+     "lado": "NO",
+     "acciones": 2006.791628919516,
+     "entrada": 0.9095,
+     "monto": 1825.1769865022998,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -51856,6 +52092,19 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 2768.725205542186,
+     "pnl": -3.392386002697549,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -53106,10 +53355,14 @@
     [
      1798389270,
      24655.93
+    ],
+    [
+     1798392579,
+     24632.98
     ]
    ],
    "muerto": null,
-   "n_entradas": 420,
+   "n_entradas": 423,
    "operados": [
     "7626913",
     "7682318",
@@ -53530,21 +53783,46 @@
     "8054007",
     "8054088",
     "8056908",
-    "8065243"
+    "8065243",
+    "8075355",
+    "8075360",
+    "8075361"
    ]
   },
   "azar5": {
-   "efectivo": 22016.6404501859,
+   "efectivo": 15276.009617917185,
    "posiciones": {
-    "8035993": {
+    "8035990": {
      "lado": "NO",
-     "acciones": 3221.9377257491847,
-     "entrada": 0.8637871875,
-     "monto": 2783.0685264250346,
-     "t_abre": 1798389270,
+     "acciones": 3729.4387100864583,
+     "entrada": 0.880655,
+     "monto": 3284.3488472311897,
+     "t_abre": 1798392579,
      "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "ultimo": 0.87,
+     "pregunta": "Jack Rudoni: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "8075352": {
+     "lado": "NO",
+     "acciones": 3605.4438982587667,
+     "entrada": 0.9095,
+     "monto": 3279.151225466348,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075358": {
+     "lado": "NO",
+     "acciones": 3595.592057493563,
+     "entrada": 0.9095,
+     "monto": 3270.1909762903956,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -59008,6 +59286,19 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 2783.0685264250346,
+     "pnl": 309.9916902941827,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -60258,10 +60549,14 @@
     [
      1798389270,
      24763.34
+    ],
+    [
+     1798392579,
+     25001.55
     ]
    ],
    "muerto": null,
-   "n_entradas": 421,
+   "n_entradas": 424,
    "operados": [
     "7552648",
     "7626911",
@@ -60655,6 +60950,7 @@
     "8025625",
     "8030308",
     "8030609",
+    "8035990",
     "8035993",
     "8046293",
     "8046313",
@@ -60683,32 +60979,45 @@
     "8056896",
     "8057993",
     "8062834",
-    "8065243"
+    "8065243",
+    "8075352",
+    "8075358"
    ]
   },
   "azar6": {
-   "efectivo": 23985.713807256154,
+   "efectivo": 23133.174643564747,
    "posiciones": {
-    "8035993": {
+    "8075352": {
      "lado": "NO",
-     "acciones": 4017.146789549235,
-     "entrada": 0.8637871875,
-     "monto": 3469.9599271193883,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "acciones": 3862.405005666148,
+     "entrada": 0.9095,
+     "monto": 3512.8573526533614,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "8035994": {
+    "8075372": {
      "lado": "NO",
-     "acciones": 3495.582012294731,
-     "entrada": 0.9912144875000001,
-     "monto": 3464.871532830941,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 3857.877531002202,
+     "entrada": 0.9095,
+     "monto": 3508.7396144465024,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075376": {
+     "lado": "NO",
+     "acciones": 1262.2642185053257,
+     "entrada": 0.9095,
+     "monto": 1148.0293067305938,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Brenner: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -66237,6 +66546,32 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 3469.9599271193883,
+     "pnl": 386.50099084787735,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 3464.871532830941,
+     "pnl": -4.2453406591571365,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -67487,10 +67822,14 @@
     [
      1798389270,
      30855.23
+    ],
+    [
+     1798392579,
+     31217.47
     ]
    ],
    "muerto": null,
-   "n_entradas": 427,
+   "n_entradas": 430,
    "operados": [
     "7626913",
     "7673673",
@@ -67918,21 +68257,35 @@
     "8054002",
     "8054080",
     "8056896",
-    "8065243"
+    "8065243",
+    "8075352",
+    "8075372",
+    "8075376"
    ]
   },
   "azar7": {
-   "efectivo": 24289.133501264267,
+   "efectivo": 20464.651685533336,
    "posiciones": {
-    "8035993": {
+    "8075358": {
      "lado": "NO",
-     "acciones": 3554.4966876552194,
-     "entrada": 0.8637871875,
-     "monto": 3070.328696807768,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "acciones": 3983.8919208805464,
+     "entrada": 0.9095,
+     "monto": 3623.3497020408568,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075384": {
+     "lado": "NO",
+     "acciones": 3973.005974534453,
+     "entrada": 0.9095,
+     "monto": 3613.448933839085,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Stefan Leković: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -73357,6 +73710,19 @@
      "motivo": "resolucion",
      "t_abre": 1798343279,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 3070.328696807768,
+     "pnl": 341.98812334124204,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -74607,10 +74973,14 @@
     [
      1798389270,
      27319.34
+    ],
+    [
+     1798392579,
+     27625.86
     ]
    ],
    "muerto": null,
-   "n_entradas": 418,
+   "n_entradas": 420,
    "operados": [
     "7493018",
     "7552648",
@@ -75029,21 +75399,45 @@
     "8054072",
     "8054080",
     "8056908",
-    "8065243"
+    "8065243",
+    "8075358",
+    "8075384"
    ]
   },
   "azar8": {
-   "efectivo": 18734.016611720785,
+   "efectivo": 15590.467834743698,
    "posiciones": {
-    "8035994": {
+    "8075361": {
      "lado": "NO",
-     "acciones": 2389.109800315045,
-     "entrada": 0.9912144875000001,
-     "monto": 2368.1202463005047,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 2172.412622781203,
+     "entrada": 0.9095,
+     "monto": 1975.8092804195041,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075372": {
+     "lado": "NO",
+     "acciones": 2170.287707964761,
+     "entrada": 0.9095,
+     "monto": 1973.8766703939502,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075381": {
+     "lado": "NO",
+     "acciones": 1678.814584652974,
+     "entrada": 0.9286800000000001,
+     "monto": 1559.081528475524,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.92,
+     "pregunta": "Leandro Antonetti: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -80364,6 +80758,19 @@
      "motivo": "resolucion",
      "t_abre": 1798339618,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 2368.1202463005047,
+     "pnl": -2.9015439886102286,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -81614,10 +82021,14 @@
     [
      1798389270,
      21088.48
+    ],
+    [
+     1798392579,
+     21043.41
     ]
    ],
    "muerto": null,
-   "n_entradas": 410,
+   "n_entradas": 413,
    "operados": [
     "7493018",
     "7552648",
@@ -82028,12 +82439,60 @@
     "8054093",
     "8056894",
     "8057993",
-    "8065243"
+    "8065243",
+    "8075361",
+    "8075372",
+    "8075381"
    ]
   },
   "azar9": {
-   "efectivo": 20690.651670509757,
-   "posiciones": {},
+   "efectivo": 12976.048426147998,
+   "posiciones": {
+    "8035990": {
+     "lado": "NO",
+     "acciones": 2636.6086933384227,
+     "entrada": 0.880655,
+     "monto": 2321.9426288319487,
+     "t_abre": 1798392579,
+     "event_id": "1616309",
+     "ultimo": 0.87,
+     "pregunta": "Jack Rudoni: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "8075373": {
+     "lado": "NO",
+     "acciones": 2549.521686444929,
+     "entrada": 0.9095,
+     "monto": 2318.789973821663,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075376": {
+     "lado": "NO",
+     "acciones": 2546.533161206476,
+     "entrada": 0.9095,
+     "monto": 2316.07191011729,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Brenner: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075381": {
+     "lado": "NO",
+     "acciones": 815.9955330047559,
+     "entrada": 0.9286800000000001,
+     "monto": 757.7987315908567,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.92,
+     "pregunta": "Leandro Antonetti: 2+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7733542",
@@ -88575,10 +89034,14 @@
     [
      1798389270,
      20690.65
+    ],
+    [
+     1798392579,
+     20607.06
     ]
    ],
    "muerto": null,
-   "n_entradas": 407,
+   "n_entradas": 411,
    "operados": [
     "7611715",
     "7625926",
@@ -88961,6 +89424,7 @@
     "8025634",
     "8029773",
     "8035370",
+    "8035990",
     "8046297",
     "8046313",
     "8047638",
@@ -88986,12 +89450,49 @@
     "8053812",
     "8056919",
     "8057993",
-    "8065243"
+    "8065243",
+    "8075373",
+    "8075376",
+    "8075381"
    ]
   },
   "azar10": {
-   "efectivo": 26621.850808781743,
-   "posiciones": {},
+   "efectivo": 19673.89198556485,
+   "posiciones": {
+    "8075368": {
+     "lado": "SI",
+     "acciones": 3284.829689690666,
+     "entrada": 0.9095,
+     "monto": 2987.5526027736605,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Fernando: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075383": {
+     "lado": "NO",
+     "acciones": 3280.979243356417,
+     "entrada": 0.9095,
+     "monto": 2984.0506218326614,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Stefan Leković: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075388": {
+     "lado": "NO",
+     "acciones": 1073.5080798357042,
+     "entrada": 0.9095,
+     "monto": 976.355598610573,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Lovro Zvonarek: 3+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7785630",
@@ -95819,10 +96320,14 @@
     [
      1798389270,
      26621.85
+    ],
+    [
+     1798392579,
+     26549.28
     ]
    ],
    "muerto": null,
-   "n_entradas": 429,
+   "n_entradas": 432,
    "operados": [
     "7493018",
     "7625927",
@@ -96252,12 +96757,49 @@
     "8054007",
     "8056894",
     "8056910",
-    "8057993"
+    "8057993",
+    "8075368",
+    "8075383",
+    "8075388"
    ]
   },
   "azar11": {
-   "efectivo": 26261.27681578917,
-   "posiciones": {},
+   "efectivo": 19407.423142286694,
+   "posiciones": {
+    "8075358": {
+     "lado": "NO",
+     "acciones": 3240.3390129897953,
+     "entrada": 0.9095,
+     "monto": 2947.088332314219,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075361": {
+     "lado": "NO",
+     "acciones": 3236.5407182065233,
+     "entrada": 0.9095,
+     "monto": 2943.633783208833,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075385": {
+     "lado": "NO",
+     "acciones": 1058.9681780972244,
+     "entrada": 0.9095,
+     "monto": 963.1315579794255,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Stefan Leković: 3+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7776626",
@@ -102825,10 +103367,14 @@
     [
      1798389270,
      26261.28
+    ],
+    [
+     1798392579,
+     26189.69
     ]
    ],
    "muerto": null,
-   "n_entradas": 409,
+   "n_entradas": 412,
    "operados": [
     "7625926",
     "7626919",
@@ -103238,21 +103784,46 @@
     "8054093",
     "8056910",
     "8062834",
-    "8065243"
+    "8065243",
+    "8075358",
+    "8075361",
+    "8075385"
    ]
   },
   "azar12": {
-   "efectivo": 18976.062145408105,
+   "efectivo": 15791.898376079644,
    "posiciones": {
-    "8035994": {
+    "8075352": {
      "lado": "NO",
-     "acciones": 2419.977358972651,
-     "entrada": 0.9912144875000001,
-     "monto": 2398.71661763568,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 2200.480430319132,
+     "entrada": 0.9095,
+     "monto": 2001.3369513752507,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075372": {
+     "lado": "NO",
+     "acciones": 2198.32806137198,
+     "entrada": 0.9095,
+     "monto": 1999.3793718178158,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075373": {
+     "lado": "NO",
+     "acciones": 1736.3661698936949,
+     "entrada": 0.9095,
+     "monto": 1579.2250315183155,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -108690,6 +109261,19 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 2398.71661763568,
+     "pnl": -2.9390322527556236,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -109940,10 +110524,14 @@
     [
      1798389270,
      21360.95
+    ],
+    [
+     1798392579,
+     21313.56
     ]
    ],
    "muerto": null,
-   "n_entradas": 419,
+   "n_entradas": 422,
    "operados": [
     "7597213",
     "7625927",
@@ -110363,32 +110951,57 @@
     "8053808",
     "8053818",
     "8054007",
-    "8065243"
+    "8065243",
+    "8075352",
+    "8075372",
+    "8075373"
    ]
   },
   "azar13": {
-   "efectivo": 20205.3566764981,
+   "efectivo": 16537.32879901087,
    "posiciones": {
-    "8035993": {
+    "8035990": {
      "lado": "NO",
-     "acciones": 3384.0095132018396,
-     "entrada": 0.8637871875,
-     "monto": 2923.0640598818613,
-     "t_abre": 1798389270,
+     "acciones": 3360.226738072641,
+     "entrada": 0.880655,
+     "monto": 2959.2004780173615,
+     "t_abre": 1798392579,
      "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "ultimo": 0.87,
+     "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8035994": {
+    "8075352": {
      "lado": "NO",
-     "acciones": 2944.647881565201,
-     "entrada": 0.9912144875000001,
-     "monto": 2918.777640793611,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 3249.2386760816485,
+     "entrada": 0.9095,
+     "monto": 2955.182575896259,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075355": {
+     "lado": "NO",
+     "acciones": 3245.4299491973647,
+     "entrada": 0.9095,
+     "monto": 2951.718538795003,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075360": {
+     "lado": "NO",
+     "acciones": 1061.8766577261408,
+     "entrada": 0.9095,
+     "monto": 965.7768202019251,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -115852,6 +116465,32 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 2923.0640598818613,
+     "pnl": 325.5850727919046,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 2918.777640793611,
+     "pnl": -3.576238044062393,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -117102,10 +117741,14 @@
     [
      1798389270,
      25992.18
+    ],
+    [
+     1798392579,
+     26261.62
     ]
    ],
    "muerto": null,
-   "n_entradas": 422,
+   "n_entradas": 426,
    "operados": [
     "7626911",
     "7682315",
@@ -117501,6 +118144,7 @@
     "8025619",
     "8029719",
     "8035370",
+    "8035990",
     "8035993",
     "8035994",
     "8046299",
@@ -117528,21 +118172,46 @@
     "8053995",
     "8054093",
     "8056908",
-    "8065243"
+    "8065243",
+    "8075352",
+    "8075355",
+    "8075360"
    ]
   },
   "azar14": {
-   "efectivo": 18279.80877156961,
+   "efectivo": 15212.47560441041,
    "posiciones": {
-    "8035994": {
+    "8075360": {
      "lado": "NO",
-     "acciones": 2331.1856282180593,
-     "entrada": 0.9912144875000001,
-     "monto": 2310.7049677415293,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 2119.742292346391,
+     "entrada": 0.9095,
+     "monto": 1927.9056148890425,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075368": {
+     "lado": "SI",
+     "acciones": 2117.6688962719936,
+     "entrada": 0.9095,
+     "monto": 1926.0198611593783,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Fernando: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075372": {
+     "lado": "NO",
+     "acciones": 1672.656913740144,
+     "entrada": 0.9095,
+     "monto": 1521.281463046661,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -122811,6 +123480,19 @@
      "motivo": "resolucion",
      "t_abre": 1798324295,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 2310.7049677415293,
+     "pnl": -2.831195805650623,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -124061,10 +124743,14 @@
     [
      1798389270,
      20577.19
+    ],
+    [
+     1798392579,
+     20531.54
     ]
    ],
    "muerto": null,
-   "n_entradas": 406,
+   "n_entradas": 409,
    "operados": [
     "7597213",
     "7625926",
@@ -124471,11 +125157,14 @@
     "8054002",
     "8054080",
     "8054088",
-    "8062834"
+    "8062834",
+    "8075360",
+    "8075368",
+    "8075372"
    ]
   },
   "azar15": {
-   "efectivo": 17146.354726237474,
+   "efectivo": 14053.474107238673,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -124484,19 +125173,30 @@
      "monto": 2480.5417670035195,
      "t_abre": 1798389270,
      "event_id": "1616309",
-     "ultimo": 0.86,
+     "ultimo": 0.87,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8035993": {
+    "8075360": {
      "lado": "NO",
-     "acciones": 2867.627467002447,
-     "entrada": 0.8637871875,
-     "monto": 2477.019864519793,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "acciones": 3218.142228910633,
+     "entrada": 0.9095,
+     "monto": 2926.9003571942208,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075392": {
+     "lado": "NO",
+     "acciones": 3209.3486862308214,
+     "entrada": 0.9095,
+     "monto": 2918.902630126932,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Tom Moustier: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -129687,6 +130387,19 @@
      "motivo": "resolucion",
      "t_abre": 1798327743,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 2477.019864519793,
+     "pnl": 275.9025038025561,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -130937,10 +131650,14 @@
     [
      1798389270,
      22040.17
+    ],
+    [
+     1798392579,
+     22315.85
     ]
    ],
    "muerto": null,
-   "n_entradas": 401,
+   "n_entradas": 403,
    "operados": [
     "7493018",
     "7597213",
@@ -131342,11 +132059,13 @@
     "8054080",
     "8054088",
     "8056894",
-    "8065243"
+    "8065243",
+    "8075360",
+    "8075392"
    ]
   },
   "azar16": {
-   "efectivo": 17166.241486221013,
+   "efectivo": 13866.876801960781,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -131355,19 +132074,41 @@
      "monto": 2483.4187597834516,
      "t_abre": 1798389270,
      "event_id": "1616309",
-     "ultimo": 0.86,
+     "ultimo": 0.87,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8035994": {
+    "8075360": {
      "lado": "NO",
-     "acciones": 2501.8730091063294,
-     "entrada": 0.9912144875000001,
-     "monto": 2479.892772511413,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 2277.8835801193536,
+     "entrada": 0.9095,
+     "monto": 2071.735116118552,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075372": {
+     "lado": "NO",
+     "acciones": 2275.6555003711665,
+     "entrada": 0.9095,
+     "monto": 2069.708677587576,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075388": {
+     "lado": "NO",
+     "acciones": 1797.4438367997468,
+     "entrada": 0.9095,
+     "monto": 1634.7751695693696,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Lovro Zvonarek: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -136584,6 +137325,19 @@
      "motivo": "resolucion",
      "t_abre": 1798336443,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 2479.892772511413,
+     "pnl": -3.0384934961471117,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -137834,10 +138588,14 @@
     [
      1798389270,
      22083.84
+    ],
+    [
+     1798392579,
+     22063.27
     ]
    ],
    "muerto": null,
-   "n_entradas": 403,
+   "n_entradas": 406,
    "operados": [
     "7611715",
     "7625926",
@@ -138241,32 +138999,46 @@
     "8053972",
     "8054072",
     "8054088",
-    "8065243"
+    "8065243",
+    "8075360",
+    "8075372",
+    "8075388"
    ]
   },
   "azar17": {
-   "efectivo": 24252.923210469562,
+   "efectivo": 23390.886456546876,
    "posiciones": {
-    "8035993": {
+    "8075355": {
      "lado": "NO",
-     "acciones": 4061.8992369803127,
-     "entrada": 0.8637871875,
-     "monto": 3508.6165178196206,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "acciones": 3905.433574456137,
+     "entrada": 0.9095,
+     "monto": 3551.991835967857,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "8035994": {
+    "8075391": {
      "lado": "NO",
-     "acciones": 3534.5240421586177,
-     "entrada": 0.9912144875000001,
-     "monto": 3503.4714370046827,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 3900.8556621102975,
+     "entrada": 0.9095,
+     "monto": 3547.8282246893154,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Jordán: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075392": {
+     "lado": "NO",
+     "acciones": 1276.3262919226456,
+     "entrada": 0.9095,
+     "monto": 1160.8187625036462,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Tom Moustier: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -143860,6 +144632,32 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 3508.6165178196206,
+     "pnl": 390.80674968147923,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 3503.4714370046827,
+     "pnl": -4.292635267651349,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -145110,10 +145908,14 @@
     [
      1798389270,
      31198.97
+    ],
+    [
+     1798392579,
+     31565.24
     ]
    ],
    "muerto": null,
-   "n_entradas": 432,
+   "n_entradas": 435,
    "operados": [
     "7597213",
     "7611715",
@@ -145546,21 +146348,46 @@
     "8054007",
     "8054088",
     "8056919",
-    "8065243"
+    "8065243",
+    "8075355",
+    "8075391",
+    "8075392"
    ]
   },
   "azar18": {
-   "efectivo": 21434.599221438184,
+   "efectivo": 14871.248982476252,
    "posiciones": {
-    "8035993": {
+    "8035990": {
      "lado": "NO",
-     "acciones": 3136.761215868548,
-     "entrada": 0.8637871875,
-     "monto": 2709.4941485141735,
-     "t_abre": 1798389270,
+     "acciones": 3630.8456893088623,
+     "entrada": 0.880655,
+     "monto": 3197.522410518296,
+     "t_abre": 1798392579,
      "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "ultimo": 0.87,
+     "pregunta": "Jack Rudoni: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "8075381": {
+     "lado": "NO",
+     "acciones": 3437.6342715285073,
+     "entrada": 0.9286800000000001,
+     "monto": 3192.4621952830944,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.92,
+     "pregunta": "Leandro Antonetti: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075387": {
+     "lado": "NO",
+     "acciones": 3501.5463445787195,
+     "entrada": 0.9095,
+     "monto": 3184.6564003943454,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Lovro Zvonarek: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -150855,6 +151682,19 @@
      "motivo": "resolucion",
      "t_abre": 1798336443,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 2709.4941485141735,
+     "pnl": 301.79661871963253,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -152105,10 +152945,14 @@
     [
      1798389270,
      24108.69
+    ],
+    [
+     1798392579,
+     24344.1
     ]
    ],
    "muerto": null,
-   "n_entradas": 408,
+   "n_entradas": 411,
    "operados": [
     "7552648",
     "7597213",
@@ -152488,6 +153332,7 @@
     "8025631",
     "8029773",
     "8030605",
+    "8035990",
     "8035993",
     "8046390",
     "8046397",
@@ -152517,11 +153362,13 @@
     "8054093",
     "8056894",
     "8062834",
-    "8065243"
+    "8065243",
+    "8075381",
+    "8075387"
    ]
   },
   "azar19": {
-   "efectivo": 21363.960004489392,
+   "efectivo": 17257.790624818295,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -152530,19 +153377,41 @@
      "monto": 3090.6974657789233,
      "t_abre": 1798389270,
      "event_id": "1616309",
-     "ultimo": 0.86,
+     "ultimo": 0.87,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8035994": {
+    "8075360": {
      "lado": "NO",
-     "acciones": 3113.664394489748,
-     "entrada": 0.9912144875000001,
-     "monto": 3086.3092570311533,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 2834.9020803193907,
+     "entrada": 0.9095,
+     "monto": 2578.343442050486,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075372": {
+     "lado": "NO",
+     "acciones": 2832.129160768813,
+     "entrada": 0.9095,
+     "monto": 2575.8214717192354,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075383": {
+     "lado": "NO",
+     "acciones": 2236.9787976319144,
+     "entrada": 0.9095,
+     "monto": 2034.532216446226,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Stefan Leković: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -157941,6 +158810,19 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 3086.3092570311533,
+     "pnl": -3.7815064863029875,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -159191,10 +160073,14 @@
     [
      1798389270,
      27484.07
+    ],
+    [
+     1798392579,
+     27458.48
     ]
    ],
    "muerto": null,
-   "n_entradas": 417,
+   "n_entradas": 420,
    "operados": [
     "7493018",
     "7611715",
@@ -159612,21 +160498,46 @@
     "8054002",
     "8056894",
     "8056896",
-    "8057993"
+    "8057993",
+    "8075360",
+    "8075372",
+    "8075383"
    ]
   },
   "azar20": {
-   "efectivo": 19739.453931578584,
+   "efectivo": 13695.163187423885,
    "posiciones": {
-    "8035993": {
+    "8035990": {
      "lado": "NO",
-     "acciones": 2888.6919169951784,
-     "entrada": 0.8637871875,
-     "monto": 2495.2150665352488,
-     "t_abre": 1798389270,
+     "acciones": 3343.7019501209093,
+     "entrada": 0.880655,
+     "monto": 2944.6478408837293,
+     "t_abre": 1798392579,
      "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "ultimo": 0.87,
+     "pregunta": "Jack Rudoni: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "8075381": {
+     "lado": "NO",
+     "acciones": 3165.770567269777,
+     "entrada": 0.9286800000000001,
+     "monto": 2939.9878104120967,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.92,
+     "pregunta": "Leandro Antonetti: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075383": {
+     "lado": "NO",
+     "acciones": 3224.6281838089544,
+     "entrada": 0.9095,
+     "monto": 2932.799333174244,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Stefan Leković: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -164843,6 +165754,19 @@
      "motivo": "resolucion",
      "t_abre": 1798327743,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 2495.2150665352488,
+     "pnl": 277.92917378012226,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -166093,10 +167017,14 @@
     [
      1798389270,
      22202.06
+    ],
+    [
+     1798392579,
+     22418.86
     ]
    ],
    "muerto": null,
-   "n_entradas": 402,
+   "n_entradas": 405,
    "operados": [
     "7597213",
     "7611715",
@@ -166472,6 +167400,7 @@
     "8025296",
     "8025621",
     "8025631",
+    "8035990",
     "8035993",
     "8046048",
     "8046391",
@@ -166499,12 +167428,48 @@
     "8054006",
     "8056896",
     "8056908",
-    "8065243"
+    "8065243",
+    "8075381",
+    "8075383"
    ]
   },
   "azar21": {
-   "efectivo": 20647.27348350597,
-   "posiciones": {},
+   "efectivo": 15258.602087008789,
+   "posiciones": {
+    "8075360": {
+     "lado": "NO",
+     "acciones": 2547.6356785611074,
+     "entrada": 0.9095,
+     "monto": 2317.074649651327,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075361": {
+     "lado": "NO",
+     "acciones": 2544.6493640832805,
+     "entrada": 0.9095,
+     "monto": 2314.3585966337437,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075372": {
+     "lado": "NO",
+     "acciones": 832.5873009478962,
+     "entrada": 0.9095,
+     "monto": 757.2381502121116,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7785630",
@@ -173046,10 +174011,14 @@
     [
      1798389270,
      20647.27
+    ],
+    [
+     1798392579,
+     20590.99
     ]
    ],
    "muerto": null,
-   "n_entradas": 407,
+   "n_entradas": 410,
    "operados": [
     "7597213",
     "7625926",
@@ -173457,32 +174426,46 @@
     "8054002",
     "8054006",
     "8056894",
-    "8065243"
+    "8065243",
+    "8075360",
+    "8075361",
+    "8075372"
    ]
   },
   "azar22": {
-   "efectivo": 20160.74977285257,
+   "efectivo": 19444.163687949826,
    "posiciones": {
-    "8035993": {
+    "8075360": {
      "lado": "NO",
-     "acciones": 3376.53871282411,
-     "entrada": 0.8637871875,
-     "monto": 2916.6108782352085,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "acciones": 3246.473357698928,
+     "entrada": 0.9095,
+     "monto": 2952.6675188271747,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8035994": {
+    "8075372": {
      "lado": "NO",
-     "acciones": 2938.147049809245,
-     "entrada": 0.9912144875000001,
-     "monto": 2912.333922176308,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 3242.6678722947313,
+     "entrada": 0.9095,
+     "monto": 2949.206429852058,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075373": {
+     "lado": "NO",
+     "acciones": 1060.9729300118897,
+     "entrada": 0.9095,
+     "monto": 964.9548798458136,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -178803,6 +179786,32 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 2916.6108782352085,
+     "pnl": 324.86628607593684,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 2912.333922176308,
+     "pnl": -3.5683428651555005,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -180053,10 +181062,14 @@
     [
      1798389270,
      25934.79
+    ],
+    [
+     1798392579,
+     26239.27
     ]
    ],
    "muerto": null,
-   "n_entradas": 411,
+   "n_entradas": 414,
    "operados": [
     "7552648",
     "7625926",
@@ -180468,21 +181481,46 @@
     "8053818",
     "8054080",
     "8054088",
-    "8065243"
+    "8065243",
+    "8075360",
+    "8075372",
+    "8075373"
    ]
   },
   "azar23": {
-   "efectivo": 23403.32085549635,
+   "efectivo": 19476.267614470093,
    "posiciones": {
-    "8035994": {
+    "8075372": {
      "lado": "NO",
-     "acciones": 2984.576365796656,
-     "entrada": 0.9912144875000001,
-     "monto": 2958.355332827745,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 2713.8691448405243,
+     "entrada": 0.9095,
+     "monto": 2468.2639872324567,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075389": {
+     "lado": "NO",
+     "acciones": 2711.214611951476,
+     "entrada": 0.9095,
+     "monto": 2465.849689569867,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Jordán: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075391": {
+     "lado": "NO",
+     "acciones": 2141.4735199149222,
+     "entrada": 0.9095,
+     "monto": 1947.6701663626218,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Jordán: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -185998,6 +187036,19 @@
      "motivo": "resolucion",
      "t_abre": 1798332762,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 2958.355332827745,
+     "pnl": -3.6247306890554682,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -187248,10 +188299,14 @@
     [
      1798389270,
      26344.62
+    ],
+    [
+     1798392579,
+     26286.17
     ]
    ],
    "muerto": null,
-   "n_entradas": 425,
+   "n_entradas": 428,
    "operados": [
     "7597213",
     "7625927",
@@ -187677,32 +188732,46 @@
     "8054006",
     "8054088",
     "8057993",
-    "8065243"
+    "8065243",
+    "8075372",
+    "8075389",
+    "8075391"
    ]
   },
   "azar24": {
-   "efectivo": 18938.756344685982,
+   "efectivo": 18265.6043332345,
    "posiciones": {
-    "8035993": {
+    "8075352": {
      "lado": "NO",
-     "acciones": 3171.878263013997,
-     "entrada": 0.8637871875,
-     "monto": 2739.827803901246,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "acciones": 3049.696494113824,
+     "entrada": 0.9095,
+     "monto": 2773.698961396523,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "8035994": {
+    "8075355": {
      "lado": "NO",
-     "acciones": 2760.058614294381,
-     "entrada": 0.9912144875000001,
-     "monto": 2735.8100848377653,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 3046.1216686903977,
+     "entrada": 0.9095,
+     "monto": 2770.4476576739166,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075373": {
+     "lado": "NO",
+     "acciones": 996.6647092093567,
+     "entrada": 0.9095,
+     "monto": 906.4665530259099,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -193140,6 +194209,32 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 2739.827803901246,
+     "pnl": 305.1753285921909,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 2735.8100848377653,
+     "pnl": -3.352056686328069,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -194390,10 +195485,14 @@
     [
      1798389270,
      24362.82
+    ],
+    [
+     1798392579,
+     24648.84
     ]
    ],
    "muerto": null,
-   "n_entradas": 420,
+   "n_entradas": 423,
    "operados": [
     "7625926",
     "7626911",
@@ -194814,11 +195913,14 @@
     "8053808",
     "8053995",
     "8057993",
-    "8065243"
+    "8065243",
+    "8075352",
+    "8075355",
+    "8075373"
    ]
   },
   "azar25": {
-   "efectivo": 19093.464247529475,
+   "efectivo": 15423.685881132267,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -194827,19 +195929,41 @@
      "monto": 2762.2276745687177,
      "t_abre": 1798389270,
      "event_id": "1616309",
-     "ultimo": 0.86,
+     "ultimo": 0.87,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8035994": {
+    "8075358": {
      "lado": "NO",
-     "acciones": 2782.753748953969,
-     "entrada": 0.9912144875000001,
-     "monto": 2758.305831108112,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 2533.6174334931734,
+     "entrada": 0.9095,
+     "monto": 2304.3250557620413,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075360": {
+     "lado": "NO",
+     "acciones": 2531.13921127739,
+     "entrada": 0.9095,
+     "monto": 2302.071112656786,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075368": {
+     "lado": "SI",
+     "acciones": 1999.2395925704338,
+     "entrada": 0.9095,
+     "monto": 1818.3084094428095,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Fernando: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -200303,6 +201427,19 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 2758.305831108112,
+     "pnl": -3.3796196436828723,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -201553,10 +202690,14 @@
     [
      1798389270,
      24563.15
+    ],
+    [
+     1798392579,
+     24540.28
     ]
    ],
    "muerto": null,
-   "n_entradas": 422,
+   "n_entradas": 425,
    "operados": [
     "7597213",
     "7626912",
@@ -201979,12 +203120,60 @@
     "8054007",
     "8056896",
     "8056919",
-    "8062834"
+    "8062834",
+    "8075358",
+    "8075360",
+    "8075368"
    ]
   },
   "azar26": {
-   "efectivo": 22586.709597409965,
-   "posiciones": {},
+   "efectivo": 14165.152562162519,
+   "posiciones": {
+    "8035990": {
+     "lado": "NO",
+     "acciones": 2878.2232588314755,
+     "entrada": 0.880655,
+     "monto": 2534.721704006233,
+     "t_abre": 1798392579,
+     "event_id": "1616309",
+     "ultimo": 0.87,
+     "pregunta": "Jack Rudoni: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "8075361": {
+     "lado": "NO",
+     "acciones": 2783.1557391740566,
+     "entrada": 0.9095,
+     "monto": 2531.2801447788042,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075376": {
+     "lado": "NO",
+     "acciones": 2779.893350305867,
+     "entrada": 0.9095,
+     "monto": 2528.313002103186,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Brenner: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075383": {
+     "lado": "NO",
+     "acciones": 909.5571020992015,
+     "entrada": 0.9095,
+     "monto": 827.2421843592238,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Stefan Leković: 1+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7785630",
@@ -208682,10 +209871,14 @@
     [
      1798389270,
      22586.71
+    ],
+    [
+     1798392579,
+     22494.55
     ]
    ],
    "muerto": null,
-   "n_entradas": 419,
+   "n_entradas": 423,
    "operados": [
     "7625926",
     "7682311",
@@ -209080,6 +210273,7 @@
     "8029773",
     "8032245",
     "8035370",
+    "8035990",
     "8046048",
     "8046297",
     "8046313",
@@ -209105,12 +210299,49 @@
     "8054000",
     "8054080",
     "8056910",
-    "8065243"
+    "8065243",
+    "8075361",
+    "8075376",
+    "8075383"
    ]
   },
   "azar27": {
-   "efectivo": 25354.80215447861,
-   "posiciones": {},
+   "efectivo": 18737.526646270246,
+   "posiciones": {
+    "8075358": {
+     "lado": "NO",
+     "acciones": 3128.490482930308,
+     "entrada": 0.9095,
+     "monto": 2845.362094225115,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075360": {
+     "lado": "NO",
+     "acciones": 3124.823295937467,
+     "entrada": 0.9095,
+     "monto": 2842.026787655126,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075368": {
+     "lado": "SI",
+     "acciones": 1022.4152021199808,
+     "entrada": 0.9095,
+     "monto": 929.8866263281225,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Fernando: 1+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7785630",
@@ -215691,10 +216922,14 @@
     [
      1798389270,
      25354.8
+    ],
+    [
+     1798392579,
+     25285.68
     ]
    ],
    "muerto": null,
-   "n_entradas": 410,
+   "n_entradas": 413,
    "operados": [
     "7552648",
     "7597213",
@@ -216105,11 +217340,14 @@
     "8054072",
     "8054099",
     "8057993",
-    "8065243"
+    "8065243",
+    "8075358",
+    "8075360",
+    "8075368"
    ]
   },
   "azar28": {
-   "efectivo": 21016.329459830726,
+   "efectivo": 14838.807244529125,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -216118,8 +217356,41 @@
      "monto": 2656.6217126982365,
      "t_abre": 1798389270,
      "event_id": "1616309",
-     "ultimo": 0.86,
+     "ultimo": 0.87,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "8075355": {
+     "lado": "NO",
+     "acciones": 2920.5855846093136,
+     "entrada": 0.9095,
+     "monto": 2656.272589202171,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075360": {
+     "lado": "NO",
+     "acciones": 2917.1621017744465,
+     "entrada": 0.9095,
+     "monto": 2653.158931563859,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075368": {
+     "lado": "SI",
+     "acciones": 954.4702523755601,
+     "entrada": 0.9095,
+     "monto": 868.0906945355719,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Fernando: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -222729,10 +224000,14 @@
     [
      1798389270,
      23639.34
+    ],
+    [
+     1798392579,
+     23605.31
     ]
    ],
    "muerto": null,
-   "n_entradas": 413,
+   "n_entradas": 416,
    "operados": [
     "7625926",
     "7626911",
@@ -223146,32 +224421,46 @@
     "8053995",
     "8054006",
     "8054093",
-    "8065243"
+    "8065243",
+    "8075355",
+    "8075360",
+    "8075368"
    ]
   },
   "azar29": {
-   "efectivo": 17501.163850990954,
+   "efectivo": 16879.109084847765,
    "posiciones": {
-    "8035993": {
+    "8075355": {
      "lado": "NO",
-     "acciones": 2931.109106959946,
-     "entrada": 0.8637871875,
-     "monto": 2531.8544917565687,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "acciones": 2818.201843240604,
+     "entrada": 0.9095,
+     "monto": 2563.154576427329,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "8035994": {
+    "8075360": {
      "lado": "NO",
-     "acciones": 2550.549633142024,
-     "entrada": 0.9912144875000001,
-     "monto": 2528.1417474581845,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 2814.898373660267,
+     "entrada": 0.9095,
+     "monto": 2560.150070844013,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075373": {
+     "lado": "NO",
+     "acciones": 921.0104435008203,
+     "entrada": 0.9095,
+     "monto": 837.658998363996,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -228453,6 +229742,32 @@
      "motivo": "resolucion",
      "t_abre": 1798327743,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 2531.8544917565687,
+     "pnl": 282.0102509249796,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 2528.1417474581845,
+     "pnl": -3.0976106475804954,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -229703,10 +231018,14 @@
     [
      1798389270,
      22513.5
+    ],
+    [
+     1798392579,
+     22777.81
     ]
    ],
    "muerto": null,
-   "n_entradas": 408,
+   "n_entradas": 411,
    "operados": [
     "7552648",
     "7611715",
@@ -230115,12 +231434,60 @@
     "8053791",
     "8053812",
     "8054002",
-    "8065243"
+    "8065243",
+    "8075355",
+    "8075360",
+    "8075373"
    ]
   },
   "azar30": {
-   "efectivo": 22773.99170109602,
-   "posiciones": {},
+   "efectivo": 14282.605684735978,
+   "posiciones": {
+    "8035990": {
+     "lado": "NO",
+     "acciones": 2902.0886078088183,
+     "entrada": 0.880655,
+     "monto": 2555.7388429098746,
+     "t_abre": 1798392579,
+     "event_id": "1616309",
+     "ultimo": 0.87,
+     "pregunta": "Jack Rudoni: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "8075352": {
+     "lado": "NO",
+     "acciones": 2806.2328172880907,
+     "entrada": 0.9095,
+     "monto": 2552.2687473235183,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075368": {
+     "lado": "SI",
+     "acciones": 2802.943377686918,
+     "entrada": 0.9095,
+     "monto": 2549.277002006252,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Fernando: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075376": {
+     "lado": "NO",
+     "acciones": 917.0988720400193,
+     "entrada": 0.9095,
+     "monto": 834.1014241203975,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Brenner: 3+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7733542",
@@ -236597,10 +237964,14 @@
     [
      1798389270,
      22773.99
+    ],
+    [
+     1798392579,
+     22681.07
     ]
    ],
    "muerto": null,
-   "n_entradas": 402,
+   "n_entradas": 406,
    "operados": [
     "7493018",
     "7611715",
@@ -236979,6 +238350,7 @@
     "8030293",
     "8030481",
     "8035370",
+    "8035990",
     "8040283",
     "8046048",
     "8046310",
@@ -237003,11 +238375,14 @@
     "8053789",
     "8053795",
     "8054080",
-    "8065243"
+    "8065243",
+    "8075352",
+    "8075368",
+    "8075376"
    ]
   },
   "azar31": {
-   "efectivo": 20577.750436158472,
+   "efectivo": 17706.437882634673,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -237016,30 +238391,41 @@
      "monto": 3124.208365633893,
      "t_abre": 1798389270,
      "event_id": "1616309",
-     "ultimo": 0.86,
+     "ultimo": 0.87,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8035993": {
+    "8075361": {
      "lado": "NO",
-     "acciones": 3611.737500696502,
-     "entrada": 0.8637871875,
-     "monto": 3119.772577714911,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "acciones": 3477.3550400778445,
+     "entrada": 0.9095,
+     "monto": 3162.6544089507993,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "8035994": {
+    "8075368": {
+     "lado": "SI",
+     "acciones": 3473.2789173464375,
+     "entrada": 0.9095,
+     "monto": 3158.947175326585,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Fernando: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075372": {
      "lado": "NO",
-     "acciones": 1026.8699706152129,
-     "entrada": 0.9912144875000001,
-     "monto": 1017.8483916524983,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 1136.4268728137645,
+     "entrada": 0.9095,
+     "monto": 1033.5802408241188,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -242529,6 +243915,32 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 3119.772577714911,
+     "pnl": 347.49542295373067,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 1017.8483916524983,
+     "pnl": -1.2471207434375629,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -243779,10 +245191,14 @@
     [
      1798389270,
      27753.42
+    ],
+    [
+     1798392579,
+     28105.34
     ]
    ],
    "muerto": null,
-   "n_entradas": 425,
+   "n_entradas": 428,
    "operados": [
     "7493018",
     "7552648",
@@ -244208,21 +245624,46 @@
     "8054072",
     "8054088",
     "8056910",
-    "8056919"
+    "8056919",
+    "8075361",
+    "8075368",
+    "8075372"
    ]
   },
   "azar32": {
-   "efectivo": 20461.582344251878,
+   "efectivo": 17028.149808858136,
    "posiciones": {
-    "8035994": {
+    "8075352": {
      "lado": "NO",
-     "acciones": 2609.4226305970587,
-     "entrada": 0.9912144875000001,
-     "monto": 2586.4975154581657,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 2372.7426257815623,
+     "entrada": 0.9095,
+     "monto": 2158.009418148331,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075383": {
+     "lado": "NO",
+     "acciones": 2370.421760993605,
+     "entrada": 0.9095,
+     "monto": 2155.898591623684,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Stefan Leković: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075385": {
+     "lado": "NO",
+     "acciones": 1872.295689843664,
+     "entrada": 0.9095,
+     "monto": 1702.8529299128122,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Stefan Leković: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -249569,6 +251010,19 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 2586.4975154581657,
+     "pnl": -3.169111167077517,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -250819,10 +252273,14 @@
     [
      1798389270,
      23033.17
+    ],
+    [
+     1798392579,
+     22982.06
     ]
    ],
    "muerto": null,
-   "n_entradas": 412,
+   "n_entradas": 415,
    "operados": [
     "7611715",
     "7682315",
@@ -251235,11 +252693,14 @@
     "8054002",
     "8056894",
     "8057993",
-    "8065243"
+    "8065243",
+    "8075352",
+    "8075383",
+    "8075385"
    ]
   },
   "azar33": {
-   "efectivo": 17242.74983986321,
+   "efectivo": 14132.481351345818,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -251248,19 +252709,30 @@
      "monto": 2494.487127944745,
      "t_abre": 1798389270,
      "event_id": "1616309",
-     "ultimo": 0.86,
+     "ultimo": 0.87,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8035993": {
+    "8075358": {
      "lado": "NO",
-     "acciones": 2883.7489855369367,
-     "entrada": 0.8637871875,
-     "monto": 2490.945425672929,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "acciones": 3236.2343068346313,
+     "entrada": 0.9095,
+     "monto": 2943.355102066097,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075373": {
+     "lado": "NO",
+     "acciones": 3227.3913277259503,
+     "entrada": 0.9095,
+     "monto": 2935.312412566752,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -256750,6 +258222,19 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 2490.945425672929,
+     "pnl": 277.45360044252993,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -258000,10 +259485,14 @@
     [
      1798389270,
      22164.07
+    ],
+    [
+     1798392579,
+     22441.31
     ]
    ],
    "muerto": null,
-   "n_entradas": 424,
+   "n_entradas": 426,
    "operados": [
     "7626912",
     "7626917",
@@ -258428,32 +259917,56 @@
     "8053812",
     "8054002",
     "8056896",
-    "8065243"
+    "8065243",
+    "8075358",
+    "8075373"
    ]
   },
   "azar34": {
-   "efectivo": 17973.522613252357,
+   "efectivo": 14710.656084460003,
    "posiciones": {
-    "8035993": {
+    "8035990": {
      "lado": "NO",
-     "acciones": 3010.2201353238306,
-     "entrada": 0.8637871875,
-     "monto": 2600.189584447241,
-     "t_abre": 1798389270,
+     "acciones": 2989.0643471120957,
+     "entrada": 0.880655,
+     "monto": 2632.3344626060025,
+     "t_abre": 1798392579,
      "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "ultimo": 0.87,
+     "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8035994": {
+    "8075358": {
      "lado": "NO",
-     "acciones": 2619.389310208931,
-     "entrada": 0.9912144875000001,
-     "monto": 2596.376632681724,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 2890.3357538021605,
+     "entrada": 0.9095,
+     "monto": 2628.760368083065,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075360": {
+     "lado": "NO",
+     "acciones": 2886.94772953323,
+     "entrada": 0.9095,
+     "monto": 2625.6789600104726,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075361": {
+     "lado": "NO",
+     "acciones": 944.584370654793,
+     "entrada": 0.9095,
+     "monto": 859.0994851105343,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -263943,6 +265456,32 @@
      "motivo": "resolucion",
      "t_abre": 1798354233,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 2600.189584447241,
+     "pnl": 289.6217454636362,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 2596.376632681724,
+     "pnl": -3.1812155748825717,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -265193,10 +266732,14 @@
     [
      1798389270,
      23121.14
+    ],
+    [
+     1798392579,
+     23360.82
     ]
    ],
    "muerto": null,
-   "n_entradas": 424,
+   "n_entradas": 428,
    "operados": [
     "7625927",
     "7626913",
@@ -265593,6 +267136,7 @@
     "8029095",
     "8029773",
     "8032245",
+    "8035990",
     "8035993",
     "8035994",
     "8046293",
@@ -265621,12 +267165,60 @@
     "8053995",
     "8054080",
     "8056919",
-    "8065243"
+    "8065243",
+    "8075358",
+    "8075360",
+    "8075361"
    ]
   },
   "azar35": {
-   "efectivo": 22421.52688787337,
-   "posiciones": {},
+   "efectivo": 14061.55897447653,
+   "posiciones": {
+    "8035990": {
+     "lado": "NO",
+     "acciones": 2857.174034530139,
+     "entrada": 0.880655,
+     "monto": 2516.1845993791394,
+     "t_abre": 1798392579,
+     "event_id": "1616309",
+     "ultimo": 0.87,
+     "pregunta": "Jack Rudoni: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "8075352": {
+     "lado": "NO",
+     "acciones": 2762.8017693283637,
+     "entrada": 0.9095,
+     "monto": 2512.768209204147,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075383": {
+     "lado": "NO",
+     "acciones": 2759.5632391913664,
+     "entrada": 0.9095,
+     "monto": 2509.8227660445477,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Stefan Leković: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075388": {
+     "lado": "NO",
+     "acciones": 902.905265276532,
+     "entrada": 0.9095,
+     "monto": 821.1923387690058,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Lovro Zvonarek: 3+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7733542",
@@ -272220,10 +273812,14 @@
     [
      1798389270,
      22421.53
+    ],
+    [
+     1798392579,
+     22330.04
     ]
    ],
    "muerto": null,
-   "n_entradas": 411,
+   "n_entradas": 415,
    "operados": [
     "7625927",
     "7626911",
@@ -272609,6 +274205,7 @@
     "8025627",
     "8029760",
     "8030293",
+    "8035990",
     "8046299",
     "8046313",
     "8046658",
@@ -272635,12 +274232,60 @@
     "8054006",
     "8054072",
     "8056896",
-    "8065243"
+    "8065243",
+    "8075352",
+    "8075383",
+    "8075388"
    ]
   },
   "azar36": {
-   "efectivo": 28211.716254938485,
-   "posiciones": {},
+   "efectivo": 17692.849995178974,
+   "posiciones": {
+    "8035990": {
+     "lado": "NO",
+     "acciones": 3595.0175720074417,
+     "entrada": 0.880655,
+     "monto": 3165.9701998762134,
+     "t_abre": 1798392579,
+     "event_id": "1616309",
+     "ultimo": 0.87,
+     "pregunta": "Jack Rudoni: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "8075352": {
+     "lado": "NO",
+     "acciones": 3476.2743846445755,
+     "entrada": 0.9095,
+     "monto": 3161.6715528342415,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075358": {
+     "lado": "NO",
+     "acciones": 3472.1995286472597,
+     "entrada": 0.9095,
+     "monto": 3157.9654713046825,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075361": {
+     "lado": "NO",
+     "acciones": 1136.0737061510397,
+     "entrada": 0.9095,
+     "monto": 1033.2590357443705,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 3+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7785630",
@@ -279416,10 +281061,14 @@
     [
      1798389270,
      28211.72
+    ],
+    [
+     1798392579,
+     28096.61
     ]
    ],
    "muerto": null,
-   "n_entradas": 425,
+   "n_entradas": 429,
    "operados": [
     "7493018",
     "7552648",
@@ -279816,6 +281465,7 @@
     "8025634",
     "8030293",
     "8030308",
+    "8035990",
     "8040283",
     "8046048",
     "8046293",
@@ -279845,12 +281495,49 @@
     "8054088",
     "8056894",
     "8057993",
-    "8065243"
+    "8065243",
+    "8075352",
+    "8075358",
+    "8075361"
    ]
   },
   "azar37": {
-   "efectivo": 29086.308131487618,
-   "posiciones": {},
+   "efectivo": 21495.15781408327,
+   "posiciones": {
+    "8075355": {
+     "lado": "NO",
+     "acciones": 3588.9153312467906,
+     "entrada": 0.9095,
+     "monto": 3264.118493768956,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075358": {
+     "lado": "NO",
+     "acciones": 3584.708438595857,
+     "entrada": 0.9095,
+     "monto": 3260.292324902932,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075368": {
+     "lado": "SI",
+     "acciones": 1172.8856500631773,
+     "entrada": 0.9095,
+     "monto": 1066.7394987324597,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Fernando: 1+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7785630",
@@ -286561,10 +288248,14 @@
     [
      1798389270,
      29086.31
+    ],
+    [
+     1798392579,
+     29007.02
     ]
    ],
    "muerto": null,
-   "n_entradas": 420,
+   "n_entradas": 423,
    "operados": [
     "7493018",
     "7625926",
@@ -286985,12 +288676,60 @@
     "8053972",
     "8053995",
     "8054002",
-    "8056896"
+    "8056896",
+    "8075355",
+    "8075358",
+    "8075368"
    ]
   },
   "azar38": {
-   "efectivo": 22335.577329442553,
-   "posiciones": {},
+   "efectivo": 14007.6560984258,
+   "posiciones": {
+    "8035990": {
+     "lado": "NO",
+     "acciones": 2846.22148665702,
+     "entrada": 0.880655,
+     "monto": 2506.5391833319377,
+     "t_abre": 1798392579,
+     "event_id": "1616309",
+     "ultimo": 0.87,
+     "pregunta": "Jack Rudoni: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "8075352": {
+     "lado": "NO",
+     "acciones": 2752.2109833710488,
+     "entrada": 0.9095,
+     "monto": 2503.135889375969,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075355": {
+     "lado": "NO",
+     "acciones": 2748.9848676533124,
+     "entrada": 0.9095,
+     "monto": 2500.2017371306874,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075361": {
+     "lado": "NO",
+     "acciones": 899.4441134449264,
+     "entrada": 0.9095,
+     "monto": 818.0444211781605,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 3+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7733544",
@@ -293649,10 +295388,14 @@
     [
      1798389270,
      22335.58
+    ],
+    [
+     1798392579,
+     22244.44
     ]
    ],
    "muerto": null,
-   "n_entradas": 416,
+   "n_entradas": 420,
    "operados": [
     "7625926",
     "7625927",
@@ -294045,6 +295788,7 @@
     "8030755",
     "8032294",
     "8035370",
+    "8035990",
     "8046319",
     "8046401",
     "8046658",
@@ -294069,11 +295813,14 @@
     "8053791",
     "8054002",
     "8054072",
-    "8065243"
+    "8065243",
+    "8075352",
+    "8075355",
+    "8075361"
    ]
   },
   "azar39": {
-   "efectivo": 15677.021091612112,
+   "efectivo": 12663.88570110827,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -294082,19 +295829,41 @@
      "monto": 2267.975101461829,
      "t_abre": 1798389270,
      "event_id": "1616309",
-     "ultimo": 0.86,
+     "ultimo": 0.87,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8035994": {
+    "8075352": {
      "lado": "NO",
-     "acciones": 2284.828392037803,
-     "entrada": 0.9912144875000001,
-     "monto": 2264.7550036392004,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 2080.27068467096,
+     "entrada": 0.9095,
+     "monto": 1892.0061877082378,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075360": {
+     "lado": "NO",
+     "acciones": 2078.235897193796,
+     "entrada": 0.9095,
+     "monto": 1890.1555484977573,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075372": {
+     "lado": "NO",
+     "acciones": 1641.5104589502714,
+     "entrada": 0.9095,
+     "monto": 1492.9537624152717,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -299519,6 +301288,19 @@
      "motivo": "resolucion",
      "t_abre": 1798324295,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 2264.7550036392004,
+     "pnl": -2.7748955217753064,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -300769,10 +302551,14 @@
     [
      1798389270,
      20168.0
+    ],
+    [
+     1798392579,
+     20149.22
     ]
    ],
    "muerto": null,
-   "n_entradas": 419,
+   "n_entradas": 422,
    "operados": [
     "7682323",
     "7682325",
@@ -301192,21 +302978,46 @@
     "8054093",
     "8056908",
     "8056910",
-    "8065243"
+    "8065243",
+    "8075352",
+    "8075360",
+    "8075372"
    ]
   },
   "azar40": {
-   "efectivo": 21030.980811447887,
+   "efectivo": 17502.003797138357,
    "posiciones": {
-    "8035994": {
+    "8075352": {
      "lado": "NO",
-     "acciones": 2682.0368214807827,
-     "entrada": 0.9912144875000001,
-     "monto": 2658.473753460203,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 2438.7705600556774,
+     "entrada": 0.9095,
+     "monto": 2218.0618243706385,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075355": {
+     "lado": "NO",
+     "acciones": 2436.3851109735733,
+     "entrada": 0.9095,
+     "monto": 2215.892258430465,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075360": {
+     "lado": "NO",
+     "acciones": 1924.3973444468406,
+     "entrada": 0.9095,
+     "monto": 1750.2393847744015,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -306683,6 +308494,19 @@
      "motivo": "resolucion",
      "t_abre": 1798360905,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 2658.473753460203,
+     "pnl": -3.2573001942282644,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -307933,10 +309757,14 @@
     [
      1798389270,
      23674.13
+    ],
+    [
+     1798392579,
+     23621.6
     ]
    ],
    "muerto": null,
-   "n_entradas": 422,
+   "n_entradas": 425,
    "operados": [
     "7493018",
     "7552648",
@@ -308359,12 +310187,49 @@
     "8056908",
     "8056910",
     "8057993",
-    "8065243"
+    "8065243",
+    "8075352",
+    "8075355",
+    "8075360"
    ]
   },
   "azar41": {
-   "efectivo": 36772.67338082732,
-   "posiciones": {},
+   "efectivo": 27175.481123055666,
+   "posiciones": {
+    "8075355": {
+     "lado": "NO",
+     "acciones": 4537.324251354966,
+     "entrada": 0.9095,
+     "monto": 4126.6964066073415,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075358": {
+     "lado": "NO",
+     "acciones": 4532.005642726409,
+     "entrada": 0.9095,
+     "monto": 4121.859132059669,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075361": {
+     "lado": "NO",
+     "acciones": 1482.8331161128604,
+     "entrada": 0.9095,
+     "monto": 1348.6367191046465,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 3+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7733542",
@@ -315205,10 +317070,14 @@
     [
      1798389270,
      36772.67
+    ],
+    [
+     1798392579,
+     36672.43
     ]
    ],
    "muerto": null,
-   "n_entradas": 430,
+   "n_entradas": 433,
    "operados": [
     "7493018",
     "7597213",
@@ -315639,11 +317508,14 @@
     "8056894",
     "8056896",
     "8062834",
-    "8065243"
+    "8065243",
+    "8075355",
+    "8075358",
+    "8075361"
    ]
   },
   "azar42": {
-   "efectivo": 24154.576880884324,
+   "efectivo": 17054.600856618323,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -315652,8 +317524,41 @@
      "monto": 3053.3197305193457,
      "t_abre": 1798389270,
      "event_id": "1616309",
-     "ultimo": 0.86,
+     "ultimo": 0.87,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "8075352": {
+     "lado": "NO",
+     "acciones": 3356.6998069517495,
+     "entrada": 0.9095,
+     "monto": 3052.918474422616,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075355": {
+     "lado": "NO",
+     "acciones": 3352.7651151449213,
+     "entrada": 0.9095,
+     "monto": 3049.339872224306,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075368": {
+     "lado": "SI",
+     "acciones": 1096.9957972722134,
+     "entrada": 0.9095,
+     "monto": 997.7176776190781,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Fernando: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -322419,10 +324324,14 @@
     [
      1798389270,
      27169.27
+    ],
+    [
+     1798392579,
+     27130.16
     ]
    ],
    "muerto": null,
-   "n_entradas": 425,
+   "n_entradas": 428,
    "operados": [
     "7552648",
     "7625926",
@@ -322848,11 +324757,14 @@
     "8054080",
     "8054099",
     "8057993",
-    "8065243"
+    "8065243",
+    "8075352",
+    "8075355",
+    "8075368"
    ]
   },
   "azar43": {
-   "efectivo": 25582.080237992017,
+   "efectivo": 18062.505076883146,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -322861,8 +324773,41 @@
      "monto": 3233.7668642916988,
      "t_abre": 1798389270,
      "event_id": "1616309",
-     "ultimo": 0.86,
+     "ultimo": 0.87,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "8075355": {
+     "lado": "NO",
+     "acciones": 3555.076299608032,
+     "entrada": 0.9095,
+     "monto": 3233.341894493505,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075360": {
+     "lado": "NO",
+     "acciones": 3550.909072750347,
+     "entrada": 0.9095,
+     "monto": 3229.5518016664405,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075372": {
+     "lado": "NO",
+     "acciones": 1161.826789388596,
+     "entrada": 0.9095,
+     "monto": 1056.681464948928,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -329537,10 +331482,14 @@
     [
      1798389270,
      28774.93
+    ],
+    [
+     1798392579,
+     28733.52
     ]
    ],
    "muerto": null,
-   "n_entradas": 418,
+   "n_entradas": 421,
    "operados": [
     "7552648",
     "7625926",
@@ -329959,11 +331908,14 @@
     "8054080",
     "8057993",
     "8062834",
-    "8065243"
+    "8065243",
+    "8075355",
+    "8075360",
+    "8075372"
    ]
   },
   "azar44": {
-   "efectivo": 18942.097711330447,
+   "efectivo": 16299.015654457613,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -329972,30 +331924,41 @@
      "monto": 2875.876073820291,
      "t_abre": 1798389270,
      "event_id": "1616309",
-     "ultimo": 0.86,
+     "ultimo": 0.87,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8035993": {
-     "lado": "NO",
-     "acciones": 3324.653239338309,
-     "entrada": 0.8637871875,
-     "monto": 2871.7928710208025,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+    "8075368": {
+     "lado": "SI",
+     "acciones": 3200.9523660273567,
+     "entrada": 0.9095,
+     "monto": 2911.266176901881,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Fernando: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "8035994": {
+    "8075372": {
      "lado": "NO",
-     "acciones": 945.2477023944114,
-     "entrada": 0.9912144875000001,
-     "monto": 936.9432168894291,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 3197.2002398996137,
+     "entrada": 0.9095,
+     "monto": 2907.8536181886984,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075373": {
+     "lado": "NO",
+     "acciones": 1046.0963132682773,
+     "entrada": 0.9095,
+     "monto": 951.4245969174981,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -335511,6 +337474,32 @@
      "motivo": "resolucion",
      "t_abre": 1798324295,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 2871.7928710208025,
+     "pnl": 319.8742387439743,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 936.9432168894291,
+     "pnl": -1.1479915189618168,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -336761,10 +338750,14 @@
     [
      1798389270,
      25547.4
+    ],
+    [
+     1798392579,
+     25871.35
     ]
    ],
    "muerto": null,
-   "n_entradas": 427,
+   "n_entradas": 430,
    "operados": [
     "7552648",
     "7611715",
@@ -337192,21 +339185,35 @@
     "8054072",
     "8054080",
     "8056894",
-    "8057993"
+    "8057993",
+    "8075368",
+    "8075372",
+    "8075373"
    ]
   },
   "azar45": {
-   "efectivo": 25914.22474929936,
+   "efectivo": 21833.86176239819,
    "posiciones": {
-    "8035993": {
+    "8075352": {
      "lado": "NO",
-     "acciones": 3792.3142062578313,
-     "entrada": 0.8637871875,
-     "monto": 3275.752422339747,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "acciones": 4250.438600835338,
+     "entrada": 0.9095,
+     "monto": 3865.7739074597393,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075355": {
+     "lado": "NO",
+     "acciones": 4238.824318250625,
+     "entrada": 0.9095,
+     "monto": 3855.210717448943,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -342566,6 +344573,19 @@
      "motivo": "resolucion",
      "t_abre": 1798327743,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 3275.752422339747,
+     "pnl": 364.86921566777073,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -343816,10 +345836,14 @@
     [
      1798389270,
      29147.17
+    ],
+    [
+     1798392579,
+     29474.2
     ]
    ],
    "muerto": null,
-   "n_entradas": 413,
+   "n_entradas": 415,
    "operados": [
     "7493018",
     "7625926",
@@ -344233,12 +346257,48 @@
     "8054072",
     "8054080",
     "8062834",
-    "8065243"
+    "8065243",
+    "8075352",
+    "8075355"
    ]
   },
   "azar46": {
-   "efectivo": 25009.076377944126,
-   "posiciones": {},
+   "efectivo": 18482.03082695173,
+   "posiciones": {
+    "8075361": {
+     "lado": "NO",
+     "acciones": 3085.83190507977,
+     "entrada": 0.9095,
+     "monto": 2806.5641176700506,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075368": {
+     "lado": "SI",
+     "acciones": 3082.2147220689385,
+     "entrada": 0.9095,
+     "monto": 2803.2742897216995,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Fernando: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075372": {
+     "lado": "NO",
+     "acciones": 1008.4740446406197,
+     "entrada": 0.9095,
+     "monto": 917.2071436006436,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7776626",
@@ -350728,10 +352788,14 @@
     [
      1798389270,
      25009.08
+    ],
+    [
+     1798392579,
+     24940.9
     ]
    ],
    "muerto": null,
-   "n_entradas": 403,
+   "n_entradas": 406,
    "operados": [
     "7625927",
     "7626911",
@@ -351135,12 +353199,49 @@
     "8054088",
     "8054099",
     "8056919",
-    "8065243"
+    "8065243",
+    "8075361",
+    "8075368",
+    "8075372"
    ]
   },
   "azar47": {
-   "efectivo": 22446.9741555753,
-   "posiciones": {},
+   "efectivo": 16588.60415497022,
+   "posiciones": {
+    "8075358": {
+     "lado": "NO",
+     "acciones": 2769.6980078346032,
+     "entrada": 0.9095,
+     "monto": 2519.0403381255715,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075372": {
+     "lado": "NO",
+     "acciones": 2766.45139399197,
+     "entrada": 0.9095,
+     "monto": 2516.0875428356962,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075383": {
+     "lado": "NO",
+     "acciones": 905.1590100536678,
+     "entrada": 0.9095,
+     "monto": 823.2421196438108,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Stefan Leković: 1+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7785630",
@@ -357721,10 +359822,14 @@
     [
      1798389270,
      22446.97
+    ],
+    [
+     1798392579,
+     22385.78
     ]
    ],
    "muerto": null,
-   "n_entradas": 410,
+   "n_entradas": 413,
    "operados": [
     "7625927",
     "7626913",
@@ -358135,11 +360240,14 @@
     "8053791",
     "8053793",
     "8054002",
-    "8065243"
+    "8065243",
+    "8075358",
+    "8075372",
+    "8075383"
    ]
   },
   "azar48": {
-   "efectivo": 19025.34932673387,
+   "efectivo": 16370.650771296216,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -358148,30 +360256,41 @@
      "monto": 2888.515715558723,
      "t_abre": 1798389270,
      "event_id": "1616309",
-     "ultimo": 0.86,
+     "ultimo": 0.87,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8035993": {
+    "8075355": {
      "lado": "NO",
-     "acciones": 3339.2652826847843,
-     "entrada": 0.8637871875,
-     "monto": 2884.4145668466826,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.8525,
-     "pregunta": "Jack Rudoni: 2+ goals",
+     "acciones": 3215.020736878479,
+     "entrada": 0.9095,
+     "monto": 2924.0613601909768,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "8035994": {
+    "8075372": {
      "lado": "NO",
-     "acciones": 949.4021207370885,
-     "entrada": 0.9912144875000001,
-     "monto": 941.0611365378263,
-     "t_abre": 1798389270,
-     "event_id": "1616309",
-     "ultimo": 0.9855,
-     "pregunta": "Jack Rudoni: 3+ goals",
+     "acciones": 3211.252119939312,
+     "entrada": 0.9095,
+     "monto": 2920.633803084804,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "João Vasconcelos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075384": {
+     "lado": "NO",
+     "acciones": 1050.6939670906963,
+     "entrada": 0.9095,
+     "monto": 955.6061630689883,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Stefan Leković: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -363739,6 +365858,32 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8035993",
+     "pregunta": "Jack Rudoni: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.8637871875,
+     "salida": 0.96,
+     "monto": 2884.4145668466826,
+     "pnl": 321.2801045307101,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8035994",
+     "pregunta": "Jack Rudoni: 3+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9912144875000001,
+     "salida": 0.99,
+     "monto": 941.0611365378263,
+     "pnl": -1.153037008108754,
+     "motivo": "resolucion",
+     "t_abre": 1798389270,
+     "t_cierra": 1798392579
     }
    ],
    "curva": [
@@ -364989,10 +367134,14 @@
     [
      1798389270,
      25659.68
+    ],
+    [
+     1798392579,
+     25985.05
     ]
    ],
    "muerto": null,
-   "n_entradas": 431,
+   "n_entradas": 434,
    "operados": [
     "7611715",
     "7625927",
@@ -365424,12 +367573,60 @@
     "8054006",
     "8056896",
     "8057993",
-    "8062834"
+    "8062834",
+    "8075355",
+    "8075372",
+    "8075384"
    ]
   },
   "azar49": {
-   "efectivo": 24972.454174460643,
-   "posiciones": {},
+   "efectivo": 15661.361461583174,
+   "posiciones": {
+    "8035990": {
+     "lado": "NO",
+     "acciones": 3182.2385693256488,
+     "entrada": 0.880655,
+     "monto": 2802.454307269479,
+     "t_abre": 1798392579,
+     "event_id": "1616309",
+     "ultimo": 0.87,
+     "pregunta": "Jack Rudoni: Anytime Goalscorer",
+     "categoria": "deportes"
+    },
+    "8075360": {
+     "lado": "NO",
+     "acciones": 3077.12944451551,
+     "entrada": 0.9095,
+     "monto": 2798.6492297868563,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075361": {
+     "lado": "NO",
+     "acciones": 3073.52246244675,
+     "entrada": 0.9095,
+     "monto": 2795.368679595319,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Guilherme Romão: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8075368": {
+     "lado": "SI",
+     "acciones": 1005.6300123428415,
+     "entrada": 0.9095,
+     "monto": 914.6204962258143,
+     "t_abre": 1798392579,
+     "event_id": "1625917",
+     "ultimo": 0.9,
+     "pregunta": "Fernando: 1+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7733542",
@@ -372075,10 +374272,14 @@
     [
      1798389270,
      24972.45
+    ],
+    [
+     1798392579,
+     24870.56
     ]
    ],
    "muerto": null,
-   "n_entradas": 415,
+   "n_entradas": 419,
    "operados": [
     "7493018",
     "7611715",
@@ -372471,6 +374672,7 @@
     "8029757",
     "8030308",
     "8030608",
+    "8035990",
     "8046293",
     "8046297",
     "8046586",
@@ -372494,7 +374696,10 @@
     "8053791",
     "8053801",
     "8053808",
-    "8054088"
+    "8054088",
+    "8075360",
+    "8075361",
+    "8075368"
    ]
   }
  },
@@ -373612,18 +375817,6 @@
    "pregunta": "UTR: Taketo Takamisawa vs. Taichi Wakamatsu",
    "evento": "1623798"
   },
-  "8059144": {
-   "pregunta": "M15 Monastir: Alex Zuckerman vs Meaizur Rahman Khan",
-   "evento": "1621866"
-  },
-  "8059163": {
-   "pregunta": "M15 Monastir: Siao LI vs Sajal Kesarwani",
-   "evento": "1621885"
-  },
-  "8059157": {
-   "pregunta": "M15 Monastir: Maciej Kazanowski vs Mohamed Malek Cherif",
-   "evento": "1621879"
-  },
   "8059152": {
    "pregunta": "M15 Monastir: Anas Ben youssef vs Eduardo Schofield-Martoglio",
    "evento": "1621874"
@@ -373656,52 +375849,820 @@
    "pregunta": "US Cremonese vs. Ascoli Calcio 1898 FC: 1st Half O/U 2.5",
    "evento": "1609290"
   },
-  "8016991": {
-   "pregunta": "Virtus Entella vs. Benevento Calcio: O/U 0.5",
-   "evento": "1609293"
+  "8075350": {
+   "pregunta": "Edgar Antunes: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075351": {
+   "pregunta": "Edgar Antunes: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075352": {
+   "pregunta": "Edgar Antunes: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075353": {
+   "pregunta": "Pedro Pacheco: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075354": {
+   "pregunta": "Pedro Pacheco: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075355": {
+   "pregunta": "Pedro Pacheco: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075356": {
+   "pregunta": "Pedro Ferreira: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075357": {
+   "pregunta": "Pedro Ferreira: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075358": {
+   "pregunta": "Pedro Ferreira: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075359": {
+   "pregunta": "Guilherme Romão: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075360": {
+   "pregunta": "Guilherme Romão: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075361": {
+   "pregunta": "Guilherme Romão: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075362": {
+   "pregunta": "Djé: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075363": {
+   "pregunta": "Djé: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075364": {
+   "pregunta": "Djé: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075365": {
+   "pregunta": "Sorriso: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075366": {
+   "pregunta": "Sorriso: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075367": {
+   "pregunta": "Sorriso: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075368": {
+   "pregunta": "Fernando: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075369": {
+   "pregunta": "Fernando: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075370": {
+   "pregunta": "Fernando: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075371": {
+   "pregunta": "João Vasconcelos: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075372": {
+   "pregunta": "João Vasconcelos: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075373": {
+   "pregunta": "João Vasconcelos: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075374": {
+   "pregunta": "Brenner: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075375": {
+   "pregunta": "Brenner: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075376": {
+   "pregunta": "Brenner: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075377": {
+   "pregunta": "Emanuel Fernandes: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075378": {
+   "pregunta": "Emanuel Fernandes: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075379": {
+   "pregunta": "Emanuel Fernandes: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075380": {
+   "pregunta": "Leandro Antonetti: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075381": {
+   "pregunta": "Leandro Antonetti: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075382": {
+   "pregunta": "Leandro Antonetti: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075383": {
+   "pregunta": "Stefan Leković: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075384": {
+   "pregunta": "Stefan Leković: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075385": {
+   "pregunta": "Stefan Leković: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075386": {
+   "pregunta": "Lovro Zvonarek: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075387": {
+   "pregunta": "Lovro Zvonarek: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075388": {
+   "pregunta": "Lovro Zvonarek: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075389": {
+   "pregunta": "Jordán: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075390": {
+   "pregunta": "Jordán: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075391": {
+   "pregunta": "Jordán: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075392": {
+   "pregunta": "Tom Moustier: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075393": {
+   "pregunta": "Tom Moustier: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075394": {
+   "pregunta": "Tom Moustier: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075395": {
+   "pregunta": "Luan Patrick: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075396": {
+   "pregunta": "Luan Patrick: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075397": {
+   "pregunta": "Luan Patrick: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075398": {
+   "pregunta": "Kevin Höög-Jansson: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075399": {
+   "pregunta": "Kevin Höög-Jansson: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075400": {
+   "pregunta": "Kevin Höög-Jansson: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075401": {
+   "pregunta": "Ianis Stoica: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075402": {
+   "pregunta": "Ianis Stoica: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075403": {
+   "pregunta": "Ianis Stoica: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075404": {
+   "pregunta": "Bernardo Schappo: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075405": {
+   "pregunta": "Bernardo Schappo: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075406": {
+   "pregunta": "Bernardo Schappo: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075407": {
+   "pregunta": "Rafa Soares: 1+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075408": {
+   "pregunta": "Rafa Soares: 2+ goals + assists",
+   "evento": "1625917"
+  },
+  "8075409": {
+   "pregunta": "Rafa Soares: 3+ goals + assists",
+   "evento": "1625917"
+  },
+  "7938374": {
+   "pregunta": "Spread: CD Santa Clara (-1.5)",
+   "evento": "1591053"
+  },
+  "7938375": {
+   "pregunta": "Spread: CF Estrela da Amadora (-1.5)",
+   "evento": "1591053"
+  },
+  "7938376": {
+   "pregunta": "Spread: CD Santa Clara (-2.5)",
+   "evento": "1591053"
+  },
+  "7938377": {
+   "pregunta": "Spread: CF Estrela da Amadora (-2.5)",
+   "evento": "1591053"
+  },
+  "7938378": {
+   "pregunta": "Spread: CD Santa Clara (-3.5)",
+   "evento": "1591053"
+  },
+  "7938379": {
+   "pregunta": "Spread: CF Estrela da Amadora (-3.5)",
+   "evento": "1591053"
+  },
+  "7938380": {
+   "pregunta": "Spread: CD Santa Clara (-4.5)",
+   "evento": "1591053"
+  },
+  "7938381": {
+   "pregunta": "Spread: CF Estrela da Amadora (-4.5)",
+   "evento": "1591053"
+  },
+  "7938382": {
+   "pregunta": "Spread: CD Santa Clara (-5.5)",
+   "evento": "1591053"
+  },
+  "7938383": {
+   "pregunta": "Spread: CF Estrela da Amadora (-5.5)",
+   "evento": "1591053"
+  },
+  "7938386": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: O/U 2.5",
+   "evento": "1591053"
+  },
+  "7938387": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: O/U 3.5",
+   "evento": "1591053"
+  },
+  "7938388": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: O/U 4.5",
+   "evento": "1591053"
+  },
+  "7938389": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: O/U 5.5",
+   "evento": "1591053"
+  },
+  "7938390": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: O/U 6.5",
+   "evento": "1591053"
+  },
+  "7938391": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: O/U 7.5",
+   "evento": "1591053"
+  },
+  "7938392": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: O/U 8.5",
+   "evento": "1591053"
+  },
+  "7938393": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: Both Teams to Score",
+   "evento": "1591053"
+  },
+  "7938402": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: CD Santa Clara O/U 2.5",
+   "evento": "1591053"
+  },
+  "7938403": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: CD Santa Clara O/U 3.5",
+   "evento": "1591053"
+  },
+  "7938404": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: CD Santa Clara O/U 4.5",
+   "evento": "1591053"
+  },
+  "7938415": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: CD Santa Clara O/U 5.5",
+   "evento": "1591053"
+  },
+  "7938418": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: CF Estrela da Amadora O/U 0.5",
+   "evento": "1591053"
+  },
+  "7938427": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: CF Estrela da Amadora O/U 1.5",
+   "evento": "1591053"
+  },
+  "7938428": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: CF Estrela da Amadora O/U 2.5",
+   "evento": "1591053"
+  },
+  "7938434": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: CF Estrela da Amadora O/U 3.5",
+   "evento": "1591053"
+  },
+  "7938440": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: CF Estrela da Amadora O/U 4.5",
+   "evento": "1591053"
+  },
+  "7938441": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: CF Estrela da Amadora O/U 5.5",
+   "evento": "1591053"
+  },
+  "7925705": {
+   "pregunta": "CD Santa Clara to score first vs. CF Estrela da Amadora?",
+   "evento": "1587410"
+  },
+  "7925706": {
+   "pregunta": "CF Estrela da Amadora to score first vs. CD Santa Clara?",
+   "evento": "1587410"
+  },
+  "7925707": {
+   "pregunta": "CD Santa Clara vs. CF Estrela da Amadora: Neither team to score first?",
+   "evento": "1587410"
+  },
+  "7925652": {
+   "pregunta": "Exact Score: CD Santa Clara 0 - 0 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925653": {
+   "pregunta": "Exact Score: CD Santa Clara 0 - 1 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925654": {
+   "pregunta": "Exact Score: CD Santa Clara 1 - 0 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925655": {
+   "pregunta": "Exact Score: CD Santa Clara 0 - 2 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925656": {
+   "pregunta": "Exact Score: CD Santa Clara 1 - 1 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925657": {
+   "pregunta": "Exact Score: CD Santa Clara 2 - 0 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925658": {
+   "pregunta": "Exact Score: CD Santa Clara 0 - 3 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925659": {
+   "pregunta": "Exact Score: CD Santa Clara 1 - 2 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925660": {
+   "pregunta": "Exact Score: CD Santa Clara 2 - 1 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925661": {
+   "pregunta": "Exact Score: CD Santa Clara 3 - 0 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925662": {
+   "pregunta": "Exact Score: CD Santa Clara 0 - 4 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925663": {
+   "pregunta": "Exact Score: CD Santa Clara 1 - 3 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925664": {
+   "pregunta": "Exact Score: CD Santa Clara 2 - 2 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925665": {
+   "pregunta": "Exact Score: CD Santa Clara 3 - 1 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925666": {
+   "pregunta": "Exact Score: CD Santa Clara 4 - 0 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925667": {
+   "pregunta": "Exact Score: CD Santa Clara 0 - 5 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925668": {
+   "pregunta": "Exact Score: CD Santa Clara 1 - 4 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925669": {
+   "pregunta": "Exact Score: CD Santa Clara 2 - 3 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925670": {
+   "pregunta": "Exact Score: CD Santa Clara 3 - 2 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925671": {
+   "pregunta": "Exact Score: CD Santa Clara 4 - 1 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925672": {
+   "pregunta": "Exact Score: CD Santa Clara 5 - 0 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925673": {
+   "pregunta": "Exact Score: CD Santa Clara 1 - 5 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925674": {
+   "pregunta": "Exact Score: CD Santa Clara 2 - 4 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925675": {
+   "pregunta": "Exact Score: CD Santa Clara 3 - 3 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925676": {
+   "pregunta": "Exact Score: CD Santa Clara 4 - 2 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925679": {
+   "pregunta": "Exact Score: CD Santa Clara 5 - 1 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925688": {
+   "pregunta": "Exact Score: CD Santa Clara 2 - 5 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925689": {
+   "pregunta": "Exact Score: CD Santa Clara 3 - 4 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925690": {
+   "pregunta": "Exact Score: CD Santa Clara 4 - 3 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925695": {
+   "pregunta": "Exact Score: CD Santa Clara 5 - 2 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925698": {
+   "pregunta": "Exact Score: CD Santa Clara 3 - 5 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925699": {
+   "pregunta": "Exact Score: CD Santa Clara 4 - 4 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925700": {
+   "pregunta": "Exact Score: CD Santa Clara 5 - 3 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925701": {
+   "pregunta": "Exact Score: CD Santa Clara 4 - 5 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925702": {
+   "pregunta": "Exact Score: CD Santa Clara 5 - 4 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925703": {
+   "pregunta": "Exact Score: CD Santa Clara 5 - 5 CF Estrela da Amadora?",
+   "evento": "1587393"
+  },
+  "7925704": {
+   "pregunta": "Exact Score: Any Other Score?",
+   "evento": "1587393"
+  },
+  "7924142": {
+   "pregunta": "Will CD Santa Clara win on 2026-12-27?",
+   "evento": "1587168"
+  },
+  "7924143": {
+   "pregunta": "Will CD Santa Clara vs. CF Estrela da Amadora end in a draw?",
+   "evento": "1587168"
+  },
+  "7924144": {
+   "pregunta": "Will CF Estrela da Amadora win on 2026-12-27?",
+   "evento": "1587168"
+  },
+  "8059170": {
+   "pregunta": "M15 Monastir: Emir Erim vs Christian Penchev",
+   "evento": "1621892"
+  },
+  "8023238": {
+   "pregunta": "Spread: Sharkia ENPPI (-1.5)",
+   "evento": "1611954"
+  },
+  "8023239": {
+   "pregunta": "Spread: National Bank of Egypt Club (-1.5)",
+   "evento": "1611954"
+  },
+  "8023240": {
+   "pregunta": "Spread: Sharkia ENPPI (-2.5)",
+   "evento": "1611954"
+  },
+  "8023241": {
+   "pregunta": "Spread: National Bank of Egypt Club (-2.5)",
+   "evento": "1611954"
+  },
+  "8023242": {
+   "pregunta": "Spread: Sharkia ENPPI (-3.5)",
+   "evento": "1611954"
+  },
+  "8023243": {
+   "pregunta": "Spread: National Bank of Egypt Club (-3.5)",
+   "evento": "1611954"
+  },
+  "8023244": {
+   "pregunta": "Spread: Sharkia ENPPI (-4.5)",
+   "evento": "1611954"
+  },
+  "8023245": {
+   "pregunta": "Spread: National Bank of Egypt Club (-4.5)",
+   "evento": "1611954"
+  },
+  "8023246": {
+   "pregunta": "Spread: Sharkia ENPPI (-5.5)",
+   "evento": "1611954"
+  },
+  "8023247": {
+   "pregunta": "Spread: National Bank of Egypt Club (-5.5)",
+   "evento": "1611954"
+  },
+  "8023249": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: O/U 1.5",
+   "evento": "1611954"
+  },
+  "8023250": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: O/U 2.5",
+   "evento": "1611954"
+  },
+  "8023251": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: O/U 3.5",
+   "evento": "1611954"
+  },
+  "8023252": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: O/U 4.5",
+   "evento": "1611954"
+  },
+  "8023253": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: O/U 5.5",
+   "evento": "1611954"
+  },
+  "8023254": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: O/U 6.5",
+   "evento": "1611954"
+  },
+  "8023255": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: O/U 7.5",
+   "evento": "1611954"
+  },
+  "8023256": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: O/U 8.5",
+   "evento": "1611954"
+  },
+  "8023257": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: Both Teams to Score",
+   "evento": "1611954"
+  },
+  "8023264": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: Sharkia ENPPI O/U 1.5",
+   "evento": "1611954"
+  },
+  "8023265": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: Sharkia ENPPI O/U 2.5",
+   "evento": "1611954"
+  },
+  "8023266": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: Sharkia ENPPI O/U 3.5",
+   "evento": "1611954"
+  },
+  "8023267": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: Sharkia ENPPI O/U 4.5",
+   "evento": "1611954"
+  },
+  "8023268": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: Sharkia ENPPI O/U 5.5",
+   "evento": "1611954"
+  },
+  "8023269": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: National Bank of Egypt Club O/U 0.5",
+   "evento": "1611954"
+  },
+  "8023270": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: National Bank of Egypt Club O/U 1.5",
+   "evento": "1611954"
+  },
+  "8023271": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: National Bank of Egypt Club O/U 2.5",
+   "evento": "1611954"
+  },
+  "8023272": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: National Bank of Egypt Club O/U 3.5",
+   "evento": "1611954"
+  },
+  "8023273": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: National Bank of Egypt Club O/U 4.5",
+   "evento": "1611954"
+  },
+  "8023274": {
+   "pregunta": "Sharkia ENPPI vs. National Bank of Egypt Club: National Bank of Egypt Club O/U 5.5",
+   "evento": "1611954"
+  },
+  "8013018": {
+   "pregunta": "Exact Score: Sharkia ENPPI 0 - 0 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013019": {
+   "pregunta": "Exact Score: Sharkia ENPPI 0 - 1 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013020": {
+   "pregunta": "Exact Score: Sharkia ENPPI 1 - 0 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013021": {
+   "pregunta": "Exact Score: Sharkia ENPPI 0 - 2 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013022": {
+   "pregunta": "Exact Score: Sharkia ENPPI 1 - 1 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013023": {
+   "pregunta": "Exact Score: Sharkia ENPPI 2 - 0 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013024": {
+   "pregunta": "Exact Score: Sharkia ENPPI 0 - 3 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013025": {
+   "pregunta": "Exact Score: Sharkia ENPPI 1 - 2 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013026": {
+   "pregunta": "Exact Score: Sharkia ENPPI 2 - 1 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013027": {
+   "pregunta": "Exact Score: Sharkia ENPPI 3 - 0 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013028": {
+   "pregunta": "Exact Score: Sharkia ENPPI 0 - 4 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013029": {
+   "pregunta": "Exact Score: Sharkia ENPPI 1 - 3 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013030": {
+   "pregunta": "Exact Score: Sharkia ENPPI 2 - 2 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013031": {
+   "pregunta": "Exact Score: Sharkia ENPPI 3 - 1 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013032": {
+   "pregunta": "Exact Score: Sharkia ENPPI 4 - 0 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013033": {
+   "pregunta": "Exact Score: Sharkia ENPPI 0 - 5 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013034": {
+   "pregunta": "Exact Score: Sharkia ENPPI 1 - 4 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013035": {
+   "pregunta": "Exact Score: Sharkia ENPPI 2 - 3 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013036": {
+   "pregunta": "Exact Score: Sharkia ENPPI 3 - 2 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013037": {
+   "pregunta": "Exact Score: Sharkia ENPPI 4 - 1 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013038": {
+   "pregunta": "Exact Score: Sharkia ENPPI 5 - 0 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013039": {
+   "pregunta": "Exact Score: Sharkia ENPPI 1 - 5 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013040": {
+   "pregunta": "Exact Score: Sharkia ENPPI 2 - 4 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013041": {
+   "pregunta": "Exact Score: Sharkia ENPPI 3 - 3 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013042": {
+   "pregunta": "Exact Score: Sharkia ENPPI 4 - 2 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013043": {
+   "pregunta": "Exact Score: Sharkia ENPPI 5 - 1 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013044": {
+   "pregunta": "Exact Score: Sharkia ENPPI 2 - 5 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013045": {
+   "pregunta": "Exact Score: Sharkia ENPPI 3 - 4 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013046": {
+   "pregunta": "Exact Score: Sharkia ENPPI 4 - 3 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013047": {
+   "pregunta": "Exact Score: Sharkia ENPPI 5 - 2 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013048": {
+   "pregunta": "Exact Score: Sharkia ENPPI 3 - 5 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013049": {
+   "pregunta": "Exact Score: Sharkia ENPPI 4 - 4 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013050": {
+   "pregunta": "Exact Score: Sharkia ENPPI 5 - 3 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013051": {
+   "pregunta": "Exact Score: Sharkia ENPPI 4 - 5 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013052": {
+   "pregunta": "Exact Score: Sharkia ENPPI 5 - 4 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013053": {
+   "pregunta": "Exact Score: Sharkia ENPPI 5 - 5 National Bank of Egypt Club?",
+   "evento": "1607909"
+  },
+  "8013054": {
+   "pregunta": "Exact Score: Any Other Score?",
+   "evento": "1607909"
+  },
+  "8012369": {
+   "pregunta": "Will Sharkia ENPPI win on 2026-12-27?",
+   "evento": "1607671"
+  },
+  "8012370": {
+   "pregunta": "Will Sharkia ENPPI vs. National Bank of Egypt Club end in a draw?",
+   "evento": "1607671"
+  },
+  "8012371": {
+   "pregunta": "Will National Bank of Egypt Club win on 2026-12-27?",
+   "evento": "1607671"
+  },
+  "8059829": {
+   "pregunta": "M25 Marrakech: Lethaeesh S Kombila vs Egor Khotchenkov",
+   "evento": "1622199"
   }
  },
  "senales": [
-  {
-   "t": "2026-12-21 13:58",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7927166",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 159.57,
-   "pregunta": "M15 Monastir: David Simoncelli vs Julius Schliemann"
-  },
-  {
-   "t": "2026-12-21 15:47",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7943037",
-   "lado": "SI",
-   "precio": 0.925,
-   "monto": 2940.65,
-   "pregunta": "M15 Bali: Dmitry Dolzhenkov vs Jake Dembo"
-  },
-  {
-   "t": "2026-12-21 15:47",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7943037",
-   "lado": "SI",
-   "precio": 0.925,
-   "monto": 576.33,
-   "pregunta": "M15 Bali: Dmitry Dolzhenkov vs Jake Dembo"
-  },
-  {
-   "t": "2026-12-21 15:47",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7943037",
-   "lado": "SI",
-   "precio": 0.925,
-   "monto": 164.44,
-   "pregunta": "M15 Bali: Dmitry Dolzhenkov vs Jake Dembo"
-  },
   {
    "t": "2026-12-21 17:39",
    "bot": "caza-g0-1ca35c",
@@ -376629,6 +379590,46 @@
    "precio": 0.86,
    "monto": 56.83,
    "pregunta": "Jack Rudoni: Anytime Goalscorer"
+  },
+  {
+   "t": "2026-12-27 17:29",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8035990",
+   "lado": "NO",
+   "precio": 0.87,
+   "monto": 6888.21,
+   "pregunta": "Jack Rudoni: Anytime Goalscorer"
+  },
+  {
+   "t": "2026-12-27 17:29",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8075352",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 56.83,
+   "pregunta": "Edgar Antunes: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-27 17:29",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8075355",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 56.76,
+   "pregunta": "Pedro Pacheco: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-27 17:29",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8075358",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 18.59,
+   "pregunta": "Pedro Ferreira: 3+ goals + assists"
   }
  ],
  "cementerio": [
@@ -376684,5 +379685,5 @@
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2026-12-27T16:34:30.283130+00:00"
+ "actualizado": "2026-12-27T17:29:39.982566+00:00"
 }

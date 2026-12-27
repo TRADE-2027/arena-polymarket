@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T16:34:30.283130+00:00",
+ "actualizado": "2026-12-27T17:29:39.982566+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 57020.9,
-   "abiertas": 0,
+   "valor": 56937.56,
+   "abiertas": 1,
    "cerradas": 421,
    "ganadas": 415,
    "perdidas": 6,
    "suerte": {
-    "pnl": 56520.9,
+    "pnl": 56437.56,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 421,
@@ -344,17 +344,17 @@
     "min_horas_desde_fin": 0.0479,
     "horas_max_desde_fin": 18.8561
    },
-   "valor": 499.31,
-   "abiertas": 1,
+   "valor": 498.58,
+   "abiertas": 4,
    "cerradas": 2,
    "ganadas": 1,
    "perdidas": 1,
    "suerte": {
-    "pnl": -0.69,
-    "percentil": 0.2,
+    "pnl": -1.42,
+    "percentil": 0.24,
     "color": "gris",
     "n_cerradas": 2,
-    "le_gano_a": 10,
+    "le_gano_a": 12,
     "de": 50
    },
    "muerto": null,
@@ -389,6 +389,46 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-27 17:29",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8075358",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 18.59,
+   "pregunta": "Pedro Ferreira: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-27 17:29",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8075355",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 56.76,
+   "pregunta": "Pedro Pacheco: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-27 17:29",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8075352",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 56.83,
+   "pregunta": "Edgar Antunes: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-27 17:29",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8035990",
+   "lado": "NO",
+   "precio": 0.87,
+   "monto": 6888.21,
+   "pregunta": "Jack Rudoni: Anytime Goalscorer"
+  },
   {
    "t": "2026-12-27 16:34",
    "bot": "caza-g2-778514",
@@ -944,46 +984,6 @@
    "mercado_id": "8023560",
    "lado": "NO",
    "motivo": "cortar_perdida"
-  },
-  {
-   "t": "2026-12-26 19:34",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "8024646",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 5275.05,
-   "pregunta": "Sorba Thomas: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-26 19:34",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "8024645",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 5290.2,
-   "pregunta": "Regan Slater: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-26 18:38",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "8053995",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 106.59,
-   "pregunta": "Leif Davis: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-26 18:38",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "8053801",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 265.59,
-   "pregunta": "Taylor Steven: 2+ goals + assists"
   }
  ],
  "radar": {
