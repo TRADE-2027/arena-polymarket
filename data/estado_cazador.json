@@ -73,7 +73,7 @@
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 18307.116931401397,
+   "efectivo": 39591.3502215425,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -84,17 +84,6 @@
      "event_id": "1616309",
      "ultimo": 0.85,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "8037948": {
-     "lado": "NO",
-     "acciones": 7581.798615069789,
-     "entrada": 0.90469875,
-     "monto": 6859.243729805369,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.895,
-     "pregunta": "Matheus Cunha: 2+ goals",
      "categoria": "deportes"
     },
     "8037950": {
@@ -108,28 +97,6 @@
      "pregunta": "Matheus Cunha: 3+ goals",
      "categoria": "deportes"
     },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 7526.091829319595,
-     "entrada": 0.9095,
-     "monto": 6844.980518766171,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 7516.595349684417,
-     "entrada": 0.9095,
-     "monto": 6836.343470537977,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075360": {
      "lado": "NO",
      "acciones": 2457.1195794980717,
@@ -137,19 +104,8 @@
      "monto": 2234.7502575534963,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076103": {
-     "lado": "NO",
-     "acciones": 2393.5463827824537,
-     "entrada": 0.919095,
-     "monto": 2199.896512683439,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -5626,6 +5582,58 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6844.980518766171,
+     "pnl": 681.1113105534232,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6836.343470537977,
+     "pnl": 680.2518791464399,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 2199.896512683439,
+     "pnl": 193.6498700990146,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8037948",
+     "pregunta": "Matheus Cunha: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.90469875,
+     "salida": 0.50753125,
+     "monto": 6859.243729805369,
+     "pnl": -3011.2440014507306,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -6884,6 +6892,10 @@
     [
      1798396735,
      56475.04
+    ],
+    [
+     1798400171,
+     54642.74
     ]
    ],
    "muerto": null,
@@ -7320,19 +7332,8 @@
    ]
   },
   "caza-g1-0f844f": {
-   "efectivo": 2999.166544915306,
+   "efectivo": 5336.645442510644,
    "posiciones": {
-    "8037948": {
-     "lado": "NO",
-     "acciones": 780.0679706897206,
-     "entrada": 0.90469875,
-     "monto": 705.7265179980269,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.895,
-     "pregunta": "Matheus Cunha: 2+ goals",
-     "categoria": "deportes"
-    },
     "8037950": {
      "lado": "NO",
      "acciones": 720.4637796353155,
@@ -7342,50 +7343,6 @@
      "event_id": "1616749",
      "ultimo": 0.972,
      "pregunta": "Matheus Cunha: 3+ goals",
-     "categoria": "deportes"
-    },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 774.4440211909475,
-     "entrada": 0.9095,
-     "monto": 704.3568372731668,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 773.5319876125125,
-     "entrada": 0.9095,
-     "monto": 703.5273427335801,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075360": {
-     "lado": "NO",
-     "acciones": 244.71057681251122,
-     "entrada": 0.9095,
-     "monto": 222.56426961097895,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Guilherme Romão: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076103": {
-     "lado": "NO",
-     "acciones": 238.53927730993368,
-     "entrada": 0.919095,
-     "monto": 219.2402570791735,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -12433,6 +12390,71 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 704.3568372731668,
+     "pnl": 70.08718391778075,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 703.5273427335801,
+     "pnl": 70.00464487893237,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 219.2402570791735,
+     "pnl": 19.299020230760192,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8037948",
+     "pregunta": "Matheus Cunha: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.90469875,
+     "salida": 0.50753125,
+     "monto": 705.7265179980269,
+     "pnl": -309.8176457489097,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075360",
+     "pregunta": "Guilherme Romão: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 0.633625,
+     "monto": 222.56426961097895,
+     "pnl": -67.50953037815154,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -13691,6 +13713,10 @@
     [
      1798396735,
      6228.11
+    ],
+    [
+     1798400171,
+     6036.94
     ]
    ],
    "muerto": null,
@@ -16777,7 +16803,7 @@
    ]
   },
   "caza-g2-778514": {
-   "efectivo": 178.98705646463958,
+   "efectivo": 376.4081228925166,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -16790,50 +16816,6 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 62.47952120331042,
-     "entrada": 0.9095,
-     "monto": 56.825124534410826,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 62.40534569778374,
-     "entrada": 0.9095,
-     "monto": 56.75766191213431,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075358": {
-     "lado": "NO",
-     "acciones": 20.443317415065998,
-     "entrada": 0.9095,
-     "monto": 18.593197189002524,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.995,
-     "pregunta": "Pedro Ferreira: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8037948": {
-     "lado": "NO",
-     "acciones": 62.71769769746382,
-     "entrada": 0.90469875,
-     "monto": 56.7406227097734,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.895,
-     "pregunta": "Matheus Cunha: 2+ goals",
-     "categoria": "deportes"
-    },
     "8037950": {
      "lado": "NO",
      "acciones": 57.92493540794803,
@@ -16843,17 +16825,6 @@
      "event_id": "1616749",
      "ultimo": 0.972,
      "pregunta": "Matheus Cunha: 3+ goals",
-     "categoria": "deportes"
-    },
-    "8076103": {
-     "lado": "NO",
-     "acciones": 20.261690602200904,
-     "entrada": 0.919095,
-     "monto": 18.62241852402984,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -16883,6 +16854,71 @@
      "motivo": "resolucion",
      "t_abre": 1798364209,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 56.825124534410826,
+     "pnl": 5.654396668899594,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 56.75766191213431,
+     "pnl": 5.647683785649427,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075358",
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 18.593197189002524,
+     "pnl": 1.8501202260634741,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 18.62241852402984,
+     "pnl": 1.6392720781710644,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8037948",
+     "pregunta": "Matheus Cunha: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.90469875,
+     "salida": 0.50753125,
+     "monto": 56.7406227097734,
+     "pnl": -24.909431200257465,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -16925,6 +16961,10 @@
     [
      1798396735,
      498.06
+    ],
+    [
+     1798400171,
+     488.17
     ]
    ],
    "muerto": null,
@@ -18096,19 +18136,8 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 13763.831319242005,
+   "efectivo": 21355.88343590596,
    "posiciones": {
-    "8075358": {
-     "lado": "NO",
-     "acciones": 4195.26895566776,
-     "entrada": 0.9095,
-     "monto": 3815.5971151798276,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.995,
-     "pregunta": "Pedro Ferreira: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075361": {
      "lado": "NO",
      "acciones": 4183.805423607699,
@@ -18116,41 +18145,19 @@
      "monto": 3805.1710327712017,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "8037948": {
+    "8035990": {
      "lado": "NO",
-     "acciones": 4263.646533610517,
-     "entrada": 0.90469875,
-     "monto": 3857.3156893992673,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.895,
-     "pregunta": "Matheus Cunha: 2+ goals",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 91.30900132815268,
-     "entrada": 0.9095,
-     "monto": 83.04553670795485,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076103": {
-     "lado": "NO",
-     "acciones": 4184.846043259528,
-     "entrada": 0.919095,
-     "monto": 3846.271074129616,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "acciones": 3533.0787849113276,
+     "entrada": 0.861375,
+     "monto": 3043.305738352995,
+     "t_abre": 1798400171,
+     "event_id": "1616309",
+     "ultimo": 0.85,
+     "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -23744,6 +23751,58 @@
      "motivo": "resolucion",
      "t_abre": 1798389270,
      "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 83.04553670795485,
+     "pnl": 8.263464620197823,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075358",
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3815.5971151798276,
+     "pnl": 379.67184048793206,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 3846.271074129616,
+     "pnl": 338.57496912991246,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8037948",
+     "pregunta": "Matheus Cunha: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.90469875,
+     "salida": 0.50753125,
+     "monto": 3857.3156893992673,
+     "pnl": -1693.3818346377548,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -25002,10 +25061,14 @@
     [
      1798396735,
      29409.9
+    ],
+    [
+     1798400171,
+     27078.47
     ]
    ],
    "muerto": null,
-   "n_entradas": 435,
+   "n_entradas": 436,
    "operados": [
     "7597213",
     "7611715",
@@ -25409,6 +25472,7 @@
     "8025621",
     "8029760",
     "8030293",
+    "8035990",
     "8035993",
     "8037948",
     "8046048",
@@ -25445,7 +25509,7 @@
    ]
   },
   "azar1": {
-   "efectivo": 10464.920817273549,
+   "efectivo": 13627.20966742373,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -25465,7 +25529,7 @@
      "monto": 2908.813857040642,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -25476,7 +25540,7 @@
      "monto": 2905.404172913636,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -25487,7 +25551,7 @@
      "monto": 950.6231595724685,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -25500,17 +25564,6 @@
      "event_id": "1616749",
      "ultimo": 0.972,
      "pregunta": "Matheus Cunha: 3+ goals",
-     "categoria": "deportes"
-    },
-    "8076113": {
-     "lado": "NO",
-     "acciones": 3162.2888501501807,
-     "entrada": 0.91429875,
-     "monto": 2891.2767428312477,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -31000,6 +31053,19 @@
      "motivo": "resolucion",
      "t_abre": 1798332762,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8076113",
+     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 2891.2767428312477,
+     "pnl": 271.012107318933,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -32258,6 +32324,10 @@
     [
      1798396735,
      25734.54
+    ],
+    [
+     1798400171,
+     24175.46
     ]
    ],
    "muerto": null,
@@ -32694,41 +32764,8 @@
    ]
   },
   "azar2": {
-   "efectivo": 9676.718133619379,
+   "efectivo": 17372.56973129425,
    "posiciones": {
-    "8075352": {
-     "lado": "NO",
-     "acciones": 2321.1272541229796,
-     "entrada": 0.9095,
-     "monto": 2111.06523762485,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 2318.4064506807154,
-     "entrada": 0.9095,
-     "monto": 2108.5906668941107,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075358": {
-     "lado": "NO",
-     "acciones": 758.5625731063484,
-     "entrada": 0.9095,
-     "monto": 689.9126602402239,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.995,
-     "pregunta": "Pedro Ferreira: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8037950": {
      "lado": "NO",
      "acciones": 2160.141104144309,
@@ -32738,17 +32775,6 @@
      "event_id": "1616749",
      "ultimo": 0.972,
      "pregunta": "Matheus Cunha: 3+ goals",
-     "categoria": "deportes"
-    },
-    "8076103": {
-     "lado": "NO",
-     "acciones": 2297.755319764827,
-     "entrada": 0.919095,
-     "monto": 2111.8554256192538,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -38017,6 +38043,58 @@
      "motivo": "resolucion",
      "t_abre": 1798324295,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2111.06523762485,
+     "pnl": 210.06201649812965,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2108.5906668941107,
+     "pnl": 209.8157837866047,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075358",
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 689.9126602402239,
+     "pnl": 68.64991286612451,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 2111.8554256192538,
+     "pnl": 185.8998941455734,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -39275,6 +39353,10 @@
     [
      1798396735,
      18797.68
+    ],
+    [
+     1798400171,
+     19472.23
     ]
    ],
    "muerto": null,
@@ -39693,7 +39775,7 @@
    ]
   },
   "azar3": {
-   "efectivo": 13614.192496401418,
+   "efectivo": 15848.388448987653,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -39713,7 +39795,7 @@
      "monto": 2539.8661229736563,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -39724,7 +39806,7 @@
      "monto": 2537.3817886902475,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -39737,17 +39819,6 @@
      "event_id": "1616749",
      "ultimo": 0.972,
      "pregunta": "Matheus Cunha: 3+ goals",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 2234.195952586235,
-     "entrada": 0.9095,
-     "monto": 2032.0012188771807,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -45237,6 +45308,19 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2032.0012188771807,
+     "pnl": 202.19473370905416,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -46495,6 +46579,10 @@
     [
      1798396735,
      27154.8
+    ],
+    [
+     1798400171,
+     25982.61
     ]
    ],
    "muerto": null,
@@ -46930,7 +47018,7 @@
    ]
   },
   "azar4": {
-   "efectivo": 15481.948150869228,
+   "efectivo": 14926.90848103831,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -46943,17 +47031,6 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 2543.1880577562765,
-     "entrada": 0.9095,
-     "monto": 2313.0295385293334,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075360": {
      "lado": "NO",
      "acciones": 2540.700474169137,
@@ -46961,7 +47038,7 @@
      "monto": 2310.7670812568304,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -46972,8 +47049,19 @@
      "monto": 1825.1769865022998,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8037950": {
+     "lado": "NO",
+     "acciones": 3166.753745230995,
+     "entrada": 0.9783608,
+     "monto": 3098.2277275871925,
+     "t_abre": 1798400171,
+     "event_id": "1616749",
+     "ultimo": 0.972,
+     "pregunta": "Matheus Cunha: 3+ goals",
      "categoria": "deportes"
     }
    },
@@ -52424,6 +52512,19 @@
      "motivo": "resolucion",
      "t_abre": 1798389270,
      "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2313.0295385293334,
+     "pnl": 230.1585192269431,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -53682,10 +53783,14 @@
     [
      1798396735,
      24569.31
+    ],
+    [
+     1798400171,
+     23666.61
     ]
    ],
    "muerto": null,
-   "n_entradas": 423,
+   "n_entradas": 424,
    "operados": [
     "7626913",
     "7682318",
@@ -54081,6 +54186,7 @@
     "8035370",
     "8035990",
     "8035994",
+    "8037950",
     "8046397",
     "8046398",
     "8046672",
@@ -54113,7 +54219,7 @@
    ]
   },
   "azar5": {
-   "efectivo": 11915.595641026826,
+   "efectivo": 19116.631596779156,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -54124,28 +54230,6 @@
      "event_id": "1616309",
      "ultimo": 0.85,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 3605.4438982587667,
-     "entrada": 0.9095,
-     "monto": 3279.151225466348,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075358": {
-     "lado": "NO",
-     "acciones": 3595.592057493563,
-     "entrada": 0.9095,
-     "monto": 3270.1909762903956,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.995,
-     "pregunta": "Pedro Ferreira: 3+ goals + assists",
      "categoria": "deportes"
     },
     "8037950": {
@@ -54166,7 +54250,7 @@
      "monto": 55.288143461800246,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     }
@@ -59644,6 +59728,32 @@
      "motivo": "resolucion",
      "t_abre": 1798389270,
      "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3279.151225466348,
+     "pnl": 326.29267279241867,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075358",
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3270.1909762903956,
+     "pnl": 325.40108120316745,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -60902,6 +61012,10 @@
     [
      1798396735,
      25246.48
+    ],
+    [
+     1798400171,
+     25609.81
     ]
    ],
    "muerto": null,
@@ -61336,19 +61450,8 @@
    ]
   },
   "azar6": {
-   "efectivo": 19129.26824512378,
+   "efectivo": 23310.491303096373,
    "posiciones": {
-    "8075352": {
-     "lado": "NO",
-     "acciones": 3862.405005666148,
-     "entrada": 0.9095,
-     "monto": 3512.8573526533614,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075372": {
      "lado": "NO",
      "acciones": 3857.877531002202,
@@ -61356,30 +61459,19 @@
      "monto": 3508.7396144465024,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8037948": {
+    "8037950": {
      "lado": "NO",
-     "acciones": 4531.624547259918,
-     "entrada": 0.90469875,
-     "monto": 4099.7550633753635,
-     "t_abre": 1798396735,
+     "acciones": 3335.7867686708933,
+     "entrada": 0.9783608,
+     "monto": 3263.60301162627,
+     "t_abre": 1798400171,
      "event_id": "1616749",
-     "ultimo": 0.895,
-     "pregunta": "Matheus Cunha: 2+ goals",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 1282.4799929312017,
-     "entrada": 0.9095,
-     "monto": 1166.4155535709278,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "ultimo": 0.972,
+     "pregunta": "Matheus Cunha: 3+ goals",
      "categoria": "deportes"
     }
    },
@@ -66947,6 +67039,45 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3512.8573526533614,
+     "pnl": 349.54765301278667,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 1166.4155535709278,
+     "pnl": 116.06443936027381,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8037948",
+     "pregunta": "Matheus Cunha: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.90469875,
+     "salida": 0.50753125,
+     "monto": 4099.7550633753635,
+     "pnl": -1799.8139923738536,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -68205,10 +68336,14 @@
     [
      1798396735,
      31287.56
+    ],
+    [
+     1798400171,
+     29060.5
     ]
    ],
    "muerto": null,
-   "n_entradas": 432,
+   "n_entradas": 433,
    "operados": [
     "7626913",
     "7673673",
@@ -68612,6 +68747,7 @@
     "8035993",
     "8035994",
     "8037948",
+    "8037950",
     "8046048",
     "8046297",
     "8046310",
@@ -68645,17 +68781,17 @@
    ]
   },
   "azar7": {
-   "efectivo": 24437.657660067787,
+   "efectivo": 24704.01089576029,
    "posiciones": {
-    "8075358": {
+    "8037950": {
      "lado": "NO",
-     "acciones": 3983.8919208805464,
-     "entrada": 0.9095,
-     "monto": 3623.3497020408568,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.995,
-     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "acciones": 3799.7625060080513,
+     "entrada": 0.9783608,
+     "monto": 3717.538685188042,
+     "t_abre": 1798400171,
+     "event_id": "1616749",
+     "ultimo": 0.972,
+     "pregunta": "Matheus Cunha: 3+ goals",
      "categoria": "deportes"
     }
    },
@@ -74106,6 +74242,19 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075358",
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3623.3497020408568,
+     "pnl": 360.54221883968967,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -75364,10 +75513,14 @@
     [
      1798396735,
      28401.63
+    ],
+    [
+     1798400171,
+     28397.38
     ]
    ],
    "muerto": null,
-   "n_entradas": 420,
+   "n_entradas": 421,
    "operados": [
     "7493018",
     "7552648",
@@ -75757,6 +75910,7 @@
     "8025636",
     "8029760",
     "8035993",
+    "8037950",
     "8046293",
     "8046297",
     "8046697",
@@ -75792,7 +75946,7 @@
    ]
   },
   "azar8": {
-   "efectivo": 17269.282419396674,
+   "efectivo": 14641.243896819567,
    "posiciones": {
     "8075361": {
      "lado": "NO",
@@ -75801,7 +75955,7 @@
      "monto": 1975.8092804195041,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -75812,8 +75966,19 @@
      "monto": 1973.8766703939502,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8035990": {
+     "lado": "NO",
+     "acciones": 3050.9807256736112,
+     "entrada": 0.861375,
+     "monto": 2628.038522577107,
+     "t_abre": 1798400171,
+     "event_id": "1616309",
+     "ultimo": 0.85,
+     "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -82418,10 +82583,14 @@
     [
      1798396735,
      21177.71
+    ],
+    [
+     1798400171,
+     20057.33
     ]
    ],
    "muerto": null,
-   "n_entradas": 413,
+   "n_entradas": 414,
    "operados": [
     "7493018",
     "7552648",
@@ -82804,6 +82973,7 @@
     "8025625",
     "8030404",
     "8035370",
+    "8035990",
     "8035994",
     "8046297",
     "8046398",
@@ -82839,7 +83009,7 @@
    ]
   },
   "azar9": {
-   "efectivo": 10616.161612235059,
+   "efectivo": 12997.068134747462,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -82852,17 +83022,6 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8037948": {
-     "lado": "NO",
-     "acciones": 3054.8306587749234,
-     "entrada": 0.90469875,
-     "monto": 2763.70147845535,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.895,
-     "pregunta": "Matheus Cunha: 2+ goals",
-     "categoria": "deportes"
-    },
     "8075361": {
      "lado": "NO",
      "acciones": 3034.443244610814,
@@ -82870,19 +83029,19 @@
      "monto": 2759.8261309735353,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "8076113": {
+    "8037950": {
      "lado": "NO",
-     "acciones": 3006.030124333227,
-     "entrada": 0.91429875,
-     "monto": 2748.409585140214,
-     "t_abre": 1798396735,
+     "acciones": 2223.663933190275,
+     "entrada": 0.9783608,
+     "monto": 2175.5456246071844,
+     "t_abre": 1798400171,
      "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
+     "ultimo": 0.972,
+     "pregunta": "Matheus Cunha: 3+ goals",
      "categoria": "deportes"
     }
    },
@@ -88216,6 +88375,32 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8076113",
+     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 2748.409585140214,
+     "pnl": 257.620539193013,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8037948",
+     "pregunta": "Matheus Cunha: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.90469875,
+     "salida": 0.50753125,
+     "monto": 2763.70147845535,
+     "pnl": -1213.2794556689896,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -89474,10 +89659,14 @@
     [
      1798396735,
      21042.81
+    ],
+    [
+     1798400171,
+     19371.97
     ]
    ],
    "muerto": null,
-   "n_entradas": 414,
+   "n_entradas": 415,
    "operados": [
     "7611715",
     "7625926",
@@ -89862,6 +90051,7 @@
     "8035370",
     "8035990",
     "8037948",
+    "8037950",
     "8046297",
     "8046313",
     "8047638",
@@ -89896,19 +90086,8 @@
    ]
   },
   "azar10": {
-   "efectivo": 13061.676515298666,
+   "efectivo": 21199.57239546785,
    "posiciones": {
-    "8075352": {
-     "lado": "NO",
-     "acciones": 3928.056885098352,
-     "entrada": 0.9095,
-     "monto": 3572.5677369969508,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075361": {
      "lado": "NO",
      "acciones": 3917.3235074503623,
@@ -89916,30 +90095,19 @@
      "monto": 3562.8057300261044,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "8076105": {
+    "8035990": {
      "lado": "NO",
-     "acciones": 3896.777795355368,
-     "entrada": 0.91429875,
-     "monto": 3562.8190673211693,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Patrick Dorgu: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "8076113": {
-     "lado": "NO",
-     "acciones": 3886.410157297868,
-     "entrada": 0.91429875,
-     "monto": 3553.3399488047444,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
+     "acciones": 4148.424272334817,
+     "entrada": 0.861375,
+     "monto": 3573.348957582403,
+     "t_abre": 1798400171,
+     "event_id": "1616309",
+     "ultimo": 0.85,
+     "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -95559,6 +95727,45 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3572.5677369969508,
+     "pnl": 355.48914810140104,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076105",
+     "pregunta": "Patrick Dorgu: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 3562.8190673211693,
+     "pnl": 333.9587280341989,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076113",
+     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 3553.3399488047444,
+     "pnl": 333.0702084931236,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -96817,10 +97024,14 @@
     [
      1798396735,
      27166.3
+    ],
+    [
+     1798400171,
+     27271.99
     ]
    ],
    "muerto": null,
-   "n_entradas": 436,
+   "n_entradas": 437,
    "operados": [
     "7493018",
     "7625927",
@@ -97224,6 +97435,7 @@
     "8025619",
     "8025621",
     "8030405",
+    "8035990",
     "8040283",
     "8046319",
     "8046398",
@@ -97261,19 +97473,8 @@
    ]
   },
   "azar11": {
-   "efectivo": 19397.659997430856,
+   "efectivo": 23813.074681616985,
    "posiciones": {
-    "8075358": {
-     "lado": "NO",
-     "acciones": 3240.3390129897953,
-     "entrada": 0.9095,
-     "monto": 2947.088332314219,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.995,
-     "pregunta": "Pedro Ferreira: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075361": {
      "lado": "NO",
      "acciones": 3236.5407182065233,
@@ -97281,19 +97482,8 @@
      "monto": 2943.633783208833,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 1175.0756711963327,
-     "entrada": 0.9095,
-     "monto": 1068.7313229530646,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -102627,6 +102817,32 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 1068.7313229530646,
+     "pnl": 106.34434824326809,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075358",
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2947.088332314219,
+     "pnl": 293.2506806755764,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -103885,6 +104101,10 @@
     [
      1798396735,
      26592.25
+    ],
+    [
+     1798400171,
+     25916.83
     ]
    ],
    "muerto": null,
@@ -104306,19 +104526,8 @@
    ]
   },
   "azar12": {
-   "efectivo": 7507.635448682018,
+   "efectivo": 15832.46027371663,
    "posiciones": {
-    "8075352": {
-     "lado": "NO",
-     "acciones": 2200.480430319132,
-     "entrada": 0.9095,
-     "monto": 2001.3369513752507,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075372": {
      "lado": "NO",
      "acciones": 2198.32806137198,
@@ -104326,7 +104535,7 @@
      "monto": 1999.3793718178158,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -104348,30 +104557,8 @@
      "monto": 1610.6239343782627,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076105": {
-     "lado": "NO",
-     "acciones": 3066.2511805719532,
-     "entrada": 0.91429875,
-     "monto": 2803.4696215829613,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Patrick Dorgu: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "8076113": {
-     "lado": "NO",
-     "acciones": 3058.093214143526,
-     "entrada": 0.91429875,
-     "monto": 2796.0108030749084,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -109835,6 +110022,45 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2001.3369513752507,
+     "pnl": 199.14347894388152,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076105",
+     "pregunta": "Patrick Dorgu: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 2803.4696215829613,
+     "pnl": 262.78155898899195,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076113",
+     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 2796.0108030749084,
+     "pnl": 262.0824110686176,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -111093,6 +111319,10 @@
     [
      1798396735,
      21376.31
+    ],
+    [
+     1798400171,
+     21185.86
     ]
    ],
    "muerto": null,
@@ -111527,7 +111757,7 @@
    ]
   },
   "azar13": {
-   "efectivo": 13597.744126609203,
+   "efectivo": 23290.759682729604,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -111540,28 +111770,6 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 3249.2386760816485,
-     "entrada": 0.9095,
-     "monto": 2955.182575896259,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 3245.4299491973647,
-     "entrada": 0.9095,
-     "monto": 2951.718538795003,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075360": {
      "lado": "NO",
      "acciones": 1061.8766577261408,
@@ -111569,19 +111777,8 @@
      "monto": 965.7768202019251,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076103": {
-     "lado": "NO",
-     "acciones": 3198.3469308413883,
-     "entrada": 0.919095,
-     "monto": 2939.5846724016656,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -117071,6 +117268,45 @@
      "motivo": "resolucion",
      "t_abre": 1798389270,
      "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2955.182575896259,
+     "pnl": 294.05610018538937,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2951.718538795003,
+     "pnl": 293.7114104023617,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 2939.5846724016656,
+     "pnl": 258.7622584397227,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -118329,6 +118565,10 @@
     [
      1798396735,
      26165.32
+    ],
+    [
+     1798400171,
+     26837.17
     ]
    ],
    "muerto": null,
@@ -118764,7 +119004,7 @@
    ]
   },
   "azar14": {
-   "efectivo": 12644.273794674042,
+   "efectivo": 14813.20900168734,
    "posiciones": {
     "8075360": {
      "lado": "NO",
@@ -118773,7 +119013,7 @@
      "monto": 1927.9056148890425,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -118784,7 +119024,7 @@
      "monto": 1521.281463046661,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -118797,17 +119037,6 @@
      "event_id": "1616749",
      "ultimo": 0.972,
      "pregunta": "Matheus Cunha: 3+ goals",
-     "categoria": "deportes"
-    },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 2168.935207013298,
-     "entrada": 0.9095,
-     "monto": 1972.6465707785947,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -124102,6 +124331,19 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 1972.6465707785947,
+     "pnl": 196.28863623470352,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -125360,6 +125602,10 @@
     [
      1798396735,
      20705.06
+    ],
+    [
+     1798400171,
+     19973.85
     ]
    ],
    "muerto": null,
@@ -125779,7 +126025,7 @@
    ]
   },
   "azar15": {
-   "efectivo": 14290.909722489312,
+   "efectivo": 17538.234450135024,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -125799,19 +126045,8 @@
      "monto": 2926.9003571942208,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 3247.324727645712,
-     "entrada": 0.9095,
-     "monto": 2953.4418397937748,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
      "categoria": "deportes"
     },
     "8075361": {
@@ -125821,7 +126056,7 @@
      "monto": 18.47123118640866,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     }
@@ -131039,6 +131274,19 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2953.4418397937748,
+     "pnl": 293.8828878519371,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -132297,6 +132545,10 @@
     [
      1798396735,
      22548.79
+    ],
+    [
+     1798400171,
+     22063.91
     ]
    ],
    "muerto": null,
@@ -132710,7 +132962,7 @@
    ]
   },
   "azar16": {
-   "efectivo": 11102.251981034855,
+   "efectivo": 14273.706215438686,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -132730,7 +132982,7 @@
      "monto": 2071.735116118552,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -132741,7 +132993,7 @@
      "monto": 2069.708677587576,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -132752,19 +133004,8 @@
      "monto": 1662.4120155280425,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076105": {
-     "lado": "NO",
-     "acciones": 3171.4542344038305,
-     "entrada": 0.91429875,
-     "monto": 2899.6566421976295,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Patrick Dorgu: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -138007,6 +138248,19 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8076105",
+     "pregunta": "Patrick Dorgu: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 2899.6566421976295,
+     "pnl": 271.797592206201,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -139265,6 +139519,10 @@
     [
      1798396735,
      22139.14
+    ],
+    [
+     1798400171,
+     20845.08
     ]
    ],
    "muerto": null,
@@ -139681,19 +139939,8 @@
    ]
   },
   "azar17": {
-   "efectivo": 19548.772246819994,
+   "efectivo": 28012.877976715365,
    "posiciones": {
-    "8075355": {
-     "lado": "NO",
-     "acciones": 3905.433574456137,
-     "entrada": 0.9095,
-     "monto": 3551.991835967857,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075360": {
      "lado": "NO",
      "acciones": 4614.019778437402,
@@ -139701,7 +139948,7 @@
      "monto": 4196.4509884888175,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -139712,19 +139959,8 @@
      "monto": 632.9923905675869,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076103": {
-     "lado": "NO",
-     "acciones": 4558.672155439235,
-     "entrada": 0.919095,
-     "monto": 4189.852784703424,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -145370,6 +145606,32 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3551.991835967857,
+     "pnl": 353.4417384882804,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 4189.852784703424,
+     "pnl": 368.8193707358114,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -146628,6 +146890,10 @@
     [
      1798396735,
      31991.05
+    ],
+    [
+     1798400171,
+     31464.38
     ]
    ],
    "muerto": null,
@@ -147074,7 +147340,7 @@
    ]
   },
   "azar18": {
-   "efectivo": 15301.915520461365,
+   "efectivo": 22439.29385711807,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -147085,28 +147351,6 @@
      "event_id": "1616309",
      "ultimo": 0.85,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 3580.518543410751,
-     "entrada": 0.9095,
-     "monto": 3256.481615232078,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076113": {
-     "lado": "NO",
-     "acciones": 3556.859793245956,
-     "entrada": 0.91429875,
-     "monto": 3252.032462890036,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -152440,6 +152684,32 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3256.481615232078,
+     "pnl": 324.03692817867295,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076113",
+     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 3252.032462890036,
+     "pnl": 304.8273303559199,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -153698,6 +153968,10 @@
     [
      1798396735,
      24829.56
+    ],
+    [
+     1798400171,
+     25525.51
     ]
    ],
    "muerto": null,
@@ -154119,7 +154393,7 @@
    ]
   },
   "azar19": {
-   "efectivo": 15883.223369115552,
+   "efectivo": 19812.68229701164,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -154139,7 +154413,7 @@
      "monto": 2578.343442050486,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -154150,19 +154424,8 @@
      "monto": 2575.8214717192354,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076103": {
-     "lado": "NO",
-     "acciones": 3929.458927896088,
-     "entrada": 0.919095,
-     "monto": 3611.546053334655,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -159587,6 +159850,19 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 3611.546053334655,
+     "pnl": 317.912874561433,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -160845,6 +161121,10 @@
     [
      1798396735,
      27575.47
+    ],
+    [
+     1798400171,
+     26512.36
     ]
    ],
    "muerto": null,
@@ -161274,7 +161554,7 @@
    ]
   },
   "azar20": {
-   "efectivo": 8124.526424615541,
+   "efectivo": 14658.66714352577,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -161298,17 +161578,6 @@
      "pregunta": "Matheus Cunha: 3+ goals",
      "categoria": "deportes"
     },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 3294.550850638344,
-     "entrada": 0.9095,
-     "monto": 2996.393998655574,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075372": {
      "lado": "NO",
      "acciones": 3285.548522134764,
@@ -161316,19 +161585,8 @@
      "monto": 2988.206380881568,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076103": {
-     "lado": "NO",
-     "acciones": 3239.5898682718853,
-     "entrada": 0.919095,
-     "monto": 2977.4908499793482,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -166584,6 +166842,32 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2996.393998655574,
+     "pnl": 298.15685198277015,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 2977.4908499793482,
+     "pnl": 262.09901829253704,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -167842,6 +168126,10 @@
     [
      1798396735,
      22816.24
+    ],
+    [
+     1798400171,
+     22615.87
     ]
    ],
    "muerto": null,
@@ -168259,7 +168547,7 @@
    ]
   },
   "azar21": {
-   "efectivo": 8335.810133403913,
+   "efectivo": 13380.150239593433,
    "posiciones": {
     "8075360": {
      "lado": "NO",
@@ -168268,7 +168556,7 @@
      "monto": 2317.074649651327,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -168279,7 +168567,7 @@
      "monto": 2314.3585966337437,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -168290,7 +168578,7 @@
      "monto": 757.2381502121116,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -168303,28 +168591,6 @@
      "event_id": "1616309",
      "ultimo": 0.85,
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "8076105": {
-     "lado": "NO",
-     "acciones": 2523.6101974920743,
-     "entrada": 0.91429875,
-     "monto": 2307.333649054257,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Patrick Dorgu: Anytime Goalscorer",
-     "categoria": "deportes"
-    },
-    "8076113": {
-     "lado": "NO",
-     "acciones": 2520.7299086974444,
-     "entrada": 0.91429875,
-     "monto": 2304.7002046096877,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -173619,6 +173885,32 @@
      "motivo": "resolucion",
      "t_abre": 1798320615,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8076105",
+     "pregunta": "Patrick Dorgu: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 2307.333649054257,
+     "pnl": 216.27654843781738,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076113",
+     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 2304.7002046096877,
+     "pnl": 216.02970408775673,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -174877,6 +175169,10 @@
     [
      1798396735,
      20513.57
+    ],
+    [
+     1798400171,
+     19511.56
     ]
    ],
    "muerto": null,
@@ -175298,7 +175594,7 @@
    ]
   },
   "azar22": {
-   "efectivo": 16070.442523717546,
+   "efectivo": 20926.533564698817,
    "posiciones": {
     "8075360": {
      "lado": "NO",
@@ -175307,7 +175603,7 @@
      "monto": 2952.6675188271747,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -175318,30 +175614,8 @@
      "monto": 2949.206429852058,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 1088.590656150916,
-     "entrada": 0.9095,
-     "monto": 990.073201769258,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076113": {
-     "lado": "NO",
-     "acciones": 3767.500384830355,
-     "entrada": 0.91429875,
-     "monto": 3444.6208924749126,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -180701,6 +180975,32 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 990.073201769258,
+     "pnl": 98.5174543816579,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076113",
+     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 3444.6208924749126,
+     "pnl": 322.8794923554424,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -181959,6 +182259,10 @@
     [
      1798396735,
      26299.99
+    ],
+    [
+     1798400171,
+     25144.48
     ]
    ],
    "muerto": null,
@@ -182383,7 +182687,7 @@
    ]
   },
   "azar23": {
-   "efectivo": 16307.858890431926,
+   "efectivo": 23961.221426791224,
    "posiciones": {
     "8075372": {
      "lado": "NO",
@@ -182392,19 +182696,8 @@
      "monto": 2468.2639872324567,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 3850.141932217086,
-     "entrada": 0.9095,
-     "monto": 3501.7040873514397,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
      "categoria": "deportes"
     },
     "8075361": {
@@ -182414,19 +182707,8 @@
      "monto": 1023.8717273890361,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076103": {
-     "lado": "NO",
-     "acciones": 3803.2206041422137,
-     "entrada": 0.919095,
-     "monto": 3495.521041164088,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -187981,6 +188263,32 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3501.7040873514397,
+     "pnl": 348.4378448656462,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 3495.521041164088,
+     "pnl": 307.69956297812587,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -189239,6 +189547,10 @@
     [
      1798396735,
      26689.58
+    ],
+    [
+     1798400171,
+     26456.98
     ]
    ],
    "muerto": null,
@@ -189678,30 +189990,8 @@
    ]
   },
   "azar24": {
-   "efectivo": 12793.565664401589,
+   "efectivo": 22405.450037081064,
    "posiciones": {
-    "8075352": {
-     "lado": "NO",
-     "acciones": 3049.696494113824,
-     "entrada": 0.9095,
-     "monto": 2773.698961396523,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 3046.1216686903977,
-     "entrada": 0.9095,
-     "monto": 2770.4476576739166,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8037950": {
      "lado": "NO",
      "acciones": 3308.7021729376006,
@@ -189711,17 +190001,6 @@
      "event_id": "1616749",
      "ultimo": 0.972,
      "pregunta": "Matheus Cunha: 3+ goals",
-     "categoria": "deportes"
-    },
-    "8076103": {
-     "lado": "NO",
-     "acciones": 3516.066209875253,
-     "entrada": 0.919095,
-     "monto": 3231.598873165296,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -195198,6 +195477,45 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2773.698961396523,
+     "pnl": 275.99753271730106,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2770.4476576739166,
+     "pnl": 275.674011016481,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 3231.598873165296,
+     "pnl": 284.4673367099572,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -196456,6 +196774,10 @@
     [
      1798396735,
      24695.48
+    ],
+    [
+     1798400171,
+     25621.51
     ]
    ],
    "muerto": null,
@@ -196889,7 +197211,7 @@
    ]
   },
   "azar25": {
-   "efectivo": 15510.91201933107,
+   "efectivo": 18044.529452824245,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -196902,17 +197224,6 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8075358": {
-     "lado": "NO",
-     "acciones": 2533.6174334931734,
-     "entrada": 0.9095,
-     "monto": 2304.3250557620413,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.995,
-     "pregunta": "Pedro Ferreira: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075360": {
      "lado": "NO",
      "acciones": 2531.13921127739,
@@ -196920,7 +197231,7 @@
      "monto": 2302.071112656786,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -196931,7 +197242,7 @@
      "monto": 1912.0134543716304,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     }
@@ -202422,6 +202733,19 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075358",
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2304.3250557620413,
+     "pnl": 229.2923777311321,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -203680,6 +204004,10 @@
     [
      1798396735,
      24897.5
+    ],
+    [
+     1798400171,
+     23751.81
     ]
    ],
    "muerto": null,
@@ -204114,7 +204442,7 @@
    ]
   },
   "azar26": {
-   "efectivo": 11449.667709366975,
+   "efectivo": 17970.017144294645,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -204134,19 +204462,8 @@
      "monto": 2531.2801447788042,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 3279.8417040548584,
-     "entrada": 0.9095,
-     "monto": 2983.0160298378937,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
      "categoria": "deportes"
     },
     "8075360": {
@@ -204156,19 +204473,8 @@
      "monto": 443.58482245617233,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076103": {
-     "lado": "NO",
-     "acciones": 3240.507730872811,
-     "entrada": 0.919095,
-     "monto": 2978.334452906546,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -209645,6 +209951,32 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2983.0160298378937,
+     "pnl": 296.82567421696467,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 2978.334452906546,
+     "pnl": 262.1732779662648,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -210903,6 +211235,10 @@
     [
      1798396735,
      22740.67
+    ],
+    [
+     1798400171,
+     22542.58
     ]
    ],
    "muerto": null,
@@ -211337,19 +211673,8 @@
    ]
   },
   "azar27": {
-   "efectivo": 8694.040720016605,
+   "efectivo": 14712.8446853483,
    "posiciones": {
-    "8075358": {
-     "lado": "NO",
-     "acciones": 3128.490482930308,
-     "entrada": 0.9095,
-     "monto": 2845.362094225115,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.995,
-     "pregunta": "Pedro Ferreira: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075360": {
      "lado": "NO",
      "acciones": 3124.823295937467,
@@ -211357,7 +211682,7 @@
      "monto": 2842.026787655126,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -211372,17 +211697,6 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8037948": {
-     "lado": "NO",
-     "acciones": 3707.1036775704747,
-     "entrada": 0.90469875,
-     "monto": 3353.8120632184114,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.895,
-     "pregunta": "Matheus Cunha: 2+ goals",
-     "categoria": "deportes"
-    },
     "8075361": {
      "lado": "NO",
      "acciones": 1111.4124321666598,
@@ -211390,19 +211704,19 @@
      "monto": 1010.8296070555771,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "8076103": {
+    "8037950": {
      "lado": "NO",
-     "acciones": 3635.7986318508806,
-     "entrada": 0.919095,
-     "monto": 3341.644343540985,
-     "t_abre": 1798396735,
+     "acciones": 2685.0586335904245,
+     "entrada": 0.9783608,
+     "monto": 2626.9561128064347,
+     "t_abre": 1798400171,
      "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "ultimo": 0.972,
+     "pregunta": "Matheus Cunha: 3+ goals",
      "categoria": "deportes"
     }
    },
@@ -216749,6 +217063,45 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075358",
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2845.362094225115,
+     "pnl": 283.1283887051932,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 3341.644343540985,
+     "pnl": 294.1542883098955,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8037948",
+     "pregunta": "Matheus Cunha: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.90469875,
+     "salida": 0.50753125,
+     "monto": 3353.8120632184114,
+     "pnl": -1472.3410998614713,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -218007,10 +218360,14 @@
     [
      1798396735,
      25561.18
+    ],
+    [
+     1798400171,
+     23391.52
     ]
    ],
    "muerto": null,
-   "n_entradas": 417,
+   "n_entradas": 418,
    "operados": [
     "7552648",
     "7597213",
@@ -218398,6 +218755,7 @@
     "8029760",
     "8035990",
     "8037948",
+    "8037950",
     "8046299",
     "8046313",
     "8046586",
@@ -218432,7 +218790,7 @@
    ]
   },
   "azar28": {
-   "efectivo": 11827.66194829356,
+   "efectivo": 15073.379987183363,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -218445,17 +218803,6 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 2920.5855846093136,
-     "entrada": 0.9095,
-     "monto": 2656.272589202171,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075360": {
      "lado": "NO",
      "acciones": 2917.1621017744465,
@@ -218463,7 +218810,7 @@
      "monto": 2653.158931563859,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -218474,19 +218821,19 @@
      "monto": 874.7299225180059,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "8076103": {
+    "8037950": {
      "lado": "NO",
-     "acciones": 3362.9664246820203,
-     "entrada": 0.919095,
-     "monto": 3090.8856260931216,
-     "t_abre": 1798396735,
+     "acciones": 3105.0242102929024,
+     "entrada": 0.9783608,
+     "monto": 3037.8339704015325,
+     "t_abre": 1798400171,
      "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "ultimo": 0.972,
+     "pregunta": "Matheus Cunha: 3+ goals",
      "categoria": "deportes"
     }
    },
@@ -223859,6 +224206,32 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2656.272589202171,
+     "pnl": 264.3129954071428,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 3090.8856260931216,
+     "pnl": 272.0807985888987,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -225117,10 +225490,14 @@
     [
      1798396735,
      23600.04
+    ],
+    [
+     1798400171,
+     23205.28
     ]
    ],
    "muerto": null,
-   "n_entradas": 418,
+   "n_entradas": 419,
    "operados": [
     "7625926",
     "7626911",
@@ -225510,6 +225887,7 @@
     "8029760",
     "8032225",
     "8035990",
+    "8037950",
     "8046310",
     "8046313",
     "8046668",
@@ -225543,19 +225921,8 @@
    ]
   },
   "azar29": {
-   "efectivo": 16940.6557919368,
+   "efectivo": 16854.73378338692,
    "posiciones": {
-    "8075355": {
-     "lado": "NO",
-     "acciones": 2818.201843240604,
-     "entrada": 0.9095,
-     "monto": 2563.154576427329,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075360": {
      "lado": "NO",
      "acciones": 2814.898373660267,
@@ -225563,7 +225930,7 @@
      "monto": 2560.150070844013,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -225574,8 +225941,19 @@
      "monto": 859.4637364117898,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8037950": {
+     "lado": "NO",
+     "acciones": 2968.3567164490673,
+     "entrada": 0.9783608,
+     "monto": 2904.1238517904826,
+     "t_abre": 1798400171,
+     "event_id": "1616749",
+     "ultimo": 0.972,
+     "pregunta": "Matheus Cunha: 3+ goals",
      "categoria": "deportes"
     }
    },
@@ -230896,6 +231274,19 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2563.154576427329,
+     "pnl": 255.04726681327475,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -232154,10 +232545,14 @@
     [
      1798396735,
      22860.93
+    ],
+    [
+     1798400171,
+     22183.9
     ]
    ],
    "muerto": null,
-   "n_entradas": 412,
+   "n_entradas": 413,
    "operados": [
     "7552648",
     "7611715",
@@ -232540,6 +232935,7 @@
     "8035370",
     "8035993",
     "8035994",
+    "8037950",
     "8040283",
     "8046048",
     "8046319",
@@ -232574,7 +232970,7 @@
    ]
   },
   "azar30": {
-   "efectivo": 14547.634753522994,
+   "efectivo": 20660.9047214379,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -232587,28 +232983,6 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 2806.2328172880907,
-     "entrada": 0.9095,
-     "monto": 2552.2687473235183,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 3307.0371506268143,
-     "entrada": 0.9095,
-     "monto": 3007.7502884950877,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075360": {
      "lado": "NO",
      "acciones": 491.7678861405517,
@@ -232616,7 +232990,7 @@
      "monto": 447.2628924448318,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -237873,6 +238247,32 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2552.2687473235183,
+     "pnl": 253.96406996457245,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3007.7502884950877,
+     "pnl": 299.2868621317266,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -239131,6 +239531,10 @@
     [
      1798396735,
      22958.94
+    ],
+    [
+     1798400171,
+     23447.33
     ]
    ],
    "muerto": null,
@@ -239547,7 +239951,7 @@
    ]
   },
   "azar31": {
-   "efectivo": 17951.499237047236,
+   "efectivo": 21500.941307342866,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -239567,7 +239971,7 @@
      "monto": 3162.6544089507993,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -239578,19 +239982,8 @@
      "monto": 1033.5802408241188,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 3549.442070295629,
-     "entrada": 0.9095,
-     "monto": 3228.2175629338744,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -245119,6 +245512,19 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3228.2175629338744,
+     "pnl": 321.2245073617546,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -246377,6 +246783,10 @@
     [
      1798396735,
      28347.21
+    ],
+    [
+     1798400171,
+     27548.71
     ]
    ],
    "muerto": null,
@@ -246814,30 +247224,8 @@
    ]
   },
   "azar32": {
-   "efectivo": 14258.00208463347,
+   "efectivo": 23322.098844089196,
    "posiciones": {
-    "8075352": {
-     "lado": "NO",
-     "acciones": 2372.7426257815623,
-     "entrada": 0.9095,
-     "monto": 2158.009418148331,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 3366.18878446967,
-     "entrada": 0.9095,
-     "monto": 3061.5486994751645,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075372": {
      "lado": "NO",
      "acciones": 984.2480802195385,
@@ -246845,19 +247233,8 @@
      "monto": 895.1736289596702,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076103": {
-     "lado": "NO",
-     "acciones": 3325.1653492044916,
-     "entrada": 0.919095,
-     "monto": 3056.1428466271022,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -252243,6 +252620,45 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2158.009418148331,
+     "pnl": 214.73320763323136,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3061.5486994751645,
+     "pnl": 304.6400849945053,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 3056.1428466271022,
+     "pnl": 269.02250257738933,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -253501,6 +253917,10 @@
     [
      1798396735,
      23334.76
+    ],
+    [
+     1798400171,
+     23961.86
     ]
    ],
    "muerto": null,
@@ -253927,7 +254347,7 @@
    ]
   },
   "azar33": {
-   "efectivo": 14290.934794051296,
+   "efectivo": 17527.169100885927,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -253940,17 +254360,6 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8075358": {
-     "lado": "NO",
-     "acciones": 3236.2343068346313,
-     "entrada": 0.9095,
-     "monto": 2943.355102066097,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.995,
-     "pregunta": "Pedro Ferreira: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075360": {
      "lado": "NO",
      "acciones": 3309.79576224018,
@@ -253958,7 +254367,7 @@
      "monto": 3010.2592457574438,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -253969,7 +254378,7 @@
      "monto": 58.678639263028344,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -259486,6 +259895,19 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075358",
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2943.355102066097,
+     "pnl": 292.87920476853424,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -260744,6 +261166,10 @@
     [
      1798396735,
      22982.16
+    ],
+    [
+     1798400171,
+     22154.76
     ]
    ],
    "muerto": null,
@@ -261180,7 +261606,7 @@
    ]
   },
   "azar34": {
-   "efectivo": 14710.656084460003,
+   "efectivo": 17600.99183826216,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -261193,17 +261619,6 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8075358": {
-     "lado": "NO",
-     "acciones": 2890.3357538021605,
-     "entrada": 0.9095,
-     "monto": 2628.760368083065,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.995,
-     "pregunta": "Pedro Ferreira: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075360": {
      "lado": "NO",
      "acciones": 2886.94772953323,
@@ -261211,7 +261626,7 @@
      "monto": 2625.6789600104726,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -261222,7 +261637,7 @@
      "monto": 859.0994851105343,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     }
@@ -266739,6 +267154,19 @@
      "motivo": "resolucion",
      "t_abre": 1798389270,
      "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8075358",
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2628.760368083065,
+     "pnl": 261.5753857190957,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -267997,6 +268425,10 @@
     [
      1798396735,
      23575.62
+    ],
+    [
+     1798400171,
+     22632.19
     ]
    ],
    "muerto": null,
@@ -268433,7 +268865,7 @@
    ]
   },
   "azar35": {
-   "efectivo": 8425.955246817075,
+   "efectivo": 19320.80745568708,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -268446,39 +268878,6 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 2762.8017693283637,
-     "entrada": 0.9095,
-     "monto": 2512.768209204147,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8037948": {
-     "lado": "NO",
-     "acciones": 3273.1342092495725,
-     "entrada": 0.90469875,
-     "monto": 2961.2004276903267,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.895,
-     "pregunta": "Matheus Cunha: 2+ goals",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 3251.289874753648,
-     "entrada": 0.9095,
-     "monto": 2957.0481410884427,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075360": {
      "lado": "NO",
      "acciones": 479.6039871221095,
@@ -268486,19 +268885,8 @@
      "monto": 436.1998262875586,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076105": {
-     "lado": "NO",
-     "acciones": 3219.5426681497975,
-     "entrada": 0.91429875,
-     "monto": 2943.623837061025,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Patrick Dorgu: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -273871,6 +274259,58 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2512.768209204147,
+     "pnl": 250.03356012421682,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2957.0481410884427,
+     "pnl": 294.2417336652052,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076105",
+     "pregunta": "Patrick Dorgu: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 2943.623837061025,
+     "pnl": 275.91883108877255,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8037948",
+     "pregunta": "Matheus Cunha: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.90469875,
+     "salida": 0.50753125,
+     "monto": 2961.2004276903267,
+     "pnl": -1299.9825310521296,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -275129,6 +275569,10 @@
     [
      1798396735,
      22542.02
+    ],
+    [
+     1798400171,
+     22061.15
     ]
    ],
    "muerto": null,
@@ -275556,7 +276000,7 @@
    ]
   },
   "azar36": {
-   "efectivo": 11332.675865275194,
+   "efectivo": 23542.312861193455,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -275569,28 +276013,6 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 3476.2743846445755,
-     "entrada": 0.9095,
-     "monto": 3161.6715528342415,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075358": {
-     "lado": "NO",
-     "acciones": 3472.1995286472597,
-     "entrada": 0.9095,
-     "monto": 3157.9654713046825,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.995,
-     "pregunta": "Pedro Ferreira: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075361": {
      "lado": "NO",
      "acciones": 1136.0737061510397,
@@ -275598,30 +276020,8 @@
      "monto": 1033.2590357443705,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8037948": {
-     "lado": "NO",
-     "acciones": 3517.194140087088,
-     "entrada": 0.90469875,
-     "monto": 3182.0011420441133,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.895,
-     "pregunta": "Matheus Cunha: 2+ goals",
-     "categoria": "deportes"
-    },
-    "8076113": {
-     "lado": "NO",
-     "acciones": 3476.0771442153527,
-     "entrada": 0.91429875,
-     "monto": 3178.172987859667,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -281150,6 +281550,58 @@
      "motivo": "resolucion",
      "t_abre": 1798357897,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3161.6715528342415,
+     "pnl": 314.602831810334,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075358",
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3157.9654713046825,
+     "pnl": 314.2340573425772,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076113",
+     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 3178.172987859667,
+     "pnl": 297.9041563556857,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8037948",
+     "pregunta": "Matheus Cunha: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.90469875,
+     "salida": 0.50753125,
+     "monto": 3182.0011420441133,
+     "pnl": -1396.9152036330386,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -282408,6 +282860,10 @@
     [
      1798396735,
      28288.13
+    ],
+    [
+     1798400171,
+     27336.53
     ]
    ],
    "muerto": null,
@@ -282847,50 +283303,17 @@
    ]
   },
   "azar37": {
-   "efectivo": 14970.84654232007,
+   "efectivo": 25310.537536071068,
    "posiciones": {
-    "8075355": {
+    "8037950": {
      "lado": "NO",
-     "acciones": 3588.9153312467906,
-     "entrada": 0.9095,
-     "monto": 3264.118493768956,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075358": {
-     "lado": "NO",
-     "acciones": 3584.708438595857,
-     "entrada": 0.9095,
-     "monto": 3260.292324902932,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.995,
-     "pregunta": "Pedro Ferreira: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8037948": {
-     "lado": "NO",
-     "acciones": 4259.984511257724,
-     "entrada": 0.90469875,
-     "monto": 3854.002662354224,
-     "t_abre": 1798396735,
+     "acciones": 3270.206481696486,
+     "entrada": 0.9783608,
+     "monto": 3199.44182959776,
+     "t_abre": 1798400171,
      "event_id": "1616749",
-     "ultimo": 0.895,
-     "pregunta": "Matheus Cunha: 2+ goals",
-     "categoria": "deportes"
-    },
-    "8076105": {
-     "lado": "NO",
-     "acciones": 4203.43378952684,
-     "entrada": 0.91429875,
-     "monto": 3843.1942594721527,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Patrick Dorgu: Anytime Goalscorer",
+     "ultimo": 0.972,
+     "pregunta": "Matheus Cunha: 3+ goals",
      "categoria": "deportes"
     }
    },
@@ -288367,6 +288790,58 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3264.118493768956,
+     "pnl": 324.79683747783474,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075358",
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3260.292324902932,
+     "pnl": 324.41611369292514,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076105",
+     "pregunta": "Patrick Dorgu: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 3843.1942594721527,
+     "pnl": 360.2395300546873,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8037948",
+     "pregunta": "Matheus Cunha: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.90469875,
+     "salida": 0.50753125,
+     "monto": 3854.002662354224,
+     "pnl": -1691.9273983749522,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -289625,10 +290100,14 @@
     [
      1798396735,
      29384.45
+    ],
+    [
+     1798400171,
+     28489.18
     ]
    ],
    "muerto": null,
-   "n_entradas": 425,
+   "n_entradas": 426,
    "operados": [
     "7493018",
     "7625926",
@@ -290025,6 +290504,7 @@
     "8025621",
     "8030293",
     "8037948",
+    "8037950",
     "8046048",
     "8046319",
     "8046390",
@@ -290058,7 +290538,7 @@
    ]
   },
   "azar38": {
-   "efectivo": 11517.732141319193,
+   "efectivo": 18415.76226270732,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -290071,28 +290551,6 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 2752.2109833710488,
-     "entrada": 0.9095,
-     "monto": 2503.135889375969,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 2748.9848676533124,
-     "entrada": 0.9095,
-     "monto": 2500.2017371306874,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075361": {
      "lado": "NO",
      "acciones": 899.4441134449264,
@@ -290100,19 +290558,8 @@
      "monto": 818.0444211781605,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8037948": {
-     "lado": "NO",
-     "acciones": 2752.2133274823327,
-     "entrada": 0.90469875,
-     "monto": 2489.923957106607,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.895,
-     "pregunta": "Matheus Cunha: 2+ goals",
      "categoria": "deportes"
     }
    },
@@ -295524,6 +295971,45 @@
      "motivo": "resolucion",
      "t_abre": 1798346862,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2503.135889375969,
+     "pnl": 249.0750939950799,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2500.2017371306874,
+     "pnl": 248.78313052262502,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8037948",
+     "pregunta": "Matheus Cunha: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.90469875,
+     "salida": 0.50753125,
+     "monto": 2489.923957106607,
+     "pnl": -1093.0896867428391,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -296782,6 +297268,10 @@
     [
      1798396735,
      22160.83
+    ],
+    [
+     1798400171,
+     21419.69
     ]
    ],
    "muerto": null,
@@ -297211,7 +297701,7 @@
    ]
   },
   "azar39": {
-   "efectivo": 12663.88570110827,
+   "efectivo": 14744.156385779228,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -297224,17 +297714,6 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 2080.27068467096,
-     "entrada": 0.9095,
-     "monto": 1892.0061877082378,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075360": {
      "lado": "NO",
      "acciones": 2078.235897193796,
@@ -297242,7 +297721,7 @@
      "monto": 1890.1555484977573,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -297253,7 +297732,7 @@
      "monto": 1492.9537624152717,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -302692,6 +303171,19 @@
      "motivo": "resolucion",
      "t_abre": 1798389270,
      "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 1892.0061877082378,
+     "pnl": 188.26449696272198,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -303950,6 +304442,10 @@
     [
      1798396735,
      20097.14
+    ],
+    [
+     1798400171,
+     19375.23
     ]
    ],
    "muerto": null,
@@ -304380,30 +304876,8 @@
    ]
   },
   "azar40": {
-   "efectivo": 11332.554737413146,
+   "efectivo": 19350.121540240318,
    "posiciones": {
-    "8075352": {
-     "lado": "NO",
-     "acciones": 2438.7705600556774,
-     "entrada": 0.9095,
-     "monto": 2218.0618243706385,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 2436.3851109735733,
-     "entrada": 0.9095,
-     "monto": 2215.892258430465,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075360": {
      "lado": "NO",
      "acciones": 1924.3973444468406,
@@ -304411,19 +304885,8 @@
      "monto": 1750.2393847744015,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8037948": {
-     "lado": "NO",
-     "acciones": 2445.0269690460004,
-     "entrada": 0.90469875,
-     "monto": 2212.012842612205,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.895,
-     "pregunta": "Matheus Cunha: 2+ goals",
      "categoria": "deportes"
     },
     "8037950": {
@@ -304435,17 +304898,6 @@
      "event_id": "1616749",
      "ultimo": 0.972,
      "pregunta": "Matheus Cunha: 3+ goals",
-     "categoria": "deportes"
-    },
-    "8076103": {
-     "lado": "NO",
-     "acciones": 1901.4835379142933,
-     "entrada": 0.919095,
-     "monto": 1747.6440122793374,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -309935,6 +310387,58 @@
      "motivo": "resolucion",
      "t_abre": 1798389270,
      "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2218.0618243706385,
+     "pnl": 220.70873568503885,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2215.892258430465,
+     "pnl": 220.49285254310826,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 1747.6440122793374,
+     "pnl": 153.83952563495586,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8037948",
+     "pregunta": "Matheus Cunha: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.90469875,
+     "salida": 0.50753125,
+     "monto": 2212.012842612205,
+     "pnl": -971.0852487285772,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -311193,6 +311697,10 @@
     [
      1798396735,
      23566.23
+    ],
+    [
+     1798400171,
+     22796.41
     ]
    ],
    "muerto": null,
@@ -311629,30 +312137,8 @@
    ]
   },
   "azar41": {
-   "efectivo": 14699.567461751638,
+   "efectivo": 28312.881219925323,
    "posiciones": {
-    "8075355": {
-     "lado": "NO",
-     "acciones": 4537.324251354966,
-     "entrada": 0.9095,
-     "monto": 4126.6964066073415,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075358": {
-     "lado": "NO",
-     "acciones": 4532.005642726409,
-     "entrada": 0.9095,
-     "monto": 4121.859132059669,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.995,
-     "pregunta": "Pedro Ferreira: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075361": {
      "lado": "NO",
      "acciones": 1482.8331161128604,
@@ -311660,7 +312146,7 @@
      "monto": 1348.6367191046465,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -311684,17 +312170,6 @@
      "event_id": "1616749",
      "ultimo": 0.972,
      "pregunta": "Matheus Cunha: 3+ goals",
-     "categoria": "deportes"
-    },
-    "8076105": {
-     "lado": "NO",
-     "acciones": 4543.983864092308,
-     "entrada": 0.91429875,
-     "monto": 4154.558766959767,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Patrick Dorgu: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -317288,6 +317763,45 @@
      "motivo": "resolucion",
      "t_abre": 1798327743,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4126.6964066073415,
+     "pnl": 410.6278447476243,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075358",
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4121.859132059669,
+     "pnl": 410.14651066674014,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076105",
+     "pregunta": "Patrick Dorgu: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 4154.558766959767,
+     "pnl": 389.42509713254094,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -318546,6 +319060,10 @@
     [
      1798396735,
      36978.7
+    ],
+    [
+     1798400171,
+     37516.06
     ]
    ],
    "muerto": null,
@@ -318990,7 +319508,7 @@
    ]
   },
   "azar42": {
-   "efectivo": 11053.956509306558,
+   "efectivo": 20646.572775592063,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -319003,48 +319521,15 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8075352": {
+    "8037950": {
      "lado": "NO",
-     "acciones": 3356.6998069517495,
-     "entrada": 0.9095,
-     "monto": 3052.918474422616,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 3352.7651151449213,
-     "entrada": 0.9095,
-     "monto": 3049.339872224306,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8037948": {
-     "lado": "NO",
-     "acciones": 3928.162081532726,
-     "entrada": 0.90469875,
-     "monto": 3553.8033249600553,
-     "t_abre": 1798396735,
+     "acciones": 3052.5854318822744,
+     "entrada": 0.9783608,
+     "monto": 2986.5299252046875,
+     "t_abre": 1798400171,
      "event_id": "1616749",
-     "ultimo": 0.895,
-     "pregunta": "Matheus Cunha: 2+ goals",
-     "categoria": "deportes"
-    },
-    "8076113": {
-     "lado": "NO",
-     "acciones": 3876.016257950615,
-     "entrada": 0.91429875,
-     "monto": 3543.836819623925,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
+     "ultimo": 0.972,
+     "pregunta": "Matheus Cunha: 3+ goals",
      "categoria": "deportes"
     }
    },
@@ -324573,6 +325058,58 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3052.918474422616,
+     "pnl": 303.7813325291336,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3049.339872224306,
+     "pnl": 303.42524292061535,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076113",
+     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 3543.836819623925,
+     "pnl": 332.17943832669016,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8037948",
+     "pregunta": "Matheus Cunha: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.90469875,
+     "salida": 0.50753125,
+     "monto": 3553.8033249600553,
+     "pnl": -1560.138313517149,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -325831,10 +326368,14 @@
     [
      1798396735,
      27095.61
+    ],
+    [
+     1798400171,
+     26593.32
     ]
    ],
    "muerto": null,
-   "n_entradas": 430,
+   "n_entradas": 431,
    "operados": [
     "7552648",
     "7625926",
@@ -326235,6 +326776,7 @@
     "8030404",
     "8035990",
     "8037948",
+    "8037950",
     "8046048",
     "8046390",
     "8046399",
@@ -326269,7 +326811,7 @@
    ]
   },
   "azar43": {
-   "efectivo": 11632.462083865483,
+   "efectivo": 18702.634750651407,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -326282,17 +326824,6 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 3555.076299608032,
-     "entrada": 0.9095,
-     "monto": 3233.341894493505,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075360": {
      "lado": "NO",
      "acciones": 3550.909072750347,
@@ -326300,7 +326831,7 @@
      "monto": 3229.5518016664405,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -326311,7 +326842,7 @@
      "monto": 1056.681464948928,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -326324,17 +326855,6 @@
      "event_id": "1616749",
      "ultimo": 0.972,
      "pregunta": "Matheus Cunha: 3+ goals",
-     "categoria": "deportes"
-    },
-    "8076113": {
-     "lado": "NO",
-     "acciones": 3515.096367177893,
-     "entrada": 0.91429875,
-     "monto": 3213.848214640289,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -331759,6 +332279,32 @@
      "motivo": "resolucion",
      "t_abre": 1798324295,
      "t_cierra": 1798381899
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3233.341894493505,
+     "pnl": 321.7344051145269,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076113",
+     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 3213.848214640289,
+     "pnl": 301.24815253760426,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -333017,6 +333563,10 @@
     [
      1798396735,
      28605.67
+    ],
+    [
+     1798400171,
+     28116.93
     ]
    ],
    "muerto": null,
@@ -333448,7 +333998,7 @@
    ]
   },
   "azar44": {
-   "efectivo": 13687.209184383908,
+   "efectivo": 17456.278751439953,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -333468,7 +334018,7 @@
      "monto": 2907.8536181886984,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -333481,17 +334031,6 @@
      "event_id": "1616749",
      "ultimo": 0.972,
      "pregunta": "Matheus Cunha: 3+ goals",
-     "categoria": "deportes"
-    },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 3769.069567056046,
-     "entrada": 0.9095,
-     "monto": 3427.9687712374734,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -339059,6 +339598,19 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3427.9687712374734,
+     "pnl": 341.10079581857235,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -340317,6 +340869,10 @@
     [
      1798396735,
      26171.91
+    ],
+    [
+     1798400171,
+     25749.51
     ]
    ],
    "muerto": null,
@@ -340757,31 +341313,8 @@
    ]
   },
   "azar45": {
-   "efectivo": 21833.86176239819,
-   "posiciones": {
-    "8075352": {
-     "lado": "NO",
-     "acciones": 4250.438600835338,
-     "entrada": 0.9095,
-     "monto": 3865.7739074597393,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 4238.824318250625,
-     "entrada": 0.9095,
-     "monto": 3855.210717448943,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    }
-   },
+   "efectivo": 30323.124681484158,
+   "posiciones": {},
    "cerradas": [
     {
      "mercado_id": "7733544",
@@ -346151,6 +346684,32 @@
      "motivo": "resolucion",
      "t_abre": 1798389270,
      "t_cierra": 1798392579
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3865.7739074597393,
+     "pnl": 384.6646933755983,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3855.210717448943,
+     "pnl": 383.61360080168197,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -347409,6 +347968,10 @@
     [
      1798396735,
      29474.2
+    ],
+    [
+     1798400171,
+     30323.12
     ]
    ],
    "muerto": null,
@@ -347832,7 +348395,7 @@
    ]
   },
   "azar46": {
-   "efectivo": 12104.048786004501,
+   "efectivo": 18068.938370478234,
    "posiciones": {
     "8075361": {
      "lado": "NO",
@@ -347841,7 +348404,7 @@
      "monto": 2806.5641176700506,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -347852,41 +348415,19 @@
      "monto": 917.2071436006436,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8037948": {
+    "8037950": {
      "lado": "NO",
-     "acciones": 3650.480355160199,
-     "entrada": 0.90469875,
-     "monto": 3302.585014212988,
-     "t_abre": 1798396735,
+     "acciones": 2678.4162954079748,
+     "entrada": 0.9783608,
+     "monto": 2620.4575095083824,
+     "t_abre": 1798400171,
      "event_id": "1616749",
-     "ultimo": 0.895,
-     "pregunta": "Matheus Cunha: 2+ goals",
-     "categoria": "deportes"
-    },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 3157.9294051143834,
-     "entrada": 0.9095,
-     "monto": 2872.1367939515317,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076103": {
-     "lado": "NO",
-     "acciones": 3574.6848311128315,
-     "entrada": 0.919095,
-     "monto": 3285.474954851648,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "ultimo": 0.972,
+     "pregunta": "Matheus Cunha: 3+ goals",
      "categoria": "deportes"
     }
    },
@@ -353142,6 +353683,45 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2872.1367939515317,
+     "pnl": 285.7926111628517,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 3285.474954851648,
+     "pnl": 289.2098762611836,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8037948",
+     "pregunta": "Matheus Cunha: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.90469875,
+     "salida": 0.50753125,
+     "monto": 3302.585014212988,
+     "pnl": -1449.8521564580883,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -354400,10 +354980,14 @@
     [
      1798396735,
      25151.2
+    ],
+    [
+     1798400171,
+     23333.66
     ]
    ],
    "muerto": null,
-   "n_entradas": 409,
+   "n_entradas": 410,
    "operados": [
     "7625927",
     "7626911",
@@ -354784,6 +355368,7 @@
     "8025627",
     "8025646",
     "8037948",
+    "8037950",
     "8046297",
     "8046310",
     "8046586",
@@ -354817,19 +355402,8 @@
    ]
   },
   "azar47": {
-   "efectivo": 10650.783117089808,
+   "efectivo": 18313.42564252762,
    "posiciones": {
-    "8075358": {
-     "lado": "NO",
-     "acciones": 2769.6980078346032,
-     "entrada": 0.9095,
-     "monto": 2519.0403381255715,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.995,
-     "pregunta": "Pedro Ferreira: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075372": {
      "lado": "NO",
      "acciones": 2766.45139399197,
@@ -354837,19 +355411,8 @@
      "monto": 2516.0875428356962,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8037948": {
-     "lado": "NO",
-     "acciones": 3287.631376757735,
-     "entrada": 0.90469875,
-     "monto": 2974.3159970135016,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.895,
-     "pregunta": "Matheus Cunha: 2+ goals",
      "categoria": "deportes"
     },
     "8075361": {
@@ -354859,19 +355422,8 @@
      "monto": 905.1627577500458,
      "t_abre": 1798396735,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076103": {
-     "lado": "NO",
-     "acciones": 3224.3688554181363,
-     "entrada": 0.919095,
-     "monto": 2963.501293170532,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.91,
-     "pregunta": "Mason Mount: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -360218,6 +360770,45 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075358",
+     "pregunta": "Pedro Ferreira: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2519.0403381255715,
+     "pnl": 250.65766970903178,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076103",
+     "pregunta": "Mason Mount: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.919095,
+     "salida": 1.0,
+     "monto": 2963.501293170532,
+     "pnl": 260.8675622476044,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8037948",
+     "pregunta": "Matheus Cunha: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.90469875,
+     "salida": 0.50753125,
+     "monto": 2974.3159970135016,
+     "pnl": -1305.7403348284274,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -361476,6 +362067,10 @@
     [
      1798396735,
      22668.75
+    ],
+    [
+     1798400171,
+     20758.52
     ]
    ],
    "muerto": null,
@@ -361900,7 +362495,7 @@
    ]
   },
   "azar48": {
-   "efectivo": 13055.617221033945,
+   "efectivo": 21051.142399726545,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -361913,17 +362508,6 @@
      "pregunta": "Jack Rudoni: Anytime Goalscorer",
      "categoria": "deportes"
     },
-    "8075355": {
-     "lado": "NO",
-     "acciones": 3215.020736878479,
-     "entrada": 0.9095,
-     "monto": 2924.0613601909768,
-     "t_abre": 1798392579,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Pacheco: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8075372": {
      "lado": "NO",
      "acciones": 3211.252119939312,
@@ -361931,30 +362515,8 @@
      "monto": 2920.633803084804,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Vasconcelos: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8075352": {
-     "lado": "NO",
-     "acciones": 1058.9670574899883,
-     "entrada": 0.9095,
-     "monto": 963.1305387871444,
-     "t_abre": 1798396735,
-     "event_id": "1625917",
-     "ultimo": 0.9,
-     "pregunta": "Edgar Antunes: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8076113": {
-     "lado": "NO",
-     "acciones": 3721.537384324134,
-     "entrada": 0.91429875,
-     "monto": 3402.596978565826,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -367561,6 +368123,45 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8075352",
+     "pregunta": "Edgar Antunes: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 963.1305387871444,
+     "pnl": 95.83651870284393,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8075355",
+     "pregunta": "Pedro Pacheco: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 2924.0613601909768,
+     "pnl": 290.9593766875023,
+     "motivo": "resolucion",
+     "t_abre": 1798392579,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8076113",
+     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 3402.596978565826,
+     "pnl": 318.9404057583083,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -368819,6 +369420,10 @@
     [
      1798396735,
      25979.13
+    ],
+    [
+     1798400171,
+     25957.26
     ]
    ],
    "muerto": null,
@@ -369263,7 +369868,7 @@
    ]
   },
   "azar49": {
-   "efectivo": 10160.331102714395,
+   "efectivo": 15541.277689073704,
    "posiciones": {
     "8035990": {
      "lado": "NO",
@@ -369283,7 +369888,7 @@
      "monto": 2798.6492297868563,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -369294,30 +369899,8 @@
      "monto": 2795.368679595319,
      "t_abre": 1798392579,
      "event_id": "1625917",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Guilherme Romão: 3+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8037948": {
-     "lado": "NO",
-     "acciones": 3601.086562145406,
-     "entrada": 0.90469875,
-     "monto": 3257.898511414746,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.895,
-     "pregunta": "Matheus Cunha: 2+ goals",
-     "categoria": "deportes"
-    },
-    "8076113": {
-     "lado": "NO",
-     "acciones": 3553.282622115448,
-     "entrada": 0.91429875,
-     "monto": 3248.7618597968763,
-     "t_abre": 1798396735,
-     "event_id": "1616749",
-     "ultimo": 0.905,
-     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
      "categoria": "deportes"
     }
    },
@@ -374729,6 +375312,32 @@
      "motivo": "resolucion",
      "t_abre": 1798392579,
      "t_cierra": 1798396735
+    },
+    {
+     "mercado_id": "8076113",
+     "pregunta": "Daniel Muñoz: Anytime Goalscorer",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.91429875,
+     "salida": 1.0,
+     "monto": 3248.7618597968763,
+     "pnl": 304.52076231857154,
+     "motivo": "resolucion",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
+    },
+    {
+     "mercado_id": "8037948",
+     "pregunta": "Matheus Cunha: 2+ goals",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.90469875,
+     "salida": 0.50753125,
+     "monto": 3257.898511414746,
+     "pnl": -1430.2345471708854,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798396735,
+     "t_cierra": 1798400171
     }
    ],
    "curva": [
@@ -375987,6 +376596,10 @@
     [
      1798396735,
      24839.51
+    ],
+    [
+     1798400171,
+     22244.1
     ]
    ],
    "muerto": null,
@@ -377618,10 +378231,6 @@
    "pregunta": "Sorriso: 3+ goals + assists",
    "evento": "1625917"
   },
-  "8075368": {
-   "pregunta": "Fernando: 1+ goals + assists",
-   "evento": "1625917"
-  },
   "8075369": {
    "pregunta": "Fernando: 2+ goals + assists",
    "evento": "1625917"
@@ -377638,20 +378247,12 @@
    "pregunta": "João Vasconcelos: 2+ goals + assists",
    "evento": "1625917"
   },
-  "8075373": {
-   "pregunta": "João Vasconcelos: 3+ goals + assists",
-   "evento": "1625917"
-  },
   "8075374": {
    "pregunta": "Brenner: 1+ goals + assists",
    "evento": "1625917"
   },
   "8075375": {
    "pregunta": "Brenner: 2+ goals + assists",
-   "evento": "1625917"
-  },
-  "8075376": {
-   "pregunta": "Brenner: 3+ goals + assists",
    "evento": "1625917"
   },
   "8075377": {
@@ -377666,64 +378267,8 @@
    "pregunta": "Emanuel Fernandes: 3+ goals + assists",
    "evento": "1625917"
   },
-  "8075381": {
-   "pregunta": "Leandro Antonetti: 2+ goals + assists",
-   "evento": "1625917"
-  },
-  "8075383": {
-   "pregunta": "Stefan Leković: 1+ goals + assists",
-   "evento": "1625917"
-  },
-  "8075384": {
-   "pregunta": "Stefan Leković: 2+ goals + assists",
-   "evento": "1625917"
-  },
-  "8075385": {
-   "pregunta": "Stefan Leković: 3+ goals + assists",
-   "evento": "1625917"
-  },
-  "8075387": {
-   "pregunta": "Lovro Zvonarek: 2+ goals + assists",
-   "evento": "1625917"
-  },
-  "8075388": {
-   "pregunta": "Lovro Zvonarek: 3+ goals + assists",
-   "evento": "1625917"
-  },
-  "8075389": {
-   "pregunta": "Jordán: 1+ goals + assists",
-   "evento": "1625917"
-  },
-  "8075391": {
-   "pregunta": "Jordán: 3+ goals + assists",
-   "evento": "1625917"
-  },
-  "8075392": {
-   "pregunta": "Tom Moustier: 1+ goals + assists",
-   "evento": "1625917"
-  },
-  "8037941": {
-   "pregunta": "Bruno Fernandes: Anytime Goalscorer",
-   "evento": "1616749"
-  },
   "8037942": {
    "pregunta": "Matheus Cunha: Anytime Goalscorer",
-   "evento": "1616749"
-  },
-  "8037943": {
-   "pregunta": "Morgan Gibbs-White: Anytime Goalscorer",
-   "evento": "1616749"
-  },
-  "8037945": {
-   "pregunta": "Dan Ndoye: Anytime Goalscorer",
-   "evento": "1616749"
-  },
-  "8037946": {
-   "pregunta": "Bruno Fernandes: 2+ goals",
-   "evento": "1616749"
-  },
-  "8037947": {
-   "pregunta": "Bruno Fernandes: 3+ goals",
    "evento": "1616749"
   },
   "8037948": {
@@ -377734,848 +378279,20 @@
    "pregunta": "Matheus Cunha: 3+ goals",
    "evento": "1616749"
   },
-  "8037951": {
-   "pregunta": "Morgan Gibbs-White: 2+ goals",
-   "evento": "1616749"
-  },
-  "8037952": {
-   "pregunta": "Morgan Gibbs-White: 3+ goals",
-   "evento": "1616749"
-  },
-  "8037953": {
-   "pregunta": "Dan Ndoye: 2+ goals",
-   "evento": "1616749"
-  },
-  "8037954": {
-   "pregunta": "Dan Ndoye: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076099": {
-   "pregunta": "Luke Shaw: Anytime Goalscorer",
-   "evento": "1616749"
-  },
-  "8076100": {
-   "pregunta": "Youri Tielemans: Anytime Goalscorer",
-   "evento": "1616749"
-  },
-  "8076101": {
-   "pregunta": "Harry Maguire: Anytime Goalscorer",
-   "evento": "1616749"
-  },
-  "8076102": {
-   "pregunta": "Marcus Rashford: Anytime Goalscorer",
-   "evento": "1616749"
-  },
   "8076103": {
    "pregunta": "Mason Mount: Anytime Goalscorer",
-   "evento": "1616749"
-  },
-  "8076104": {
-   "pregunta": "Noussair Mazraoui: Anytime Goalscorer",
    "evento": "1616749"
   },
   "8076105": {
    "pregunta": "Patrick Dorgu: Anytime Goalscorer",
    "evento": "1616749"
   },
-  "8076106": {
-   "pregunta": "Kobbie Mainoo: Anytime Goalscorer",
-   "evento": "1616749"
-  },
-  "8076107": {
-   "pregunta": "Bryan Mbeumo: Anytime Goalscorer",
-   "evento": "1616749"
-  },
-  "8076108": {
-   "pregunta": "Ousmane Diomandé: Anytime Goalscorer",
-   "evento": "1616749"
-  },
-  "8076109": {
-   "pregunta": "Murillo: Anytime Goalscorer",
-   "evento": "1616749"
-  },
-  "8076110": {
-   "pregunta": "Jair: Anytime Goalscorer",
-   "evento": "1616749"
-  },
-  "8076111": {
-   "pregunta": "Liam Delap: Anytime Goalscorer",
-   "evento": "1616749"
-  },
-  "8076112": {
-   "pregunta": "Luca Netz: Anytime Goalscorer",
-   "evento": "1616749"
-  },
   "8076113": {
    "pregunta": "Daniel Muñoz: Anytime Goalscorer",
    "evento": "1616749"
-  },
-  "8076114": {
-   "pregunta": "Xaver Schlager: Anytime Goalscorer",
-   "evento": "1616749"
-  },
-  "8076115": {
-   "pregunta": "Ibrahim Sangaré: Anytime Goalscorer",
-   "evento": "1616749"
-  },
-  "8076116": {
-   "pregunta": "Luke Shaw: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076117": {
-   "pregunta": "Luke Shaw: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076118": {
-   "pregunta": "Youri Tielemans: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076119": {
-   "pregunta": "Youri Tielemans: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076120": {
-   "pregunta": "Harry Maguire: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076121": {
-   "pregunta": "Harry Maguire: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076122": {
-   "pregunta": "Marcus Rashford: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076123": {
-   "pregunta": "Marcus Rashford: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076124": {
-   "pregunta": "Mason Mount: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076125": {
-   "pregunta": "Mason Mount: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076126": {
-   "pregunta": "Noussair Mazraoui: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076127": {
-   "pregunta": "Noussair Mazraoui: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076128": {
-   "pregunta": "Patrick Dorgu: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076129": {
-   "pregunta": "Patrick Dorgu: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076130": {
-   "pregunta": "Kobbie Mainoo: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076131": {
-   "pregunta": "Kobbie Mainoo: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076132": {
-   "pregunta": "Bryan Mbeumo: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076133": {
-   "pregunta": "Bryan Mbeumo: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076134": {
-   "pregunta": "Ousmane Diomandé: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076135": {
-   "pregunta": "Ousmane Diomandé: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076136": {
-   "pregunta": "Murillo: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076137": {
-   "pregunta": "Murillo: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076138": {
-   "pregunta": "Jair: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076139": {
-   "pregunta": "Jair: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076140": {
-   "pregunta": "Liam Delap: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076141": {
-   "pregunta": "Liam Delap: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076142": {
-   "pregunta": "Luca Netz: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076143": {
-   "pregunta": "Luca Netz: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076144": {
-   "pregunta": "Daniel Muñoz: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076145": {
-   "pregunta": "Daniel Muñoz: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076146": {
-   "pregunta": "Xaver Schlager: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076147": {
-   "pregunta": "Xaver Schlager: 3+ goals",
-   "evento": "1616749"
-  },
-  "8076148": {
-   "pregunta": "Ibrahim Sangaré: 2+ goals",
-   "evento": "1616749"
-  },
-  "8076149": {
-   "pregunta": "Ibrahim Sangaré: 3+ goals",
-   "evento": "1616749"
-  },
-  "7927121": {
-   "pregunta": "Manchester United FC to score first vs. Nottingham Forest FC?",
-   "evento": "1587671"
-  },
-  "7927122": {
-   "pregunta": "Nottingham Forest FC to score first vs. Manchester United FC?",
-   "evento": "1587671"
-  },
-  "7927123": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: Neither team to score first?",
-   "evento": "1587671"
-  },
-  "7927083": {
-   "pregunta": "Exact Score: Manchester United FC 0 - 0 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927084": {
-   "pregunta": "Exact Score: Manchester United FC 0 - 1 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927085": {
-   "pregunta": "Exact Score: Manchester United FC 1 - 0 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927086": {
-   "pregunta": "Exact Score: Manchester United FC 0 - 2 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927087": {
-   "pregunta": "Exact Score: Manchester United FC 1 - 1 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927088": {
-   "pregunta": "Exact Score: Manchester United FC 2 - 0 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927089": {
-   "pregunta": "Exact Score: Manchester United FC 0 - 3 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927090": {
-   "pregunta": "Exact Score: Manchester United FC 1 - 2 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927091": {
-   "pregunta": "Exact Score: Manchester United FC 2 - 1 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927092": {
-   "pregunta": "Exact Score: Manchester United FC 3 - 0 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927093": {
-   "pregunta": "Exact Score: Manchester United FC 0 - 4 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927094": {
-   "pregunta": "Exact Score: Manchester United FC 1 - 3 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927095": {
-   "pregunta": "Exact Score: Manchester United FC 2 - 2 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927096": {
-   "pregunta": "Exact Score: Manchester United FC 3 - 1 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927097": {
-   "pregunta": "Exact Score: Manchester United FC 4 - 0 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927098": {
-   "pregunta": "Exact Score: Manchester United FC 0 - 5 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927099": {
-   "pregunta": "Exact Score: Manchester United FC 1 - 4 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927100": {
-   "pregunta": "Exact Score: Manchester United FC 2 - 3 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927101": {
-   "pregunta": "Exact Score: Manchester United FC 3 - 2 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927102": {
-   "pregunta": "Exact Score: Manchester United FC 4 - 1 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927103": {
-   "pregunta": "Exact Score: Manchester United FC 5 - 0 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927104": {
-   "pregunta": "Exact Score: Manchester United FC 1 - 5 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927105": {
-   "pregunta": "Exact Score: Manchester United FC 2 - 4 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927106": {
-   "pregunta": "Exact Score: Manchester United FC 3 - 3 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927107": {
-   "pregunta": "Exact Score: Manchester United FC 4 - 2 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927108": {
-   "pregunta": "Exact Score: Manchester United FC 5 - 1 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927110": {
-   "pregunta": "Exact Score: Manchester United FC 2 - 5 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927111": {
-   "pregunta": "Exact Score: Manchester United FC 3 - 4 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927112": {
-   "pregunta": "Exact Score: Manchester United FC 4 - 3 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927113": {
-   "pregunta": "Exact Score: Manchester United FC 5 - 2 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927114": {
-   "pregunta": "Exact Score: Manchester United FC 3 - 5 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927115": {
-   "pregunta": "Exact Score: Manchester United FC 4 - 4 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927116": {
-   "pregunta": "Exact Score: Manchester United FC 5 - 3 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927117": {
-   "pregunta": "Exact Score: Manchester United FC 4 - 5 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927118": {
-   "pregunta": "Exact Score: Manchester United FC 5 - 4 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927119": {
-   "pregunta": "Exact Score: Manchester United FC 5 - 5 Nottingham Forest FC?",
-   "evento": "1587670"
-  },
-  "7927120": {
-   "pregunta": "Exact Score: Any Other Score?",
-   "evento": "1587670"
-  },
-  "7926673": {
-   "pregunta": "Spread: Manchester United FC (-1.5)",
-   "evento": "1587534"
-  },
-  "7926674": {
-   "pregunta": "Spread: Nottingham Forest FC (-1.5)",
-   "evento": "1587534"
-  },
-  "7926675": {
-   "pregunta": "Spread: Manchester United FC (-2.5)",
-   "evento": "1587534"
-  },
-  "7926676": {
-   "pregunta": "Spread: Nottingham Forest FC (-2.5)",
-   "evento": "1587534"
-  },
-  "7926677": {
-   "pregunta": "Spread: Manchester United FC (-3.5)",
-   "evento": "1587534"
-  },
-  "7926678": {
-   "pregunta": "Spread: Nottingham Forest FC (-3.5)",
-   "evento": "1587534"
-  },
-  "7926679": {
-   "pregunta": "Spread: Manchester United FC (-4.5)",
-   "evento": "1587534"
-  },
-  "7926680": {
-   "pregunta": "Spread: Nottingham Forest FC (-4.5)",
-   "evento": "1587534"
-  },
-  "7926681": {
-   "pregunta": "Spread: Manchester United FC (-5.5)",
-   "evento": "1587534"
-  },
-  "7926682": {
-   "pregunta": "Spread: Nottingham Forest FC (-5.5)",
-   "evento": "1587534"
-  },
-  "7926685": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: O/U 2.5",
-   "evento": "1587534"
-  },
-  "7926686": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: O/U 3.5",
-   "evento": "1587534"
-  },
-  "7926687": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: O/U 4.5",
-   "evento": "1587534"
-  },
-  "7926688": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: O/U 5.5",
-   "evento": "1587534"
-  },
-  "7926689": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: O/U 6.5",
-   "evento": "1587534"
-  },
-  "7926690": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: O/U 7.5",
-   "evento": "1587534"
-  },
-  "7926691": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: O/U 8.5",
-   "evento": "1587534"
-  },
-  "7926692": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: Both Teams to Score",
-   "evento": "1587534"
-  },
-  "7926701": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: Manchester United FC O/U 2.5",
-   "evento": "1587534"
-  },
-  "7926702": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: Manchester United FC O/U 3.5",
-   "evento": "1587534"
-  },
-  "7926703": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: Manchester United FC O/U 4.5",
-   "evento": "1587534"
-  },
-  "7926704": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: Manchester United FC O/U 5.5",
-   "evento": "1587534"
-  },
-  "7926707": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: Nottingham Forest FC O/U 0.5",
-   "evento": "1587534"
-  },
-  "7926714": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: Nottingham Forest FC O/U 1.5",
-   "evento": "1587534"
-  },
-  "7926715": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: Nottingham Forest FC O/U 2.5",
-   "evento": "1587534"
-  },
-  "7926716": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: Nottingham Forest FC O/U 3.5",
-   "evento": "1587534"
-  },
-  "7926717": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: Nottingham Forest FC O/U 4.5",
-   "evento": "1587534"
-  },
-  "7926718": {
-   "pregunta": "Manchester United FC vs. Nottingham Forest FC: Nottingham Forest FC O/U 5.5",
-   "evento": "1587534"
-  },
-  "7925716": {
-   "pregunta": "Will Manchester United FC win on 2026-12-27?",
-   "evento": "1587419"
-  },
-  "7925717": {
-   "pregunta": "Will Manchester United FC vs. Nottingham Forest FC end in a draw?",
-   "evento": "1587419"
-  },
-  "7925718": {
-   "pregunta": "Will Nottingham Forest FC win on 2026-12-27?",
-   "evento": "1587419"
-  },
-  "8059853": {
-   "pregunta": "M25 Marrakech: Duarte Melo vs Nathan Walters",
-   "evento": "1622222"
-  },
-  "8059852": {
-   "pregunta": "M25 Marrakech: Oussama Bouayad vs Taoufik Elgorch",
-   "evento": "1622221"
-  },
-  "8033072": {
-   "pregunta": "UTR: Saahil Gupte vs. Drew Hedgecoe",
-   "evento": "1615341"
-  },
-  "8016759": {
-   "pregunta": "Spread: Cesena FC (-1.5)",
-   "evento": "1609287"
-  },
-  "8016760": {
-   "pregunta": "Spread: Pisa SC (-1.5)",
-   "evento": "1609287"
-  },
-  "8016761": {
-   "pregunta": "Spread: Cesena FC (-2.5)",
-   "evento": "1609287"
-  },
-  "8016762": {
-   "pregunta": "Spread: Pisa SC (-2.5)",
-   "evento": "1609287"
-  },
-  "8016763": {
-   "pregunta": "Spread: Cesena FC (-3.5)",
-   "evento": "1609287"
-  },
-  "8016764": {
-   "pregunta": "Spread: Pisa SC (-3.5)",
-   "evento": "1609287"
-  },
-  "8016765": {
-   "pregunta": "Spread: Cesena FC (-4.5)",
-   "evento": "1609287"
-  },
-  "8016766": {
-   "pregunta": "Spread: Pisa SC (-4.5)",
-   "evento": "1609287"
-  },
-  "8016767": {
-   "pregunta": "Spread: Cesena FC (-5.5)",
-   "evento": "1609287"
-  },
-  "8016768": {
-   "pregunta": "Spread: Pisa SC (-5.5)",
-   "evento": "1609287"
-  },
-  "8016771": {
-   "pregunta": "Cesena FC vs. Pisa SC: O/U 2.5",
-   "evento": "1609287"
-  },
-  "8016772": {
-   "pregunta": "Cesena FC vs. Pisa SC: O/U 3.5",
-   "evento": "1609287"
-  },
-  "8016773": {
-   "pregunta": "Cesena FC vs. Pisa SC: O/U 4.5",
-   "evento": "1609287"
-  },
-  "8016774": {
-   "pregunta": "Cesena FC vs. Pisa SC: O/U 5.5",
-   "evento": "1609287"
-  },
-  "8016775": {
-   "pregunta": "Cesena FC vs. Pisa SC: O/U 6.5",
-   "evento": "1609287"
-  },
-  "8016776": {
-   "pregunta": "Cesena FC vs. Pisa SC: O/U 7.5",
-   "evento": "1609287"
-  },
-  "8016777": {
-   "pregunta": "Cesena FC vs. Pisa SC: O/U 8.5",
-   "evento": "1609287"
-  },
-  "8016778": {
-   "pregunta": "Cesena FC vs. Pisa SC: Both Teams to Score",
-   "evento": "1609287"
-  },
-  "8016784": {
-   "pregunta": "Cesena FC vs. Pisa SC: Cesena FC O/U 0.5",
-   "evento": "1609287"
-  },
-  "8016786": {
-   "pregunta": "Cesena FC vs. Pisa SC: Cesena FC O/U 2.5",
-   "evento": "1609287"
-  },
-  "8016787": {
-   "pregunta": "Cesena FC vs. Pisa SC: Cesena FC O/U 3.5",
-   "evento": "1609287"
-  },
-  "8016788": {
-   "pregunta": "Cesena FC vs. Pisa SC: Cesena FC O/U 4.5",
-   "evento": "1609287"
-  },
-  "8016789": {
-   "pregunta": "Cesena FC vs. Pisa SC: Cesena FC O/U 5.5",
-   "evento": "1609287"
-  },
-  "8016790": {
-   "pregunta": "Cesena FC vs. Pisa SC: Pisa SC O/U 0.5",
-   "evento": "1609287"
-  },
-  "8016791": {
-   "pregunta": "Cesena FC vs. Pisa SC: Pisa SC O/U 1.5",
-   "evento": "1609287"
-  },
-  "8016792": {
-   "pregunta": "Cesena FC vs. Pisa SC: Pisa SC O/U 2.5",
-   "evento": "1609287"
-  },
-  "8016793": {
-   "pregunta": "Cesena FC vs. Pisa SC: Pisa SC O/U 3.5",
-   "evento": "1609287"
-  },
-  "8016794": {
-   "pregunta": "Cesena FC vs. Pisa SC: Pisa SC O/U 4.5",
-   "evento": "1609287"
-  },
-  "8016795": {
-   "pregunta": "Cesena FC vs. Pisa SC: Pisa SC O/U 5.5",
-   "evento": "1609287"
-  },
-  "8013856": {
-   "pregunta": "Exact Score: Cesena FC 0 - 0 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013857": {
-   "pregunta": "Exact Score: Cesena FC 0 - 1 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013858": {
-   "pregunta": "Exact Score: Cesena FC 1 - 0 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013859": {
-   "pregunta": "Exact Score: Cesena FC 0 - 2 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013860": {
-   "pregunta": "Exact Score: Cesena FC 1 - 1 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013861": {
-   "pregunta": "Exact Score: Cesena FC 2 - 0 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013862": {
-   "pregunta": "Exact Score: Cesena FC 0 - 3 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013863": {
-   "pregunta": "Exact Score: Cesena FC 1 - 2 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013864": {
-   "pregunta": "Exact Score: Cesena FC 2 - 1 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013865": {
-   "pregunta": "Exact Score: Cesena FC 3 - 0 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013866": {
-   "pregunta": "Exact Score: Cesena FC 0 - 4 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013867": {
-   "pregunta": "Exact Score: Cesena FC 1 - 3 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013868": {
-   "pregunta": "Exact Score: Cesena FC 2 - 2 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013869": {
-   "pregunta": "Exact Score: Cesena FC 3 - 1 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013870": {
-   "pregunta": "Exact Score: Cesena FC 4 - 0 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013871": {
-   "pregunta": "Exact Score: Cesena FC 0 - 5 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013872": {
-   "pregunta": "Exact Score: Cesena FC 1 - 4 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013873": {
-   "pregunta": "Exact Score: Cesena FC 2 - 3 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013874": {
-   "pregunta": "Exact Score: Cesena FC 3 - 2 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013875": {
-   "pregunta": "Exact Score: Cesena FC 4 - 1 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013876": {
-   "pregunta": "Exact Score: Cesena FC 5 - 0 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013877": {
-   "pregunta": "Exact Score: Cesena FC 1 - 5 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013878": {
-   "pregunta": "Exact Score: Cesena FC 2 - 4 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013879": {
-   "pregunta": "Exact Score: Cesena FC 3 - 3 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013880": {
-   "pregunta": "Exact Score: Cesena FC 4 - 2 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013881": {
-   "pregunta": "Exact Score: Cesena FC 5 - 1 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013882": {
-   "pregunta": "Exact Score: Cesena FC 2 - 5 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013883": {
-   "pregunta": "Exact Score: Cesena FC 3 - 4 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013884": {
-   "pregunta": "Exact Score: Cesena FC 4 - 3 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013885": {
-   "pregunta": "Exact Score: Cesena FC 5 - 2 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013886": {
-   "pregunta": "Exact Score: Cesena FC 3 - 5 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013887": {
-   "pregunta": "Exact Score: Cesena FC 4 - 4 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013888": {
-   "pregunta": "Exact Score: Cesena FC 5 - 3 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013889": {
-   "pregunta": "Exact Score: Cesena FC 4 - 5 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013890": {
-   "pregunta": "Exact Score: Cesena FC 5 - 4 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013891": {
-   "pregunta": "Exact Score: Cesena FC 5 - 5 Pisa SC?",
-   "evento": "1608202"
-  },
-  "8013892": {
-   "pregunta": "Exact Score: Any Other Score?",
-   "evento": "1608202"
-  },
-  "8013063": {
-   "pregunta": "Will Cesena FC win on 2026-12-27?",
-   "evento": "1607918"
-  },
-  "8013064": {
-   "pregunta": "Will Cesena FC vs. Pisa SC end in a draw?",
-   "evento": "1607918"
-  },
-  "8013065": {
-   "pregunta": "Will Pisa SC win on 2026-12-27?",
-   "evento": "1607918"
-  },
-  "8059854": {
-   "pregunta": "M25 Marrakech: Amine Fahim vs hamza berrada",
-   "evento": "1622223"
-  },
-  "8059850": {
-   "pregunta": "M25 Marrakech: Nicola Rispoli vs Alex Cracana Cracana",
-   "evento": "1622219"
   }
  },
  "senales": [
-  {
-   "t": "2026-12-21 18:44",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7964638",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 388.17,
-   "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal"
-  },
-  {
-   "t": "2026-12-21 18:44",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7948595",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 152.88,
-   "pregunta": "W15 Monastir: Rana Haouas vs Yoana Moneva"
-  },
-  {
-   "t": "2026-12-21 18:44",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7964638",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 152.65,
-   "pregunta": "W15 Monastir: Charlotte CORA--BRUNETON vs Abigeyle Bhopal"
-  },
-  {
-   "t": "2026-12-21 19:43",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7882052",
-   "lado": "SI",
-   "precio": 0.91,
-   "monto": 3142.73,
-   "pregunta": "Appalachian State vs. Middle Tennessee: 1H Moneyline"
-  },
   {
    "t": "2026-12-21 19:43",
    "bot": "caza-g0-1ca35c",
@@ -381507,6 +381224,38 @@
    "precio": 0.91,
    "monto": 18.62,
    "pregunta": "Mason Mount: Anytime Goalscorer"
+  },
+  {
+   "t": "2026-12-27 19:36",
+   "bot": "caza-g0-1ca35c",
+   "accion": "VENDER",
+   "mercado_id": "8037948",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-27 19:36",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "8037948",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-27 19:36",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "8075360",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-27 19:36",
+   "bot": "caza-g2-778514",
+   "accion": "VENDER",
+   "mercado_id": "8037948",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
   }
  ],
  "cementerio": [
@@ -381562,5 +381311,5 @@
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2026-12-27T18:38:55.468520+00:00"
+ "actualizado": "2026-12-27T19:36:11.409738+00:00"
 }
