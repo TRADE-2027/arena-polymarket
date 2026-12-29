@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T02:00:12+00:00",
+ "actualizado": "2026-12-29T07:31:51+00:00",
  "fase": "en_vivo",
  "inicio_vivo": "2026-12-13T05:08",
  "aviso_sesgos": [
@@ -27,7 +27,7 @@
    "generacion": 6,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 529.62,
+   "valor": 529.18,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -170,13 +170,17 @@
     [
      1798509612,
      529.62
+    ],
+    [
+     1798529511,
+     529.18
     ]
    ],
    "suerte": {
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 39,
-    "pnl": 29.62,
+    "pnl": 29.18,
     "pnl_sin_top3": 21.42,
     "sigue_ganando_sin_top3": true,
     "le_gano_a": 100,
@@ -382,7 +386,7 @@
    "generacion": 12,
    "nacido": "2026-12-27 07:07",
    "etiqueta": "nació en vivo",
-   "valor": 528.0,
+   "valor": 524.08,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -413,21 +417,25 @@
     [
      1798509612,
      528.0
+    ],
+    [
+     1798529511,
+     524.08
     ]
    ],
    "suerte": {
     "percentil": 1.0,
     "color": "gris",
-    "n_cerradas": 5,
-    "pnl": 28.0,
-    "pnl_sin_top3": -19.62,
+    "n_cerradas": 6,
+    "pnl": 24.08,
+    "pnl_sin_top3": -26.97,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 100,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 9,
+   "n_entradas": 10,
    "abiertas": [
     {
      "mercado": "NATO x Russia military clash by December 31, 2026?",
@@ -451,11 +459,11 @@
      "abre": "2026-12-28 07:40"
     },
     {
-     "mercado": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
-     "lado": "NO",
-     "entrada": 0.031,
-     "monto": 8.37,
-     "abre": "2026-12-29 02:00"
+     "mercado": "Cuban regime falls by December 31, 2026?",
+     "lado": "SI",
+     "entrada": 0.038,
+     "monto": 6.83,
+     "abre": "2026-12-29 07:31"
     }
    ],
    "ultimas_cerradas": [
@@ -523,6 +531,19 @@
      "motivo": "cortar_perdida",
      "abre": "2026-12-28 07:40",
      "cierra": "2026-12-29 02:00"
+    },
+    {
+     "bot": "sorp-g12-2d0b3d",
+     "fase": "en vivo",
+     "mercado": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
+     "lado": "NO",
+     "entrada": 0.031,
+     "salida": 0.01,
+     "monto": 8.37,
+     "pnl": -5.67,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-29 02:00",
+     "cierra": "2026-12-29 07:31"
     }
    ]
   },
@@ -546,7 +567,7 @@
    "generacion": 12,
    "nacido": "2026-12-27 07:07",
    "etiqueta": "nació en vivo",
-   "valor": 517.71,
+   "valor": 518.19,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -577,16 +598,20 @@
     [
      1798509612,
      517.71
+    ],
+    [
+     1798529511,
+     518.19
     ]
    ],
    "suerte": {
-    "percentil": 0.99,
+    "percentil": 1.0,
     "color": "gris",
     "n_cerradas": 3,
-    "pnl": 17.71,
+    "pnl": 18.19,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 99,
+    "le_gano_a": 100,
     "de": 100
    },
    "aprobado": false,
@@ -694,7 +719,7 @@
    "generacion": 0,
    "nacido": "",
    "etiqueta": "variedad: mejor de impulso en el historial (397 USD)",
-   "valor": 513.5,
+   "valor": 513.42,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -961,16 +986,20 @@
     [
      1798509612,
      513.5
+    ],
+    [
+     1798529511,
+     513.42
     ]
    ],
    "suerte": {
-    "percentil": 0.99,
+    "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 95,
-    "pnl": 13.5,
+    "pnl": 13.42,
     "pnl_sin_top3": -60.89,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 99,
+    "le_gano_a": 100,
     "de": 100
    },
    "aprobado": false,
@@ -1136,229 +1165,6 @@
      "motivo": "resolucion",
      "abre": "2026-12-22 07:20",
      "cierra": "2026-12-29 02:00"
-    }
-   ]
-  },
-  {
-   "id": "volu-g7-81f9a5",
-   "familia": "volumen",
-   "params": {
-    "tam_pct": 0.0541,
-    "max_abiertas": 12,
-    "tomar_ganancia": 1.229,
-    "cortar_perdida": 0.1023,
-    "horas_max": 254.9518,
-    "memoria": 0.3548,
-    "freno_racha": 0.4412,
-    "act_min": 147615.7692,
-    "p_min": 0.8709
-   },
-   "padres": [
-    "volu-g6-25cf00"
-   ],
-   "generacion": 7,
-   "nacido": "2026-12-20 07:01",
-   "etiqueta": "nació en vivo",
-   "valor": 504.12,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797771578,
-     500.0
-    ],
-    [
-     1797793020,
-     500.0
-    ],
-    [
-     1797817135,
-     498.9
-    ],
-    [
-     1797838614,
-     499.71
-    ],
-    [
-     1797858925,
-     501.96
-    ],
-    [
-     1797879561,
-     501.82
-    ],
-    [
-     1797902080,
-     501.9
-    ],
-    [
-     1797924032,
-     501.9
-    ],
-    [
-     1797945011,
-     501.36
-    ],
-    [
-     1797966174,
-     501.75
-    ],
-    [
-     1797988664,
-     502.7
-    ],
-    [
-     1798010403,
-     502.73
-    ],
-    [
-     1798031512,
-     502.88
-    ],
-    [
-     1798052536,
-     503.03
-    ],
-    [
-     1798074980,
-     503.03
-    ],
-    [
-     1798096806,
-     503.33
-    ],
-    [
-     1798117824,
-     503.1
-    ],
-    [
-     1798138710,
-     502.92
-    ],
-    [
-     1798161417,
-     502.95
-    ],
-    [
-     1798183198,
-     503.06
-    ],
-    [
-     1798203642,
-     503.14
-    ],
-    [
-     1798224988,
-     503.21
-    ],
-    [
-     1798247620,
-     503.13
-    ],
-    [
-     1798268939,
-     503.19
-    ],
-    [
-     1798289911,
-     503.17
-    ],
-    [
-     1798311246,
-     503.49
-    ],
-    [
-     1798334008,
-     503.49
-    ],
-    [
-     1798355228,
-     502.65
-    ],
-    [
-     1798376395,
-     503.43
-    ],
-    [
-     1798397643,
-     502.98
-    ],
-    [
-     1798420968,
-     503.29
-    ],
-    [
-     1798443641,
-     503.32
-    ],
-    [
-     1798463729,
-     503.63
-    ],
-    [
-     1798484472,
-     503.51
-    ],
-    [
-     1798509612,
-     504.12
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.98,
-    "color": "gris",
-    "n_cerradas": 2,
-    "pnl": 4.12,
-    "pnl_sin_top3": 0,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 98,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 4,
-   "abiertas": [
-    {
-     "mercado": "Will Satoshi move any Bitcoin in 2026?",
-     "lado": "NO",
-     "entrada": 0.987,
-     "monto": 27.05,
-     "abre": "2026-12-21 01:38"
-    },
-    {
-     "mercado": "Israel x Iran ceasefire continues through December 31?",
-     "lado": "SI",
-     "entrada": 0.91,
-     "monto": 27.16,
-     "abre": "2026-12-22 13:10"
-    }
-   ],
-   "ultimas_cerradas": [
-    {
-     "bot": "volu-g7-81f9a5",
-     "fase": "en vivo",
-     "mercado": "Will Bitcoin reach $48,000 December 14-20?",
-     "lado": "NO",
-     "entrada": 0.9545,
-     "salida": 1.0,
-     "monto": 27.07,
-     "pnl": 1.29,
-     "motivo": "resolucion",
-     "abre": "2026-12-21 07:36",
-     "cierra": "2026-12-21 13:15"
-    },
-    {
-     "bot": "volu-g7-81f9a5",
-     "fase": "en vivo",
-     "mercado": "Will Bitcoin dip to $44,000 December 14-20?",
-     "lado": "NO",
-     "entrada": 0.9725,
-     "salida": 1.0,
-     "monto": 27.02,
-     "pnl": 0.76,
-     "motivo": "resolucion",
-     "abre": "2026-12-21 01:38",
-     "cierra": "2026-12-21 13:15"
     }
    ]
   },
@@ -1652,6 +1458,10 @@
     [
      1798509612,
      503.9
+    ],
+    [
+     1798529511,
+     503.9
     ]
    ],
    "suerte": {
@@ -1685,6 +1495,240 @@
    ]
   },
   {
+   "id": "volu-g7-81f9a5",
+   "familia": "volumen",
+   "params": {
+    "tam_pct": 0.0541,
+    "max_abiertas": 12,
+    "tomar_ganancia": 1.229,
+    "cortar_perdida": 0.1023,
+    "horas_max": 254.9518,
+    "memoria": 0.3548,
+    "freno_racha": 0.4412,
+    "act_min": 147615.7692,
+    "p_min": 0.8709
+   },
+   "padres": [
+    "volu-g6-25cf00"
+   ],
+   "generacion": 7,
+   "nacido": "2026-12-20 07:01",
+   "etiqueta": "nació en vivo",
+   "valor": 503.73,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797771578,
+     500.0
+    ],
+    [
+     1797793020,
+     500.0
+    ],
+    [
+     1797817135,
+     498.9
+    ],
+    [
+     1797838614,
+     499.71
+    ],
+    [
+     1797858925,
+     501.96
+    ],
+    [
+     1797879561,
+     501.82
+    ],
+    [
+     1797902080,
+     501.9
+    ],
+    [
+     1797924032,
+     501.9
+    ],
+    [
+     1797945011,
+     501.36
+    ],
+    [
+     1797966174,
+     501.75
+    ],
+    [
+     1797988664,
+     502.7
+    ],
+    [
+     1798010403,
+     502.73
+    ],
+    [
+     1798031512,
+     502.88
+    ],
+    [
+     1798052536,
+     503.03
+    ],
+    [
+     1798074980,
+     503.03
+    ],
+    [
+     1798096806,
+     503.33
+    ],
+    [
+     1798117824,
+     503.1
+    ],
+    [
+     1798138710,
+     502.92
+    ],
+    [
+     1798161417,
+     502.95
+    ],
+    [
+     1798183198,
+     503.06
+    ],
+    [
+     1798203642,
+     503.14
+    ],
+    [
+     1798224988,
+     503.21
+    ],
+    [
+     1798247620,
+     503.13
+    ],
+    [
+     1798268939,
+     503.19
+    ],
+    [
+     1798289911,
+     503.17
+    ],
+    [
+     1798311246,
+     503.49
+    ],
+    [
+     1798334008,
+     503.49
+    ],
+    [
+     1798355228,
+     502.65
+    ],
+    [
+     1798376395,
+     503.43
+    ],
+    [
+     1798397643,
+     502.98
+    ],
+    [
+     1798420968,
+     503.29
+    ],
+    [
+     1798443641,
+     503.32
+    ],
+    [
+     1798463729,
+     503.63
+    ],
+    [
+     1798484472,
+     503.51
+    ],
+    [
+     1798509612,
+     504.12
+    ],
+    [
+     1798529511,
+     503.73
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.98,
+    "color": "gris",
+    "n_cerradas": 2,
+    "pnl": 3.73,
+    "pnl_sin_top3": 0,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 98,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 5,
+   "abiertas": [
+    {
+     "mercado": "Will Satoshi move any Bitcoin in 2026?",
+     "lado": "NO",
+     "entrada": 0.987,
+     "monto": 27.05,
+     "abre": "2026-12-21 01:38"
+    },
+    {
+     "mercado": "Israel x Iran ceasefire continues through December 31?",
+     "lado": "SI",
+     "entrada": 0.91,
+     "monto": 27.16,
+     "abre": "2026-12-22 13:10"
+    },
+    {
+     "mercado": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+     "lado": "SI",
+     "entrada": 0.895,
+     "monto": 27.29,
+     "abre": "2026-12-29 07:31"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "volu-g7-81f9a5",
+     "fase": "en vivo",
+     "mercado": "Will Bitcoin reach $48,000 December 14-20?",
+     "lado": "NO",
+     "entrada": 0.9545,
+     "salida": 1.0,
+     "monto": 27.07,
+     "pnl": 1.29,
+     "motivo": "resolucion",
+     "abre": "2026-12-21 07:36",
+     "cierra": "2026-12-21 13:15"
+    },
+    {
+     "bot": "volu-g7-81f9a5",
+     "fase": "en vivo",
+     "mercado": "Will Bitcoin dip to $44,000 December 14-20?",
+     "lado": "NO",
+     "entrada": 0.9725,
+     "salida": 1.0,
+     "monto": 27.02,
+     "pnl": 0.76,
+     "motivo": "resolucion",
+     "abre": "2026-12-21 01:38",
+     "cierra": "2026-12-21 13:15"
+    }
+   ]
+  },
+  {
    "id": "cier-g6-45c34d",
    "familia": "cierre_cercano",
    "params": {
@@ -1704,7 +1748,7 @@
    "generacion": 6,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 503.25,
+   "valor": 502.76,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -1847,13 +1891,17 @@
     [
      1798509612,
      503.25
+    ],
+    [
+     1798529511,
+     502.76
     ]
    ],
    "suerte": {
     "percentil": 0.98,
     "color": "verde",
     "n_cerradas": 34,
-    "pnl": 3.25,
+    "pnl": 2.76,
     "pnl_sin_top3": -6.48,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 98,
@@ -2050,7 +2098,7 @@
    "generacion": 5,
    "nacido": "2026-05-31 15:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 501.07,
+   "valor": 500.66,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -2325,13 +2373,17 @@
     [
      1798509612,
      501.07
+    ],
+    [
+     1798529511,
+     500.66
     ]
    ],
    "suerte": {
     "percentil": 0.98,
     "color": "verde",
     "n_cerradas": 42,
-    "pnl": 1.07,
+    "pnl": 0.66,
     "pnl_sin_top3": -6.97,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 98,
@@ -2528,7 +2580,7 @@
    "generacion": 4,
    "nacido": "2026-05-31 15:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 500.77,
+   "valor": 500.32,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -2803,13 +2855,17 @@
     [
      1798509612,
      500.77
+    ],
+    [
+     1798529511,
+     500.32
     ]
    ],
    "suerte": {
     "percentil": 0.98,
     "color": "verde",
     "n_cerradas": 59,
-    "pnl": 0.77,
+    "pnl": 0.32,
     "pnl_sin_top3": -6.46,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 98,
@@ -3172,6 +3228,10 @@
     [
      1798509612,
      500.0
+    ],
+    [
+     1798529511,
+     500.0
     ]
    ],
    "suerte": {
@@ -3359,6 +3419,10 @@
     ],
     [
      1798509612,
+     500.0
+    ],
+    [
+     1798529511,
      500.0
     ]
    ],
@@ -3548,6 +3612,10 @@
     [
      1798509612,
      500.0
+    ],
+    [
+     1798529511,
+     500.0
     ]
    ],
    "suerte": {
@@ -3586,7 +3654,7 @@
    "generacion": 7,
    "nacido": "2026-12-27 07:07",
    "etiqueta": "nació en vivo",
-   "valor": 489.7,
+   "valor": 489.28,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -3617,16 +3685,20 @@
     [
      1798509612,
      489.7
+    ],
+    [
+     1798529511,
+     489.28
     ]
    ],
    "suerte": {
-    "percentil": 0.95,
+    "percentil": 0.96,
     "color": "gris",
     "n_cerradas": 3,
-    "pnl": -10.3,
+    "pnl": -10.72,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 95,
+    "le_gano_a": 96,
     "de": 100
    },
    "aprobado": false,
@@ -3738,7 +3810,7 @@
    "generacion": 7,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 485.98,
+   "valor": 486.17,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -3881,16 +3953,20 @@
     [
      1798509612,
      485.98
+    ],
+    [
+     1798529511,
+     486.17
     ]
    ],
    "suerte": {
-    "percentil": 0.95,
+    "percentil": 0.96,
     "color": "gris",
     "n_cerradas": 12,
-    "pnl": -14.02,
+    "pnl": -13.83,
     "pnl_sin_top3": -16.12,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 95,
+    "le_gano_a": 96,
     "de": 100
    },
    "aprobado": false,
@@ -4058,7 +4134,7 @@
    "generacion": 6,
    "nacido": "2024-01-14 00:00",
    "etiqueta": "entrenado 4 años: mejor de volumen en el examen (481 USD)",
-   "valor": 484.85,
+   "valor": 484.68,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -4321,44 +4397,27 @@
     [
      1798509612,
      484.85
+    ],
+    [
+     1798529511,
+     484.68
     ]
    ],
    "suerte": {
-    "percentil": 0.95,
+    "percentil": 0.96,
     "color": "gris",
-    "n_cerradas": 17,
-    "pnl": -15.15,
-    "pnl_sin_top3": -18.93,
+    "n_cerradas": 18,
+    "pnl": -15.32,
+    "pnl_sin_top3": -19.71,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 95,
+    "le_gano_a": 96,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
    "n_entradas": 18,
-   "abiertas": [
-    {
-     "mercado": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-     "lado": "SI",
-     "entrada": 0.9,
-     "monto": 15.6,
-     "abre": "2026-12-28 19:01"
-    }
-   ],
+   "abiertas": [],
    "ultimas_cerradas": [
-    {
-     "bot": "volu-g6-25cf00",
-     "fase": "en vivo",
-     "mercado": "Boise State vs. Texas",
-     "lado": "NO",
-     "entrada": 0.895,
-     "salida": 1.0,
-     "monto": 18.05,
-     "pnl": 2.12,
-     "motivo": "resolucion",
-     "abre": "2026-12-20 01:06",
-     "cierra": "2026-12-20 07:01"
-    },
     {
      "bot": "volu-g6-25cf00",
      "fase": "en vivo",
@@ -4475,6 +4534,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-28 07:40",
      "cierra": "2026-12-29 02:00"
+    },
+    {
+     "bot": "volu-g6-25cf00",
+     "fase": "en vivo",
+     "mercado": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+     "lado": "SI",
+     "entrada": 0.9,
+     "salida": 0.855,
+     "monto": 15.6,
+     "pnl": -0.78,
+     "motivo": "horas_max",
+     "abre": "2026-12-28 19:01",
+     "cierra": "2026-12-29 07:31"
     }
    ]
   },
@@ -4498,7 +4570,7 @@
    "generacion": 7,
    "nacido": "2026-12-27 07:07",
    "etiqueta": "nació en vivo",
-   "valor": 484.4,
+   "valor": 484.0,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -4529,13 +4601,17 @@
     [
      1798509612,
      484.4
+    ],
+    [
+     1798529511,
+     484.0
     ]
    ],
    "suerte": {
     "percentil": 0.94,
     "color": "gris",
     "n_cerradas": 2,
-    "pnl": -15.6,
+    "pnl": -16.0,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 94,
@@ -4772,6 +4848,10 @@
     ],
     [
      1798509612,
+     478.2
+    ],
+    [
+     1798529511,
      478.2
     ]
    ],
@@ -5207,6 +5287,10 @@
     [
      1798509612,
      473.74
+    ],
+    [
+     1798529511,
+     473.74
     ]
    ],
    "suerte": {
@@ -5639,6 +5723,10 @@
     [
      1798509612,
      464.6
+    ],
+    [
+     1798529511,
+     464.6
     ]
    ],
    "suerte": {
@@ -5789,6 +5877,450 @@
    ]
   },
   {
+   "id": "impu-g21-bd90b8",
+   "familia": "impulso",
+   "params": {
+    "tam_pct": 0.02,
+    "max_abiertas": 3,
+    "tomar_ganancia": 0.6652,
+    "cortar_perdida": 0.1327,
+    "horas_max": 1562.3125,
+    "memoria": 0.8107,
+    "freno_racha": 0.5211,
+    "horas": 54.7781,
+    "salto": 0.073
+   },
+   "padres": [
+    "impu-g20-735741"
+   ],
+   "generacion": 21,
+   "nacido": "2025-06-07 00:00",
+   "etiqueta": "entrenado 4 años: mejor de impulso en el examen (466 USD)",
+   "valor": 459.64,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797143505,
+     498.23
+    ],
+    [
+     1797149570,
+     498.23
+    ],
+    [
+     1797169174,
+     493.69
+    ],
+    [
+     1797189991,
+     492.41
+    ],
+    [
+     1797213415,
+     488.22
+    ],
+    [
+     1797237544,
+     488.14
+    ],
+    [
+     1797257111,
+     483.91
+    ],
+    [
+     1797277102,
+     481.53
+    ],
+    [
+     1797299682,
+     479.79
+    ],
+    [
+     1797322235,
+     481.75
+    ],
+    [
+     1797342879,
+     477.33
+    ],
+    [
+     1797363555,
+     475.09
+    ],
+    [
+     1797384315,
+     475.58
+    ],
+    [
+     1797405046,
+     467.34
+    ],
+    [
+     1797426524,
+     467.39
+    ],
+    [
+     1797447340,
+     467.51
+    ],
+    [
+     1797469907,
+     467.61
+    ],
+    [
+     1797491530,
+     467.81
+    ],
+    [
+     1797512613,
+     467.83
+    ],
+    [
+     1797533783,
+     467.86
+    ],
+    [
+     1797556178,
+     468.68
+    ],
+    [
+     1797578166,
+     470.54
+    ],
+    [
+     1797599089,
+     470.6
+    ],
+    [
+     1797620285,
+     470.64
+    ],
+    [
+     1797642598,
+     470.49
+    ],
+    [
+     1797663562,
+     472.17
+    ],
+    [
+     1797685006,
+     472.31
+    ],
+    [
+     1797706278,
+     472.42
+    ],
+    [
+     1797728815,
+     472.63
+    ],
+    [
+     1797750119,
+     473.74
+    ],
+    [
+     1797771578,
+     473.42
+    ],
+    [
+     1797793020,
+     473.46
+    ],
+    [
+     1797817135,
+     464.91
+    ],
+    [
+     1797838614,
+     456.32
+    ],
+    [
+     1797858925,
+     456.25
+    ],
+    [
+     1797879561,
+     456.31
+    ],
+    [
+     1797902080,
+     456.65
+    ],
+    [
+     1797924032,
+     464.04
+    ],
+    [
+     1797945011,
+     464.98
+    ],
+    [
+     1797966174,
+     465.07
+    ],
+    [
+     1797988664,
+     465.25
+    ],
+    [
+     1798010403,
+     474.33
+    ],
+    [
+     1798031512,
+     474.28
+    ],
+    [
+     1798052536,
+     474.2
+    ],
+    [
+     1798074980,
+     472.52
+    ],
+    [
+     1798096806,
+     464.07
+    ],
+    [
+     1798117824,
+     464.17
+    ],
+    [
+     1798138710,
+     464.22
+    ],
+    [
+     1798161417,
+     464.26
+    ],
+    [
+     1798183198,
+     464.26
+    ],
+    [
+     1798203642,
+     463.6
+    ],
+    [
+     1798224988,
+     463.56
+    ],
+    [
+     1798247620,
+     462.24
+    ],
+    [
+     1798268939,
+     460.77
+    ],
+    [
+     1798289911,
+     461.34
+    ],
+    [
+     1798311246,
+     461.34
+    ],
+    [
+     1798334008,
+     461.34
+    ],
+    [
+     1798355228,
+     461.19
+    ],
+    [
+     1798376395,
+     461.35
+    ],
+    [
+     1798397643,
+     461.34
+    ],
+    [
+     1798420968,
+     461.35
+    ],
+    [
+     1798443641,
+     461.43
+    ],
+    [
+     1798463729,
+     461.43
+    ],
+    [
+     1798484472,
+     459.63
+    ],
+    [
+     1798509612,
+     459.63
+    ],
+    [
+     1798529511,
+     459.64
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.84,
+    "color": "gris",
+    "n_cerradas": 28,
+    "pnl": -40.36,
+    "pnl_sin_top3": -59.82,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 84,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 29,
+   "abiertas": [
+    {
+     "mercado": "Will Ethereum dip to $1,000 by December 31, 2026?",
+     "lado": "NO",
+     "entrada": 0.969,
+     "monto": 9.41,
+     "abre": "2026-12-19 01:09"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "impu-g21-bd90b8",
+     "fase": "en vivo",
+     "mercado": "76ers vs. Hornets",
+     "lado": "NO",
+     "entrada": 0.485,
+     "salida": 1.0,
+     "monto": 7.71,
+     "pnl": 8.18,
+     "motivo": "resolucion",
+     "abre": "2026-12-21 07:36",
+     "cierra": "2026-12-22 07:20"
+    },
+    {
+     "bot": "impu-g21-bd90b8",
+     "fase": "en vivo",
+     "mercado": "Raptors vs. Wizards",
+     "lado": "NO",
+     "entrada": 0.505,
+     "salida": 1.0,
+     "monto": 9.29,
+     "pnl": 9.1,
+     "motivo": "resolucion",
+     "abre": "2026-12-22 07:20",
+     "cierra": "2026-12-23 07:20"
+    },
+    {
+     "bot": "impu-g21-bd90b8",
+     "fase": "en vivo",
+     "mercado": "Will the price of Ethereum be above $1,400 on December 23?",
+     "lado": "SI",
+     "entrada": 0.99,
+     "salida": 1.0,
+     "monto": 9.49,
+     "pnl": 0.1,
+     "motivo": "resolucion",
+     "abre": "2026-12-23 07:20",
+     "cierra": "2026-12-23 19:02"
+    },
+    {
+     "bot": "impu-g21-bd90b8",
+     "fase": "en vivo",
+     "mercado": "Thunder vs. Pelicans",
+     "lado": "NO",
+     "entrada": 0.525,
+     "salida": 0.425,
+     "monto": 9.49,
+     "pnl": -1.81,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-23 19:02",
+     "cierra": "2026-12-24 01:16"
+    },
+    {
+     "bot": "impu-g21-bd90b8",
+     "fase": "en vivo",
+     "mercado": "Warriors vs. Clippers",
+     "lado": "SI",
+     "entrada": 0.625,
+     "salida": 0.0,
+     "monto": 8.72,
+     "pnl": -8.72,
+     "motivo": "resolucion",
+     "abre": "2026-12-24 01:16",
+     "cierra": "2026-12-24 07:20"
+    },
+    {
+     "bot": "impu-g21-bd90b8",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $44,000 on December 24?",
+     "lado": "SI",
+     "entrada": 0.99,
+     "salida": 1.0,
+     "monto": 5.71,
+     "pnl": 0.06,
+     "motivo": "resolucion",
+     "abre": "2026-12-24 07:20",
+     "cierra": "2026-12-24 18:58"
+    },
+    {
+     "bot": "impu-g21-bd90b8",
+     "fase": "en vivo",
+     "mercado": "US x Iran effective ceasefire continues through December 22, 2026?",
+     "lado": "SI",
+     "entrada": 0.83,
+     "salida": 1.0,
+     "monto": 9.45,
+     "pnl": 1.94,
+     "motivo": "resolucion",
+     "abre": "2026-12-19 06:59",
+     "cierra": "2026-12-26 01:13"
+    },
+    {
+     "bot": "impu-g21-bd90b8",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "SI",
+     "entrada": 0.1245,
+     "salida": 0.0845,
+     "monto": 9.27,
+     "pnl": -2.98,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-26 01:13",
+     "cierra": "2026-12-26 07:08"
+    },
+    {
+     "bot": "impu-g21-bd90b8",
+     "fase": "en vivo",
+     "mercado": "Will Bitcoin reach $54,000 December 21-27?",
+     "lado": "NO",
+     "entrada": 0.99,
+     "salida": 1.0,
+     "monto": 8.51,
+     "pnl": 0.09,
+     "motivo": "resolucion",
+     "abre": "2026-12-27 12:59",
+     "cierra": "2026-12-28 07:40"
+    },
+    {
+     "bot": "impu-g21-bd90b8",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.99,
+     "salida": 0.7785,
+     "monto": 9.29,
+     "pnl": -1.98,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-24 18:58",
+     "cierra": "2026-12-28 19:01"
+    }
+   ]
+  },
+  {
    "id": "cier-g4-5e9953",
    "familia": "cierre_cercano",
    "params": {
@@ -5806,7 +6338,7 @@
    "generacion": 4,
    "nacido": "2026-01-27 00:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 460.32,
+   "valor": 459.48,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -6081,16 +6613,20 @@
     [
      1798509612,
      460.32
+    ],
+    [
+     1798529511,
+     459.48
     ]
    ],
    "suerte": {
-    "percentil": 0.84,
+    "percentil": 0.83,
     "color": "amarillo",
     "n_cerradas": 37,
-    "pnl": -39.68,
+    "pnl": -40.52,
     "pnl_sin_top3": -49.46,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 84,
+    "le_gano_a": 83,
     "de": 100
    },
    "aprobado": false,
@@ -6267,446 +6803,6 @@
    ]
   },
   {
-   "id": "impu-g21-bd90b8",
-   "familia": "impulso",
-   "params": {
-    "tam_pct": 0.02,
-    "max_abiertas": 3,
-    "tomar_ganancia": 0.6652,
-    "cortar_perdida": 0.1327,
-    "horas_max": 1562.3125,
-    "memoria": 0.8107,
-    "freno_racha": 0.5211,
-    "horas": 54.7781,
-    "salto": 0.073
-   },
-   "padres": [
-    "impu-g20-735741"
-   ],
-   "generacion": 21,
-   "nacido": "2025-06-07 00:00",
-   "etiqueta": "entrenado 4 años: mejor de impulso en el examen (466 USD)",
-   "valor": 459.63,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797143505,
-     498.23
-    ],
-    [
-     1797149570,
-     498.23
-    ],
-    [
-     1797169174,
-     493.69
-    ],
-    [
-     1797189991,
-     492.41
-    ],
-    [
-     1797213415,
-     488.22
-    ],
-    [
-     1797237544,
-     488.14
-    ],
-    [
-     1797257111,
-     483.91
-    ],
-    [
-     1797277102,
-     481.53
-    ],
-    [
-     1797299682,
-     479.79
-    ],
-    [
-     1797322235,
-     481.75
-    ],
-    [
-     1797342879,
-     477.33
-    ],
-    [
-     1797363555,
-     475.09
-    ],
-    [
-     1797384315,
-     475.58
-    ],
-    [
-     1797405046,
-     467.34
-    ],
-    [
-     1797426524,
-     467.39
-    ],
-    [
-     1797447340,
-     467.51
-    ],
-    [
-     1797469907,
-     467.61
-    ],
-    [
-     1797491530,
-     467.81
-    ],
-    [
-     1797512613,
-     467.83
-    ],
-    [
-     1797533783,
-     467.86
-    ],
-    [
-     1797556178,
-     468.68
-    ],
-    [
-     1797578166,
-     470.54
-    ],
-    [
-     1797599089,
-     470.6
-    ],
-    [
-     1797620285,
-     470.64
-    ],
-    [
-     1797642598,
-     470.49
-    ],
-    [
-     1797663562,
-     472.17
-    ],
-    [
-     1797685006,
-     472.31
-    ],
-    [
-     1797706278,
-     472.42
-    ],
-    [
-     1797728815,
-     472.63
-    ],
-    [
-     1797750119,
-     473.74
-    ],
-    [
-     1797771578,
-     473.42
-    ],
-    [
-     1797793020,
-     473.46
-    ],
-    [
-     1797817135,
-     464.91
-    ],
-    [
-     1797838614,
-     456.32
-    ],
-    [
-     1797858925,
-     456.25
-    ],
-    [
-     1797879561,
-     456.31
-    ],
-    [
-     1797902080,
-     456.65
-    ],
-    [
-     1797924032,
-     464.04
-    ],
-    [
-     1797945011,
-     464.98
-    ],
-    [
-     1797966174,
-     465.07
-    ],
-    [
-     1797988664,
-     465.25
-    ],
-    [
-     1798010403,
-     474.33
-    ],
-    [
-     1798031512,
-     474.28
-    ],
-    [
-     1798052536,
-     474.2
-    ],
-    [
-     1798074980,
-     472.52
-    ],
-    [
-     1798096806,
-     464.07
-    ],
-    [
-     1798117824,
-     464.17
-    ],
-    [
-     1798138710,
-     464.22
-    ],
-    [
-     1798161417,
-     464.26
-    ],
-    [
-     1798183198,
-     464.26
-    ],
-    [
-     1798203642,
-     463.6
-    ],
-    [
-     1798224988,
-     463.56
-    ],
-    [
-     1798247620,
-     462.24
-    ],
-    [
-     1798268939,
-     460.77
-    ],
-    [
-     1798289911,
-     461.34
-    ],
-    [
-     1798311246,
-     461.34
-    ],
-    [
-     1798334008,
-     461.34
-    ],
-    [
-     1798355228,
-     461.19
-    ],
-    [
-     1798376395,
-     461.35
-    ],
-    [
-     1798397643,
-     461.34
-    ],
-    [
-     1798420968,
-     461.35
-    ],
-    [
-     1798443641,
-     461.43
-    ],
-    [
-     1798463729,
-     461.43
-    ],
-    [
-     1798484472,
-     459.63
-    ],
-    [
-     1798509612,
-     459.63
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.84,
-    "color": "gris",
-    "n_cerradas": 28,
-    "pnl": -40.37,
-    "pnl_sin_top3": -59.82,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 84,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 29,
-   "abiertas": [
-    {
-     "mercado": "Will Ethereum dip to $1,000 by December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.969,
-     "monto": 9.41,
-     "abre": "2026-12-19 01:09"
-    }
-   ],
-   "ultimas_cerradas": [
-    {
-     "bot": "impu-g21-bd90b8",
-     "fase": "en vivo",
-     "mercado": "76ers vs. Hornets",
-     "lado": "NO",
-     "entrada": 0.485,
-     "salida": 1.0,
-     "monto": 7.71,
-     "pnl": 8.18,
-     "motivo": "resolucion",
-     "abre": "2026-12-21 07:36",
-     "cierra": "2026-12-22 07:20"
-    },
-    {
-     "bot": "impu-g21-bd90b8",
-     "fase": "en vivo",
-     "mercado": "Raptors vs. Wizards",
-     "lado": "NO",
-     "entrada": 0.505,
-     "salida": 1.0,
-     "monto": 9.29,
-     "pnl": 9.1,
-     "motivo": "resolucion",
-     "abre": "2026-12-22 07:20",
-     "cierra": "2026-12-23 07:20"
-    },
-    {
-     "bot": "impu-g21-bd90b8",
-     "fase": "en vivo",
-     "mercado": "Will the price of Ethereum be above $1,400 on December 23?",
-     "lado": "SI",
-     "entrada": 0.99,
-     "salida": 1.0,
-     "monto": 9.49,
-     "pnl": 0.1,
-     "motivo": "resolucion",
-     "abre": "2026-12-23 07:20",
-     "cierra": "2026-12-23 19:02"
-    },
-    {
-     "bot": "impu-g21-bd90b8",
-     "fase": "en vivo",
-     "mercado": "Thunder vs. Pelicans",
-     "lado": "NO",
-     "entrada": 0.525,
-     "salida": 0.425,
-     "monto": 9.49,
-     "pnl": -1.81,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-23 19:02",
-     "cierra": "2026-12-24 01:16"
-    },
-    {
-     "bot": "impu-g21-bd90b8",
-     "fase": "en vivo",
-     "mercado": "Warriors vs. Clippers",
-     "lado": "SI",
-     "entrada": 0.625,
-     "salida": 0.0,
-     "monto": 8.72,
-     "pnl": -8.72,
-     "motivo": "resolucion",
-     "abre": "2026-12-24 01:16",
-     "cierra": "2026-12-24 07:20"
-    },
-    {
-     "bot": "impu-g21-bd90b8",
-     "fase": "en vivo",
-     "mercado": "Will the price of Bitcoin be above $44,000 on December 24?",
-     "lado": "SI",
-     "entrada": 0.99,
-     "salida": 1.0,
-     "monto": 5.71,
-     "pnl": 0.06,
-     "motivo": "resolucion",
-     "abre": "2026-12-24 07:20",
-     "cierra": "2026-12-24 18:58"
-    },
-    {
-     "bot": "impu-g21-bd90b8",
-     "fase": "en vivo",
-     "mercado": "US x Iran effective ceasefire continues through December 22, 2026?",
-     "lado": "SI",
-     "entrada": 0.83,
-     "salida": 1.0,
-     "monto": 9.45,
-     "pnl": 1.94,
-     "motivo": "resolucion",
-     "abre": "2026-12-19 06:59",
-     "cierra": "2026-12-26 01:13"
-    },
-    {
-     "bot": "impu-g21-bd90b8",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "SI",
-     "entrada": 0.1245,
-     "salida": 0.0845,
-     "monto": 9.27,
-     "pnl": -2.98,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-26 01:13",
-     "cierra": "2026-12-26 07:08"
-    },
-    {
-     "bot": "impu-g21-bd90b8",
-     "fase": "en vivo",
-     "mercado": "Will Bitcoin reach $54,000 December 21-27?",
-     "lado": "NO",
-     "entrada": 0.99,
-     "salida": 1.0,
-     "monto": 8.51,
-     "pnl": 0.09,
-     "motivo": "resolucion",
-     "abre": "2026-12-27 12:59",
-     "cierra": "2026-12-28 07:40"
-    },
-    {
-     "bot": "impu-g21-bd90b8",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.99,
-     "salida": 0.7785,
-     "monto": 9.29,
-     "pnl": -1.98,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-24 18:58",
-     "cierra": "2026-12-28 19:01"
-    }
-   ]
-  },
-  {
    "id": "favo-g8-207bbe",
    "familia": "favorito",
    "params": {
@@ -6726,7 +6822,7 @@
    "generacion": 8,
    "nacido": "2025-07-27 12:00",
    "etiqueta": "entrenado 4 años: mejor de favorito en el examen (508 USD)",
-   "valor": 458.29,
+   "valor": 458.48,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -6989,13 +7085,17 @@
     [
      1798509612,
      458.29
+    ],
+    [
+     1798529511,
+     458.48
     ]
    ],
    "suerte": {
     "percentil": 0.83,
     "color": "gris",
     "n_cerradas": 2,
-    "pnl": -41.71,
+    "pnl": -41.52,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 83,
@@ -7163,16 +7263,20 @@
     [
      1798509612,
      408.31
+    ],
+    [
+     1798529511,
+     408.31
     ]
    ],
    "suerte": {
-    "percentil": 0.37,
+    "percentil": 0.38,
     "color": "gris",
     "n_cerradas": 1,
     "pnl": -91.69,
     "pnl_sin_top3": 0,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 37,
+    "le_gano_a": 38,
     "de": 100
    },
    "aprobado": false,
@@ -7253,6 +7357,10 @@
     ],
     [
      1798509612,
+     377.68
+    ],
+    [
+     1798529511,
      377.68
     ]
    ],
@@ -8263,54 +8371,6 @@
  "senales": [
   {
    "hora": "2026-12-27 18:54",
-   "bot": "sorp-g12-e9e263",
-   "accion": "VENDER",
-   "lado": "SI",
-   "mercado": "Will Hezbollah disarm by December 31?",
-   "mercado_id": "1323083",
-   "monto": 9.65,
-   "precio": 0.008,
-   "motivo": "cortar_perdida",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-27 18:54",
-   "bot": "sorp-g12-e9e263",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "mercado_id": "1339768",
-   "monto": 7.95,
-   "precio": 0.016,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-27 18:54",
-   "bot": "sorp-g12-e9e263",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Will Minnesota Vikings win the 2027 NFL NFC Championship?",
-   "mercado_id": "1361061",
-   "monto": 7.88,
-   "precio": 0.051,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-27 18:54",
-   "bot": "cier-g7-7c42ae",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "US strike on Cuba by December 31?",
-   "mercado_id": "1107582",
-   "monto": 11.89,
-   "precio": 0.905,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-27 18:54",
    "bot": "cier-g7-7c42ae",
    "accion": "COMPRAR",
    "lado": "NO",
@@ -8979,6 +9039,54 @@
    "monto": 14.69,
    "precio": 0.953,
    "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-29 07:31",
+   "bot": "volu-g7-81f9a5",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+   "mercado_id": "3215013",
+   "monto": 27.29,
+   "precio": 0.875,
+   "motivo": "volumen",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-29 07:31",
+   "bot": "volu-g6-25cf00",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+   "mercado_id": "3215013",
+   "monto": 15.6,
+   "precio": 0.875,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-29 07:31",
+   "bot": "sorp-g12-2d0b3d",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
+   "mercado_id": "1469737",
+   "monto": 8.37,
+   "precio": 0.008,
+   "motivo": "cortar_perdida",
+   "graduado": false
+  },
+  {
+   "hora": "2026-12-29 07:31",
+   "bot": "sorp-g12-2d0b3d",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Cuban regime falls by December 31, 2026?",
+   "mercado_id": "1553591",
+   "monto": 6.83,
+   "precio": 0.018,
+   "motivo": "sorpresa",
    "graduado": false
   }
  ],
