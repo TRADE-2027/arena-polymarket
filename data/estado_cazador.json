@@ -73,7 +73,7 @@
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 59638.849098099534,
+   "efectivo": 50021.845649240175,
    "posiciones": {
     "8125248": {
      "lado": "NO",
@@ -82,19 +82,30 @@
      "monto": 11681.948622269798,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Palhinha: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8125253": {
+    "7830491": {
      "lado": "SI",
-     "acciones": 12806.583156656023,
+     "acciones": 11701.539662920282,
+     "entrada": 0.9721654875,
+     "monto": 11375.833010903481,
+     "t_abre": 1798592048,
+     "event_id": "1564169",
+     "ultimo": 0.9655,
+     "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
+     "categoria": "deportes"
+    },
+    "8125250": {
+     "lado": "NO",
+     "acciones": 12147.062775823966,
      "entrada": 0.9095,
-     "monto": 11647.587380978652,
-     "t_abre": 1798587263,
+     "monto": 11047.753594611897,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "pregunta": "Fredrik Aursnes: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -6104,6 +6115,19 @@
      "motivo": "resolucion",
      "t_abre": 1798583638,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11647.587380978652,
+     "pnl": 1158.995775677371,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -7550,10 +7574,14 @@
     [
      1798587263,
      82724.7
+    ],
+    [
+     1798592048,
+     80600.87
     ]
    ],
    "muerto": null,
-   "n_entradas": 464,
+   "n_entradas": 466,
    "operados": [
     "7626911",
     "7626912",
@@ -7666,6 +7694,7 @@
     "7822901",
     "7827767",
     "7827770",
+    "7830491",
     "7835031",
     "7835032",
     "7836796",
@@ -8018,32 +8047,55 @@
     "8122491",
     "8122494",
     "8125248",
+    "8125250",
     "8125253"
    ]
   },
   "caza-g1-0f844f": {
-   "efectivo": 6193.327184088324,
+   "efectivo": 5111.784689786407,
    "posiciones": {
-    "8125248": {
-     "lado": "NO",
-     "acciones": 1205.6665567145378,
-     "entrada": 0.9095,
-     "monto": 1096.553733331872,
-     "t_abre": 1798587263,
-     "event_id": "1638045",
-     "ultimo": 0.9,
-     "pregunta": "João Palhinha: 2+ goals + assists",
+    "7830491": {
+     "lado": "SI",
+     "acciones": 946.3040092368989,
+     "entrada": 0.9721654875,
+     "monto": 919.9640984629942,
+     "t_abre": 1798592048,
+     "event_id": "1564169",
+     "ultimo": 0.9655,
+     "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
      "categoria": "deportes"
     },
-    "8125253": {
-     "lado": "SI",
-     "acciones": 1202.3720844476368,
+    "8125250": {
+     "lado": "NO",
+     "acciones": 1010.7234154687046,
      "entrada": 0.9095,
-     "monto": 1093.5574108051255,
-     "t_abre": 1798587263,
+     "monto": 919.2529463687869,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "pregunta": "Fredrik Aursnes: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125254": {
+     "lado": "NO",
+     "acciones": 1009.5331245397355,
+     "entrada": 0.9095,
+     "monto": 918.1703767688894,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125257": {
+     "lado": "NO",
+     "acciones": 319.37067525798,
+     "entrada": 0.9095,
+     "monto": 290.4676291471328,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Alexander Bah: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -13546,6 +13598,32 @@
      "motivo": "resolucion",
      "t_abre": 1798583638,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 1093.5574108051255,
+     "pnl": 108.81467364251125,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
+    },
+    {
+     "mercado_id": "8125248",
+     "pregunta": "João Palhinha: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 0.633625,
+     "monto": 1096.553733331872,
+     "pnl": -332.6132613336231,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -14992,10 +15070,14 @@
     [
      1798587263,
      8360.56
+    ],
+    [
+     1798592048,
+     8131.11
     ]
    ],
    "muerto": null,
-   "n_entradas": 425,
+   "n_entradas": 429,
    "operados": [
     "7626911",
     "7626912",
@@ -15103,6 +15185,7 @@
     "7822901",
     "7827767",
     "7827770",
+    "7830491",
     "7835031",
     "7835032",
     "7836796",
@@ -15421,7 +15504,10 @@
     "8122491",
     "8122494",
     "8125248",
-    "8125253"
+    "8125250",
+    "8125253",
+    "8125254",
+    "8125257"
    ]
   },
   "caza-g2-4abd02": {
@@ -18109,7 +18195,7 @@
    ]
   },
   "caza-g2-778514": {
-   "efectivo": 541.098510831681,
+   "efectivo": 460.3915849950718,
    "posiciones": {
     "8125248": {
      "lado": "NO",
@@ -18118,19 +18204,30 @@
      "monto": 97.49631956220452,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Palhinha: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8125253": {
+    "7830491": {
      "lado": "SI",
-     "acciones": 106.90098880798845,
+     "acciones": 97.81496866338163,
+     "entrada": 0.9721654875,
+     "monto": 95.09233669543363,
+     "t_abre": 1798592048,
+     "event_id": "1564169",
+     "ultimo": 0.9655,
+     "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
+     "categoria": "deportes"
+    },
+    "8125250": {
+     "lado": "NO",
+     "acciones": 101.72136113157116,
      "entrada": 0.9095,
-     "monto": 97.2264493208655,
-     "t_abre": 1798587263,
+     "monto": 92.51557794916397,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "pregunta": "Fredrik Aursnes: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -18719,6 +18816,19 @@
      "motivo": "resolucion",
      "t_abre": 1798583638,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 97.2264493208655,
+     "pnl": 9.674539487122956,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -18949,13 +19059,18 @@
     [
      1798587263,
      733.79
+    ],
+    [
+     1798592048,
+     716.06
     ]
    ],
    "muerto": null,
-   "n_entradas": 47,
+   "n_entradas": 49,
    "operados": [
     "7788414",
     "7788417",
+    "7830491",
     "7839709",
     "7840297",
     "7840592",
@@ -19000,6 +19115,7 @@
     "8122491",
     "8122494",
     "8125248",
+    "8125250",
     "8125253"
    ]
   }
@@ -20158,7 +20274,7 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 31495.78330284142,
+   "efectivo": 26288.583949653144,
    "posiciones": {
     "8033944": {
      "lado": "SI",
@@ -20167,7 +20283,7 @@
      "monto": 5044.371156400687,
      "t_abre": 1798570157,
      "event_id": "1615904",
-     "ultimo": 0.9955,
+     "ultimo": 0.996,
      "pregunta": "UTR: Tim Hammes vs. Niels Lootsma",
      "categoria": "deportes"
     },
@@ -20178,8 +20294,19 @@
      "monto": 5498.320890374245,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Tomás Araújo: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125250": {
+     "lado": "NO",
+     "acciones": 5725.34288420921,
+     "entrada": 0.9095,
+     "monto": 5207.199353188276,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Fredrik Aursnes: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -27765,10 +27892,14 @@
     [
      1798587263,
      41978.66
+    ],
+    [
+     1798592048,
+     40868.85
     ]
    ],
    "muerto": null,
-   "n_entradas": 474,
+   "n_entradas": 475,
    "operados": [
     "7597213",
     "7611715",
@@ -28243,11 +28374,12 @@
     "8123620",
     "8123633",
     "8123642",
+    "8125250",
     "8125266"
    ]
   },
   "azar1": {
-   "efectivo": 28709.13034480053,
+   "efectivo": 23963.203332170342,
    "posiciones": {
     "8033944": {
      "lado": "SI",
@@ -28256,7 +28388,7 @@
      "monto": 4594.168065505144,
      "t_abre": 1798570157,
      "event_id": "1615904",
-     "ultimo": 0.9955,
+     "ultimo": 0.996,
      "pregunta": "UTR: Tim Hammes vs. Niels Lootsma",
      "categoria": "deportes"
     },
@@ -28267,8 +28399,19 @@
      "monto": 5011.260428204925,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Tomás Araújo: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125250": {
+     "lado": "NO",
+     "acciones": 5218.171536701692,
+     "entrada": 0.9095,
+     "monto": 4745.927012630189,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Fredrik Aursnes: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -35724,10 +35867,14 @@
     [
      1798587263,
      38260.04
+    ],
+    [
+     1798592048,
+     37248.54
     ]
    ],
    "muerto": null,
-   "n_entradas": 464,
+   "n_entradas": 465,
    "operados": [
     "7552648",
     "7625927",
@@ -36192,12 +36339,47 @@
     "8123618",
     "8123622",
     "8123629",
+    "8125250",
     "8125266"
    ]
   },
   "azar2": {
-   "efectivo": 29102.436227792143,
-   "posiciones": {},
+   "efectivo": 17699.85999416725,
+   "posiciones": {
+    "7830491": {
+     "lado": "SI",
+     "acciones": 3915.587117152431,
+     "entrada": 0.9721654875,
+     "monto": 3806.5986585952123,
+     "t_abre": 1798592048,
+     "event_id": "1564169",
+     "ultimo": 0.9655,
+     "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
+     "categoria": "deportes"
+    },
+    "8125254": {
+     "lado": "NO",
+     "acciones": 4181.621627872056,
+     "entrada": 0.9095,
+     "monto": 3803.1848705496345,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125268": {
+     "lado": "NO",
+     "acciones": 4170.1953870039,
+     "entrada": 0.9095,
+     "monto": 3792.7927044800467,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Samuel Dahl: 1+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7733542",
@@ -43429,10 +43611,14 @@
     [
      1798587263,
      29102.44
+    ],
+    [
+     1798592048,
+     28996.99
     ]
    ],
    "muerto": null,
-   "n_entradas": 445,
+   "n_entradas": 448,
    "operados": [
     "7597213",
     "7611715",
@@ -43516,6 +43702,7 @@
     "7822882",
     "7827770",
     "7827782",
+    "7830491",
     "7835038",
     "7835041",
     "7836798",
@@ -43878,21 +44065,45 @@
     "8122494",
     "8123619",
     "8123624",
-    "8123630"
+    "8123630",
+    "8125254",
+    "8125268"
    ]
   },
   "azar3": {
-   "efectivo": 35178.18592395267,
+   "efectivo": 24935.047774240746,
    "posiciones": {
-    "8125298": {
+    "7830491": {
      "lado": "SI",
-     "acciones": 5820.479485035127,
+     "acciones": 5516.165204841839,
+     "entrada": 0.9721654875,
+     "monto": 5362.625435495604,
+     "t_abre": 1798592048,
+     "event_id": "1564169",
+     "ultimo": 0.9655,
+     "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
+     "categoria": "deportes"
+    },
+    "8125250": {
+     "lado": "NO",
+     "acciones": 5890.946883147578,
      "entrada": 0.9095,
-     "monto": 5293.726091639448,
-     "t_abre": 1798587263,
+     "monto": 5357.816190222722,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Rodrigo Zalazar: 1+ goals + assists",
+     "pregunta": "Fredrik Aursnes: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125263": {
+     "lado": "NO",
+     "acciones": 5874.849927464236,
+     "entrada": 0.9095,
+     "monto": 5343.176009028723,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Claudio Echeverri: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -49915,6 +50126,19 @@
      "motivo": "resolucion",
      "t_abre": 1798576954,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125298",
+     "pregunta": "Rodrigo Zalazar: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5293.726091639448,
+     "pnl": 526.7533933956793,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -51361,10 +51585,14 @@
     [
      1798587263,
      40416.62
+    ],
+    [
+     1798592048,
+     40850.12
     ]
    ],
    "muerto": null,
-   "n_entradas": 464,
+   "n_entradas": 467,
    "operados": [
     "7493018",
     "7552648",
@@ -51462,6 +51690,7 @@
     "7822879",
     "7822881",
     "7827767",
+    "7830491",
     "7835031",
     "7835032",
     "7836804",
@@ -51829,11 +52058,13 @@
     "8122494",
     "8122509",
     "8122531",
+    "8125250",
+    "8125263",
     "8125298"
    ]
   },
   "azar4": {
-   "efectivo": 22724.25993335361,
+   "efectivo": 23430.56661420822,
    "posiciones": {
     "8033944": {
      "lado": "SI",
@@ -51842,30 +52073,30 @@
      "monto": 4471.275230142997,
      "t_abre": 1798570157,
      "event_id": "1615904",
-     "ultimo": 0.9955,
+     "ultimo": 0.996,
      "pregunta": "UTR: Tim Hammes vs. Niels Lootsma",
      "categoria": "deportes"
     },
-    "8125253": {
-     "lado": "SI",
-     "acciones": 5293.794380139913,
+    "8125263": {
+     "lado": "NO",
+     "acciones": 5431.729395880143,
      "entrada": 0.9095,
-     "monto": 4814.705988737251,
-     "t_abre": 1798587263,
+     "monto": 4940.15788555299,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "pregunta": "Claudio Echeverri: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8125261": {
+    "8125274": {
      "lado": "NO",
-     "acciones": 5279.329137926034,
+     "acciones": 5416.887247562781,
      "entrada": 0.9095,
-     "monto": 4801.5498509437275,
-     "t_abre": 1798587263,
+     "monto": 4926.65895165835,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "pregunta": "Andreas Schjelderup: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -57836,6 +58067,32 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798583638
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4814.705988737251,
+     "pnl": 479.08839140266264,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
+    },
+    {
+     "mercado_id": "8125261",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4801.5498509437275,
+     "pnl": 477.7792869823061,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -59282,10 +59539,14 @@
     [
      1798587263,
      36709.23
+    ],
+    [
+     1798592048,
+     37665.73
     ]
    ],
    "muerto": null,
-   "n_entradas": 462,
+   "n_entradas": 464,
    "operados": [
     "7626913",
     "7682318",
@@ -59748,7 +60009,9 @@
     "8123613",
     "8123620",
     "8125253",
-    "8125261"
+    "8125261",
+    "8125263",
+    "8125274"
    ]
   },
   "azar5": {
@@ -59761,7 +60024,7 @@
      "monto": 4499.979991754321,
      "t_abre": 1798570157,
      "event_id": "1615904",
-     "ultimo": 0.9955,
+     "ultimo": 0.996,
      "pregunta": "UTR: Tim Hammes vs. Niels Lootsma",
      "categoria": "deportes"
     },
@@ -59772,7 +60035,7 @@
      "monto": 4968.457559535251,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Palhinha: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -59783,7 +60046,7 @@
      "monto": 4954.881297053715,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Andreas Schjelderup: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -67253,6 +67516,10 @@
     [
      1798587263,
      37881.5
+    ],
+    [
+     1798592048,
+     35564.66
     ]
    ],
    "muerto": null,
@@ -67736,7 +68003,7 @@
      "monto": 5830.9768592812015,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Palhinha: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -67747,7 +68014,7 @@
      "monto": 5815.043771111123,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Tomás Araújo: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -75295,6 +75562,10 @@
     [
      1798587263,
      44457.69
+    ],
+    [
+     1798592048,
+     41736.0
     ]
    ],
    "muerto": null,
@@ -75774,7 +76045,7 @@
    ]
   },
   "azar7": {
-   "efectivo": 30614.085655775663,
+   "efectivo": 25946.801286945705,
    "posiciones": {
     "8125260": {
      "lado": "NO",
@@ -75783,19 +76054,30 @@
      "monto": 5420.348210349574,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Clément Lenglet: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8125261": {
+    "7830491": {
+     "lado": "SI",
+     "acciones": 5499.968669248429,
+     "entrada": 0.9721654875,
+     "monto": 5346.879722574626,
+     "t_abre": 1798592048,
+     "event_id": "1564169",
+     "ultimo": 0.9655,
+     "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
+     "categoria": "deportes"
+    },
+    "8125257": {
      "lado": "NO",
-     "acciones": 5943.416339760505,
+     "acciones": 5787.598665218077,
      "entrada": 0.9095,
-     "monto": 5405.537161012179,
-     "t_abre": 1798587263,
+     "monto": 5263.820986015841,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "pregunta": "Alexander Bah: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -81714,6 +81996,19 @@
      "motivo": "resolucion",
      "t_abre": 1798576954,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125261",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5405.537161012179,
+     "pnl": 537.879178748326,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -83160,10 +83455,14 @@
     [
      1798587263,
      41326.89
+    ],
+    [
+     1798592048,
+     40786.64
     ]
    ],
    "muerto": null,
-   "n_entradas": 457,
+   "n_entradas": 459,
    "operados": [
     "7493018",
     "7552648",
@@ -83256,6 +83555,7 @@
     "7822901",
     "7826418",
     "7827767",
+    "7830491",
     "7835031",
     "7835033",
     "7836802",
@@ -83620,13 +83920,37 @@
     "8123613",
     "8123619",
     "8123621",
+    "8125257",
     "8125260",
     "8125261"
    ]
   },
   "azar8": {
-   "efectivo": 31013.855724154433,
-   "posiciones": {},
+   "efectivo": 22911.715720876527,
+   "posiciones": {
+    "8125257": {
+     "lado": "NO",
+     "acciones": 4460.266441692578,
+     "entrada": 0.9095,
+     "monto": 4056.6123287194,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Alexander Bah: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125268": {
+     "lado": "NO",
+     "acciones": 4448.078806551408,
+     "entrada": 0.9095,
+     "monto": 4045.5276745585056,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Samuel Dahl: 1+ goals + assists",
+     "categoria": "deportes"
+    }
+   },
    "cerradas": [
     {
      "mercado_id": "7733544",
@@ -90884,10 +91208,14 @@
     [
      1798587263,
      31013.86
+    ],
+    [
+     1798592048,
+     30929.23
     ]
    ],
    "muerto": null,
-   "n_entradas": 447,
+   "n_entradas": 449,
    "operados": [
     "7493018",
     "7552648",
@@ -91335,11 +91663,13 @@
     "8122488",
     "8122491",
     "8123622",
-    "8123633"
+    "8123633",
+    "8125257",
+    "8125268"
    ]
   },
   "azar9": {
-   "efectivo": 22289.90901073222,
+   "efectivo": 22862.87066319314,
    "posiciones": {
     "8125248": {
      "lado": "NO",
@@ -91348,19 +91678,19 @@
      "monto": 3946.5189251008533,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Palhinha: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8125253": {
-     "lado": "SI",
-     "acciones": 4327.361297532902,
+    "8125254": {
+     "lado": "NO",
+     "acciones": 4127.982017671223,
      "entrada": 0.9095,
-     "monto": 3935.7351001061743,
-     "t_abre": 1798587263,
+     "monto": 3754.399645071977,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -97188,6 +97518,19 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798583638
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3935.7351001061743,
+     "pnl": 391.62619742672814,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -98634,10 +98977,14 @@
     [
      1798587263,
      30089.83
+    ],
+    [
+     1798592048,
+     29398.55
     ]
    ],
    "muerto": null,
-   "n_entradas": 450,
+   "n_entradas": 451,
    "operados": [
     "7611715",
     "7625926",
@@ -99088,11 +99435,12 @@
     "8123618",
     "8123630",
     "8125248",
-    "8125253"
+    "8125253",
+    "8125254"
    ]
   },
   "azar10": {
-   "efectivo": 26498.690225182276,
+   "efectivo": 21685.737956815225,
    "posiciones": {
     "8033944": {
      "lado": "SI",
@@ -99101,19 +99449,8 @@
      "monto": 5064.815791950723,
      "t_abre": 1798570157,
      "event_id": "1615904",
-     "ultimo": 0.9955,
+     "ultimo": 0.996,
      "pregunta": "UTR: Tim Hammes vs. Niels Lootsma",
-     "categoria": "deportes"
-    },
-    "8125253": {
-     "lado": "SI",
-     "acciones": 6144.060832037957,
-     "entrada": 0.9095,
-     "monto": 5588.023326738522,
-     "t_abre": 1798587263,
-     "event_id": "1638045",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
      "categoria": "deportes"
     },
     "8125275": {
@@ -99123,8 +99460,30 @@
      "monto": 5572.75410675874,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Andreas Schjelderup: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7830491": {
+     "lado": "SI",
+     "acciones": 5671.070072149827,
+     "entrada": 0.9721654875,
+     "monto": 5513.218601338197,
+     "t_abre": 1798592048,
+     "event_id": "1564169",
+     "ultimo": 0.9655,
+     "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
+     "categoria": "deportes"
+    },
+    "8125250": {
+     "lado": "NO",
+     "acciones": 5985.480482756251,
+     "entrada": 0.9095,
+     "monto": 5443.79449906681,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Fredrik Aursnes: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -105277,6 +105636,19 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798583638
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5588.023326738522,
+     "pnl": 556.037505299435,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -106723,10 +107095,14 @@
     [
      1798587263,
      42605.31
+    ],
+    [
+     1798592048,
+     42055.33
     ]
    ],
    "muerto": null,
-   "n_entradas": 476,
+   "n_entradas": 478,
    "operados": [
     "7493018",
     "7625927",
@@ -106829,6 +107205,7 @@
     "7822891",
     "7827772",
     "7827795",
+    "7830491",
     "7835031",
     "7835032",
     "7836804",
@@ -107202,24 +107579,14 @@
     "8123615",
     "8123622",
     "8123633",
+    "8125250",
     "8125253",
     "8125275"
    ]
   },
   "azar11": {
-   "efectivo": 29841.53110977138,
+   "efectivo": 30494.923077861902,
    "posiciones": {
-    "8125253": {
-     "lado": "SI",
-     "acciones": 5809.3065311717455,
-     "entrada": 0.9095,
-     "monto": 5283.564290100702,
-     "t_abre": 1798587263,
-     "event_id": "1638045",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "8125260": {
      "lado": "NO",
      "acciones": 5793.432656964743,
@@ -107227,8 +107594,19 @@
      "monto": 5269.127001509433,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Clément Lenglet: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125263": {
+     "lado": "NO",
+     "acciones": 5668.954989644001,
+     "entrada": 0.9095,
+     "monto": 5155.914563081219,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Claudio Echeverri: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -113017,6 +113395,19 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798583638
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5283.564290100702,
+     "pnl": 525.7422410710433,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -114463,10 +114854,14 @@
     [
      1798587263,
      40284.0
+    ],
+    [
+     1798592048,
+     39797.22
     ]
    ],
    "muerto": null,
-   "n_entradas": 447,
+   "n_entradas": 448,
    "operados": [
     "7625926",
     "7626919",
@@ -114914,11 +115309,12 @@
     "8123630",
     "8123633",
     "8125253",
-    "8125260"
+    "8125260",
+    "8125263"
    ]
   },
   "azar12": {
-   "efectivo": 24856.469311705943,
+   "efectivo": 25400.46600386269,
    "posiciones": {
     "8125275": {
      "lado": "NO",
@@ -114927,19 +115323,19 @@
      "monto": 4400.9388509663395,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Andreas Schjelderup: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8125298": {
-     "lado": "SI",
-     "acciones": 4825.6331257790625,
+    "8125254": {
+     "lado": "NO",
+     "acciones": 4707.681620255434,
      "entrada": 0.9095,
-     "monto": 4388.913327896057,
-     "t_abre": 1798587263,
+     "monto": 4281.636433622317,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Rodrigo Zalazar: 1+ goals + assists",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -120949,6 +121345,19 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798583638
+    },
+    {
+     "mercado_id": "8125298",
+     "pregunta": "Rodrigo Zalazar: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4388.913327896057,
+     "pnl": 436.7197978830054,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -122395,10 +122804,14 @@
     [
      1798587263,
      33554.51
+    ],
+    [
+     1798592048,
+     33145.55
     ]
    ],
    "muerto": null,
-   "n_entradas": 464,
+   "n_entradas": 465,
    "operados": [
     "7597213",
     "7625927",
@@ -122862,33 +123275,34 @@
     "8123615",
     "8123618",
     "8123621",
+    "8125254",
     "8125275",
     "8125298"
    ]
   },
   "azar13": {
-   "efectivo": 29075.29629978272,
+   "efectivo": 29831.108688423305,
    "posiciones": {
-    "8125261": {
+    "8125265": {
      "lado": "NO",
-     "acciones": 5660.1421712833635,
+     "acciones": 5807.2775789646585,
      "entrada": 0.9095,
-     "monto": 5147.899304782219,
-     "t_abre": 1798587263,
+     "monto": 5281.718958068357,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "pregunta": "Tomás Araújo: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "8125269": {
+    "8125273": {
      "lado": "NO",
-     "acciones": 5644.675887254695,
+     "acciones": 5791.409248850044,
      "entrada": 0.9095,
-     "monto": 5133.832719458145,
-     "t_abre": 1798587263,
+     "monto": 5267.286711829114,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "pregunta": "Gianluca Prestianni: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -128898,6 +129312,32 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125261",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5147.899304782219,
+     "pnl": 512.2428665011448,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
+    },
+    {
+     "mercado_id": "8125269",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5133.832719458145,
+     "pnl": 510.84316779655,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -130344,10 +130784,14 @@
     [
      1798587263,
      39249.63
+    ],
+    [
+     1798592048,
+     40269.93
     ]
    ],
    "muerto": null,
-   "n_entradas": 464,
+   "n_entradas": 466,
    "operados": [
     "7626911",
     "7682315",
@@ -130812,32 +131256,34 @@
     "8123615",
     "8123616",
     "8125261",
-    "8125269"
+    "8125265",
+    "8125269",
+    "8125273"
    ]
   },
   "azar14": {
-   "efectivo": 22811.557742456418,
+   "efectivo": 23404.544234087374,
    "posiciones": {
-    "8125253": {
-     "lado": "SI",
-     "acciones": 4440.768501186623,
+    "8125265": {
+     "lado": "NO",
+     "acciones": 4556.206287741764,
      "entrada": 0.9095,
-     "monto": 4038.878951829234,
-     "t_abre": 1798587263,
+     "monto": 4143.869618701134,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "pregunta": "Tomás Araújo: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "8125261": {
+    "8125273": {
      "lado": "NO",
-     "acciones": 4428.634143980303,
+     "acciones": 4543.756497894268,
      "entrada": 0.9095,
-     "monto": 4027.8427539500854,
-     "t_abre": 1798587263,
+     "monto": 4132.546534834837,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "pregunta": "Gianluca Prestianni: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -136639,6 +137085,32 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4038.878951829234,
+     "pnl": 401.8895493573891,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
+    },
+    {
+     "mercado_id": "8125261",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4027.8427539500854,
+     "pnl": 400.79139003021737,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -138085,10 +138557,14 @@
     [
      1798587263,
      30794.02
+    ],
+    [
+     1798592048,
+     31594.51
     ]
    ],
    "muerto": null,
-   "n_entradas": 448,
+   "n_entradas": 450,
    "operados": [
     "7597213",
     "7625926",
@@ -138537,11 +139013,13 @@
     "8123616",
     "8123621",
     "8125253",
-    "8125261"
+    "8125261",
+    "8125265",
+    "8125273"
    ]
   },
   "azar15": {
-   "efectivo": 28195.298441682633,
+   "efectivo": 19823.575165171096,
    "posiciones": {
     "8033944": {
      "lado": "SI",
@@ -138550,8 +139028,30 @@
      "monto": 3850.3701534489282,
      "t_abre": 1798570157,
      "event_id": "1615904",
-     "ultimo": 0.9955,
+     "ultimo": 0.996,
      "pregunta": "UTR: Tim Hammes vs. Niels Lootsma",
+     "categoria": "deportes"
+    },
+    "8125250": {
+     "lado": "NO",
+     "acciones": 4608.67331029262,
+     "entrada": 0.9095,
+     "monto": 4191.588375711138,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Fredrik Aursnes: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125286": {
+     "lado": "NO",
+     "acciones": 4596.080154810774,
+     "entrada": 0.9095,
+     "monto": 4180.134900800399,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Sergi Altimira: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -145734,10 +146234,14 @@
     [
      1798587263,
      32043.85
+    ],
+    [
+     1798592048,
+     31958.34
     ]
    ],
    "muerto": null,
-   "n_entradas": 442,
+   "n_entradas": 444,
    "operados": [
     "7493018",
     "7597213",
@@ -146180,11 +146684,13 @@
     "8122531",
     "8123613",
     "8123615",
-    "8123620"
+    "8123620",
+    "8125250",
+    "8125286"
    ]
   },
   "azar16": {
-   "efectivo": 25674.796042331265,
+   "efectivo": 21526.3004441593,
    "posiciones": {
     "8033944": {
      "lado": "SI",
@@ -146193,7 +146699,7 @@
      "monto": 4114.737995781147,
      "t_abre": 1798570157,
      "event_id": "1615904",
-     "ultimo": 0.9955,
+     "ultimo": 0.996,
      "pregunta": "UTR: Tim Hammes vs. Niels Lootsma",
      "categoria": "deportes"
     },
@@ -146204,8 +146710,19 @@
      "monto": 4482.531992285381,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Palhinha: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125250": {
+     "lado": "NO",
+     "acciones": 4561.292576329811,
+     "entrada": 0.9095,
+     "monto": 4148.495598171963,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Fredrik Aursnes: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -153427,10 +153944,14 @@
     [
      1798587263,
      34223.3
+    ],
+    [
+     1798592048,
+     32949.89
     ]
    ],
    "muerto": null,
-   "n_entradas": 446,
+   "n_entradas": 447,
    "operados": [
     "7611715",
     "7625926",
@@ -153877,11 +154398,12 @@
     "8123618",
     "8123619",
     "8123630",
-    "8125248"
+    "8125248",
+    "8125250"
    ]
   },
   "azar17": {
-   "efectivo": 29535.523051180287,
+   "efectivo": 30306.903845011275,
    "posiciones": {
     "8033944": {
      "lado": "SI",
@@ -153890,19 +154412,8 @@
      "monto": 5731.847427540402,
      "t_abre": 1798570157,
      "event_id": "1615904",
-     "ultimo": 0.9955,
+     "ultimo": 0.996,
      "pregunta": "UTR: Tim Hammes vs. Niels Lootsma",
-     "categoria": "deportes"
-    },
-    "8125253": {
-     "lado": "SI",
-     "acciones": 6865.037695360653,
-     "entrada": 0.9095,
-     "monto": 6243.751783930514,
-     "t_abre": 1798587263,
-     "event_id": "1638045",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
      "categoria": "deportes"
     },
     "8125260": {
@@ -153912,8 +154423,19 @@
      "monto": 6226.690792250004,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Clément Lenglet: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125283": {
+     "lado": "NO",
+     "acciones": 6700.007588267911,
+     "entrada": 0.9095,
+     "monto": 6093.656901529665,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Iván Fresneda: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -160053,6 +160575,19 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798583638
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6243.751783930514,
+     "pnl": 621.2859114301391,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -161499,10 +162034,14 @@
     [
      1798587263,
      47604.85
+    ],
+    [
+     1798592048,
+     47032.48
     ]
    ],
    "muerto": null,
-   "n_entradas": 475,
+   "n_entradas": 476,
    "operados": [
     "7597213",
     "7611715",
@@ -161978,11 +162517,12 @@
     "8123615",
     "8123629",
     "8125253",
-    "8125260"
+    "8125260",
+    "8125283"
    ]
   },
   "azar18": {
-   "efectivo": 32481.893421294346,
+   "efectivo": 18043.492876815275,
    "posiciones": {
     "8033944": {
      "lado": "SI",
@@ -161991,8 +162531,41 @@
      "monto": 4368.652138545135,
      "t_abre": 1798570157,
      "event_id": "1615904",
-     "ultimo": 0.9955,
+     "ultimo": 0.996,
      "pregunta": "UTR: Tim Hammes vs. Niels Lootsma",
+     "categoria": "deportes"
+    },
+    "7830491": {
+     "lado": "SI",
+     "acciones": 4958.073860320635,
+     "entrada": 0.9721654875,
+     "monto": 4820.068291479616,
+     "t_abre": 1798592048,
+     "event_id": "1564169",
+     "ultimo": 0.9655,
+     "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
+     "categoria": "deportes"
+    },
+    "8125263": {
+     "lado": "NO",
+     "acciones": 5294.937455505155,
+     "entrada": 0.9095,
+     "monto": 4815.745615781939,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Claudio Echeverri: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125274": {
+     "lado": "NO",
+     "acciones": 5280.469089848833,
+     "entrada": 0.9095,
+     "monto": 4802.586637217514,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Andreas Schjelderup: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -169253,10 +169826,14 @@
     [
      1798587263,
      36848.48
+    ],
+    [
+     1798592048,
+     36717.16
     ]
    ],
    "muerto": null,
-   "n_entradas": 448,
+   "n_entradas": 451,
    "operados": [
     "7552648",
     "7597213",
@@ -169349,6 +169926,7 @@
     "7822881",
     "7827772",
     "7827782",
+    "7830491",
     "7835037",
     "7835040",
     "7836799",
@@ -169705,11 +170283,13 @@
     "8122494",
     "8123615",
     "8123616",
-    "8123619"
+    "8123619",
+    "8125263",
+    "8125274"
    ]
   },
   "azar19": {
-   "efectivo": 32064.331818362425,
+   "efectivo": 26688.07252494906,
    "posiciones": {
     "8125260": {
      "lado": "NO",
@@ -169718,7 +170298,7 @@
      "monto": 5677.120183889161,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Clément Lenglet: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -169729,8 +170309,19 @@
      "monto": 5661.607507604389,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Tomás Araújo: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7830491": {
+     "lado": "SI",
+     "acciones": 5530.18941995034,
+     "entrada": 0.9721654875,
+     "monto": 5376.2592934133645,
+     "t_abre": 1798592048,
+     "event_id": "1564169",
+     "ultimo": 0.9655,
+     "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
      "categoria": "deportes"
     }
    },
@@ -177134,10 +177725,14 @@
     [
      1798587263,
      43284.62
+    ],
+    [
+     1798592048,
+     41066.04
     ]
    ],
    "muerto": null,
-   "n_entradas": 460,
+   "n_entradas": 461,
    "operados": [
     "7493018",
     "7611715",
@@ -177235,6 +177830,7 @@
     "7826443",
     "7827767",
     "7827785",
+    "7830491",
     "7835031",
     "7835032",
     "7836801",
@@ -177602,19 +178198,8 @@
    ]
   },
   "azar20": {
-   "efectivo": 26109.76820763727,
+   "efectivo": 26681.45177081709,
    "posiciones": {
-    "8125261": {
-     "lado": "NO",
-     "acciones": 5082.837285327537,
-     "entrada": 0.9095,
-     "monto": 4622.840511005395,
-     "t_abre": 1798587263,
-     "event_id": "1638045",
-     "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8125270": {
      "lado": "NO",
      "acciones": 5068.948481345682,
@@ -177622,8 +178207,19 @@
      "monto": 4610.208643783898,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Samuel Dahl: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125259": {
+     "lado": "NO",
+     "acciones": 4960.0370776775335,
+     "entrada": 0.9095,
+     "monto": 4511.1537221477165,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Clément Lenglet: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -183399,6 +183995,19 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125261",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4622.840511005395,
+     "pnl": 459.9967743221423,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -184845,10 +185454,14 @@
     [
      1798587263,
      35246.38
+    ],
+    [
+     1798592048,
+     34820.47
     ]
    ],
    "muerto": null,
-   "n_entradas": 446,
+   "n_entradas": 447,
    "operados": [
     "7597213",
     "7611715",
@@ -185294,12 +185907,13 @@
     "8122497",
     "8123620",
     "8123621",
+    "8125259",
     "8125261",
     "8125270"
    ]
   },
   "azar21": {
-   "efectivo": 23318.9955128688,
+   "efectivo": 23829.34379541609,
    "posiciones": {
     "8125260": {
      "lado": "NO",
@@ -185308,19 +185922,19 @@
      "monto": 4128.722870136807,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Clément Lenglet: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8125261": {
+    "8125254": {
      "lado": "NO",
-     "acciones": 4527.148075442816,
+     "acciones": 4416.492350627295,
      "entrada": 0.9095,
-     "monto": 4117.441174615241,
-     "t_abre": 1798587263,
+     "monto": 4016.7997928955247,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -191148,6 +191762,19 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125261",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4117.441174615241,
+     "pnl": 409.7069008275748,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -192594,10 +193221,14 @@
     [
      1798587263,
      31479.03
+    ],
+    [
+     1798592048,
+     31095.36
     ]
    ],
    "muerto": null,
-   "n_entradas": 450,
+   "n_entradas": 451,
    "operados": [
     "7597213",
     "7625926",
@@ -193047,12 +193678,13 @@
     "8122494",
     "8123616",
     "8123622",
+    "8125254",
     "8125260",
     "8125261"
    ]
   },
   "azar22": {
-   "efectivo": 25407.641640811107,
+   "efectivo": 26193.468392039977,
    "posiciones": {
     "8033944": {
      "lado": "SI",
@@ -193061,30 +193693,30 @@
      "monto": 4849.030092600956,
      "t_abre": 1798570157,
      "event_id": "1615904",
-     "ultimo": 0.9955,
+     "ultimo": 0.996,
      "pregunta": "UTR: Tim Hammes vs. Niels Lootsma",
      "categoria": "deportes"
     },
-    "8125269": {
+    "8125257": {
      "lado": "NO",
-     "acciones": 5889.676808018024,
+     "acciones": 6043.129062087416,
      "entrada": 0.9095,
-     "monto": 5356.6610568923925,
-     "t_abre": 1798587263,
+     "monto": 5496.225881968505,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "pregunta": "Alexander Bah: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8125298": {
-     "lado": "SI",
-     "acciones": 5873.583322802757,
+    "8125263": {
+     "lado": "NO",
+     "acciones": 6026.616270064215,
      "entrada": 0.9095,
-     "monto": 5342.024032089107,
-     "t_abre": 1798587263,
+     "monto": 5481.2074976234035,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Rodrigo Zalazar: 1+ goals + assists",
+     "pregunta": "Claudio Echeverri: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -198925,6 +199557,32 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125269",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5356.6610568923925,
+     "pnl": 533.0157511256311,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
+    },
+    {
+     "mercado_id": "8125298",
+     "pregunta": "Rodrigo Zalazar: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5342.024032089107,
+     "pnl": 531.5592907136497,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -200371,10 +201029,14 @@
     [
      1798587263,
      40841.32
+    ],
+    [
+     1798592048,
+     41905.41
     ]
    ],
    "muerto": null,
-   "n_entradas": 452,
+   "n_entradas": 454,
    "operados": [
     "7552648",
     "7625926",
@@ -200826,12 +201488,14 @@
     "8123619",
     "8123622",
     "8123624",
+    "8125257",
+    "8125263",
     "8125269",
     "8125298"
    ]
   },
   "azar23": {
-   "efectivo": 35068.42848586699,
+   "efectivo": 30071.26914852398,
    "posiciones": {
     "8125266": {
      "lado": "NO",
@@ -200840,8 +201504,19 @@
      "monto": 5277.209440809253,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Tomás Araújo: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125259": {
+     "lado": "NO",
+     "acciones": 5494.402789821893,
+     "entrada": 0.9095,
+     "monto": 4997.159337343011,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Clément Lenglet: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -208297,10 +208972,14 @@
     [
      1798587263,
      40290.52
+    ],
+    [
+     1798592048,
+     39222.91
     ]
    ],
    "muerto": null,
-   "n_entradas": 463,
+   "n_entradas": 464,
    "operados": [
     "7597213",
     "7625927",
@@ -208764,11 +209443,12 @@
     "8123620",
     "8123629",
     "8123642",
+    "8125259",
     "8125266"
    ]
   },
   "azar24": {
-   "efectivo": 23381.800393961814,
+   "efectivo": 23992.005555078875,
    "posiciones": {
     "8033944": {
      "lado": "SI",
@@ -208777,7 +209457,7 @@
      "monto": 4529.205388027282,
      "t_abre": 1798570157,
      "event_id": "1615904",
-     "ultimo": 0.9955,
+     "ultimo": 0.996,
      "pregunta": "UTR: Tim Hammes vs. Niels Lootsma",
      "categoria": "deportes"
     },
@@ -208788,19 +209468,19 @@
      "monto": 4941.378122557039,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Clément Lenglet: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8125261": {
+    "8125265": {
      "lado": "NO",
-     "acciones": 5418.225238456871,
+     "acciones": 5286.4431856402525,
      "entrada": 0.9095,
-     "monto": 4927.875854376524,
-     "t_abre": 1798587263,
+     "monto": 4808.020077339809,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "pregunta": "Tomás Araújo: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -214784,6 +215464,19 @@
      "motivo": "resolucion",
      "t_abre": 1798583638,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125261",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4927.875854376524,
+     "pnl": 490.3493840803467,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -216230,10 +216923,14 @@
     [
      1798587263,
      37675.03
+    ],
+    [
+     1798592048,
+     37218.12
     ]
    ],
    "muerto": null,
-   "n_entradas": 463,
+   "n_entradas": 464,
    "operados": [
     "7625926",
     "7626911",
@@ -216697,11 +217394,12 @@
     "8123642",
     "8123643",
     "8125260",
-    "8125261"
+    "8125261",
+    "8125265"
    ]
   },
   "azar25": {
-   "efectivo": 28837.81442852797,
+   "efectivo": 24206.350903472277,
    "posiciones": {
     "8033944": {
      "lado": "SI",
@@ -216710,19 +217408,30 @@
      "monto": 4477.5715190502915,
      "t_abre": 1798570157,
      "event_id": "1615904",
-     "ultimo": 0.9955,
+     "ultimo": 0.996,
      "pregunta": "UTR: Tim Hammes vs. Niels Lootsma",
      "categoria": "deportes"
     },
-    "8125298": {
-     "lado": "SI",
-     "acciones": 5511.916094577031,
+    "8125257": {
+     "lado": "NO",
+     "acciones": 5583.978517341406,
      "entrada": 0.9095,
-     "monto": 5013.087688017809,
-     "t_abre": 1798587263,
+     "monto": 5078.628461522008,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Rodrigo Zalazar: 1+ goals + assists",
+     "pregunta": "Alexander Bah: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125265": {
+     "lado": "NO",
+     "acciones": 5568.720349764391,
+     "entrada": 0.9095,
+     "monto": 5064.751158110714,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Tomás Araújo: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -222719,6 +223428,19 @@
      "motivo": "resolucion",
      "t_abre": 1798583638,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125298",
+     "pregunta": "Rodrigo Zalazar: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5013.087688017809,
+     "pnl": 498.82840655922155,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -224165,10 +224887,14 @@
     [
      1798587263,
      38274.0
+    ],
+    [
+     1798592048,
+     38721.48
     ]
    ],
    "muerto": null,
-   "n_entradas": 463,
+   "n_entradas": 465,
    "operados": [
     "7597213",
     "7626912",
@@ -224632,6 +225358,8 @@
     "8122537",
     "8123618",
     "8123638",
+    "8125257",
+    "8125265",
     "8125298"
    ]
   },
@@ -224645,7 +225373,7 @@
      "monto": 4377.409803028742,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Palhinha: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -224656,7 +225384,7 @@
      "monto": 4365.448572855585,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Clément Lenglet: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -232061,6 +232789,10 @@
     [
      1798587263,
      33375.11
+    ],
+    [
+     1798592048,
+     31331.9
     ]
    ],
    "muerto": null,
@@ -232529,7 +233261,7 @@
    ]
   },
   "azar27": {
-   "efectivo": 26350.480262280613,
+   "efectivo": 21982.590629242677,
    "posiciones": {
     "8125248": {
      "lado": "NO",
@@ -232538,7 +233270,7 @@
      "monto": 4665.459557978286,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Palhinha: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -232549,8 +233281,19 @@
      "monto": 4652.711234620961,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Clément Lenglet: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7830491": {
+     "lado": "SI",
+     "acciones": 4492.948668924988,
+     "entrada": 0.9721654875,
+     "monto": 4367.889633037937,
+     "t_abre": 1798592048,
+     "event_id": "1564169",
+     "ultimo": 0.9655,
+     "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
      "categoria": "deportes"
     }
    },
@@ -239850,10 +240593,14 @@
     [
      1798587263,
      35571.32
+    ],
+    [
+     1798592048,
+     33363.7
     ]
    ],
    "muerto": null,
-   "n_entradas": 452,
+   "n_entradas": 453,
    "operados": [
     "7552648",
     "7597213",
@@ -239939,6 +240686,7 @@
     "7822901",
     "7826418",
     "7827795",
+    "7830491",
     "7835037",
     "7835045",
     "7836796",
@@ -240310,28 +241058,39 @@
    ]
   },
   "azar28": {
-   "efectivo": 26589.611410650086,
+   "efectivo": 22459.282126939754,
    "posiciones": {
-    "8125253": {
+    "7830491": {
      "lado": "SI",
-     "acciones": 5176.249256816089,
-     "entrada": 0.9095,
-     "monto": 4707.798699074233,
-     "t_abre": 1798587263,
-     "event_id": "1638045",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "acciones": 4968.472958866172,
+     "entrada": 0.9721654875,
+     "monto": 4830.177936186699,
+     "t_abre": 1798592048,
+     "event_id": "1564169",
+     "ultimo": 0.9655,
+     "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
      "categoria": "deportes"
     },
-    "8125261": {
+    "8125254": {
      "lado": "NO",
-     "acciones": 5162.1052055208265,
+     "acciones": 5306.043094094552,
      "entrada": 0.9095,
-     "monto": 4694.934684421191,
-     "t_abre": 1798587263,
+     "monto": 4825.846194078995,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125273": {
+     "lado": "NO",
+     "acciones": 5291.544382387632,
+     "entrada": 0.9095,
+     "monto": 4812.659615781551,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Gianluca Prestianni: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -246250,6 +247009,32 @@
      "motivo": "resolucion",
      "t_abre": 1798583638,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4707.798699074233,
+     "pnl": 468.45055774185585,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
+    },
+    {
+     "mercado_id": "8125261",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4694.934684421191,
+     "pnl": 467.17052109963515,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -247696,10 +248481,14 @@
     [
      1798587263,
      35894.13
+    ],
+    [
+     1798592048,
+     36794.17
     ]
    ],
    "muerto": null,
-   "n_entradas": 457,
+   "n_entradas": 460,
    "operados": [
     "7625926",
     "7626911",
@@ -247790,6 +248579,7 @@
     "7822901",
     "7827782",
     "7827795",
+    "7830491",
     "7835035",
     "7835037",
     "7836796",
@@ -248157,11 +248947,13 @@
     "8123618",
     "8123632",
     "8125253",
-    "8125261"
+    "8125254",
+    "8125261",
+    "8125273"
    ]
   },
   "azar29": {
-   "efectivo": 24709.399450152017,
+   "efectivo": 20613.537491559724,
    "posiciones": {
     "8125248": {
      "lado": "NO",
@@ -248170,7 +248962,7 @@
      "monto": 4374.899534625699,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Palhinha: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -248181,8 +248973,19 @@
      "monto": 4362.945163736801,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Tomás Araújo: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7830491": {
+     "lado": "SI",
+     "acciones": 4213.132446333932,
+     "entrada": 0.9721654875,
+     "monto": 4095.8619585922947,
+     "t_abre": 1798592048,
+     "event_id": "1564169",
+     "ultimo": 0.9655,
+     "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
      "categoria": "deportes"
     }
    },
@@ -255417,10 +256220,14 @@
     [
      1798587263,
      33355.97
+    ],
+    [
+     1798592048,
+     31285.85
     ]
    ],
    "muerto": null,
-   "n_entradas": 447,
+   "n_entradas": 448,
    "operados": [
     "7552648",
     "7611715",
@@ -255511,6 +256318,7 @@
     "7822859",
     "7822861",
     "7827770",
+    "7830491",
     "7835037",
     "7835040",
     "7836796",
@@ -255872,7 +256680,7 @@
    ]
   },
   "azar30": {
-   "efectivo": 25347.357345022367,
+   "efectivo": 21628.147518439364,
    "posiciones": {
     "8125248": {
      "lado": "NO",
@@ -255881,19 +256689,30 @@
      "monto": 4487.8525711011325,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Palhinha: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8125253": {
+    "7830491": {
      "lado": "SI",
-     "acciones": 4920.9340924978005,
+     "acciones": 4503.982849225689,
+     "entrada": 0.9721654875,
+     "monto": 4378.616682309131,
+     "t_abre": 1798592048,
+     "event_id": "1564169",
+     "ultimo": 0.9655,
+     "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
+     "categoria": "deportes"
+    },
+    "8125257": {
+     "lado": "NO",
+     "acciones": 4685.571453294855,
      "entrada": 0.9095,
-     "monto": 4475.589557126749,
-     "t_abre": 1798587263,
+     "monto": 4261.527236771671,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "pregunta": "Alexander Bah: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -261682,6 +262501,19 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798583638
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4475.589557126749,
+     "pnl": 445.3445353710513,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -263128,10 +263960,14 @@
     [
      1798587263,
      34217.17
+    ],
+    [
+     1798592048,
+     33401.13
     ]
    ],
    "muerto": null,
-   "n_entradas": 447,
+   "n_entradas": 449,
    "operados": [
     "7493018",
     "7611715",
@@ -263230,6 +264066,7 @@
     "7822877",
     "7822891",
     "7826443",
+    "7830491",
     "7835031",
     "7835034",
     "7836802",
@@ -263579,7 +264416,8 @@
     "8123622",
     "8123644",
     "8125248",
-    "8125253"
+    "8125253",
+    "8125257"
    ]
   },
   "azar31": {
@@ -263592,7 +264430,7 @@
      "monto": 5561.647968154122,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Samuel Dahl: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -263603,7 +264441,7 @@
      "monto": 5546.450818587924,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Andreas Schjelderup: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -271073,6 +271911,10 @@
     [
      1798587263,
      42404.22
+    ],
+    [
+     1798592048,
+     40266.87
     ]
    ],
    "muerto": null,
@@ -271555,7 +272397,7 @@
      "monto": 4206.303604431191,
      "t_abre": 1798570157,
      "event_id": "1615904",
-     "ultimo": 0.9955,
+     "ultimo": 0.996,
      "pregunta": "UTR: Tim Hammes vs. Niels Lootsma",
      "categoria": "deportes"
     },
@@ -271566,7 +272408,7 @@
      "monto": 4591.800123691548,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Tomás Araújo: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -271577,7 +272419,7 @@
      "monto": 4579.253074029757,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Andreas Schjelderup: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -278891,6 +279733,10 @@
     [
      1798587263,
      35009.71
+    ],
+    [
+     1798592048,
+     33247.19
     ]
    ],
    "muerto": null,
@@ -279353,7 +280199,7 @@
    ]
   },
   "azar33": {
-   "efectivo": 25541.22634347386,
+   "efectivo": 21258.70281321155,
    "posiciones": {
     "8125260": {
      "lado": "NO",
@@ -279362,7 +280208,7 @@
      "monto": 4522.177864713179,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Clément Lenglet: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -279373,8 +280219,19 @@
      "monto": 4509.821057204233,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Tomás Araújo: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7830491": {
+     "lado": "SI",
+     "acciones": 4405.138410411129,
+     "entrada": 0.9721654875,
+     "monto": 4282.5235302623105,
+     "t_abre": 1798592048,
+     "event_id": "1564169",
+     "ultimo": 0.9655,
+     "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
      "categoria": "deportes"
     }
    },
@@ -286830,10 +287687,14 @@
     [
      1798587263,
      34478.88
+    ],
+    [
+     1798592048,
+     32711.64
     ]
    ],
    "muerto": null,
-   "n_entradas": 464,
+   "n_entradas": 465,
    "operados": [
     "7626912",
     "7626917",
@@ -286926,6 +287787,7 @@
     "7822891",
     "7826418",
     "7827770",
+    "7830491",
     "7835031",
     "7835033",
     "7836796",
@@ -287311,7 +288173,7 @@
      "monto": 4773.794981312113,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Tomás Araújo: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -287322,7 +288184,7 @@
      "monto": 4760.7506324527885,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Andreas Schjelderup: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -294831,6 +295693,10 @@
     [
      1798587263,
      36397.31
+    ],
+    [
+     1798592048,
+     34562.74
     ]
    ],
    "muerto": null,
@@ -295316,7 +296182,7 @@
      "monto": 4200.654302664696,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Palhinha: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -295327,7 +296193,7 @@
      "monto": 4189.176055195778,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Clément Lenglet: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -302654,6 +303520,10 @@
     [
      1798587263,
      32027.46
+    ],
+    [
+     1798592048,
+     30066.75
     ]
    ],
    "muerto": null,
@@ -303116,28 +303986,28 @@
    ]
   },
   "azar36": {
-   "efectivo": 28759.932448495874,
+   "efectivo": 29507.546953157074,
    "posiciones": {
-    "8125253": {
-     "lado": "SI",
-     "acciones": 5598.749702035154,
+    "8125254": {
+     "lado": "NO",
+     "acciones": 5744.289212348849,
      "entrada": 0.9095,
-     "monto": 5092.062854000972,
-     "t_abre": 1798587263,
+     "monto": 5224.431038631278,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8125261": {
+    "8125259": {
      "lado": "NO",
-     "acciones": 5583.451172338069,
+     "acciones": 5728.59299734002,
      "entrada": 0.9095,
-     "monto": 5078.148841241474,
-     "t_abre": 1798587263,
+     "monto": 5210.155331080748,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "pregunta": "Clément Lenglet: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -309173,6 +310043,32 @@
      "motivo": "resolucion",
      "t_abre": 1798576954,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5092.062854000972,
+     "pnl": 506.6868480341818,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
+    },
+    {
+     "mercado_id": "8125261",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5078.148841241474,
+     "pnl": 505.3023310965955,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -310619,10 +311515,14 @@
     [
      1798587263,
      38823.91
+    ],
+    [
+     1798592048,
+     39833.14
     ]
    ],
    "muerto": null,
-   "n_entradas": 466,
+   "n_entradas": 468,
    "operados": [
     "7493018",
     "7552648",
@@ -311089,11 +311989,13 @@
     "8123621",
     "8123633",
     "8125253",
+    "8125254",
+    "8125259",
     "8125261"
    ]
   },
   "azar37": {
-   "efectivo": 30934.191398000243,
+   "efectivo": 31611.202182759233,
    "posiciones": {
     "8125266": {
      "lado": "NO",
@@ -311102,19 +312004,19 @@
      "monto": 5477.0242321814485,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Tomás Araújo: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8125298": {
-     "lado": "SI",
-     "acciones": 6005.56164503536,
+    "8125273": {
+     "lado": "NO",
+     "acciones": 5858.769500028997,
      "entrada": 0.9095,
-     "monto": 5462.05831615966,
-     "t_abre": 1798587263,
+     "monto": 5328.550860276372,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Rodrigo Zalazar: 1+ goals + assists",
+     "pregunta": "Gianluca Prestianni: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -317137,6 +318039,19 @@
      "motivo": "resolucion",
      "t_abre": 1798583638,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125298",
+     "pregunta": "Rodrigo Zalazar: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5462.05831615966,
+     "pnl": 543.5033288757004,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -318583,10 +319498,14 @@
     [
      1798587263,
      41759.01
+    ],
+    [
+     1798592048,
+     41250.06
     ]
    ],
    "muerto": null,
-   "n_entradas": 465,
+   "n_entradas": 466,
    "operados": [
     "7493018",
     "7625926",
@@ -319052,23 +319971,13 @@
     "8122537",
     "8123621",
     "8125266",
+    "8125273",
     "8125298"
    ]
   },
   "azar38": {
-   "efectivo": 23889.3528219246,
+   "efectivo": 20247.070238570075,
    "posiciones": {
-    "8125253": {
-     "lado": "SI",
-     "acciones": 4650.584879957119,
-     "entrada": 0.9095,
-     "monto": 4229.706948320999,
-     "t_abre": 1798587263,
-     "event_id": "1638045",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "8125266": {
      "lado": "NO",
      "acciones": 4637.877201514381,
@@ -319076,8 +319985,30 @@
      "monto": 4218.14931477733,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Tomás Araújo: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7830491": {
+     "lado": "SI",
+     "acciones": 4292.308048454289,
+     "entrada": 0.9721654875,
+     "monto": 4172.833746425737,
+     "t_abre": 1798592048,
+     "event_id": "1564169",
+     "ultimo": 0.9655,
+     "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
+     "categoria": "deportes"
+    },
+    "8125257": {
+     "lado": "NO",
+     "acciones": 4529.998589209352,
+     "entrada": 0.9095,
+     "monto": 4120.033716885905,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Alexander Bah: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -325009,6 +325940,19 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798583638
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4229.706948320999,
+     "pnl": 420.8779316361197,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -326455,10 +327399,14 @@
     [
      1798587263,
      32248.97
+    ],
+    [
+     1798592048,
+     31830.75
     ]
    ],
    "muerto": null,
-   "n_entradas": 458,
+   "n_entradas": 460,
    "operados": [
     "7625926",
     "7625927",
@@ -326550,6 +327498,7 @@
     "7822889",
     "7827767",
     "7827795",
+    "7830491",
     "7835032",
     "7835034",
     "7836796",
@@ -326917,23 +327866,13 @@
     "8123619",
     "8123624",
     "8125253",
+    "8125257",
     "8125266"
    ]
   },
   "azar39": {
-   "efectivo": 22590.137624951196,
+   "efectivo": 19145.93947357102,
    "posiciones": {
-    "8125253": {
-     "lado": "SI",
-     "acciones": 4397.664233847784,
-     "entrada": 0.9095,
-     "monto": 3999.6756206845594,
-     "t_abre": 1798587263,
-     "event_id": "1638045",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "8125266": {
      "lado": "NO",
      "acciones": 4385.6476586372755,
@@ -326941,8 +327880,30 @@
      "monto": 3988.746545530602,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Tomás Araújo: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "7830491": {
+     "lado": "SI",
+     "acciones": 4058.8721790018076,
+     "entrada": 0.9721654875,
+     "monto": 3945.8954505994793,
+     "t_abre": 1798592048,
+     "event_id": "1564169",
+     "ultimo": 0.9655,
+     "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
+     "categoria": "deportes"
+    },
+    "8125263": {
+     "lado": "NO",
+     "acciones": 4283.635991894973,
+     "entrada": 0.9095,
+     "monto": 3895.966934628478,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Claudio Echeverri: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -332913,6 +333874,19 @@
      "motivo": "resolucion",
      "t_abre": 1798583638,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 3999.6756206845594,
+     "pnl": 397.9886131632247,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -334359,10 +335333,14 @@
     [
      1798587263,
      30495.12
+    ],
+    [
+     1798592048,
+     30099.65
     ]
    ],
    "muerto": null,
-   "n_entradas": 461,
+   "n_entradas": 463,
    "operados": [
     "7682323",
     "7682325",
@@ -334451,6 +335429,7 @@
     "7822848",
     "7822877",
     "7822880",
+    "7830491",
     "7835031",
     "7835032",
     "7836796",
@@ -334824,11 +335803,12 @@
     "8122537",
     "8123618",
     "8125253",
+    "8125263",
     "8125266"
    ]
   },
   "azar40": {
-   "efectivo": 30586.019056035428,
+   "efectivo": 26326.881743326503,
    "posiciones": {
     "8125248": {
      "lado": "NO",
@@ -334837,8 +335817,19 @@
      "monto": 4602.682112896266,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Palhinha: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125263": {
+     "lado": "NO",
+     "acciones": 4682.943719306129,
+     "entrada": 0.9095,
+     "monto": 4259.137312708925,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Claudio Echeverri: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -342346,10 +343337,14 @@
     [
      1798587263,
      35140.62
+    ],
+    [
+     1798592048,
+     33830.97
     ]
    ],
    "muerto": null,
-   "n_entradas": 467,
+   "n_entradas": 468,
    "operados": [
     "7493018",
     "7552648",
@@ -342817,11 +343812,12 @@
     "8123618",
     "8123624",
     "8123633",
-    "8125248"
+    "8125248",
+    "8125263"
    ]
   },
   "azar41": {
-   "efectivo": 41572.49637451608,
+   "efectivo": 42641.11653838484,
    "posiciones": {
     "8125248": {
      "lado": "NO",
@@ -342830,19 +343826,19 @@
      "monto": 7360.579337794468,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Palhinha: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8125253": {
-     "lado": "SI",
-     "acciones": 8070.881391498248,
+    "8125250": {
+     "lado": "NO",
+     "acciones": 7699.022790136869,
      "entrada": 0.9095,
-     "monto": 7340.466625567657,
-     "t_abre": 1798587263,
+     "monto": 7002.261227629482,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "pregunta": "Fredrik Aursnes: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -348995,6 +349991,19 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7340.466625567657,
+     "pnl": 730.4147659305918,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -350441,10 +351450,14 @@
     [
      1798587263,
      56119.99
+    ],
+    [
+     1798592048,
+     54830.68
     ]
    ],
    "muerto": null,
-   "n_entradas": 475,
+   "n_entradas": 476,
    "operados": [
     "7493018",
     "7597213",
@@ -350920,11 +351933,12 @@
     "8123621",
     "8123642",
     "8125248",
+    "8125250",
     "8125253"
    ]
   },
   "azar42": {
-   "efectivo": 24483.80953012928,
+   "efectivo": 25241.07679731444,
    "posiciones": {
     "8033944": {
      "lado": "SI",
@@ -350933,30 +351947,30 @@
      "monto": 4673.2393792503235,
      "t_abre": 1798570157,
      "event_id": "1615904",
-     "ultimo": 0.9955,
+     "ultimo": 0.996,
      "pregunta": "UTR: Tim Hammes vs. Niels Lootsma",
      "categoria": "deportes"
     },
-    "8125253": {
-     "lado": "SI",
-     "acciones": 5675.627347424745,
+    "8125257": {
+     "lado": "NO",
+     "acciones": 5823.502693477001,
      "entrada": 0.9095,
-     "monto": 5161.983072482805,
-     "t_abre": 1798587263,
+     "monto": 5296.475699717333,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "pregunta": "Alexander Bah: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8125261": {
+    "8125277": {
      "lado": "NO",
-     "acciones": 5660.118750301248,
+     "acciones": 5807.590028393078,
      "entrada": 0.9095,
-     "monto": 5147.878003398985,
-     "t_abre": 1798587263,
+     "monto": 5282.003130823504,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "pregunta": "Eduardo Felicíssimo: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -357057,6 +358071,32 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798583638
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5161.983072482805,
+     "pnl": 513.6442749419393,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
+    },
+    {
+     "mercado_id": "8125261",
+     "pregunta": "Clément Lenglet: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5147.878003398985,
+     "pnl": 512.2407469022628,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -358503,10 +359543,14 @@
     [
      1798587263,
      39357.01
+    ],
+    [
+     1798592048,
+     40382.44
     ]
    ],
    "muerto": null,
-   "n_entradas": 472,
+   "n_entradas": 474,
    "operados": [
     "7552648",
     "7625926",
@@ -358979,7 +360023,9 @@
     "8122485",
     "8122531",
     "8125253",
-    "8125261"
+    "8125257",
+    "8125261",
+    "8125277"
    ]
   },
   "azar43": {
@@ -358992,7 +360038,7 @@
      "monto": 5479.74557000111,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Palhinha: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -359003,7 +360049,7 @@
      "monto": 5464.772217949908,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Andreas Schjelderup: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -366382,6 +367428,10 @@
     [
      1798587263,
      41779.76
+    ],
+    [
+     1798592048,
+     39222.01
     ]
    ],
    "muerto": null,
@@ -366848,7 +367898,7 @@
    ]
   },
   "azar44": {
-   "efectivo": 24249.2849468176,
+   "efectivo": 24880.90998127957,
    "posiciones": {
     "8033944": {
      "lado": "SI",
@@ -366857,19 +367907,8 @@
      "monto": 4628.058478858014,
      "t_abre": 1798570157,
      "event_id": "1615904",
-     "ultimo": 0.9955,
+     "ultimo": 0.996,
      "pregunta": "UTR: Tim Hammes vs. Niels Lootsma",
-     "categoria": "deportes"
-    },
-    "8125253": {
-     "lado": "SI",
-     "acciones": 5621.180714006905,
-     "entrada": 0.9095,
-     "monto": 5112.46385938928,
-     "t_abre": 1798587263,
-     "event_id": "1638045",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
      "categoria": "deportes"
     },
     "8125260": {
@@ -366879,8 +367918,19 @@
      "monto": 5098.49410107883,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Clément Lenglet: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125254": {
+     "lado": "NO",
+     "acciones": 5486.0425283616705,
+     "entrada": 0.9095,
+     "monto": 4989.555679544939,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -372981,6 +374031,19 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5112.46385938928,
+     "pnl": 508.71685461762536,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -374427,10 +375490,14 @@
     [
      1798587263,
      38979.46
+    ],
+    [
+     1798592048,
+     38510.76
     ]
    ],
    "muerto": null,
-   "n_entradas": 472,
+   "n_entradas": 473,
    "operados": [
     "7552648",
     "7611715",
@@ -374903,23 +375970,13 @@
     "8123629",
     "8123642",
     "8125253",
+    "8125254",
     "8125260"
    ]
   },
   "azar45": {
-   "efectivo": 33921.14600153638,
+   "efectivo": 34663.86272958564,
    "posiciones": {
-    "8125253": {
-     "lado": "SI",
-     "acciones": 6603.492772762935,
-     "entrada": 0.9095,
-     "monto": 6005.876676827889,
-     "t_abre": 1798587263,
-     "event_id": "1638045",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "8125260": {
      "lado": "NO",
      "acciones": 6585.44879229139,
@@ -374927,8 +375984,19 @@
      "monto": 5989.4656765890195,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Clément Lenglet: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125254": {
+     "lado": "NO",
+     "acciones": 6443.953869943558,
+     "entrada": 0.9095,
+     "monto": 5860.776044713666,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Vangelis Pavlidis: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -380821,6 +381889,19 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6005.876676827889,
+     "pnl": 597.6160959350455,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -382267,10 +383348,14 @@
     [
      1798587263,
      45791.19
+    ],
+    [
+     1798592048,
+     45237.87
     ]
    ],
    "muerto": null,
-   "n_entradas": 455,
+   "n_entradas": 456,
    "operados": [
     "7493018",
     "7625926",
@@ -382726,21 +383811,33 @@
     "8123613",
     "8123621",
     "8125253",
+    "8125254",
     "8125260"
    ]
   },
   "azar46": {
-   "efectivo": 30354.828360346564,
+   "efectivo": 26135.205017583827,
    "posiciones": {
-    "8125269": {
+    "8125259": {
      "lado": "NO",
-     "acciones": 5022.4208867706075,
+     "acciones": 5087.789116572761,
      "entrada": 0.9095,
-     "monto": 4567.891796517867,
-     "t_abre": 1798587263,
+     "monto": 4627.344201522926,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "pregunta": "Clément Lenglet: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125268": {
+     "lado": "NO",
+     "acciones": 5073.886781759669,
+     "entrada": 0.9095,
+     "monto": 4614.700028010419,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Samuel Dahl: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -388490,6 +389587,19 @@
      "motivo": "resolucion",
      "t_abre": 1798583638,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125269",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4567.891796517867,
+     "pnl": 454.5290902527404,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -389936,10 +391046,14 @@
     [
      1798587263,
      34875.01
+    ],
+    [
+     1798592048,
+     35280.71
     ]
    ],
    "muerto": null,
-   "n_entradas": 443,
+   "n_entradas": 445,
    "operados": [
     "7625927",
     "7626911",
@@ -390383,32 +391497,34 @@
     "8122537",
     "8123616",
     "8123621",
+    "8125259",
+    "8125268",
     "8125269"
    ]
   },
   "azar47": {
-   "efectivo": 24274.45573069114,
+   "efectivo": 24905.470258611906,
    "posiciones": {
-    "8125269": {
+    "8125250": {
      "lado": "NO",
-     "acciones": 4725.553581624646,
+     "acciones": 4848.394356946461,
      "entrada": 0.9095,
-     "monto": 4297.8909824876155,
-     "t_abre": 1798587263,
+     "monto": 4409.614667642806,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "pregunta": "Fredrik Aursnes: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "8125298": {
-     "lado": "SI",
-     "acciones": 4712.641051925851,
+    "8125257": {
+     "lado": "NO",
+     "acciones": 4835.14616601091,
      "entrada": 0.9095,
-     "monto": 4286.147036726561,
-     "t_abre": 1798587263,
+     "monto": 4397.565437986922,
+     "t_abre": 1798592048,
      "event_id": "1638045",
      "ultimo": 0.9,
-     "pregunta": "Rodrigo Zalazar: 1+ goals + assists",
+     "pregunta": "Alexander Bah: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -396262,6 +397378,32 @@
      "motivo": "resolucion",
      "t_abre": 1798583638,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125269",
+     "pregunta": "Samuel Dahl: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4297.8909824876155,
+     "pnl": 427.66259913703016,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
+    },
+    {
+     "mercado_id": "8125298",
+     "pregunta": "Rodrigo Zalazar: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 4286.147036726561,
+     "pnl": 426.4940151992896,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -397708,10 +398850,14 @@
     [
      1798587263,
      32768.83
+    ],
+    [
+     1798592048,
+     33620.66
     ]
    ],
    "muerto": null,
-   "n_entradas": 452,
+   "n_entradas": 454,
    "operados": [
     "7625927",
     "7626913",
@@ -398163,24 +399309,15 @@
     "8122540",
     "8123621",
     "8123624",
+    "8125250",
+    "8125257",
     "8125269",
     "8125298"
    ]
   },
   "azar48": {
-   "efectivo": 30138.577001568894,
+   "efectivo": 30798.47290537039,
    "posiciones": {
-    "8125253": {
-     "lado": "SI",
-     "acciones": 5867.133009073611,
-     "entrada": 0.9095,
-     "monto": 5336.157471752449,
-     "t_abre": 1798587263,
-     "event_id": "1638045",
-     "ultimo": 0.9,
-     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "8125260": {
      "lado": "NO",
      "acciones": 5851.101124572073,
@@ -398188,8 +399325,19 @@
      "monto": 5321.5764727983005,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Clément Lenglet: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8125250": {
+     "lado": "NO",
+     "acciones": 5725.384392822559,
+     "entrada": 0.9095,
+     "monto": 5207.237105272117,
+     "t_abre": 1798592048,
+     "event_id": "1638045",
+     "ultimo": 0.9,
+     "pregunta": "Fredrik Aursnes: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -404342,6 +405490,19 @@
      "motivo": "resolucion",
      "t_abre": 1798580298,
      "t_cierra": 1798587263
+    },
+    {
+     "mercado_id": "8125253",
+     "pregunta": "Vangelis Pavlidis: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5336.157471752449,
+     "pnl": 530.9755373211619,
+     "motivo": "resolucion",
+     "t_abre": 1798587263,
+     "t_cierra": 1798592048
     }
    ],
    "curva": [
@@ -405788,10 +406949,14 @@
     [
      1798587263,
      40684.99
+    ],
+    [
+     1798592048,
+     40193.37
     ]
    ],
    "muerto": null,
-   "n_entradas": 475,
+   "n_entradas": 476,
    "operados": [
     "7611715",
     "7625927",
@@ -406266,6 +407431,7 @@
     "8123619",
     "8123620",
     "8123629",
+    "8125250",
     "8125253",
     "8125260"
    ]
@@ -406280,7 +407446,7 @@
      "monto": 4672.76381839279,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "João Palhinha: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -406291,7 +407457,7 @@
      "monto": 4659.995536214152,
      "t_abre": 1798587263,
      "event_id": "1638045",
-     "ultimo": 0.9,
+     "ultimo": 0.725,
      "pregunta": "Tomás Araújo: 2+ goals + assists",
      "categoria": "deportes"
     }
@@ -413683,6 +414849,10 @@
     [
      1798587263,
      35627.01
+    ],
+    [
+     1798592048,
+     33445.93
     ]
    ],
    "muerto": null,
@@ -415244,22 +416414,6 @@
   ]
  },
  "mercados": {
-  "8033819": {
-   "pregunta": "UTR: Mason Bui vs. Christopher Rodi",
-   "evento": "1615850"
-  },
-  "8033810": {
-   "pregunta": "UTR: Mason Bui vs. Lorenzo Brunkow",
-   "evento": "1615841"
-  },
-  "8033929": {
-   "pregunta": "UTR: Aleksander Blus vs. David Eichenseher",
-   "evento": "1615889"
-  },
-  "8033794": {
-   "pregunta": "UTR: Mason Bui vs. Kelly Giese",
-   "evento": "1615825"
-  },
   "8033944": {
    "pregunta": "UTR: Tim Hammes vs. Niels Lootsma",
    "evento": "1615904"
@@ -415268,17 +416422,9 @@
    "pregunta": "UTR: Jack Di Menna vs. Cadence Benchetrit",
    "evento": "1615600"
   },
-  "8122494": {
-   "pregunta": "João Rêgo: 2+ goals + assists",
-   "evento": "1637345"
-  },
   "8033813": {
    "pregunta": "UTR: Rocco Mendez vs. Sohrob Amiryavari",
    "evento": "1615844"
-  },
-  "7830527": {
-   "pregunta": "Bloomfield Bears vs. Fairleigh Dickinson Knights (W)",
-   "evento": "1564175"
   },
   "8080076": {
    "pregunta": "Dominic Solanke: Anytime Goalscorer",
@@ -415288,14 +416434,6 @@
    "pregunta": "UTR: Santiago Valle vs. Oleksandr Vysochenko",
    "evento": "1615608"
   },
-  "8101848": {
-   "pregunta": "Spread: Houston Cougars (-36.5)",
-   "evento": "1564126"
-  },
-  "8101890": {
-   "pregunta": "Texas A&M-Corpus Christi Islanders vs. Houston Cougars: O/U 153.5",
-   "evento": "1564126"
-  },
   "7830491": {
    "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)",
    "evento": "1564169"
@@ -415303,34 +416441,6 @@
   "8081363": {
    "pregunta": "Thierno Barry: Anytime Goalscorer",
    "evento": "1627713"
-  },
-  "7830544": {
-   "pregunta": "Maryland Eastern Shore Hawks vs. Towson Tigers (W)",
-   "evento": "1564178"
-  },
-  "7830617": {
-   "pregunta": "Indiana State Sycamores vs. Valparaiso Beacons (W)",
-   "evento": "1564189"
-  },
-  "7830559": {
-   "pregunta": "USC Trojans vs. Wisconsin Badgers (W)",
-   "evento": "1564180"
-  },
-  "7830642": {
-   "pregunta": "Southern Arkansas Muleriders vs. Texas Southern Tigers (W)",
-   "evento": "1564193"
-  },
-  "7830667": {
-   "pregunta": "North Texas-Dallas Trailblazers vs. Sam Houston Bearkats (W)",
-   "evento": "1564197"
-  },
-  "7830297": {
-   "pregunta": "Bryant & Stratton (OH) Bobcats vs. Ohio Bobcats",
-   "evento": "1564138"
-  },
-  "8033803": {
-   "pregunta": "UTR: Lawee Sherif vs. Nathaniel Suh",
-   "evento": "1615834"
   },
   "8125247": {
    "pregunta": "João Palhinha: 1+ goals + assists",
@@ -415340,16 +416450,8 @@
    "pregunta": "João Palhinha: 2+ goals + assists",
    "evento": "1638045"
   },
-  "8125249": {
-   "pregunta": "João Palhinha: 3+ goals + assists",
-   "evento": "1638045"
-  },
   "8125250": {
    "pregunta": "Fredrik Aursnes: 1+ goals + assists",
-   "evento": "1638045"
-  },
-  "8125251": {
-   "pregunta": "Fredrik Aursnes: 2+ goals + assists",
    "evento": "1638045"
   },
   "8125253": {
@@ -415464,322 +416566,516 @@
    "pregunta": "Maximiliano Araújo: 1+ goals + assists",
    "evento": "1638045"
   },
-  "7850200": {
-   "pregunta": "East Carolina vs. South Carolina",
-   "evento": "1568500"
+  "7830447": {
+   "pregunta": "Manhattan Jaspers vs. Saint Peter's Peacocks (W)",
+   "evento": "1564163"
   },
-  "7850203": {
-   "pregunta": "Spread: East Carolina (-6.5)",
-   "evento": "1568500"
+  "7830457": {
+   "pregunta": "Merrimack College Warriors vs. Iona Gaels (W)",
+   "evento": "1564164"
   },
-  "7850206": {
-   "pregunta": "Spread: East Carolina (-3.5)",
-   "evento": "1568500"
+  "7830209": {
+   "pregunta": "Marywood Pacers vs. Binghamton Bearcats",
+   "evento": "1564084"
   },
-  "7850209": {
-   "pregunta": "Spread: East Carolina (-2.5)",
-   "evento": "1568500"
+  "8033084": {
+   "pregunta": "UTR: Anirudh Nallaparaju vs. Aarjun Pandit",
+   "evento": "1615353"
   },
-  "7850212": {
-   "pregunta": "Spread: East Carolina (-0.5)",
-   "evento": "1568500"
+  "8054147": {
+   "pregunta": "UTR: Prathinav Chunduru vs. Saahil Gupte",
+   "evento": "1620962"
   },
-  "7850215": {
-   "pregunta": "Spread: South Carolina (-0.5)",
-   "evento": "1568500"
+  "7830293": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights",
+   "evento": "1564134"
   },
-  "7850218": {
-   "pregunta": "Spread: South Carolina (-3.5)",
-   "evento": "1568500"
+  "8104884": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-27.5)",
+   "evento": "1564134"
   },
-  "7850221": {
-   "pregunta": "Spread: South Carolina (-5.5)",
-   "evento": "1568500"
+  "8104885": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-29.5)",
+   "evento": "1564134"
   },
-  "7850224": {
-   "pregunta": "Spread: South Carolina (-6.5)",
-   "evento": "1568500"
+  "8104886": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-25.5)",
+   "evento": "1564134"
   },
-  "7850227": {
-   "pregunta": "Spread: South Carolina (-7.5)",
-   "evento": "1568500"
+  "8104887": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-31.5)",
+   "evento": "1564134"
   },
-  "7850229": {
-   "pregunta": "Spread: South Carolina (-8.5)",
-   "evento": "1568500"
+  "8104888": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-23.5)",
+   "evento": "1564134"
   },
-  "7850236": {
-   "pregunta": "Spread: South Carolina (-9.5)",
-   "evento": "1568500"
+  "8104889": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-33.5)",
+   "evento": "1564134"
   },
-  "7850255": {
-   "pregunta": "Spread: South Carolina (-10.5)",
-   "evento": "1568500"
+  "8104890": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-21.5)",
+   "evento": "1564134"
   },
-  "7850256": {
-   "pregunta": "Spread: South Carolina (-11.5)",
-   "evento": "1568500"
+  "8104891": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-35.5)",
+   "evento": "1564134"
   },
-  "7850257": {
-   "pregunta": "Spread: South Carolina (-12.5)",
-   "evento": "1568500"
+  "8104892": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-19.5)",
+   "evento": "1564134"
   },
-  "7850258": {
-   "pregunta": "Spread: South Carolina (-13.5)",
-   "evento": "1568500"
+  "8104893": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-37.5)",
+   "evento": "1564134"
   },
-  "7850260": {
-   "pregunta": "Spread: South Carolina (-14.5)",
-   "evento": "1568500"
+  "8104894": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-17.5)",
+   "evento": "1564134"
   },
-  "7850262": {
-   "pregunta": "Spread: South Carolina (-15.5)",
-   "evento": "1568500"
+  "8104895": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-39.5)",
+   "evento": "1564134"
   },
-  "7850264": {
-   "pregunta": "Spread: South Carolina (-16.5)",
-   "evento": "1568500"
+  "8104896": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-15.5)",
+   "evento": "1564134"
   },
-  "7850266": {
-   "pregunta": "Spread: South Carolina (-17.5)",
-   "evento": "1568500"
+  "8104897": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-41.5)",
+   "evento": "1564134"
   },
-  "7850268": {
-   "pregunta": "Spread: South Carolina (-18.5)",
-   "evento": "1568500"
+  "8104898": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-13.5)",
+   "evento": "1564134"
   },
-  "7850270": {
-   "pregunta": "Spread: South Carolina (-19.5)",
-   "evento": "1568500"
+  "8104899": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-43.5)",
+   "evento": "1564134"
   },
-  "7850272": {
-   "pregunta": "Spread: South Carolina (-20.5)",
-   "evento": "1568500"
+  "8104900": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-11.5)",
+   "evento": "1564134"
   },
-  "7850274": {
-   "pregunta": "Spread: South Carolina (-21.5)",
-   "evento": "1568500"
+  "8104901": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-46.5)",
+   "evento": "1564134"
   },
-  "7850276": {
-   "pregunta": "Spread: South Carolina (-22.5)",
-   "evento": "1568500"
+  "8104902": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-8.5)",
+   "evento": "1564134"
   },
-  "7850278": {
-   "pregunta": "Spread: South Carolina (-24.5)",
-   "evento": "1568500"
+  "8104903": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-49.5)",
+   "evento": "1564134"
   },
-  "7850280": {
-   "pregunta": "Spread: South Carolina (-27.5)",
-   "evento": "1568500"
+  "8104904": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-5.5)",
+   "evento": "1564134"
   },
-  "7850282": {
-   "pregunta": "Spread: South Carolina (-28.5)",
-   "evento": "1568500"
+  "8104905": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-52.5)",
+   "evento": "1564134"
   },
-  "7850284": {
-   "pregunta": "Spread: South Carolina (-30.5)",
-   "evento": "1568500"
+  "8104906": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-2.5)",
+   "evento": "1564134"
   },
-  "7850285": {
-   "pregunta": "Spread: South Carolina (-31.5)",
-   "evento": "1568500"
+  "8104907": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-55.5)",
+   "evento": "1564134"
   },
-  "7850287": {
-   "pregunta": "Spread: South Carolina (-34.5)",
-   "evento": "1568500"
+  "8104908": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-58.5)",
+   "evento": "1564134"
   },
-  "7850289": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 25.5",
-   "evento": "1568500"
+  "8104909": {
+   "pregunta": "Spread: Delaware State Hornets (-3.5)",
+   "evento": "1564134"
   },
-  "7850291": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 27.5",
-   "evento": "1568500"
+  "8104910": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5",
+   "evento": "1564134"
   },
-  "7850293": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 29.5",
-   "evento": "1568500"
+  "8104911": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 150.5",
+   "evento": "1564134"
   },
-  "7850295": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 31.5",
-   "evento": "1568500"
+  "8104912": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 146.5",
+   "evento": "1564134"
   },
-  "7850297": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 33.5",
-   "evento": "1568500"
+  "8104913": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 152.5",
+   "evento": "1564134"
   },
-  "7850299": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 35.5",
-   "evento": "1568500"
+  "8104914": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 144.5",
+   "evento": "1564134"
   },
-  "7850301": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 37.5",
-   "evento": "1568500"
+  "8104915": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 154.5",
+   "evento": "1564134"
   },
-  "7850303": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 39.5",
-   "evento": "1568500"
+  "8104916": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 142.5",
+   "evento": "1564134"
   },
-  "7850305": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 41.5",
-   "evento": "1568500"
+  "8104917": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 156.5",
+   "evento": "1564134"
   },
-  "7850307": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 43.5",
-   "evento": "1568500"
+  "8104918": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 140.5",
+   "evento": "1564134"
   },
-  "7850309": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 45.5",
-   "evento": "1568500"
+  "8104919": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 158.5",
+   "evento": "1564134"
   },
-  "7850311": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 47.5",
-   "evento": "1568500"
+  "8104920": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 138.5",
+   "evento": "1564134"
   },
-  "7850313": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 49.5",
-   "evento": "1568500"
+  "8104921": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 160.5",
+   "evento": "1564134"
   },
-  "7850315": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 51.5",
-   "evento": "1568500"
+  "8104922": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 136.5",
+   "evento": "1564134"
   },
-  "7850317": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 53.5",
-   "evento": "1568500"
+  "8104923": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 162.5",
+   "evento": "1564134"
   },
-  "7850318": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 55.5",
-   "evento": "1568500"
+  "8104924": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 134.5",
+   "evento": "1564134"
   },
-  "7850320": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 57.5",
-   "evento": "1568500"
+  "8104925": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 164.5",
+   "evento": "1564134"
   },
-  "7850322": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 59.5",
-   "evento": "1568500"
+  "8104926": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 132.5",
+   "evento": "1564134"
   },
-  "7850324": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 61.5",
-   "evento": "1568500"
+  "8104927": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 167.5",
+   "evento": "1564134"
   },
-  "7850326": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 63.5",
-   "evento": "1568500"
+  "8104928": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 129.5",
+   "evento": "1564134"
   },
-  "7850328": {
-   "pregunta": "East Carolina vs. South Carolina: O/U 65.5",
-   "evento": "1568500"
+  "8104929": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 170.5",
+   "evento": "1564134"
   },
-  "8040731": {
-   "pregunta": "East Carolina vs. South Carolina: 2H Moneyline",
-   "evento": "1568500"
+  "8104930": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 126.5",
+   "evento": "1564134"
   },
-  "8064498": {
-   "pregunta": "East Carolina vs. South Carolina: 3Q Moneyline",
-   "evento": "1568500"
+  "8104931": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 173.5",
+   "evento": "1564134"
   },
-  "8098241": {
-   "pregunta": "East Carolina vs. South Carolina: 4Q Moneyline",
-   "evento": "1568500"
+  "8104932": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 123.5",
+   "evento": "1564134"
   },
-  "7830212": {
-   "pregunta": "Michigan Dearborn Wolverines vs. Central Michigan Chippewas",
-   "evento": "1564087"
+  "8104933": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 176.5",
+   "evento": "1564134"
+  },
+  "8104934": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 120.5",
+   "evento": "1564134"
+  },
+  "8104935": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 179.5",
+   "evento": "1564134"
+  },
+  "8104936": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 117.5",
+   "evento": "1564134"
+  },
+  "8105322": {
+   "pregunta": "Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 149.5",
+   "evento": "1564134"
+  },
+  "8106716": {
+   "pregunta": "Spread: Rutgers Scarlet Knights (-28.5)",
+   "evento": "1564134"
+  },
+  "8033814": {
+   "pregunta": "UTR: Kelly Giese vs. Lorenzo Brunkow",
+   "evento": "1615845"
+  },
+  "7830439": {
+   "pregunta": "Cornell Big Red vs. Buffalo Bulls (W)",
+   "evento": "1564161"
+  },
+  "8032932": {
+   "pregunta": "UTR: Corey Gaal vs. Daniel Howard",
+   "evento": "1615240"
+  },
+  "7830304": {
+   "pregunta": "Texas A&M-San Antonio Jaguars vs. Texas Southern Tigers",
+   "evento": "1564141"
+  },
+  "8033808": {
+   "pregunta": "UTR: Cayden Wang vs. Nathaniel Suh",
+   "evento": "1615839"
+  },
+  "7830267": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats",
+   "evento": "1564108"
+  },
+  "8101902": {
+   "pregunta": "Spread: Cincinnati Bearcats (-24.5)",
+   "evento": "1564108"
+  },
+  "8101903": {
+   "pregunta": "Spread: Cincinnati Bearcats (-26.5)",
+   "evento": "1564108"
+  },
+  "8101904": {
+   "pregunta": "Spread: Cincinnati Bearcats (-22.5)",
+   "evento": "1564108"
+  },
+  "8101905": {
+   "pregunta": "Spread: Cincinnati Bearcats (-28.5)",
+   "evento": "1564108"
+  },
+  "8101906": {
+   "pregunta": "Spread: Cincinnati Bearcats (-20.5)",
+   "evento": "1564108"
+  },
+  "8101907": {
+   "pregunta": "Spread: Cincinnati Bearcats (-30.5)",
+   "evento": "1564108"
+  },
+  "8101908": {
+   "pregunta": "Spread: Cincinnati Bearcats (-18.5)",
+   "evento": "1564108"
+  },
+  "8101909": {
+   "pregunta": "Spread: Cincinnati Bearcats (-32.5)",
+   "evento": "1564108"
+  },
+  "8101910": {
+   "pregunta": "Spread: Cincinnati Bearcats (-16.5)",
+   "evento": "1564108"
+  },
+  "8101911": {
+   "pregunta": "Spread: Cincinnati Bearcats (-34.5)",
+   "evento": "1564108"
+  },
+  "8101912": {
+   "pregunta": "Spread: Cincinnati Bearcats (-14.5)",
+   "evento": "1564108"
+  },
+  "8101913": {
+   "pregunta": "Spread: Cincinnati Bearcats (-36.5)",
+   "evento": "1564108"
+  },
+  "8101914": {
+   "pregunta": "Spread: Cincinnati Bearcats (-12.5)",
+   "evento": "1564108"
+  },
+  "8101915": {
+   "pregunta": "Spread: Cincinnati Bearcats (-38.5)",
+   "evento": "1564108"
+  },
+  "8101916": {
+   "pregunta": "Spread: Cincinnati Bearcats (-10.5)",
+   "evento": "1564108"
+  },
+  "8101917": {
+   "pregunta": "Spread: Cincinnati Bearcats (-40.5)",
+   "evento": "1564108"
+  },
+  "8101918": {
+   "pregunta": "Spread: Cincinnati Bearcats (-8.5)",
+   "evento": "1564108"
+  },
+  "8101919": {
+   "pregunta": "Spread: Cincinnati Bearcats (-43.5)",
+   "evento": "1564108"
+  },
+  "8101920": {
+   "pregunta": "Spread: Cincinnati Bearcats (-5.5)",
+   "evento": "1564108"
+  },
+  "8101921": {
+   "pregunta": "Spread: Cincinnati Bearcats (-46.5)",
+   "evento": "1564108"
+  },
+  "8101922": {
+   "pregunta": "Spread: Cincinnati Bearcats (-2.5)",
+   "evento": "1564108"
+  },
+  "8101923": {
+   "pregunta": "Spread: Cincinnati Bearcats (-49.5)",
+   "evento": "1564108"
+  },
+  "8101924": {
+   "pregunta": "Spread: Cincinnati Bearcats (-52.5)",
+   "evento": "1564108"
+  },
+  "8101925": {
+   "pregunta": "Spread: Bethune-Cookman Wildcats (-3.5)",
+   "evento": "1564108"
+  },
+  "8101926": {
+   "pregunta": "Spread: Cincinnati Bearcats (-55.5)",
+   "evento": "1564108"
+  },
+  "8101927": {
+   "pregunta": "Spread: Bethune-Cookman Wildcats (-6.5)",
+   "evento": "1564108"
+  },
+  "8101928": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 147.5",
+   "evento": "1564108"
+  },
+  "8101929": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 149.5",
+   "evento": "1564108"
+  },
+  "8101930": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 145.5",
+   "evento": "1564108"
+  },
+  "8101931": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 151.5",
+   "evento": "1564108"
+  },
+  "8101932": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 143.5",
+   "evento": "1564108"
+  },
+  "8101933": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 153.5",
+   "evento": "1564108"
+  },
+  "8101934": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 141.5",
+   "evento": "1564108"
+  },
+  "8101935": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 155.5",
+   "evento": "1564108"
+  },
+  "8101936": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 139.5",
+   "evento": "1564108"
+  },
+  "8101937": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 157.5",
+   "evento": "1564108"
+  },
+  "8101938": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 137.5",
+   "evento": "1564108"
+  },
+  "8101939": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 159.5",
+   "evento": "1564108"
+  },
+  "8101940": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 135.5",
+   "evento": "1564108"
+  },
+  "8101941": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 161.5",
+   "evento": "1564108"
+  },
+  "8101942": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 133.5",
+   "evento": "1564108"
+  },
+  "8101943": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 163.5",
+   "evento": "1564108"
+  },
+  "8101944": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 131.5",
+   "evento": "1564108"
+  },
+  "8101945": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 166.5",
+   "evento": "1564108"
+  },
+  "8101946": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 128.5",
+   "evento": "1564108"
+  },
+  "8101947": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 169.5",
+   "evento": "1564108"
+  },
+  "8101948": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 125.5",
+   "evento": "1564108"
+  },
+  "8101949": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 172.5",
+   "evento": "1564108"
+  },
+  "8101950": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 122.5",
+   "evento": "1564108"
+  },
+  "8101951": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 175.5",
+   "evento": "1564108"
+  },
+  "8101952": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 119.5",
+   "evento": "1564108"
+  },
+  "8101953": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 178.5",
+   "evento": "1564108"
+  },
+  "8101954": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 116.5",
+   "evento": "1564108"
+  },
+  "8106053": {
+   "pregunta": "Spread: Cincinnati Bearcats (-23.5)",
+   "evento": "1564108"
+  },
+  "8106367": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 148.5",
+   "evento": "1564108"
+  },
+  "8123354": {
+   "pregunta": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats: O/U 146.5",
+   "evento": "1564108"
+  },
+  "8098232": {
+   "pregunta": "UTR: Ilija Palavestra vs. Cyrus Mahjoob",
+   "evento": "1632804"
+  },
+  "8098231": {
+   "pregunta": "UTR: Ilija Palavestra vs. Aaron Sandler",
+   "evento": "1632803"
+  },
+  "8033928": {
+   "pregunta": "UTR: Edward Etty vs. Niels Lootsma",
+   "evento": "1615888"
+  },
+  "8033948": {
+   "pregunta": "UTR: Aleksander Blus vs. Raul Clarijs",
+   "evento": "1615908"
   }
  },
  "senales": [
-  {
-   "t": "2026-12-23 00:57",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7990049",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 7.55,
-   "pregunta": "Flávio Gonçalves: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-23 00:57",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7983176",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 254.2,
-   "pregunta": "Álex Vallejo: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-23 00:57",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7983180",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 253.43,
-   "pregunta": "Chiki: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-23 00:57",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7990046",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 253.43,
-   "pregunta": "Salvador Blopa: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-23 03:49",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7977713",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 5003.87,
-   "pregunta": "Isaiah Joe: Points O/U 13.5"
-  },
-  {
-   "t": "2026-12-23 03:49",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7977741",
-   "lado": "NO",
-   "precio": 0.9005,
-   "monto": 4989.15,
-   "pregunta": "Kevin Huerter: Rebounds O/U 3.5"
-  },
-  {
-   "t": "2026-12-23 13:57",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "7976644",
-   "lado": "SI",
-   "precio": 0.9125,
-   "monto": 5143.47,
-   "pregunta": "Fairleigh Dickinson Knights vs. Indiana Hoosiers: O/U 126.5"
-  },
-  {
-   "t": "2026-12-23 13:57",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "7976644",
-   "lado": "SI",
-   "precio": 0.9125,
-   "monto": 704.28,
-   "pregunta": "Fairleigh Dickinson Knights vs. Indiana Hoosiers: O/U 126.5"
-  },
-  {
-   "t": "2026-12-23 13:57",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "7976644",
-   "lado": "SI",
-   "precio": 0.9125,
-   "monto": 276.21,
-   "pregunta": "Fairleigh Dickinson Knights vs. Indiana Hoosiers: O/U 126.5"
-  },
   {
    "t": "2026-12-23 22:38",
    "bot": "caza-g0-1ca35c",
@@ -418659,6 +419955,94 @@
    "precio": 0.9,
    "monto": 97.23,
    "pregunta": "Vangelis Pavlidis: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-30 00:54",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "7830491",
+   "lado": "SI",
+   "precio": 0.9655,
+   "monto": 11375.83,
+   "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)"
+  },
+  {
+   "t": "2026-12-30 00:54",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8125250",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 11047.75,
+   "pregunta": "Fredrik Aursnes: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-30 00:54",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "8125248",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-30 00:54",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "7830491",
+   "lado": "SI",
+   "precio": 0.9655,
+   "monto": 919.96,
+   "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)"
+  },
+  {
+   "t": "2026-12-30 00:54",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8125250",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 919.25,
+   "pregunta": "Fredrik Aursnes: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-30 00:54",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8125254",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 918.17,
+   "pregunta": "Vangelis Pavlidis: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-30 00:54",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8125257",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 290.47,
+   "pregunta": "Alexander Bah: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-30 00:54",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "7830491",
+   "lado": "SI",
+   "precio": 0.9655,
+   "monto": 95.09,
+   "pregunta": "Central Arkansas Bears vs. Stetson Hatters (W)"
+  },
+  {
+   "t": "2026-12-30 00:54",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8125250",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 92.52,
+   "pregunta": "Fredrik Aursnes: 1+ goals + assists"
   }
  ],
  "cementerio": [
@@ -418714,5 +420098,5 @@
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2026-12-29T23:34:23.558230+00:00"
+ "actualizado": "2026-12-30T00:54:08.116935+00:00"
 }
