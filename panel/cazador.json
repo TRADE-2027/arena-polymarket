@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T18:46:37.294824+00:00",
+ "actualizado": "2026-12-30T19:49:05.445178+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,34 +18,21 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 96878.12,
-   "abiertas": 2,
-   "cerradas": 476,
+   "valor": 90568.45,
+   "abiertas": 1,
+   "cerradas": 477,
    "ganadas": 468,
-   "perdidas": 8,
+   "perdidas": 9,
    "suerte": {
-    "pnl": 96378.12,
+    "pnl": 90068.45,
     "percentil": 1.0,
     "color": "verde",
-    "n_cerradas": 476,
+    "n_cerradas": 477,
     "le_gano_a": 50,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g0-1ca35c",
-     "fase": "en vivo",
-     "mercado": "Nickeil Alexander-Walker: Rebounds O/U 3.5",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 12099.37,
-     "pnl": 1203.95,
-     "motivo": "resolucion",
-     "abre": "2026-12-30 02:48",
-     "cierra": "2026-12-30 03:51"
-    },
     {
      "bot": "caza-g0-1ca35c",
      "fase": "en vivo",
@@ -162,6 +149,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-30 06:59",
      "cierra": "2026-12-30 13:57"
+    },
+    {
+     "bot": "caza-g0-1ca35c",
+     "fase": "en vivo",
+     "mercado": "UTR: Raegan Farm vs. Gabrielle Villegas",
+     "lado": "NO",
+     "entrada": 0.986,
+     "salida": 0.5231,
+     "monto": 13615.59,
+     "pnl": -6392.25,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-30 17:41",
+     "cierra": "2026-12-30 19:49"
     }
    ]
   },
@@ -493,6 +493,14 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-30 19:49",
+   "bot": "caza-g0-1ca35c",
+   "accion": "VENDER",
+   "mercado_id": "8132870",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
   {
    "t": "2026-12-30 17:41",
    "bot": "caza-g2-778514",
@@ -1080,16 +1088,6 @@
    "precio": 0.9,
    "monto": 1024.27,
    "pregunta": "Cassiano: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-29 21:38",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8122488",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 1027.08,
-   "pregunta": "Jérémy Livolant: 2+ goals + assists"
   }
  ],
  "radar": {
