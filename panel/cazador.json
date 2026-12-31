@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T21:35:14.614771+00:00",
+ "actualizado": "2026-12-31T22:37:10.633976+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,34 +18,21 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 111147.23,
-   "abiertas": 2,
-   "cerradas": 512,
-   "ganadas": 502,
+   "valor": 116513.28,
+   "abiertas": 8,
+   "cerradas": 513,
+   "ganadas": 503,
    "perdidas": 10,
    "suerte": {
-    "pnl": 110647.23,
+    "pnl": 116013.28,
     "percentil": 1.0,
     "color": "verde",
-    "n_cerradas": 512,
+    "n_cerradas": 513,
     "le_gano_a": 50,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g0-1ca35c",
-     "fase": "en vivo",
-     "mercado": "Ramzi Sawlan: 1+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 14893.05,
-     "pnl": 1481.94,
-     "motivo": "resolucion",
-     "abre": "2026-12-31 17:43",
-     "cierra": "2026-12-31 18:43"
-    },
     {
      "bot": "caza-g0-1ca35c",
      "fase": "en vivo",
@@ -162,6 +149,19 @@
      "motivo": "cortar_perdida",
      "abre": "2026-12-31 20:37",
      "cierra": "2026-12-31 21:35"
+    },
+    {
+     "bot": "caza-g0-1ca35c",
+     "fase": "en vivo",
+     "mercado": "Dion Lopy: 2+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 16793.11,
+     "pnl": 1671.0,
+     "motivo": "resolucion",
+     "abre": "2026-12-31 20:37",
+     "cierra": "2026-12-31 22:37"
     }
    ]
   },
@@ -181,13 +181,13 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 8607.68,
-   "abiertas": 0,
+   "valor": 8584.95,
+   "abiertas": 4,
    "cerradas": 470,
    "ganadas": 424,
    "perdidas": 46,
    "suerte": {
-    "pnl": 8107.68,
+    "pnl": 8084.95,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 470,
@@ -344,34 +344,21 @@
     "min_horas_desde_fin": 0.0479,
     "horas_max_desde_fin": 18.8561
    },
-   "valor": 1074.16,
-   "abiertas": 2,
-   "cerradas": 94,
-   "ganadas": 90,
+   "valor": 1122.02,
+   "abiertas": 8,
+   "cerradas": 95,
+   "ganadas": 91,
    "perdidas": 4,
    "suerte": {
-    "pnl": 574.16,
+    "pnl": 622.02,
     "percentil": 0.0,
     "color": "rojo",
-    "n_cerradas": 94,
+    "n_cerradas": 95,
     "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g2-778514",
-     "fase": "en vivo",
-     "mercado": "Ramzi Sawlan: 1+ goals + assists",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 135.8,
-     "pnl": 13.51,
-     "motivo": "resolucion",
-     "abre": "2026-12-31 17:43",
-     "cierra": "2026-12-31 18:43"
-    },
     {
      "bot": "caza-g2-778514",
      "fase": "en vivo",
@@ -488,11 +475,204 @@
      "motivo": "cortar_perdida",
      "abre": "2026-12-31 20:37",
      "cierra": "2026-12-31 21:35"
+    },
+    {
+     "bot": "caza-g2-778514",
+     "fase": "en vivo",
+     "mercado": "Dion Lopy: 2+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 152.01,
+     "pnl": 15.13,
+     "motivo": "resolucion",
+     "abre": "2026-12-31 20:37",
+     "cierra": "2026-12-31 22:37"
     }
    ]
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8153993",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 126.75,
+   "pregunta": "Jarrett Allen: Blocks O/U 2.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8153957",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 149.05,
+   "pregunta": "James Harden: Steals O/U 2.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8152961",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 149.05,
+   "pregunta": "Desmond Bane: Steals O/U 1.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8152949",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 149.46,
+   "pregunta": "Andrew Nembhard: Steals O/U 2.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8151270",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 149.46,
+   "pregunta": "Dyson Daniels: Points O/U 11.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8150884",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 149.87,
+   "pregunta": "Nickeil Alexander-Walker: 3-Pointers Made O/U 5.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8146623",
+   "lado": "SI",
+   "precio": 0.902,
+   "monto": 150.08,
+   "pregunta": "Campbell Fighting Camels vs. UNCW Seahawks: O/U 162.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8151278",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 548.51,
+   "pregunta": "AJ Green: Points O/U 10.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8151270",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 548.87,
+   "pregunta": "Dyson Daniels: Points O/U 11.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8150884",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 549.23,
+   "pregunta": "Nickeil Alexander-Walker: 3-Pointers Made O/U 5.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8146623",
+   "lado": "SI",
+   "precio": 0.902,
+   "monto": 549.59,
+   "pregunta": "Campbell Fighting Camels vs. UNCW Seahawks: O/U 162.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8153993",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 6625.77,
+   "pregunta": "Jarrett Allen: Blocks O/U 2.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8153957",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 16438.99,
+   "pregunta": "James Harden: Steals O/U 2.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8152961",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 16438.92,
+   "pregunta": "Desmond Bane: Steals O/U 1.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8152949",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 16487.42,
+   "pregunta": "Andrew Nembhard: Steals O/U 2.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8151270",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 16486.71,
+   "pregunta": "Dyson Daniels: Points O/U 11.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8150884",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 16535.34,
+   "pregunta": "Nickeil Alexander-Walker: 3-Pointers Made O/U 5.5"
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8146623",
+   "lado": "SI",
+   "precio": 0.902,
+   "monto": 16559.44,
+   "pregunta": "Campbell Fighting Camels vs. UNCW Seahawks: O/U 162.5"
+  },
   {
    "t": "2026-12-31 21:35",
    "bot": "caza-g2-778514",
@@ -892,186 +1072,6 @@
    "precio": 0.915,
    "monto": 14849.24,
    "pregunta": "Ramzi Sawlan: 3+ goals + assists"
-  },
-  {
-   "t": "2026-12-31 17:43",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "8159520",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 14893.05,
-   "pregunta": "Ramzi Sawlan: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-31 16:46",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8156932",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 146.49,
-   "pregunta": "Pedro Henrique: 3+ goals + assists"
-  },
-  {
-   "t": "2026-12-31 16:46",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8156931",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 146.89,
-   "pregunta": "Pedro Henrique: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-31 16:46",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8156932",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 1485.78,
-   "pregunta": "Pedro Henrique: 3+ goals + assists"
-  },
-  {
-   "t": "2026-12-31 16:46",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8156931",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 1489.85,
-   "pregunta": "Pedro Henrique: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-31 16:46",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "8156932",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 16144.49,
-   "pregunta": "Pedro Henrique: 3+ goals + assists"
-  },
-  {
-   "t": "2026-12-31 16:46",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "8156931",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 16192.12,
-   "pregunta": "Pedro Henrique: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-31 15:45",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8156928",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 140.73,
-   "pregunta": "Sultan Harun: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-31 15:45",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8156927",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 141.12,
-   "pregunta": "Sultan Harun: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-31 15:45",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8131006",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 141.32,
-   "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray"
-  },
-  {
-   "t": "2026-12-31 15:45",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8156928",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 1428.09,
-   "pregunta": "Sultan Harun: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-31 15:45",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8156927",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 1432.0,
-   "pregunta": "Sultan Harun: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-31 15:45",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8131006",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 1433.96,
-   "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray"
-  },
-  {
-   "t": "2026-12-31 15:45",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "8156928",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 15471.73,
-   "pregunta": "Sultan Harun: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-31 15:45",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "8156927",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 15517.37,
-   "pregunta": "Sultan Harun: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-31 15:45",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "8131006",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 15540.22,
-   "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray"
-  },
-  {
-   "t": "2026-12-31 13:57",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8156305",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 137.31,
-   "pregunta": "Francisco França: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-31 13:57",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8156304",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 137.69,
-   "pregunta": "João Reis: Anytime Goalscorer"
   }
  ],
  "radar": {
