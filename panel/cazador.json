@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T01:56:31.386872+00:00",
+ "actualizado": "2026-12-31T02:49:37.646459+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 103363.0,
-   "abiertas": 1,
+   "valor": 103083.33,
+   "abiertas": 3,
    "cerradas": 492,
    "ganadas": 483,
    "perdidas": 9,
    "suerte": {
-    "pnl": 102863.0,
+    "pnl": 102583.33,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 492,
@@ -344,13 +344,13 @@
     "min_horas_desde_fin": 0.0479,
     "horas_max_desde_fin": 18.8561
    },
-   "valor": 984.69,
-   "abiertas": 2,
+   "valor": 982.18,
+   "abiertas": 4,
    "cerradas": 73,
    "ganadas": 70,
    "perdidas": 3,
    "suerte": {
-    "pnl": 484.69,
+    "pnl": 482.18,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 73,
@@ -493,6 +493,46 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-31 02:49",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8131111",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 130.16,
+   "pregunta": "Jalen Green: Points O/U 19.5"
+  },
+  {
+   "t": "2026-12-31 02:49",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8131099",
+   "lado": "SI",
+   "precio": 0.925,
+   "monto": 130.47,
+   "pregunta": "Derik Queen: Points O/U 14.5"
+  },
+  {
+   "t": "2026-12-31 02:49",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8131111",
+   "lado": "NO",
+   "precio": 0.905,
+   "monto": 14516.33,
+   "pregunta": "Jalen Green: Points O/U 19.5"
+  },
+  {
+   "t": "2026-12-31 02:49",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8131099",
+   "lado": "SI",
+   "precio": 0.925,
+   "monto": 14553.51,
+   "pregunta": "Derik Queen: Points O/U 14.5"
+  },
   {
    "t": "2026-12-30 22:38",
    "bot": "caza-g2-778514",
@@ -1050,46 +1090,6 @@
    "precio": 0.905,
    "monto": 1149.02,
    "pregunta": "Fairleigh Dickinson Knights vs. Villanova Wildcats: O/U 136.5"
-  },
-  {
-   "t": "2026-12-30 03:51",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "8106348",
-   "lado": "SI",
-   "precio": 0.905,
-   "monto": 12995.49,
-   "pregunta": "Fairleigh Dickinson Knights vs. Villanova Wildcats: O/U 136.5"
-  },
-  {
-   "t": "2026-12-30 02:48",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8104261",
-   "lado": "SI",
-   "precio": 0.915,
-   "monto": 64.49,
-   "pregunta": "Andrew Nembhard: Points O/U 9.5"
-  },
-  {
-   "t": "2026-12-30 02:48",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8104237",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 100.5,
-   "pregunta": "Aaron Nesmith: Points O/U 14.5"
-  },
-  {
-   "t": "2026-12-30 02:48",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8103551",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 100.5,
-   "pregunta": "Jalen Suggs: Assists O/U 3.5"
   }
  ],
  "radar": {
