@@ -234,60 +234,6 @@
     "mov_7d": false
    }
   ],
-  "1105744": [
-   {
-    "t": "2026-12-13T09:02:01.116179+00:00",
-    "prob": 0.93,
-    "precio0": 0.958,
-    "pregunta": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-    "mov_24h": true,
-    "mov_7d": true
-   },
-   {
-    "t": "2026-12-14T18:45:36.920700+00:00",
-    "prob": 0.9,
-    "precio0": 0.9195,
-    "pregunta": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-    "mov_24h": true,
-    "mov_7d": true
-   }
-  ],
-  "1105742": [
-   {
-    "t": "2026-12-13T09:02:01.116179+00:00",
-    "prob": 0.06,
-    "precio0": 0.0405,
-    "pregunta": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
-    "mov_24h": true,
-    "mov_7d": true
-   },
-   {
-    "t": "2026-12-14T18:45:36.920700+00:00",
-    "prob": 0.08,
-    "precio0": 0.076,
-    "pregunta": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
-    "mov_24h": true,
-    "mov_7d": true
-   }
-  ],
-  "1105755": [
-   {
-    "t": "2026-12-13T09:02:01.116179+00:00",
-    "prob": 0.005,
-    "precio0": 0.0045,
-    "pregunta": "Will there be no head of state of Venezuela end of 2026?",
-    "mov_24h": true,
-    "mov_7d": true
-   },
-   {
-    "t": "2026-12-14T18:45:36.920700+00:00",
-    "prob": 0.005,
-    "precio0": 0.0045,
-    "pregunta": "Will there be no head of state of Venezuela end of 2026?",
-    "mov_24h": true,
-    "mov_7d": true
-   }
-  ],
   "2176270": [
    {
     "t": "2026-12-13T09:02:01.116179+00:00",
@@ -639,6 +585,66 @@
    "mov_7d": false,
    "mercado_id": "7745904",
    "resultado": 1.0
+  },
+  {
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.06,
+   "precio0": 0.0405,
+   "pregunta": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
+   "mov_24h": true,
+   "mov_7d": true,
+   "mercado_id": "1105742",
+   "resultado": 0.0
+  },
+  {
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.08,
+   "precio0": 0.076,
+   "pregunta": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
+   "mov_24h": true,
+   "mov_7d": true,
+   "mercado_id": "1105742",
+   "resultado": 0.0
+  },
+  {
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.93,
+   "precio0": 0.958,
+   "pregunta": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+   "mov_24h": true,
+   "mov_7d": true,
+   "mercado_id": "1105744",
+   "resultado": 1.0
+  },
+  {
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.9,
+   "precio0": 0.9195,
+   "pregunta": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+   "mov_24h": true,
+   "mov_7d": true,
+   "mercado_id": "1105744",
+   "resultado": 1.0
+  },
+  {
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.005,
+   "precio0": 0.0045,
+   "pregunta": "Will there be no head of state of Venezuela end of 2026?",
+   "mov_24h": true,
+   "mov_7d": true,
+   "mercado_id": "1105755",
+   "resultado": 0.0
+  },
+  {
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.005,
+   "precio0": 0.0045,
+   "pregunta": "Will there be no head of state of Venezuela end of 2026?",
+   "mov_24h": true,
+   "mov_7d": true,
+   "mercado_id": "1105755",
+   "resultado": 0.0
   }
  ],
  "brier": [
@@ -931,6 +937,66 @@
    "resultado": 1.0,
    "b_analista": 0.2025,
    "b_mercado": 0.081225
+  },
+  {
+   "mercado_id": "1105742",
+   "pregunta": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.06,
+   "precio": 0.0405,
+   "resultado": 0.0,
+   "b_analista": 0.0036,
+   "b_mercado": 0.00164
+  },
+  {
+   "mercado_id": "1105742",
+   "pregunta": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.08,
+   "precio": 0.076,
+   "resultado": 0.0,
+   "b_analista": 0.0064,
+   "b_mercado": 0.005776
+  },
+  {
+   "mercado_id": "1105744",
+   "pregunta": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.93,
+   "precio": 0.958,
+   "resultado": 1.0,
+   "b_analista": 0.0049,
+   "b_mercado": 0.001764
+  },
+  {
+   "mercado_id": "1105744",
+   "pregunta": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.9,
+   "precio": 0.9195,
+   "resultado": 1.0,
+   "b_analista": 0.01,
+   "b_mercado": 0.00648
+  },
+  {
+   "mercado_id": "1105755",
+   "pregunta": "Will there be no head of state of Venezuela end of 2026?",
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.005,
+   "precio": 0.0045,
+   "resultado": 0.0,
+   "b_analista": 2.5e-05,
+   "b_mercado": 2e-05
+  },
+  {
+   "mercado_id": "1105755",
+   "pregunta": "Will there be no head of state of Venezuela end of 2026?",
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.005,
+   "precio": 0.0045,
+   "resultado": 0.0,
+   "b_analista": 2.5e-05,
+   "b_mercado": 2e-05
   }
  ],
  "usados": [
@@ -946,17 +1012,17 @@
   "1105755": 0.0005,
   "2176270": 0.0015,
   "2696747": 0.0005,
-  "3128768": 0.018000000000000002,
+  "3128768": 0.008,
   "3215012": 0.08499999999999999,
   "3215013": 0.905,
   "3215014": 0.010499999999999999,
   "679018": 0.4835,
   "679022": 0.2955,
   "679030": 0.095,
-  "2853074": 0.0025,
+  "2853074": 0.0015,
   "667086": 0.9995,
   "567621": 0.0015,
   "666861": 0.0005
  },
- "actualizado": "2026-12-31T20:12:19.925119+00:00"
+ "actualizado": "2026-12-31T21:13:14.316009+00:00"
 }
