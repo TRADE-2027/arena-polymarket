@@ -73,39 +73,28 @@
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 63841.58955681255,
+   "efectivo": 82664.21577167638,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 17086.557388789886,
-     "entrada": 0.9095,
-     "monto": 15540.2239451044,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
-    "8156927": {
+    "8156931": {
      "lado": "NO",
-     "acciones": 17061.428219836343,
+     "acciones": 17803.31534896074,
      "entrada": 0.9095,
-     "monto": 15517.368965941154,
-     "t_abre": 1798731932,
+     "monto": 16192.115309879793,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156928": {
+    "8156932": {
      "lado": "NO",
-     "acciones": 17011.243796775645,
+     "acciones": 17750.94874179027,
      "entrada": 0.9095,
-     "monto": 15471.72623316745,
-     "t_abre": 1798731932,
+     "monto": 16144.487880658251,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -6583,6 +6572,45 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 15540.2239451044,
+     "pnl": 1546.3334436854857,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156927",
+     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 15517.368965941154,
+     "pnl": 1544.0592538951896,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156928",
+     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 15471.72623316745,
+     "pnl": 1539.517563608195,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -8185,10 +8213,14 @@
     [
      1798731932,
      109884.9
+    ],
+    [
+     1798735576,
+     114663.05
     ]
    ],
    "muerto": null,
-   "n_entradas": 501,
+   "n_entradas": 503,
    "operados": [
     "7626911",
     "7626912",
@@ -8690,43 +8722,34 @@
     "8156304",
     "8156305",
     "8156927",
-    "8156928"
+    "8156928",
+    "8156931",
+    "8156932"
    ]
   },
   "caza-g1-0f844f": {
-   "efectivo": 6668.960682793936,
+   "efectivo": 8414.667507791286,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 1576.6494714642783,
-     "entrada": 0.9095,
-     "monto": 1433.9626942967611,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
-    "8156927": {
+    "8156931": {
      "lado": "NO",
-     "acciones": 1574.4953817081032,
+     "acciones": 1638.0990214890182,
      "entrada": 0.9095,
-     "monto": 1432.0035496635198,
-     "t_abre": 1798731932,
+     "monto": 1489.851060044262,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156928": {
+    "8156932": {
      "lado": "NO",
-     "acciones": 1570.193088225287,
+     "acciones": 1633.6229316724102,
      "entrada": 0.9095,
-     "monto": 1428.0906137408986,
-     "t_abre": 1798731932,
+     "monto": 1485.780056356057,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -14632,6 +14655,45 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 1433.9626942967611,
+     "pnl": 142.68677716751722,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156927",
+     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 1432.0035496635198,
+     "pnl": 142.49183204458336,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156928",
+     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 1428.0906137408986,
+     "pnl": 142.1024744843885,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -16234,10 +16296,14 @@
     [
      1798731932,
      10918.16
+    ],
+    [
+     1798735576,
+     11359.22
     ]
    ],
    "muerto": null,
-   "n_entradas": 457,
+   "n_entradas": 459,
    "operados": [
     "7626911",
     "7626912",
@@ -16695,7 +16761,9 @@
     "8156304",
     "8156305",
     "8156927",
-    "8156928"
+    "8156928",
+    "8156931",
+    "8156932"
    ]
   },
   "caza-g2-4abd02": {
@@ -19383,39 +19451,28 @@
    ]
   },
   "caza-g2-778514": {
-   "efectivo": 643.3685039399296,
+   "efectivo": 815.2578508659916,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 155.37740705400182,
-     "entrada": 0.9095,
-     "monto": 141.31575171561465,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
-    "8156927": {
+    "8156931": {
      "lado": "NO",
-     "acciones": 155.16236438096254,
+     "acciones": 161.5117672660491,
      "entrada": 0.9095,
-     "monto": 141.12017040448544,
-     "t_abre": 1798731932,
+     "monto": 146.89495232847165,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156928": {
+    "8156932": {
      "lado": "NO",
-     "acciones": 154.73287427394877,
+     "acciones": 161.06470198392458,
      "entrada": 0.9095,
-     "monto": 140.7295491521564,
-     "t_abre": 1798731932,
+     "monto": 146.4883464543794,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -20459,6 +20516,45 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 141.31575171561465,
+     "pnl": 14.061655338387169,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156927",
+     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 141.12017040448544,
+     "pnl": 14.042193976477108,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156928",
+     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 140.7295491521564,
+     "pnl": 14.003325121792358,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -20845,10 +20941,14 @@
     [
      1798731932,
      1062.11
+    ],
+    [
+     1798735576,
+     1105.58
     ]
    ],
    "muerto": null,
-   "n_entradas": 83,
+   "n_entradas": 85,
    "operados": [
     "7788414",
     "7788417",
@@ -20932,7 +21032,9 @@
     "8156304",
     "8156305",
     "8156927",
-    "8156928"
+    "8156928",
+    "8156931",
+    "8156932"
    ]
   }
  },
@@ -22090,28 +22192,28 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 42639.33581863415,
+   "efectivo": 43747.74544317754,
    "posiciones": {
-    "8156928": {
-     "lado": "NO",
-     "acciones": 8300.67904843219,
+    "8156933": {
+     "lado": "SI",
+     "acciones": 8516.455217804583,
      "entrada": 0.9095,
-     "monto": 7549.467594549076,
-     "t_abre": 1798731932,
+     "monto": 7745.716020593268,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "8156930": {
+    "8156940": {
      "lado": "NO",
-     "acciones": 8277.997522790449,
+     "acciones": 8493.184085855944,
      "entrada": 0.9095,
-     "monto": 7528.838746977914,
-     "t_abre": 1798731932,
+     "monto": 7724.550926085981,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -28810,6 +28912,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156928",
+     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7549.467594549076,
+     "pnl": 751.2114538831138,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156930",
+     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7528.838746977914,
+     "pnl": 749.1587758125352,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -30412,10 +30540,14 @@
     [
      1798731932,
      57560.14
+    ],
+    [
+     1798735576,
+     59056.42
     ]
    ],
    "muerto": null,
-   "n_entradas": 517,
+   "n_entradas": 519,
    "operados": [
     "7597213",
     "7611715",
@@ -30933,43 +31065,34 @@
     "8156307",
     "8156310",
     "8156928",
-    "8156930"
+    "8156930",
+    "8156933",
+    "8156940"
    ]
   },
   "azar1": {
-   "efectivo": 33858.57025466069,
+   "efectivo": 42721.59104449848,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 8004.710094374445,
-     "entrada": 0.9095,
-     "monto": 7280.283830833558,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
-    "8156929": {
+    "8156931": {
      "lado": "NO",
-     "acciones": 7993.773697713345,
+     "acciones": 8316.691826700131,
      "entrada": 0.9095,
-     "monto": 7270.337178070287,
-     "t_abre": 1798731932,
+     "monto": 7564.031216383769,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156937": {
+    "8156932": {
      "lado": "NO",
-     "acciones": 7971.93078798981,
+     "acciones": 8293.966546295827,
      "entrada": 0.9095,
-     "monto": 7250.471051676732,
-     "t_abre": 1798731932,
+     "monto": 7543.362573856054,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Bersant Celina: 2+ goals + assists",
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -37499,6 +37622,45 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7280.283830833558,
+     "pnl": 724.4262635408877,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156929",
+     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7270.337178070287,
+     "pnl": 723.4365196430581,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156937",
+     "pregunta": "Bersant Celina: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7250.471051676732,
+     "pnl": 721.4597363130779,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -39101,10 +39263,14 @@
     [
      1798731932,
      55431.94
+    ],
+    [
+     1798735576,
+     57671.18
     ]
    ],
    "muerto": null,
-   "n_entradas": 505,
+   "n_entradas": 507,
    "operados": [
     "7552648",
     "7625927",
@@ -39610,11 +39776,13 @@
     "8156338",
     "8156339",
     "8156929",
+    "8156931",
+    "8156932",
     "8156937"
    ]
   },
   "azar2": {
-   "efectivo": 32806.89232696031,
+   "efectivo": 33248.56681120796,
    "posiciones": {
     "8156933": {
      "lado": "SI",
@@ -39627,15 +39795,26 @@
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "8156937": {
+    "8156932": {
      "lado": "NO",
-     "acciones": 6369.127665781961,
+     "acciones": 6460.749298339323,
      "entrada": 0.9095,
-     "monto": 5792.721612028693,
-     "t_abre": 1798731932,
+     "monto": 5876.051486839614,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Bersant Celina: 2+ goals + assists",
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156944": {
+     "lado": "NO",
+     "acciones": 55.636238340063244,
+     "entrada": 0.92388875,
+     "monto": 51.40169469470311,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.915,
+     "pregunta": "Turki Al Madani: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -45996,6 +46175,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156937",
+     "pregunta": "Bersant Celina: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5792.721612028693,
+     "pnl": 576.4060537532678,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -47598,10 +47790,14 @@
     [
      1798731932,
      44287.03
+    ],
+    [
+     1798735576,
+     44862.07
     ]
    ],
    "muerto": null,
-   "n_entradas": 491,
+   "n_entradas": 493,
    "operados": [
     "7597213",
     "7611715",
@@ -48092,33 +48288,35 @@
     "8144471",
     "8156304",
     "8156305",
+    "8156932",
     "8156933",
-    "8156937"
+    "8156937",
+    "8156944"
    ]
   },
   "azar3": {
-   "efectivo": 42336.36687116693,
+   "efectivo": 43436.900817281865,
    "posiciones": {
-    "8156928": {
+    "8156931": {
      "lado": "NO",
-     "acciones": 8241.699518233512,
+     "acciones": 8455.942514593986,
      "entrada": 0.9095,
-     "monto": 7495.8257118333795,
-     "t_abre": 1798731932,
+     "monto": 7690.67971702323,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156929": {
+    "8156932": {
      "lado": "NO",
-     "acciones": 8219.179153590618,
+     "acciones": 8432.836733024697,
      "entrada": 0.9095,
-     "monto": 7475.343440190666,
-     "t_abre": 1798731932,
+     "monto": 7669.665008685962,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -54713,6 +54911,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156928",
+     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7495.8257118333795,
+     "pnl": 745.8738064001327,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156929",
+     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7475.343440190666,
+     "pnl": 743.8357133999516,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -56315,10 +56539,14 @@
     [
      1798731932,
      57151.16
+    ],
+    [
+     1798735576,
+     58636.8
     ]
    ],
    "muerto": null,
-   "n_entradas": 509,
+   "n_entradas": 511,
    "operados": [
     "7493018",
     "7552648",
@@ -56828,23 +57056,14 @@
     "8156304",
     "8156305",
     "8156928",
-    "8156929"
+    "8156929",
+    "8156931",
+    "8156932"
    ]
   },
   "azar4": {
-   "efectivo": 41912.57068900985,
+   "efectivo": 42564.50535931564,
    "posiciones": {
-    "8156930": {
-     "lado": "NO",
-     "acciones": 8159.198324851897,
-     "entrada": 0.9095,
-     "monto": 7420.7908764528,
-     "t_abre": 1798731932,
-     "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Henrique: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "8156932": {
      "lado": "NO",
      "acciones": 8136.9033939262,
@@ -56854,6 +57073,17 @@
      "event_id": "1646283",
      "ultimo": 0.9,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156946": {
+     "lado": "NO",
+     "acciones": 8254.275595982528,
+     "entrada": 0.9095,
+     "monto": 7507.263654546109,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Jordan Larsson: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -63396,6 +63626,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156930",
+     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7420.7908764528,
+     "pnl": 738.4074483990971,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -64998,10 +65241,14 @@
     [
      1798731932,
      56579.06
+    ],
+    [
+     1798735576,
+     57316.57
     ]
    ],
    "muerto": null,
-   "n_entradas": 505,
+   "n_entradas": 506,
    "operados": [
     "7626913",
     "7682318",
@@ -65507,23 +65754,13 @@
     "8156307",
     "8156310",
     "8156930",
-    "8156932"
+    "8156932",
+    "8156946"
    ]
   },
   "azar5": {
-   "efectivo": 35555.08202303507,
+   "efectivo": 43761.783754511576,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 8405.792738307473,
-     "entrada": 0.9095,
-     "monto": 7645.0684954906465,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
     "8156931": {
      "lado": "NO",
      "acciones": 8394.308364413442,
@@ -65544,6 +65781,17 @@
      "event_id": "1646283",
      "ultimo": 0.9,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156933": {
+     "lado": "SI",
+     "acciones": 218.90160179326148,
+     "entrada": 0.9095,
+     "monto": 199.0910068309713,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -72151,6 +72399,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7645.0684954906465,
+     "pnl": 760.7242428168265,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -73753,10 +74014,14 @@
     [
      1798731932,
      58209.41
+    ],
+    [
+     1798735576,
+     59047.91
     ]
    ],
    "muerto": null,
-   "n_entradas": 511,
+   "n_entradas": 512,
    "operados": [
     "7552648",
     "7626911",
@@ -74268,43 +74533,33 @@
     "8156309",
     "8156333",
     "8156931",
-    "8156932"
+    "8156932",
+    "8156933"
    ]
   },
   "azar6": {
-   "efectivo": 41339.1672554602,
+   "efectivo": 52160.353621688715,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 9773.24343390624,
-     "entrada": 0.9095,
-     "monto": 8888.764903137726,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
-    "8156928": {
+    "8156940": {
      "lado": "NO",
-     "acciones": 9759.890787077245,
+     "acciones": 10154.153345820918,
      "entrada": 0.9095,
-     "monto": 8876.620670846754,
-     "t_abre": 1798731932,
+     "monto": 9235.202468024125,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156930": {
+    "8156944": {
      "lado": "NO",
-     "acciones": 9733.22197939825,
-     "entrada": 0.9095,
-     "monto": 8852.365390262708,
-     "t_abre": 1798731932,
+     "acciones": 9968.697384970963,
+     "entrada": 0.92388875,
+     "monto": 9209.967366129093,
+     "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "ultimo": 0.915,
+     "pregunta": "Turki Al Madani: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -80977,6 +81232,45 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8888.764903137726,
+     "pnl": 884.4785307685142,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156928",
+     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8876.620670846754,
+     "pnl": 883.2701162304911,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156930",
+     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8852.365390262708,
+     "pnl": 880.8565891355411,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -82579,10 +82873,14 @@
     [
      1798731932,
      67678.89
+    ],
+    [
+     1798735576,
+     70420.45
     ]
    ],
    "muerto": null,
-   "n_entradas": 516,
+   "n_entradas": 518,
    "operados": [
     "7626913",
     "7673673",
@@ -83099,11 +83397,13 @@
     "8156305",
     "8156314",
     "8156928",
-    "8156930"
+    "8156930",
+    "8156940",
+    "8156944"
    ]
   },
   "azar7": {
-   "efectivo": 45075.20589707873,
+   "efectivo": 44869.17477432397,
    "posiciones": {
     "8156940": {
      "lado": "NO",
@@ -83123,8 +83423,19 @@
      "monto": 7958.940967781811,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.9995,
      "pregunta": "Turki Al Madani: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156974": {
+     "lado": "NO",
+     "acciones": 226.5322954972632,
+     "entrada": 0.9095,
+     "monto": 206.03112275476087,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Fashon Sakala: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -91230,10 +91541,14 @@
     [
      1798731932,
      60848.4
+    ],
+    [
+     1798735576,
+     61716.96
     ]
    ],
    "muerto": null,
-   "n_entradas": 502,
+   "n_entradas": 503,
    "operados": [
     "7493018",
     "7552648",
@@ -91736,7 +92051,8 @@
     "8156309",
     "8156332",
     "8156940",
-    "8156942"
+    "8156942",
+    "8156974"
    ]
   },
   "azar8": {
@@ -99711,6 +100027,10 @@
     [
      1798731932,
      42018.74
+    ],
+    [
+     1798735576,
+     42018.74
     ]
    ],
    "muerto": null,
@@ -100209,28 +100529,28 @@
    ]
   },
   "azar9": {
-   "efectivo": 30739.979417338935,
+   "efectivo": 31539.06524713167,
    "posiciones": {
-    "8156927": {
+    "8156940": {
      "lado": "NO",
-     "acciones": 5984.209139280997,
+     "acciones": 6139.768668478938,
      "entrada": 0.9095,
-     "monto": 5442.638212176067,
-     "t_abre": 1798731932,
+     "monto": 5584.119603981594,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156928": {
+    "8156946": {
      "lado": "NO",
-     "acciones": 5967.857345380018,
+     "acciones": 6122.991809661013,
      "entrada": 0.9095,
-     "monto": 5427.766255623126,
-     "t_abre": 1798731932,
+     "monto": 5568.8610508866905,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "pregunta": "Jordan Larsson: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -106630,6 +106950,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156927",
+     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5442.638212176067,
+     "pnl": 541.57092710493,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156928",
+     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5427.766255623126,
+     "pnl": 540.091089756892,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -108232,10 +108578,14 @@
     [
      1798731932,
      41496.84
+    ],
+    [
+     1798735576,
+     42575.55
     ]
    ],
    "muerto": null,
-   "n_entradas": 494,
+   "n_entradas": 496,
    "operados": [
     "7611715",
     "7625926",
@@ -108730,7 +109080,9 @@
     "8156333",
     "8156337",
     "8156927",
-    "8156928"
+    "8156928",
+    "8156940",
+    "8156946"
    ]
   },
   "azar10": {
@@ -117056,6 +117408,10 @@
     [
      1798731932,
      63309.51
+    ],
+    [
+     1798735576,
+     63309.51
     ]
    ],
    "muerto": null,
@@ -117581,19 +117937,8 @@
    ]
   },
   "azar11": {
-   "efectivo": 42567.50696016879,
+   "efectivo": 43142.044879079716,
    "posiciones": {
-    "8156939": {
-     "lado": "NO",
-     "acciones": 8286.695990556424,
-     "entrada": 0.9095,
-     "monto": 7536.750003411067,
-     "t_abre": 1798731932,
-     "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Jack Hendry: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "8156940": {
      "lado": "NO",
      "acciones": 8264.052673485801,
@@ -117603,6 +117948,28 @@
      "event_id": "1646283",
      "ultimo": 0.9,
      "pregunta": "Jack Hendry: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156931": {
+     "lado": "NO",
+     "acciones": 8383.2589628121,
+     "entrada": 0.9095,
+     "monto": 7624.574026677606,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Henrique: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156932": {
+     "lado": "NO",
+     "acciones": 96.29911486298954,
+     "entrada": 0.9095,
+     "monto": 87.58404496788899,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -123976,6 +124343,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156939",
+     "pregunta": "Jack Hendry: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7536.750003411067,
+     "pnl": 749.9459871453564,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -125578,10 +125958,14 @@
     [
      1798731932,
      57463.18
+    ],
+    [
+     1798735576,
+     58211.29
     ]
    ],
    "muerto": null,
-   "n_entradas": 492,
+   "n_entradas": 494,
    "operados": [
     "7625926",
     "7626919",
@@ -126073,12 +126457,14 @@
     "8144449",
     "8156305",
     "8156307",
+    "8156931",
+    "8156932",
     "8156939",
     "8156940"
    ]
   },
   "azar12": {
-   "efectivo": 34594.50724158004,
+   "efectivo": 35060.24812893528,
    "posiciones": {
     "8156932": {
      "lado": "NO",
@@ -126091,15 +126477,26 @@
      "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "8156937": {
-     "lado": "NO",
-     "acciones": 6716.175093956448,
+    "8156933": {
+     "lado": "SI",
+     "acciones": 6812.789098093206,
      "entrada": 0.9095,
-     "monto": 6108.3612479533895,
-     "t_abre": 1798731932,
+     "monto": 6196.231684715771,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Bersant Celina: 2+ goals + assists",
+     "pregunta": "Álvaro Medrán: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156946": {
+     "lado": "NO",
+     "acciones": 59.59595589383138,
+     "entrada": 0.9095,
+     "monto": 54.20252188543964,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Jordan Larsson: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -132681,6 +133078,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156937",
+     "pregunta": "Bersant Celina: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6108.3612479533895,
+     "pnl": 607.8138460030586,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -134283,10 +134693,14 @@
     [
      1798731932,
      46700.18
+    ],
+    [
+     1798735576,
+     47306.51
     ]
    ],
    "muerto": null,
-   "n_entradas": 508,
+   "n_entradas": 510,
    "operados": [
     "7597213",
     "7625927",
@@ -134795,32 +135209,34 @@
     "8156304",
     "8156305",
     "8156932",
-    "8156937"
+    "8156933",
+    "8156937",
+    "8156946"
    ]
   },
   "azar13": {
-   "efectivo": 41524.31598787898,
+   "efectivo": 42603.74066957002,
    "posiciones": {
-    "8156928": {
+    "8156931": {
      "lado": "NO",
-     "acciones": 8083.616057885067,
+     "acciones": 8293.749674360342,
      "entrada": 0.9095,
-     "monto": 7352.048804646468,
-     "t_abre": 1798731932,
+     "monto": 7543.165328830731,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156929": {
+    "8156944": {
      "lado": "NO",
-     "acciones": 8061.5276547767035,
-     "entrada": 0.9095,
-     "monto": 7331.959402019412,
-     "t_abre": 1798731932,
+     "acciones": 8142.272218532817,
+     "entrada": 0.92388875,
+     "monto": 7522.553702140011,
+     "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "ultimo": 0.915,
+     "pregunta": "Turki Al Madani: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -141363,6 +141779,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156928",
+     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7352.048804646468,
+     "pnl": 731.5672532385988,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156929",
+     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7331.959402019412,
+     "pnl": 729.5682527572917,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -142965,10 +143407,14 @@
     [
      1798731932,
      56054.95
+    ],
+    [
+     1798735576,
+     57518.29
     ]
    ],
    "muerto": null,
-   "n_entradas": 505,
+   "n_entradas": 507,
    "operados": [
     "7626911",
     "7682315",
@@ -143474,7 +143920,9 @@
     "8156308",
     "8156309",
     "8156928",
-    "8156929"
+    "8156929",
+    "8156931",
+    "8156944"
    ]
   },
   "azar14": {
@@ -151514,6 +151962,10 @@
     [
      1798731932,
      47053.15
+    ],
+    [
+     1798735576,
+     47053.15
     ]
    ],
    "muerto": null,
@@ -152017,28 +152469,17 @@
    ]
   },
   "azar15": {
-   "efectivo": 31958.598947599807,
+   "efectivo": 38578.989212547815,
    "posiciones": {
-    "8156927": {
+    "8156974": {
      "lado": "NO",
-     "acciones": 6221.440076598415,
+     "acciones": 6383.166424512306,
      "entrada": 0.9095,
-     "monto": 5658.399749666258,
-     "t_abre": 1798731932,
+     "monto": 5805.4898630939415,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8156929": {
-     "lado": "NO",
-     "acciones": 6204.440051443536,
-     "entrada": 0.9095,
-     "monto": 5642.9382267878955,
-     "t_abre": 1798731932,
-     "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "pregunta": "Fashon Sakala: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -158373,6 +158814,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156927",
+     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5658.399749666258,
+     "pnl": 563.0403269321569,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156929",
+     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5642.9382267878955,
+     "pnl": 561.5018246556401,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -159975,10 +160442,14 @@
     [
      1798731932,
      43141.89
+    ],
+    [
+     1798735576,
+     44323.84
     ]
    ],
    "muerto": null,
-   "n_entradas": 489,
+   "n_entradas": 490,
    "operados": [
     "7493018",
     "7597213",
@@ -160468,23 +160939,13 @@
     "8156307",
     "8156310",
     "8156927",
-    "8156929"
+    "8156929",
+    "8156974"
    ]
   },
   "azar16": {
-   "efectivo": 37726.22776220966,
+   "efectivo": 38313.04540316353,
    "posiciones": {
-    "8156927": {
-     "lado": "NO",
-     "acciones": 7344.235137576908,
-     "entrada": 0.9095,
-     "monto": 6679.581857626197,
-     "t_abre": 1798731932,
-     "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "8156933": {
      "lado": "SI",
      "acciones": 7324.167085719947,
@@ -160494,6 +160955,17 @@
      "event_id": "1646283",
      "ultimo": 0.9,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156944": {
+     "lado": "NO",
+     "acciones": 7314.103020112578,
+     "entrada": 0.92388875,
+     "monto": 6757.417496623035,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.915,
+     "pregunta": "Turki Al Madani: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -166802,6 +167274,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156927",
+     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6679.581857626197,
+     "pnl": 664.6532799507104,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -168404,10 +168889,14 @@
     [
      1798731932,
      50927.79
+    ],
+    [
+     1798735576,
+     51597.2
     ]
    ],
    "muerto": null,
-   "n_entradas": 487,
+   "n_entradas": 488,
    "operados": [
     "7611715",
     "7625926",
@@ -168895,23 +169384,13 @@
     "8156338",
     "8156339",
     "8156927",
-    "8156933"
+    "8156933",
+    "8156944"
    ]
   },
   "azar17": {
-   "efectivo": 40165.5849379829,
+   "efectivo": 50069.10409919101,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 9495.789715316434,
-     "entrada": 0.9095,
-     "monto": 8636.420746080297,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
     "8156931": {
      "lado": "NO",
      "acciones": 9482.816138295817,
@@ -168923,15 +169402,26 @@
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156941": {
+    "8156932": {
      "lado": "NO",
-     "acciones": 9456.904434428974,
+     "acciones": 9729.508543677895,
      "entrada": 0.9095,
-     "monto": 8601.054583113151,
-     "t_abre": 1798731932,
+     "monto": 8848.988020475046,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Jack Hendry: 3+ goals + assists",
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156933": {
+     "lado": "SI",
+     "acciones": 220.10661689087948,
+     "entrada": 0.9095,
+     "monto": 200.1869680622549,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -175630,6 +176120,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8636.420746080297,
+     "pnl": 859.3689692361368,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156941",
+     "pregunta": "Jack Hendry: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8601.054583113151,
+     "pnl": 855.8498513158229,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -177232,10 +177748,14 @@
     [
      1798731932,
      65757.54
+    ],
+    [
+     1798735576,
+     67558.29
     ]
    ],
    "muerto": null,
-   "n_entradas": 518,
+   "n_entradas": 520,
    "operados": [
     "7597213",
     "7611715",
@@ -177754,32 +178274,34 @@
     "8156308",
     "8156333",
     "8156931",
+    "8156932",
+    "8156933",
     "8156941"
    ]
   },
   "azar18": {
-   "efectivo": 41070.6956280593,
+   "efectivo": 42138.32844754001,
    "posiciones": {
-    "8156929": {
+    "8156931": {
      "lado": "NO",
-     "acciones": 7995.308936200212,
+     "acciones": 8203.147008861026,
      "entrada": 0.9095,
-     "monto": 7271.733477474093,
-     "t_abre": 1798731932,
+     "monto": 7460.762204559102,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156934": {
+    "8156967": {
      "lado": "NO",
-     "acciones": 7973.461831452279,
+     "acciones": 8180.7319885790885,
      "entrada": 0.9095,
-     "monto": 7251.863535705847,
-     "t_abre": 1798731932,
+     "monto": 7440.375743612681,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Álvaro Medrán: 2+ goals + assists",
+     "pregunta": "Lázaro: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -184179,6 +184701,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156929",
+     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7271.733477474093,
+     "pnl": 723.575458726119,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156934",
+     "pregunta": "Álvaro Medrán: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7251.863535705847,
+     "pnl": 721.5982957464312,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -185781,10 +186329,14 @@
     [
      1798731932,
      55442.59
+    ],
+    [
+     1798735576,
+     56883.82
     ]
    ],
    "muerto": null,
-   "n_entradas": 494,
+   "n_entradas": 496,
    "operados": [
     "7552648",
     "7597213",
@@ -186279,43 +186831,34 @@
     "8156305",
     "8156306",
     "8156929",
-    "8156934"
+    "8156931",
+    "8156934",
+    "8156967"
    ]
   },
   "azar19": {
-   "efectivo": 39799.302663674556,
+   "efectivo": 50217.404913005004,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 9409.194699741525,
-     "entrada": 0.9095,
-     "monto": 8557.662579414917,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
-    "8156930": {
+    "8156931": {
      "lado": "NO",
-     "acciones": 9396.339432744386,
+     "acciones": 9775.915896087914,
      "entrada": 0.9095,
-     "monto": 8545.970714081019,
-     "t_abre": 1798731932,
+     "monto": 8891.195507491957,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156935": {
+    "8156932": {
      "lado": "NO",
-     "acciones": 9370.664025643497,
+     "acciones": 9749.203299952722,
      "entrada": 0.9095,
-     "monto": 8522.61893132276,
-     "t_abre": 1798731932,
+     "monto": 8866.900401307,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Álvaro Medrán: 3+ goals + assists",
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -192858,6 +193401,45 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8557.662579414917,
+     "pnl": 851.5321203266085,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156930",
+     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8545.970714081019,
+     "pnl": 850.368718663367,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156935",
+     "pregunta": "Álvaro Medrán: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8522.61893132276,
+     "pnl": 848.0450943207361,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -194460,10 +195042,14 @@
     [
      1798731932,
      65157.88
+    ],
+    [
+     1798735576,
+     67790.01
     ]
    ],
    "muerto": null,
-   "n_entradas": 506,
+   "n_entradas": 508,
    "operados": [
     "7493018",
     "7611715",
@@ -194970,23 +195556,14 @@
     "8156306",
     "8156307",
     "8156930",
+    "8156931",
+    "8156932",
     "8156935"
    ]
   },
   "azar20": {
-   "efectivo": 38904.39120802116,
+   "efectivo": 39429.48768553083,
    "posiciones": {
-    "8156928": {
-     "lado": "NO",
-     "acciones": 7573.59041346285,
-     "entrada": 0.9095,
-     "monto": 6888.180481044462,
-     "t_abre": 1798731932,
-     "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "8156931": {
      "lado": "NO",
      "acciones": 7552.895650521083,
@@ -194996,6 +195573,28 @@
      "event_id": "1646283",
      "ultimo": 0.9,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156933": {
+     "lado": "SI",
+     "acciones": 7661.843729598077,
+     "entrada": 0.9095,
+     "monto": 6968.44687206945,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Álvaro Medrán: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156967": {
+     "lado": "NO",
+     "acciones": 88.01216479794249,
+     "entrada": 0.9095,
+     "monto": 80.0470638837287,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Lázaro: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -201304,6 +201903,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156928",
+     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6888.180481044462,
+     "pnl": 685.409932418388,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -202906,10 +203518,14 @@
     [
      1798731932,
      52518.23
+    ],
+    [
+     1798735576,
+     53201.96
     ]
    ],
    "muerto": null,
-   "n_entradas": 487,
+   "n_entradas": 489,
    "operados": [
     "7597213",
     "7611715",
@@ -203397,43 +204013,34 @@
     "8156304",
     "8156305",
     "8156928",
-    "8156931"
+    "8156931",
+    "8156933",
+    "8156967"
    ]
   },
   "azar21": {
-   "efectivo": 26574.615837416954,
+   "efectivo": 33530.94538345139,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 6282.666221519289,
-     "entrada": 0.9095,
-     "monto": 5714.084928471793,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
-    "8156936": {
-     "lado": "SI",
-     "acciones": 6274.082559015869,
-     "entrada": 0.9095,
-     "monto": 5706.278087424933,
-     "t_abre": 1798731932,
-     "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Bersant Celina: 1+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8156939": {
+    "8156946": {
      "lado": "NO",
-     "acciones": 6256.93868878424,
+     "acciones": 6527.531690512496,
      "entrada": 0.9095,
-     "monto": 5690.6857374492665,
-     "t_abre": 1798731932,
+     "monto": 5936.790072521116,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Jack Hendry: 1+ goals + assists",
+     "pregunta": "Jordan Larsson: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156984": {
+     "lado": "NO",
+     "acciones": 6509.695272967404,
+     "entrada": 0.9095,
+     "monto": 5920.567850763854,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Omar Colley: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -209833,6 +210440,45 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5714.084928471793,
+     "pnl": 568.5812930474958,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156936",
+     "pregunta": "Bersant Celina: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5706.278087424933,
+     "pnl": 567.8044715909364,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156939",
+     "pregunta": "Jack Hendry: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5690.6857374492665,
+     "pnl": 566.2529513349737,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -211435,10 +212081,14 @@
     [
      1798731932,
      43506.93
+    ],
+    [
+     1798735576,
+     45264.45
     ]
    ],
    "muerto": null,
-   "n_entradas": 495,
+   "n_entradas": 497,
    "operados": [
     "7597213",
     "7625926",
@@ -211934,34 +212584,14 @@
     "8156304",
     "8156305",
     "8156936",
-    "8156939"
+    "8156939",
+    "8156946",
+    "8156984"
    ]
   },
   "azar22": {
-   "efectivo": 38392.89817836942,
+   "efectivo": 47860.925246163024,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 9076.698079369733,
-     "entrada": 0.9095,
-     "monto": 8255.256903186772,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
-    "8156930": {
-     "lado": "NO",
-     "acciones": 9064.297084280757,
-     "entrada": 0.9095,
-     "monto": 8243.978198153349,
-     "t_abre": 1798731932,
-     "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Henrique: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "8156933": {
      "lado": "SI",
      "acciones": 9039.528979702576,
@@ -211971,6 +212601,28 @@
      "event_id": "1646283",
      "ultimo": 0.9,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156931": {
+     "lado": "NO",
+     "acciones": 9300.458054564915,
+     "entrada": 0.9095,
+     "monto": 8458.76660062679,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Henrique: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156944": {
+     "lado": "NO",
+     "acciones": 231.84771459777207,
+     "entrada": 0.92388875,
+     "monto": 214.2014952300924,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.915,
+     "pregunta": "Turki Al Madani: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -218370,6 +219022,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8255.256903186772,
+     "pnl": 821.4411761829615,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156930",
+     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8243.978198153349,
+     "pnl": 820.3188861274084,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -219972,10 +220650,14 @@
     [
      1798731932,
      62855.37
+    ],
+    [
+     1798735576,
+     64579.05
     ]
    ],
    "muerto": null,
-   "n_entradas": 495,
+   "n_entradas": 497,
    "operados": [
     "7552648",
     "7625926",
@@ -220471,11 +221153,13 @@
     "8156305",
     "8156308",
     "8156930",
-    "8156933"
+    "8156931",
+    "8156933",
+    "8156944"
    ]
   },
   "azar23": {
-   "efectivo": 44928.087696293434,
+   "efectivo": 45531.21288499531,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -220488,15 +221172,26 @@
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156936": {
-     "lado": "SI",
-     "acciones": 8722.335644147059,
+    "8156944": {
+     "lado": "NO",
+     "acciones": 8710.012017655927,
+     "entrada": 0.92388875,
+     "monto": 8047.082115477112,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.915,
+     "pregunta": "Turki Al Madani: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156947": {
+     "lado": "NO",
+     "acciones": 79.30548649595846,
      "entrada": 0.9095,
-     "monto": 7932.96426835175,
-     "t_abre": 1798731932,
+     "monto": 72.12833996807421,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Bersant Celina: 1+ goals + assists",
+     "pregunta": "Jordan Larsson: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -227039,6 +227734,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156936",
+     "pregunta": "Bersant Celina: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7932.96426835175,
+     "pnl": 789.3713757953083,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -228641,10 +229349,14 @@
     [
      1798731932,
      60649.8
+    ],
+    [
+     1798735576,
+     61443.86
     ]
    ],
    "muerto": null,
-   "n_entradas": 505,
+   "n_entradas": 507,
    "operados": [
     "7597213",
     "7625927",
@@ -229150,23 +229862,14 @@
     "8156309",
     "8156336",
     "8156931",
-    "8156936"
+    "8156936",
+    "8156944",
+    "8156947"
    ]
   },
   "azar24": {
-   "efectivo": 41618.14855630989,
+   "efectivo": 42179.87288944602,
    "posiciones": {
-    "8156927": {
-     "lado": "NO",
-     "acciones": 8101.882619028232,
-     "entrada": 0.9095,
-     "monto": 7368.662242006177,
-     "t_abre": 1798731932,
-     "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "8156933": {
      "lado": "SI",
      "acciones": 8079.744302717282,
@@ -229176,6 +229879,28 @@
      "event_id": "1646283",
      "ultimo": 0.9,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156947": {
+     "lado": "NO",
+     "acciones": 8196.292003353607,
+     "entrada": 0.9095,
+     "monto": 7454.527577050106,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Jordan Larsson: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156974": {
+     "lado": "NO",
+     "acciones": 94.15141159098792,
+     "entrada": 0.9095,
+     "monto": 85.63070884200351,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Fashon Sakala: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -235731,6 +236456,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156927",
+     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7368.662242006177,
+     "pnl": 733.2203770220549,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -237333,10 +238071,14 @@
     [
      1798731932,
      56181.61
+    ],
+    [
+     1798735576,
+     56913.04
     ]
    ],
    "muerto": null,
-   "n_entradas": 506,
+   "n_entradas": 508,
    "operados": [
     "7625926",
     "7626911",
@@ -237843,23 +238585,14 @@
     "8156304",
     "8156307",
     "8156927",
-    "8156933"
+    "8156933",
+    "8156947",
+    "8156974"
    ]
   },
   "azar25": {
-   "efectivo": 43701.84496243693,
+   "efectivo": 44291.69315535039,
    "posiciones": {
-    "8156929": {
-     "lado": "NO",
-     "acciones": 8507.519685590452,
-     "entrada": 0.9095,
-     "monto": 7737.589154044515,
-     "t_abre": 1798731932,
-     "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 3+ goals + assists",
-     "categoria": "deportes"
-    },
     "8156931": {
      "lado": "NO",
      "acciones": 8484.27296989762,
@@ -237869,6 +238602,28 @@
      "event_id": "1646283",
      "ultimo": 0.9,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156940": {
+     "lado": "NO",
+     "acciones": 8606.655865836537,
+     "entrada": 0.9095,
+     "monto": 7827.75350997833,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Jack Hendry: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156946": {
+     "lado": "NO",
+     "acciones": 98.86529158731786,
+     "entrada": 0.9095,
+     "monto": 89.91798269866558,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Jordan Larsson: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -244411,6 +245166,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156929",
+     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7737.589154044515,
+     "pnl": 769.9305315459369,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -246013,10 +246781,14 @@
     [
      1798731932,
      58994.46
+    ],
+    [
+     1798735576,
+     59762.51
     ]
    ],
    "muerto": null,
-   "n_entradas": 505,
+   "n_entradas": 507,
    "operados": [
     "7597213",
     "7626912",
@@ -246522,23 +247294,14 @@
     "8156308",
     "8156314",
     "8156929",
-    "8156931"
+    "8156931",
+    "8156940",
+    "8156946"
    ]
   },
   "azar26": {
-   "efectivo": 30221.9523580217,
+   "efectivo": 37673.697047634014,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 7144.955185420431,
-     "entrada": 0.9095,
-     "monto": 6498.336741139882,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
     "8156933": {
      "lado": "SI",
      "acciones": 7135.193424767981,
@@ -246550,15 +247313,26 @@
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "8156936": {
-     "lado": "SI",
-     "acciones": 7115.696577380152,
+    "8156932": {
+     "lado": "NO",
+     "acciones": 7320.813181932095,
      "entrada": 0.9095,
-     "monto": 6471.726037127248,
-     "t_abre": 1798731932,
+     "monto": 6658.279588967241,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Bersant Celina: 1+ goals + assists",
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156940": {
+     "lado": "NO",
+     "acciones": 165.6157055756175,
+     "entrada": 0.9095,
+     "monto": 150.62748422102413,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -253088,6 +253862,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6498.336741139882,
+     "pnl": 646.6184442805488,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156936",
+     "pregunta": "Bersant Celina: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6471.726037127248,
+     "pnl": 643.9705402529044,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -254690,10 +255490,14 @@
     [
      1798731932,
      49478.21
+    ],
+    [
+     1798735576,
+     50833.16
     ]
    ],
    "muerto": null,
-   "n_entradas": 505,
+   "n_entradas": 507,
    "operados": [
     "7625926",
     "7682311",
@@ -255198,33 +256002,35 @@
     "8144455",
     "8156304",
     "8156307",
+    "8156932",
     "8156933",
-    "8156936"
+    "8156936",
+    "8156940"
    ]
   },
   "azar27": {
-   "efectivo": 36538.05760576289,
+   "efectivo": 37487.86449029343,
    "posiciones": {
-    "8156929": {
+    "8156931": {
      "lado": "NO",
-     "acciones": 7112.931836663859,
+     "acciones": 7297.832514761051,
      "entrada": 0.9095,
-     "monto": 6469.21150544578,
-     "t_abre": 1798731932,
+     "monto": 6637.378672175176,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156930": {
+    "8156932": {
      "lado": "NO",
-     "acciones": 7093.495818851348,
+     "acciones": 7277.891257624512,
      "entrada": 0.9095,
-     "monto": 6451.534447245301,
-     "t_abre": 1798731932,
+     "monto": 6619.242098809494,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -261676,6 +262482,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156929",
+     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6469.21150544578,
+     "pnl": 643.7203312180791,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156930",
+     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6451.534447245301,
+     "pnl": 641.9613716060476,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -263278,10 +264110,14 @@
     [
      1798731932,
      49323.84
+    ],
+    [
+     1798735576,
+     50606.02
     ]
    ],
    "muerto": null,
-   "n_entradas": 498,
+   "n_entradas": 500,
    "operados": [
     "7552648",
     "7597213",
@@ -263780,23 +264616,14 @@
     "8156306",
     "8156308",
     "8156929",
-    "8156930"
+    "8156930",
+    "8156931",
+    "8156932"
    ]
   },
   "azar28": {
-   "efectivo": 39001.62330996117,
+   "efectivo": 39528.03213892126,
    "posiciones": {
-    "8156927": {
-     "lado": "NO",
-     "acciones": 7592.5187681361385,
-     "entrada": 0.9095,
-     "monto": 6905.395819619818,
-     "t_abre": 1798731932,
-     "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "8156931": {
      "lado": "NO",
      "acciones": 7571.7722836473295,
@@ -263806,6 +264633,28 @@
      "event_id": "1646283",
      "ultimo": 0.9,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156932": {
+     "lado": "NO",
+     "acciones": 7680.992652057276,
+     "entrada": 0.9095,
+     "monto": 6985.8628170460925,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156933": {
+     "lado": "SI",
+     "acciones": 88.23212988450018,
+     "entrada": 0.9095,
+     "monto": 80.24712212995291,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -270244,6 +271093,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156927",
+     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6905.395819619818,
+     "pnl": 687.1229485163203,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -271846,10 +272708,14 @@
     [
      1798731932,
      52649.49
+    ],
+    [
+     1798735576,
+     53334.93
     ]
    ],
    "muerto": null,
-   "n_entradas": 497,
+   "n_entradas": 499,
    "operados": [
     "7625926",
     "7626911",
@@ -272347,23 +273213,14 @@
     "8156304",
     "8156305",
     "8156927",
-    "8156931"
+    "8156931",
+    "8156932",
+    "8156933"
    ]
   },
   "azar29": {
-   "efectivo": 33470.66840790736,
+   "efectivo": 33922.425382766865,
    "posiciones": {
-    "8156928": {
-     "lado": "NO",
-     "acciones": 6515.797459235317,
-     "entrada": 0.9095,
-     "monto": 5926.11778917452,
-     "t_abre": 1798731932,
-     "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "8156931": {
      "lado": "NO",
      "acciones": 6497.9931053643,
@@ -272373,6 +273230,28 @@
      "event_id": "1646283",
      "ultimo": 0.9,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156933": {
+     "lado": "SI",
+     "acciones": 6591.724556114071,
+     "entrada": 0.9095,
+     "monto": 5995.1734837857475,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Álvaro Medrán: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156967": {
+     "lado": "NO",
+     "acciones": 75.71962681699674,
+     "entrada": 0.9095,
+     "monto": 68.86700059005852,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Lázaro: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -278720,6 +279599,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156928",
+     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5926.11778917452,
+     "pnl": 589.6796700607965,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -280322,10 +281214,14 @@
     [
      1798731932,
      45183.08
+    ],
+    [
+     1798735576,
+     45771.32
     ]
    ],
    "muerto": null,
-   "n_entradas": 490,
+   "n_entradas": 492,
    "operados": [
     "7552648",
     "7611715",
@@ -280816,43 +281712,23 @@
     "8156304",
     "8156338",
     "8156928",
-    "8156931"
+    "8156931",
+    "8156933",
+    "8156967"
    ]
   },
   "azar30": {
-   "efectivo": 28386.8156211755,
+   "efectivo": 42141.82583137155,
    "posiciones": {
-    "8131006": {
+    "8156933": {
      "lado": "SI",
-     "acciones": 6711.099371323612,
+     "acciones": 6972.662923655982,
      "entrada": 0.9095,
-     "monto": 6103.744878218825,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
-    "8156928": {
-     "lado": "NO",
-     "acciones": 6701.93036409018,
-     "entrada": 0.9095,
-     "monto": 6095.405666140018,
-     "t_abre": 1798731932,
+     "monto": 6341.6369290651155,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8156930": {
-     "lado": "NO",
-     "acciones": 6683.617403847371,
-     "entrada": 0.9095,
-     "monto": 6078.750028799183,
-     "t_abre": 1798731932,
-     "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -287226,6 +288102,45 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6103.744878218825,
+     "pnl": 607.3544931047873,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156928",
+     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6095.405666140018,
+     "pnl": 606.5246979501617,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156930",
+     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6078.750028799183,
+     "pnl": 604.8673750481876,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -288828,10 +289743,14 @@
     [
      1798731932,
      46473.8
+    ],
+    [
+     1798735576,
+     48417.22
     ]
    ],
    "muerto": null,
-   "n_entradas": 493,
+   "n_entradas": 494,
    "operados": [
     "7493018",
     "7611715",
@@ -289325,32 +290244,33 @@
     "8156304",
     "8156309",
     "8156928",
-    "8156930"
+    "8156930",
+    "8156933"
    ]
   },
   "azar31": {
-   "efectivo": 44890.661828492826,
+   "efectivo": 46057.59467741115,
    "posiciones": {
-    "8156927": {
+    "8156931": {
      "lado": "NO",
-     "acciones": 8738.948882669561,
+     "acciones": 8966.117877307384,
      "entrada": 0.9095,
-     "monto": 7948.074008787966,
-     "t_abre": 1798731932,
+     "monto": 8154.684209411065,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156928": {
+    "8156932": {
      "lado": "NO",
-     "acciones": 8715.069788922216,
+     "acciones": 8941.618046467707,
      "entrada": 0.9095,
-     "monto": 7926.355973024754,
-     "t_abre": 1798731932,
+     "monto": 8132.40161326238,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -295971,6 +296891,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156927",
+     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7948.074008787966,
+     "pnl": 790.8748738815957,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156928",
+     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7926.355973024754,
+     "pnl": 788.7138158974612,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -297573,10 +298519,14 @@
     [
      1798731932,
      60599.28
+    ],
+    [
+     1798735576,
+     62174.56
     ]
    ],
    "muerto": null,
-   "n_entradas": 511,
+   "n_entradas": 513,
    "operados": [
     "7493018",
     "7552648",
@@ -298088,32 +299038,34 @@
     "8156332",
     "8156346",
     "8156927",
-    "8156928"
+    "8156928",
+    "8156931",
+    "8156932"
    ]
   },
   "azar32": {
-   "efectivo": 37277.353884293014,
+   "efectivo": 38246.37877714333,
    "posiciones": {
-    "8156927": {
-     "lado": "NO",
-     "acciones": 7256.852022378785,
+    "8156933": {
+     "lado": "SI",
+     "acciones": 7445.493906007202,
      "entrada": 0.9095,
-     "monto": 6600.106914353504,
-     "t_abre": 1798731932,
+     "monto": 6771.67670751355,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "8156935": {
+    "8156944": {
      "lado": "NO",
-     "acciones": 7237.022744043417,
-     "entrada": 0.9095,
-     "monto": 6582.072185707488,
-     "t_abre": 1798731932,
+     "acciones": 7309.509035647789,
+     "entrada": 0.92388875,
+     "monto": 6753.173166058341,
+     "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Álvaro Medrán: 3+ goals + assists",
+     "ultimo": 0.915,
+     "pregunta": "Turki Al Madani: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -304474,6 +305426,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156927",
+     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6600.106914353504,
+     "pnl": 656.7451080252804,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156935",
+     "pregunta": "Álvaro Medrán: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6582.072185707488,
+     "pnl": 654.9505583359296,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -306076,10 +307054,14 @@
     [
      1798731932,
      50321.84
+    ],
+    [
+     1798735576,
+     51635.52
     ]
    ],
    "muerto": null,
-   "n_entradas": 491,
+   "n_entradas": 493,
    "operados": [
     "7611715",
     "7682315",
@@ -306571,23 +307553,14 @@
     "8156305",
     "8156309",
     "8156927",
-    "8156935"
+    "8156933",
+    "8156935",
+    "8156944"
    ]
   },
   "azar33": {
-   "efectivo": 37075.7012971764,
+   "efectivo": 37576.11576320033,
    "posiciones": {
-    "8156930": {
-     "lado": "NO",
-     "acciones": 7217.5959370574565,
-     "entrada": 0.9095,
-     "monto": 6564.403504753756,
-     "t_abre": 1798731932,
-     "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Pedro Henrique: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "8156932": {
      "lado": "NO",
      "acciones": 7197.87392559756,
@@ -306597,6 +307570,28 @@
      "event_id": "1646283",
      "ultimo": 0.9,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156933": {
+     "lado": "SI",
+     "acciones": 7301.700931016089,
+     "entrada": 0.9095,
+     "monto": 6640.896996759133,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Álvaro Medrán: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156947": {
+     "lado": "NO",
+     "acciones": 83.87517787178776,
+     "entrada": 0.9095,
+     "monto": 76.28447427439096,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Jordan Larsson: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -313139,6 +314134,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156930",
+     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6564.403504753756,
+     "pnl": 653.1924323037001,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -314741,10 +315749,14 @@
     [
      1798731932,
      50049.62
+    ],
+    [
+     1798735576,
+     50701.22
     ]
    ],
    "muerto": null,
-   "n_entradas": 505,
+   "n_entradas": 507,
    "operados": [
     "7626912",
     "7626917",
@@ -315250,43 +316262,34 @@
     "8156305",
     "8156310",
     "8156930",
-    "8156932"
+    "8156932",
+    "8156933",
+    "8156947"
    ]
   },
   "azar34": {
-   "efectivo": 34272.324929360766,
+   "efectivo": 43243.65260446209,
    "posiciones": {
-    "8131006": {
+    "8156933": {
      "lado": "SI",
-     "acciones": 8102.528348253917,
+     "acciones": 8418.32252449557,
      "entrada": 0.9095,
-     "monto": 7369.249532736937,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
-    "8156929": {
-     "lado": "NO",
-     "acciones": 8091.458307873992,
-     "entrada": 0.9095,
-     "monto": 7359.181331011396,
-     "t_abre": 1798731932,
+     "monto": 7656.464336028721,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "8156930": {
+    "8156940": {
      "lado": "NO",
-     "acciones": 8069.348475892983,
+     "acciones": 8395.319539187294,
      "entrada": 0.9095,
-     "monto": 7339.072438824667,
-     "t_abre": 1798731932,
+     "monto": 7635.543120890843,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -321907,6 +322910,45 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7369.249532736937,
+     "pnl": 733.2788155169801,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156929",
+     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7359.181331011396,
+     "pnl": 732.2769768625967,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156930",
+     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7339.072438824667,
+     "pnl": 730.2760370683154,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -323509,10 +324551,14 @@
     [
      1798731932,
      56109.33
+    ],
+    [
+     1798735576,
+     58375.93
     ]
    ],
    "muerto": null,
-   "n_entradas": 512,
+   "n_entradas": 514,
    "operados": [
     "7625927",
     "7626913",
@@ -324025,23 +325071,14 @@
     "8156306",
     "8156308",
     "8156929",
-    "8156930"
+    "8156930",
+    "8156933",
+    "8156940"
    ]
   },
   "azar35": {
-   "efectivo": 26872.773539548147,
+   "efectivo": 33632.655342371516,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 6353.155493511999,
-     "entrada": 0.9095,
-     "monto": 5778.194921349163,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
     "8156933": {
      "lado": "SI",
      "acciones": 6344.475525379798,
@@ -324053,15 +325090,15 @@
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "8156939": {
+    "8156940": {
      "lado": "NO",
-     "acciones": 6327.139307044809,
+     "acciones": 6509.525011251719,
      "entrada": 0.9095,
-     "monto": 5754.533199757254,
-     "t_abre": 1798731932,
+     "monto": 5920.412997733438,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Jack Hendry: 1+ goals + assists",
+     "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -330500,6 +331537,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5778.194921349163,
+     "pnl": 574.9605721628359,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156939",
+     "pregunta": "Jack Hendry: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5754.533199757254,
+     "pnl": 572.6061072875555,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -332102,10 +333165,14 @@
     [
      1798731932,
      43995.07
+    ],
+    [
+     1798735576,
+     45201.26
     ]
    ],
    "muerto": null,
-   "n_entradas": 498,
+   "n_entradas": 499,
    "operados": [
     "7625927",
     "7626911",
@@ -332604,32 +333671,33 @@
     "8156308",
     "8156309",
     "8156933",
-    "8156939"
+    "8156939",
+    "8156940"
    ]
   },
   "azar36": {
-   "efectivo": 42880.017716296556,
+   "efectivo": 43994.683867277345,
    "posiciones": {
-    "8156927": {
+    "8156932": {
      "lado": "NO",
-     "acciones": 8347.533042447505,
+     "acciones": 8564.527181493153,
      "entrada": 0.9095,
-     "monto": 7592.081302106006,
-     "t_abre": 1798731932,
+     "monto": 7789.437471568022,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "8156929": {
+    "8156940": {
      "lado": "NO",
-     "acciones": 8324.723488717884,
+     "acciones": 8541.124693366219,
      "entrada": 0.9095,
-     "monto": 7571.336012988915,
-     "t_abre": 1798731932,
+     "monto": 7768.152908616576,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -339211,6 +340279,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156927",
+     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7592.081302106006,
+     "pnl": 755.4517403414993,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156929",
+     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7571.336012988915,
+     "pnl": 753.3874757289686,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -340813,10 +341907,14 @@
     [
      1798731932,
      57885.05
+    ],
+    [
+     1798735576,
+     59389.77
     ]
    ],
    "muerto": null,
-   "n_entradas": 508,
+   "n_entradas": 510,
    "operados": [
     "7493018",
     "7552648",
@@ -341325,34 +342423,14 @@
     "8156305",
     "8156306",
     "8156927",
-    "8156929"
+    "8156929",
+    "8156932",
+    "8156940"
    ]
   },
   "azar37": {
-   "efectivo": 39715.04897338227,
+   "efectivo": 49509.13008004339,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 9389.275773452011,
-     "entrada": 0.9095,
-     "monto": 8539.546315954603,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
-    "8156928": {
-     "lado": "NO",
-     "acciones": 9376.447720592096,
-     "entrada": 0.9095,
-     "monto": 8527.879201878512,
-     "t_abre": 1798731932,
-     "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 2+ goals + assists",
-     "categoria": "deportes"
-    },
     "8156931": {
      "lado": "NO",
      "acciones": 9350.826667403298,
@@ -341362,6 +342440,28 @@
      "event_id": "1646283",
      "ultimo": 0.9,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156967": {
+     "lado": "NO",
+     "acciones": 9620.741455773596,
+     "entrada": 0.9095,
+     "monto": 8750.064354026084,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Lázaro: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156974": {
+     "lado": "NO",
+     "acciones": 243.6262049003829,
+     "entrada": 0.9095,
+     "monto": 221.57803335689823,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Fashon Sakala: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -347969,6 +349069,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8539.546315954603,
+     "pnl": 849.7294574974076,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156928",
+     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8527.879201878512,
+     "pnl": 848.5685187135841,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -349571,10 +350697,14 @@
     [
      1798731932,
      65019.94
+    ],
+    [
+     1798735576,
+     66802.8
     ]
    ],
    "muerto": null,
-   "n_entradas": 511,
+   "n_entradas": 513,
    "operados": [
     "7493018",
     "7625926",
@@ -350086,23 +351216,14 @@
     "8156305",
     "8156306",
     "8156928",
-    "8156931"
+    "8156931",
+    "8156967",
+    "8156974"
    ]
   },
   "azar38": {
-   "efectivo": 27933.4559473985,
+   "efectivo": 34819.605273436784,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 6603.917859234645,
-     "entrada": 0.9095,
-     "monto": 6006.263292973909,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
     "8156933": {
      "lado": "SI",
      "acciones": 6594.895288226525,
@@ -350114,15 +351235,26 @@
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "8156935": {
+    "8156944": {
      "lado": "NO",
-     "acciones": 6576.874800298761,
+     "acciones": 6661.077744605853,
+     "entrada": 0.92388875,
+     "monto": 6154.09479111672,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.915,
+     "pregunta": "Turki Al Madani: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156946": {
+     "lado": "NO",
+     "acciones": 154.5338563808639,
      "entrada": 0.9095,
-     "monto": 5981.667630871723,
-     "t_abre": 1798731932,
+     "monto": 140.54854237839572,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Álvaro Medrán: 3+ goals + assists",
+     "pregunta": "Jordan Larsson: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -356691,6 +357823,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6006.263292973909,
+     "pnl": 597.6545662607359,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156935",
+     "pregunta": "Álvaro Medrán: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5981.667630871723,
+     "pnl": 595.207169427038,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -358293,10 +359451,14 @@
     [
      1798731932,
      45731.58
+    ],
+    [
+     1798735576,
+     46988.98
     ]
    ],
    "muerto": null,
-   "n_entradas": 508,
+   "n_entradas": 510,
    "operados": [
     "7625926",
     "7625927",
@@ -358805,43 +359967,34 @@
     "8156332",
     "8156336",
     "8156933",
-    "8156935"
+    "8156935",
+    "8156944",
+    "8156946"
    ]
   },
   "azar39": {
-   "efectivo": 25781.717870231696,
+   "efectivo": 32530.493727066398,
    "posiciones": {
-    "8131006": {
+    "8156933": {
      "lado": "SI",
-     "acciones": 6095.212400699342,
+     "acciones": 6332.771900199465,
      "entrada": 0.9095,
-     "monto": 5543.5956784360515,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
-    "8156930": {
-     "lado": "NO",
-     "acciones": 6086.884846076901,
-     "entrada": 0.9095,
-     "monto": 5536.021767506942,
-     "t_abre": 1798731932,
+     "monto": 5759.656043231413,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "8156937": {
+    "8156944": {
      "lado": "NO",
-     "acciones": 6070.252491794911,
-     "entrada": 0.9095,
-     "monto": 5520.894641287472,
-     "t_abre": 1798731932,
+     "acciones": 6217.109839799474,
+     "entrada": 0.92388875,
+     "monto": 5743.917838505036,
+     "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Bersant Celina: 2+ goals + assists",
+     "ultimo": 0.915,
+     "pregunta": "Turki Al Madani: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -365345,6 +366498,45 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5543.5956784360515,
+     "pnl": 551.6167222632903,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156930",
+     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5536.021767506942,
+     "pnl": 550.8630785699597,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156937",
+     "pregunta": "Bersant Celina: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 5520.894641287472,
+     "pnl": 549.3578505074393,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -366947,10 +368139,14 @@
     [
      1798731932,
      42208.83
+    ],
+    [
+     1798735576,
+     43918.64
     ]
    ],
    "muerto": null,
-   "n_entradas": 503,
+   "n_entradas": 505,
    "operados": [
     "7682323",
     "7682325",
@@ -367454,32 +368650,34 @@
     "8156309",
     "8156310",
     "8156930",
-    "8156937"
+    "8156933",
+    "8156937",
+    "8156944"
    ]
   },
   "azar40": {
-   "efectivo": 39939.07780315971,
+   "efectivo": 40977.29421489526,
    "posiciones": {
-    "8156927": {
+    "8156931": {
      "lado": "NO",
-     "acciones": 7775.014783169069,
+     "acciones": 7977.126308857178,
      "entrada": 0.9095,
-     "monto": 7071.375945292269,
-     "t_abre": 1798731932,
+     "monto": 7255.196377905603,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156930": {
+    "8156940": {
      "lado": "NO",
-     "acciones": 7753.769630074916,
+     "acciones": 7955.328887963531,
      "entrada": 0.9095,
-     "monto": 7052.053478553135,
-     "t_abre": 1798731932,
+     "monto": 7235.371623602831,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -374126,6 +375324,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156927",
+     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7071.375945292269,
+     "pnl": 703.6388378768006,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156930",
+     "pregunta": "Pedro Henrique: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7052.053478553135,
+     "pnl": 701.7161515217804,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -375728,10 +376952,14 @@
     [
      1798731932,
      53914.98
+    ],
+    [
+     1798735576,
+     55316.5
     ]
    ],
    "muerto": null,
-   "n_entradas": 513,
+   "n_entradas": 515,
    "operados": [
     "7493018",
     "7552648",
@@ -376245,11 +377473,13 @@
     "8156304",
     "8156332",
     "8156927",
-    "8156930"
+    "8156930",
+    "8156931",
+    "8156940"
    ]
   },
   "azar41": {
-   "efectivo": 65280.79347375283,
+   "efectivo": 66159.65942976727,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -376262,15 +377492,26 @@
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156934": {
-     "lado": "NO",
-     "acciones": 12673.60844831356,
+    "8156933": {
+     "lado": "SI",
+     "acciones": 12855.921750442154,
      "entrada": 0.9095,
-     "monto": 11526.646883741183,
-     "t_abre": 1798731932,
+     "monto": 11692.460832027138,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Álvaro Medrán: 2+ goals + assists",
+     "pregunta": "Álvaro Medrán: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156940": {
+     "lado": "NO",
+     "acciones": 112.45921965034279,
+     "entrada": 0.9095,
+     "monto": 102.28166027198677,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -383008,6 +384249,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156934",
+     "pregunta": "Álvaro Medrán: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11526.646883741183,
+     "pnl": 1146.961564572377,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -384610,10 +385864,14 @@
     [
      1798731932,
      88124.54
+    ],
+    [
+     1798735576,
+     89268.7
     ]
    ],
    "muerto": null,
-   "n_entradas": 520,
+   "n_entradas": 522,
    "operados": [
     "7493018",
     "7597213",
@@ -385134,43 +386392,34 @@
     "8156305",
     "8156333",
     "8156931",
-    "8156934"
+    "8156933",
+    "8156934",
+    "8156940"
    ]
   },
   "azar42": {
-   "efectivo": 35836.65747495169,
+   "efectivo": 45217.47414411011,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 8472.361699883006,
-     "entrada": 0.9095,
-     "monto": 7705.612966043593,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
-    "8156928": {
+    "8156931": {
      "lado": "NO",
-     "acciones": 8460.786376465441,
+     "acciones": 8802.570045826338,
      "entrada": 0.9095,
-     "monto": 7695.085209395318,
-     "t_abre": 1798731932,
+     "monto": 8005.937456679054,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156929": {
+    "8156932": {
      "lado": "NO",
-     "acciones": 8437.667359090188,
+     "acciones": 8778.517107862746,
      "entrada": 0.9095,
-     "monto": 7674.058463092526,
-     "t_abre": 1798731932,
+     "monto": 7984.0613096011675,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -391817,6 +393066,45 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7705.612966043593,
+     "pnl": 766.748733839413,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156928",
+     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7695.085209395318,
+     "pnl": 765.7011670701231,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156929",
+     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7674.058463092526,
+     "pnl": 763.6088959976623,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -393419,10 +394707,14 @@
     [
      1798731932,
      58670.39
+    ],
+    [
+     1798735576,
+     61040.45
     ]
    ],
    "muerto": null,
-   "n_entradas": 514,
+   "n_entradas": 516,
    "operados": [
     "7552648",
     "7625926",
@@ -393937,32 +395229,34 @@
     "8156304",
     "8156306",
     "8156928",
-    "8156929"
+    "8156929",
+    "8156931",
+    "8156932"
    ]
   },
   "azar43": {
-   "efectivo": 42621.14434060347,
+   "efectivo": 43727.411564787966,
    "posiciones": {
-    "8156927": {
+    "8156944": {
      "lado": "NO",
-     "acciones": 8297.137679467354,
-     "entrada": 0.9095,
-     "monto": 7546.246719475559,
-     "t_abre": 1798731932,
+     "acciones": 8380.242122079548,
+     "entrada": 0.92388875,
+     "monto": 7742.41141886542,
+     "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "ultimo": 0.915,
+     "pregunta": "Turki Al Madani: 3+ goals + assists",
      "categoria": "deportes"
     },
-    "8156929": {
+    "8156947": {
      "lado": "NO",
-     "acciones": 8274.46583058224,
+     "acciones": 8491.396225398215,
      "entrada": 0.9095,
-     "monto": 7525.626672914546,
-     "t_abre": 1798731932,
+     "monto": 7722.924866999676,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "pregunta": "Jordan Larsson: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -400440,6 +401734,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156927",
+     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7546.246719475559,
+     "pnl": 750.8909599917952,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156929",
+     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7525.626672914546,
+     "pnl": 748.8391576676931,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -402042,10 +403362,14 @@
     [
      1798731932,
      57535.59
+    ],
+    [
+     1798735576,
+     59037.59
     ]
    ],
    "muerto": null,
-   "n_entradas": 500,
+   "n_entradas": 502,
    "operados": [
     "7552648",
     "7625926",
@@ -402546,32 +403870,34 @@
     "8156306",
     "8156310",
     "8156927",
-    "8156929"
+    "8156929",
+    "8156944",
+    "8156947"
    ]
   },
   "azar44": {
-   "efectivo": 39217.713319905146,
+   "efectivo": 40237.17786037695,
    "posiciones": {
-    "8156928": {
+    "8156931": {
      "lado": "NO",
-     "acciones": 7634.585413492598,
+     "acciones": 7833.046477419763,
      "entrada": 0.9095,
-     "monto": 6943.655433571517,
-     "t_abre": 1798731932,
+     "monto": 7124.1557712132735,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156929": {
+    "8156940": {
      "lado": "NO",
-     "acciones": 7613.72398230006,
+     "acciones": 7811.642753279373,
      "entrada": 0.9095,
-     "monto": 6924.681961901904,
-     "t_abre": 1798731932,
+     "monto": 7104.68908410759,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -409244,6 +410570,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156928",
+     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6943.655433571517,
+     "pnl": 690.9299799210803,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156929",
+     "pregunta": "Sultan Harun: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6924.681961901904,
+     "pnl": 689.0420203981557,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -410846,10 +412198,14 @@
     [
      1798731932,
      52941.19
+    ],
+    [
+     1798735576,
+     54317.4
     ]
    ],
    "muerto": null,
-   "n_entradas": 515,
+   "n_entradas": 517,
    "operados": [
     "7552648",
     "7611715",
@@ -411365,11 +412721,13 @@
     "8156309",
     "8156314",
     "8156928",
-    "8156929"
+    "8156929",
+    "8156931",
+    "8156940"
    ]
   },
   "azar45": {
-   "efectivo": 50820.55767803271,
+   "efectivo": 51504.747554291636,
    "posiciones": {
     "8156933": {
      "lado": "SI",
@@ -411382,15 +412740,26 @@
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "8156937": {
+    "8156932": {
      "lado": "NO",
-     "acciones": 9866.299333436937,
+     "acciones": 10008.228730940722,
      "entrada": 0.9095,
-     "monto": 8973.399243760894,
-     "t_abre": 1798731932,
+     "monto": 9102.484030790587,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Bersant Celina: 2+ goals + assists",
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156940": {
+     "lado": "NO",
+     "acciones": 87.54857216869587,
+     "entrada": 0.9095,
+     "monto": 79.62542638742889,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -417829,6 +419198,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156937",
+     "pregunta": "Bersant Celina: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8973.399243760894,
+     "pnl": 892.9000896760426,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -419431,10 +420813,14 @@
     [
      1798731932,
      68604.23
+    ],
+    [
+     1798735576,
+     69494.95
     ]
    ],
    "muerto": null,
-   "n_entradas": 497,
+   "n_entradas": 499,
    "operados": [
     "7493018",
     "7625926",
@@ -419931,12 +421317,14 @@
     "8144460",
     "8156307",
     "8156310",
+    "8156932",
     "8156933",
-    "8156937"
+    "8156937",
+    "8156940"
    ]
   },
   "azar46": {
-   "efectivo": 34757.76852427574,
+   "efectivo": 35225.7073748551,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -419949,15 +421337,26 @@
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156936": {
-     "lado": "SI",
-     "acciones": 6747.870627382933,
+    "8156932": {
+     "lado": "NO",
+     "acciones": 6844.940580382659,
      "entrada": 0.9095,
-     "monto": 6137.188335604777,
-     "t_abre": 1798731932,
+     "monto": 6225.473457858028,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Bersant Celina: 1+ goals + assists",
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156974": {
+     "lado": "NO",
+     "acciones": 59.877206097360926,
+     "entrada": 0.9095,
+     "monto": 54.45831894554976,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Fashon Sakala: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -426279,6 +427678,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156936",
+     "pregunta": "Bersant Celina: 1+ goals + assists",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6137.188335604777,
+     "pnl": 610.6822917781556,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -427881,10 +429293,14 @@
     [
      1798731932,
      46920.58
+    ],
+    [
+     1798735576,
+     47529.77
     ]
    ],
    "muerto": null,
-   "n_entradas": 488,
+   "n_entradas": 490,
    "operados": [
     "7625927",
     "7626911",
@@ -428373,43 +429789,34 @@
     "8156304",
     "8156314",
     "8156931",
-    "8156936"
+    "8156932",
+    "8156936",
+    "8156974"
    ]
   },
   "azar47": {
-   "efectivo": 29124.844512438838,
+   "efectivo": 36748.737088913054,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 6885.581260883683,
-     "entrada": 0.9095,
-     "monto": 6262.43615677371,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
-    "8156938": {
+    "8156940": {
      "lado": "NO",
-     "acciones": 6876.173868607956,
+     "acciones": 7153.94520467591,
      "entrada": 0.9095,
-     "monto": 6253.880133498936,
-     "t_abre": 1798731932,
+     "monto": 6506.513163652739,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Bersant Celina: 3+ goals + assists",
+     "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156943": {
+    "8156944": {
      "lado": "NO",
-     "acciones": 6857.384789665391,
-     "entrada": 0.9095,
-     "monto": 6236.791466200672,
-     "t_abre": 1798731932,
+     "acciones": 7023.285194272666,
+     "entrada": 0.92388875,
+     "monto": 6488.734179030081,
+     "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Turki Al Madani: 2+ goals + assists",
+     "ultimo": 0.915,
+     "pregunta": "Turki Al Madani: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -434861,6 +436268,45 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6262.43615677371,
+     "pnl": 623.1451041099735,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156938",
+     "pregunta": "Bersant Celina: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6253.880133498936,
+     "pnl": 622.2937351090204,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156943",
+     "pregunta": "Turki Al Madani: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6236.791466200672,
+     "pnl": 620.5933234647182,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -436463,10 +437909,14 @@
     [
      1798731932,
      47682.07
+    ],
+    [
+     1798735576,
+     49613.59
     ]
    ],
    "muerto": null,
-   "n_entradas": 499,
+   "n_entradas": 501,
    "operados": [
     "7625927",
     "7626913",
@@ -436966,43 +438416,34 @@
     "8156307",
     "8156332",
     "8156938",
-    "8156943"
+    "8156940",
+    "8156943",
+    "8156944"
    ]
   },
   "azar48": {
-   "efectivo": 37490.43312830042,
+   "efectivo": 47304.15195154018,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 8863.34083948117,
-     "entrada": 0.9095,
-     "monto": 8061.208493508125,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
-    "8156927": {
+    "8156967": {
      "lado": "NO",
-     "acciones": 8851.231342694871,
+     "acciones": 9208.787507342091,
      "entrada": 0.9095,
-     "monto": 8050.1949061809855,
-     "t_abre": 1798731932,
+     "monto": 8375.392237927632,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "pregunta": "Lázaro: 2+ goals + assists",
      "categoria": "deportes"
     },
-    "8156928": {
+    "8156984": {
      "lado": "NO",
-     "acciones": 8827.045438205738,
+     "acciones": 9183.624584072992,
      "entrada": 0.9095,
-     "monto": 8028.197826048118,
-     "t_abre": 1798731932,
+     "monto": 8352.506559214386,
+     "t_abre": 1798735576,
      "event_id": "1646283",
      "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "pregunta": "Omar Colley: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -443766,6 +445207,45 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8061.208493508125,
+     "pnl": 802.1323459730456,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156927",
+     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8050.1949061809855,
+     "pnl": 801.0364365138857,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156928",
+     "pregunta": "Sultan Harun: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8028.197826048118,
+     "pnl": 798.8476121576196,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -445368,10 +446848,14 @@
     [
      1798731932,
      61377.89
+    ],
+    [
+     1798735576,
+     63857.32
     ]
    ],
    "muerto": null,
-   "n_entradas": 523,
+   "n_entradas": 525,
    "operados": [
     "7611715",
     "7625927",
@@ -445895,34 +447379,14 @@
     "8156304",
     "8156305",
     "8156927",
-    "8156928"
+    "8156928",
+    "8156967",
+    "8156984"
    ]
   },
   "azar49": {
-   "efectivo": 29631.639066249827,
+   "efectivo": 37104.38313478938,
    "posiciones": {
-    "8131006": {
-     "lado": "SI",
-     "acciones": 7005.395637277985,
-     "entrada": 0.9095,
-     "monto": 6371.407332104327,
-     "t_abre": 1798731932,
-     "event_id": "1638872",
-     "ultimo": 0.9,
-     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-     "categoria": "deportes"
-    },
-    "8156927": {
-     "lado": "NO",
-     "acciones": 6995.824549186857,
-     "entrada": 0.9095,
-     "monto": 6362.702427485447,
-     "t_abre": 1798731932,
-     "event_id": "1646283",
-     "ultimo": 0.9,
-     "pregunta": "Sultan Harun: 1+ goals + assists",
-     "categoria": "deportes"
-    },
     "8156931": {
      "lado": "NO",
      "acciones": 6976.708525910728,
@@ -445932,6 +447396,17 @@
      "event_id": "1646283",
      "ultimo": 0.9,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8156946": {
+     "lado": "NO",
+     "acciones": 7178.093587603396,
+     "entrada": 0.9095,
+     "monto": 6528.476117925289,
+     "t_abre": 1798735576,
+     "event_id": "1646283",
+     "ultimo": 0.9,
+     "pregunta": "Jordan Larsson: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -452422,6 +453897,32 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8131006",
+     "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6371.407332104327,
+     "pnl": 633.9883051736579,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156927",
+     "pregunta": "Sultan Harun: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 6362.702427485447,
+     "pnl": 633.1221217014108,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798735576
     }
    ],
    "curva": [
@@ -454024,10 +455525,14 @@
     [
      1798731932,
      48511.77
+    ],
+    [
+     1798735576,
+     49843.71
     ]
    ],
    "muerto": null,
-   "n_entradas": 502,
+   "n_entradas": 503,
    "operados": [
     "7493018",
     "7611715",
@@ -454530,7 +456035,8 @@
     "8156314",
     "8156337",
     "8156927",
-    "8156931"
+    "8156931",
+    "8156946"
    ]
   }
  },
@@ -455828,10 +457334,6 @@
    "pregunta": "Turki Al Madani: 3+ goals + assists",
    "evento": "1646283"
   },
-  "8156945": {
-   "pregunta": "Jordan Larsson: 1+ goals + assists",
-   "evento": "1646283"
-  },
   "8156946": {
    "pregunta": "Jordan Larsson: 2+ goals + assists",
    "evento": "1646283"
@@ -455840,224 +457342,32 @@
    "pregunta": "Jordan Larsson: 3+ goals + assists",
    "evento": "1646283"
   },
-  "8156948": {
-   "pregunta": "Abdullah Khateeb: 1+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156949": {
-   "pregunta": "Abdullah Khateeb: 2+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156950": {
-   "pregunta": "Abdullah Khateeb: 3+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156951": {
-   "pregunta": "Khalid Al Ghannam: 1+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156952": {
-   "pregunta": "Khalid Al Ghannam: 2+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156953": {
-   "pregunta": "Khalid Al Ghannam: 3+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156954": {
-   "pregunta": "Abdoulaye Kanté: 1+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156955": {
-   "pregunta": "Abdoulaye Kanté: 2+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156956": {
-   "pregunta": "Abdoulaye Kanté: 3+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156957": {
-   "pregunta": "Ali Al Hussien: 1+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156958": {
-   "pregunta": "Ali Al Hussien: 2+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156959": {
-   "pregunta": "Ali Al Hussien: 3+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156960": {
-   "pregunta": "Yago Souza: 1+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156961": {
-   "pregunta": "Yago Souza: 2+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156963": {
-   "pregunta": "Rayan Enad: 1+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156964": {
-   "pregunta": "Rayan Enad: 2+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156965": {
-   "pregunta": "Rayan Enad: 3+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156966": {
-   "pregunta": "Lázaro: 1+ goals + assists",
-   "evento": "1646283"
-  },
   "8156967": {
    "pregunta": "Lázaro: 2+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156968": {
-   "pregunta": "Lázaro: 3+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156969": {
-   "pregunta": "Nawaf Al Harthi: 1+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156970": {
-   "pregunta": "Nawaf Al Harthi: 2+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156971": {
-   "pregunta": "Nawaf Al Harthi: 3+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156972": {
-   "pregunta": "Fashon Sakala: 1+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156973": {
-   "pregunta": "Fashon Sakala: 2+ goals + assists",
    "evento": "1646283"
   },
   "8156974": {
    "pregunta": "Fashon Sakala: 3+ goals + assists",
    "evento": "1646283"
   },
-  "8156975": {
-   "pregunta": "Alfa Semedo: 1+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156977": {
-   "pregunta": "Alfa Semedo: 3+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156978": {
-   "pregunta": "Ziyad Al Sahafi: 1+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156979": {
-   "pregunta": "Ziyad Al Sahafi: 2+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156980": {
-   "pregunta": "Ziyad Al Sahafi: 3+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156981": {
-   "pregunta": "Mohammed Al Baqawi: 1+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156982": {
-   "pregunta": "Mohammed Al Baqawi: 2+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156983": {
-   "pregunta": "Mohammed Al Baqawi: 3+ goals + assists",
-   "evento": "1646283"
-  },
   "8156984": {
    "pregunta": "Omar Colley: 1+ goals + assists",
    "evento": "1646283"
   },
-  "8156985": {
-   "pregunta": "Omar Colley: 2+ goals + assists",
-   "evento": "1646283"
+  "8141336": {
+   "pregunta": "UTR: Peter Alam vs. Marcel Zielinski",
+   "evento": "1642167"
   },
-  "8156986": {
-   "pregunta": "Omar Colley: 3+ goals + assists",
-   "evento": "1646283"
+  "8098230": {
+   "pregunta": "UTR: Kase Schinnerer vs. Sean Grosman",
+   "evento": "1632802"
   },
-  "8075040": {
-   "pregunta": "Al Ettifaq Saudi Club to score first vs. Al Fayha Saudi Club?",
-   "evento": "1625881"
-  },
-  "8075011": {
-   "pregunta": "Exact Score: Al Ettifaq Saudi Club 2 - 1 Al Fayha Saudi Club?",
-   "evento": "1625880"
+  "8098229": {
+   "pregunta": "UTR: Tristan Stratton vs. Mikkel Zinder",
+   "evento": "1632801"
   }
  },
  "senales": [
-  {
-   "t": "2026-12-26 18:38",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8054002",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 127.12,
-   "pregunta": "Mikkel Damsgaard: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-26 18:38",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "8053632",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 266.83,
-   "pregunta": "Craig Sibbald: 3+ goals + assists"
-  },
-  {
-   "t": "2026-12-26 18:38",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "8053634",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 266.02,
-   "pregunta": "Scott Tanser: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-26 18:38",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "8053636",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 266.02,
-   "pregunta": "Alex Oxlade-Chamberlain: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-26 18:38",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "8053661",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 14.77,
-   "pregunta": "Liam Scales: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-26 18:38",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "8053801",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 265.59,
-   "pregunta": "Taylor Steven: 2+ goals + assists"
-  },
   {
    "t": "2026-12-26 18:38",
    "bot": "caza-g2-4abd02",
@@ -458981,6 +460291,66 @@
    "precio": 0.9,
    "monto": 140.73,
    "pregunta": "Sultan Harun: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 16:46",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8156931",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 16192.12,
+   "pregunta": "Pedro Henrique: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 16:46",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8156932",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 16144.49,
+   "pregunta": "Pedro Henrique: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 16:46",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8156931",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 1489.85,
+   "pregunta": "Pedro Henrique: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 16:46",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8156932",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 1485.78,
+   "pregunta": "Pedro Henrique: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 16:46",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8156931",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 146.89,
+   "pregunta": "Pedro Henrique: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 16:46",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8156932",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 146.49,
+   "pregunta": "Pedro Henrique: 3+ goals + assists"
   }
  ],
  "cementerio": [
@@ -459036,5 +460406,5 @@
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2026-12-31T15:45:32.540933+00:00"
+ "actualizado": "2026-12-31T16:46:16.821247+00:00"
 }
