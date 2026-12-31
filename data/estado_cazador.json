@@ -73,7 +73,7 @@
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 82664.21577167638,
+   "efectivo": 52921.92646805165,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -82,7 +82,7 @@
      "monto": 16192.115309879793,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -93,8 +93,30 @@
      "monto": 16144.487880658251,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 16374.98387051959,
+     "entrada": 0.9095,
+     "monto": 14893.047830237567,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 16072.542796291387,
+     "entrada": 0.92388875,
+     "monto": 14849.241473387156,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -8217,10 +8239,14 @@
     [
      1798735576,
      114663.05
+    ],
+    [
+     1798738998,
+     105476.06
     ]
    ],
    "muerto": null,
-   "n_entradas": 503,
+   "n_entradas": 505,
    "operados": [
     "7626911",
     "7626912",
@@ -8724,32 +8750,45 @@
     "8156927",
     "8156928",
     "8156931",
-    "8156932"
+    "8156932",
+    "8159520",
+    "8159522"
    ]
   },
   "caza-g1-0f844f": {
-   "efectivo": 8414.667507791286,
+   "efectivo": 7749.337417871819,
    "posiciones": {
-    "8156931": {
+    "8159520": {
      "lado": "NO",
-     "acciones": 1638.0990214890182,
+     "acciones": 1091.9138647049606,
      "entrada": 0.9095,
-     "monto": 1489.851060044262,
-     "t_abre": 1798735576,
-     "event_id": "1646283",
+     "monto": 993.0956599491617,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
      "ultimo": 0.9,
-     "pregunta": "Pedro Henrique: 2+ goals + assists",
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
      "categoria": "deportes"
     },
-    "8156932": {
+    "8159522": {
      "lado": "NO",
-     "acciones": 1633.6229316724102,
+     "acciones": 1073.8451023979405,
+     "entrada": 0.92388875,
+     "monto": 992.1134093480553,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 828.1097781134246,
      "entrada": 0.9095,
-     "monto": 1485.780056356057,
-     "t_abre": 1798735576,
-     "event_id": "1646283",
+     "monto": 753.1658431941596,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
      "ultimo": 0.9,
-     "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -14694,6 +14733,32 @@
      "motivo": "resolucion",
      "t_abre": 1798731932,
      "t_cierra": 1798735576
+    },
+    {
+     "mercado_id": "8156931",
+     "pregunta": "Pedro Henrique: 2+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 0.633625,
+     "monto": 1489.851060044262,
+     "pnl": -451.91056755328304,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798735576,
+     "t_cierra": 1798738998
+    },
+    {
+     "mercado_id": "8156932",
+     "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 0.633625,
+     "monto": 1485.780056356057,
+     "pnl": -450.6757262751262,
+     "motivo": "cortar_perdida",
+     "t_abre": 1798735576,
+     "t_cierra": 1798738998
     }
    ],
    "curva": [
@@ -16300,10 +16365,14 @@
     [
      1798735576,
      11359.22
+    ],
+    [
+     1798738998,
+     10459.93
     ]
    ],
    "muerto": null,
-   "n_entradas": 459,
+   "n_entradas": 462,
    "operados": [
     "7626911",
     "7626912",
@@ -16763,7 +16832,10 @@
     "8156927",
     "8156928",
     "8156931",
-    "8156932"
+    "8156932",
+    "8159520",
+    "8159522",
+    "8159524"
    ]
   },
   "caza-g2-4abd02": {
@@ -19451,7 +19523,7 @@
    ]
   },
   "caza-g2-778514": {
-   "efectivo": 815.2578508659916,
+   "efectivo": 544.0266284196567,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -19460,7 +19532,7 @@
      "monto": 146.89495232847165,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -19471,8 +19543,30 @@
      "monto": 146.4883464543794,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 149.3167274919163,
+     "entrada": 0.9095,
+     "monto": 135.80356365389787,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 146.58437911754743,
+     "entrada": 0.92388875,
+     "monto": 135.427658792437,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -20945,10 +21039,14 @@
     [
      1798735576,
      1105.58
+    ],
+    [
+     1798738998,
+     1022.21
     ]
    ],
    "muerto": null,
-   "n_entradas": 85,
+   "n_entradas": 87,
    "operados": [
     "7788414",
     "7788417",
@@ -21034,7 +21132,9 @@
     "8156927",
     "8156928",
     "8156931",
-    "8156932"
+    "8156932",
+    "8159520",
+    "8159522"
    ]
   }
  },
@@ -22192,7 +22292,7 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 43747.74544317754,
+   "efectivo": 29430.603655455532,
    "posiciones": {
     "8156933": {
      "lado": "SI",
@@ -22201,7 +22301,7 @@
      "monto": 7745.716020593268,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -22212,8 +22312,30 @@
      "monto": 7724.550926085981,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jack Hendry: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 7881.654356860738,
+     "entrada": 0.9095,
+     "monto": 7168.36463756484,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159526": {
+     "lado": "NO",
+     "acciones": 7860.117812157416,
+     "entrada": 0.9095,
+     "monto": 7148.77715015717,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -30544,10 +30666,14 @@
     [
      1798735576,
      59056.42
+    ],
+    [
+     1798738998,
+     54654.46
     ]
    ],
    "muerto": null,
-   "n_entradas": 519,
+   "n_entradas": 521,
    "operados": [
     "7597213",
     "7611715",
@@ -31067,11 +31193,13 @@
     "8156928",
     "8156930",
     "8156933",
-    "8156940"
+    "8156940",
+    "8159524",
+    "8159526"
    ]
   },
   "azar1": {
-   "efectivo": 42721.59104449848,
+   "efectivo": 28740.27451755625,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -31080,7 +31208,7 @@
      "monto": 7564.031216383769,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -31091,8 +31219,30 @@
      "monto": 7543.362573856054,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 7696.780960409585,
+     "entrada": 0.9095,
+     "monto": 7000.222283492517,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159525": {
+     "lado": "NO",
+     "acciones": 7675.749580483461,
+     "entrada": 0.9095,
+     "monto": 6981.094243449707,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -39267,10 +39417,14 @@
     [
      1798735576,
      57671.18
+    ],
+    [
+     1798738998,
+     53372.48
     ]
    ],
    "muerto": null,
-   "n_entradas": 507,
+   "n_entradas": 509,
    "operados": [
     "7552648",
     "7625927",
@@ -39778,11 +39932,13 @@
     "8156929",
     "8156931",
     "8156932",
-    "8156937"
+    "8156937",
+    "8159524",
+    "8159525"
    ]
   },
   "azar2": {
-   "efectivo": 33248.56681120796,
+   "efectivo": 22371.60258631698,
    "posiciones": {
     "8156933": {
      "lado": "SI",
@@ -39791,7 +39947,7 @@
      "monto": 5808.5935379886805,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -39802,7 +39958,7 @@
      "monto": 5876.051486839614,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -39813,8 +39969,30 @@
      "monto": 51.40169469470311,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.915,
+     "ultimo": 0.65,
      "pregunta": "Turki Al Madani: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 5987.820316625539,
+     "entrada": 0.9095,
+     "monto": 5445.922577970928,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159530": {
+     "lado": "NO",
+     "acciones": 5971.458655217209,
+     "entrada": 0.9095,
+     "monto": 5431.041646920051,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Shaquille Pinas: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -47794,10 +47972,14 @@
     [
      1798735576,
      44862.07
+    ],
+    [
+     1798738998,
+     41521.88
     ]
    ],
    "muerto": null,
-   "n_entradas": 493,
+   "n_entradas": 495,
    "operados": [
     "7597213",
     "7611715",
@@ -48291,11 +48473,13 @@
     "8156932",
     "8156933",
     "8156937",
-    "8156944"
+    "8156944",
+    "8159520",
+    "8159530"
    ]
   },
   "azar3": {
-   "efectivo": 43436.900817281865,
+   "efectivo": 29221.487850961184,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -48304,7 +48488,7 @@
      "monto": 7690.67971702323,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -48315,8 +48499,30 @@
      "monto": 7669.665008685962,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159528": {
+     "lado": "NO",
+     "acciones": 7825.652158914798,
+     "entrada": 0.9095,
+     "monto": 7117.430638533008,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159529": {
+     "lado": "NO",
+     "acciones": 7804.268639678587,
+     "entrada": 0.9095,
+     "monto": 7097.982327787674,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Shaquille Pinas: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -56543,10 +56749,14 @@
     [
      1798735576,
      58636.8
+    ],
+    [
+     1798738998,
+     54266.12
     ]
    ],
    "muerto": null,
-   "n_entradas": 511,
+   "n_entradas": 513,
    "operados": [
     "7493018",
     "7552648",
@@ -57058,11 +57268,13 @@
     "8156928",
     "8156929",
     "8156931",
-    "8156932"
+    "8156932",
+    "8159528",
+    "8159529"
    ]
   },
   "azar4": {
-   "efectivo": 42564.50535931564,
+   "efectivo": 28659.994570588548,
    "posiciones": {
     "8156932": {
      "lado": "NO",
@@ -57071,7 +57283,7 @@
      "monto": 7400.513636775879,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -57082,8 +57294,30 @@
      "monto": 7507.263654546109,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jordan Larsson: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 7534.473537772298,
+     "entrada": 0.92388875,
+     "monto": 6961.015338720526,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 7634.409510727392,
+     "entrada": 0.9095,
+     "monto": 6943.495450006563,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -65245,10 +65479,14 @@
     [
      1798735576,
      57316.57
+    ],
+    [
+     1798738998,
+     53079.27
     ]
    ],
    "muerto": null,
-   "n_entradas": 506,
+   "n_entradas": 508,
    "operados": [
     "7626913",
     "7682318",
@@ -65755,11 +65993,13 @@
     "8156310",
     "8156930",
     "8156932",
-    "8156946"
+    "8156946",
+    "8159522",
+    "8159524"
    ]
   },
   "azar5": {
-   "efectivo": 43761.783754511576,
+   "efectivo": 29445.229660626628,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -65768,7 +66008,7 @@
      "monto": 7634.623457434026,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -65779,7 +66019,7 @@
      "monto": 7613.761922286784,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -65790,8 +66030,30 @@
      "monto": 199.0910068309713,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 7881.33082862025,
+     "entrada": 0.9095,
+     "monto": 7168.070388630117,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 7859.795167954732,
+     "entrada": 0.9095,
+     "monto": 7148.483705254829,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -74018,10 +74280,14 @@
     [
      1798735576,
      59047.91
+    ],
+    [
+     1798738998,
+     54652.22
     ]
    ],
    "muerto": null,
-   "n_entradas": 512,
+   "n_entradas": 514,
    "operados": [
     "7552648",
     "7626911",
@@ -74534,11 +74800,13 @@
     "8156333",
     "8156931",
     "8156932",
-    "8156933"
+    "8156933",
+    "8159520",
+    "8159524"
    ]
   },
   "azar6": {
-   "efectivo": 52160.353621688715,
+   "efectivo": 35114.99298185146,
    "posiciones": {
     "8156940": {
      "lado": "NO",
@@ -74547,7 +74815,7 @@
      "monto": 9235.202468024125,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -74558,8 +74826,30 @@
      "monto": 9209.967366129093,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.915,
+     "ultimo": 0.65,
      "pregunta": "Turki Al Madani: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 9236.414041029084,
+     "entrada": 0.92388875,
+     "monto": 8533.41902284881,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159527": {
+     "lado": "NO",
+     "acciones": 9358.924262769047,
+     "entrada": 0.9095,
+     "monto": 8511.941616988448,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -82877,10 +83167,14 @@
     [
      1798735576,
      70420.45
+    ],
+    [
+     1798738998,
+     65069.2
     ]
    ],
    "muerto": null,
-   "n_entradas": 518,
+   "n_entradas": 520,
    "operados": [
     "7626913",
     "7673673",
@@ -83399,11 +83693,13 @@
     "8156928",
     "8156930",
     "8156940",
-    "8156944"
+    "8156944",
+    "8159522",
+    "8159527"
    ]
   },
   "azar7": {
-   "efectivo": 44869.17477432397,
+   "efectivo": 38083.71742873627,
    "posiciones": {
     "8156940": {
      "lado": "NO",
@@ -83412,19 +83708,8 @@
      "monto": 7980.748285692314,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jack Hendry: 2+ goals + assists",
-     "categoria": "deportes"
-    },
-    "8156942": {
-     "lado": "NO",
-     "acciones": 8750.897160837616,
-     "entrada": 0.9095,
-     "monto": 7958.940967781811,
-     "t_abre": 1798731932,
-     "event_id": "1646283",
-     "ultimo": 0.9995,
-     "pregunta": "Turki Al Madani: 1+ goals + assists",
      "categoria": "deportes"
     },
     "8156974": {
@@ -83434,8 +83719,30 @@
      "monto": 206.03112275476087,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Fashon Sakala: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 8552.836732420414,
+     "entrada": 0.9095,
+     "monto": 7778.805008136365,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159529": {
+     "lado": "NO",
+     "acciones": 8529.4661883331,
+     "entrada": 0.9095,
+     "monto": 7757.549498288954,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Shaquille Pinas: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -89939,6 +90246,19 @@
      "motivo": "resolucion",
      "t_abre": 1798725455,
      "t_cierra": 1798728629
+    },
+    {
+     "mercado_id": "8156942",
+     "pregunta": "Turki Al Madani: 1+ goals + assists",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7958.940967781811,
+     "pnl": 791.9561930558048,
+     "motivo": "resolucion",
+     "t_abre": 1798731932,
+     "t_cierra": 1798738998
     }
    ],
    "curva": [
@@ -91545,10 +91865,14 @@
     [
      1798735576,
      61716.96
+    ],
+    [
+     1798738998,
+     59308.7
     ]
    ],
    "muerto": null,
-   "n_entradas": 503,
+   "n_entradas": 505,
    "operados": [
     "7493018",
     "7552648",
@@ -92052,11 +92376,13 @@
     "8156332",
     "8156940",
     "8156942",
-    "8156974"
+    "8156974",
+    "8159524",
+    "8159529"
    ]
   },
   "azar8": {
-   "efectivo": 31126.591568863216,
+   "efectivo": 20939.922053773375,
    "posiciones": {
     "8156932": {
      "lado": "NO",
@@ -92065,7 +92391,7 @@
      "monto": 5511.089463903021,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -92076,8 +92402,30 @@
      "monto": 5496.0304649632835,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159527": {
+     "lado": "NO",
+     "acciones": 5607.809809801628,
+     "entrada": 0.9095,
+     "monto": 5100.30302201458,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159528": {
+     "lado": "NO",
+     "acciones": 5592.486523447236,
+     "entrada": 0.9095,
+     "monto": 5086.366493075261,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -100031,10 +100379,14 @@
     [
      1798735576,
      42018.74
+    ],
+    [
+     1798738998,
+     38886.74
     ]
    ],
    "muerto": null,
-   "n_entradas": 490,
+   "n_entradas": 492,
    "operados": [
     "7493018",
     "7552648",
@@ -100525,11 +100877,13 @@
     "8156307",
     "8156336",
     "8156932",
-    "8156933"
+    "8156933",
+    "8159527",
+    "8159528"
    ]
   },
   "azar9": {
-   "efectivo": 31539.06524713167,
+   "efectivo": 21217.407195475003,
    "posiciones": {
     "8156940": {
      "lado": "NO",
@@ -100538,7 +100892,7 @@
      "monto": 5584.119603981594,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -100549,8 +100903,30 @@
      "monto": 5568.8610508866905,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jordan Larsson: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 5682.121638456603,
+     "entrada": 0.9095,
+     "monto": 5167.889630176281,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 5666.595295745343,
+     "entrada": 0.9095,
+     "monto": 5153.768421480389,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -108582,10 +108958,14 @@
     [
      1798735576,
      42575.55
+    ],
+    [
+     1798738998,
+     39402.05
     ]
    ],
    "muerto": null,
-   "n_entradas": 496,
+   "n_entradas": 498,
    "operados": [
     "7611715",
     "7625926",
@@ -109082,11 +109462,13 @@
     "8156927",
     "8156928",
     "8156940",
-    "8156946"
+    "8156946",
+    "8159520",
+    "8159524"
    ]
   },
   "azar10": {
-   "efectivo": 46898.34241805736,
+   "efectivo": 31550.11792770988,
    "posiciones": {
     "8156932": {
      "lado": "NO",
@@ -109095,7 +109477,7 @@
      "monto": 8303.54201175106,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -109106,8 +109488,30 @@
      "monto": 8280.852663089592,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 8449.27026762869,
+     "entrada": 0.9095,
+     "monto": 7684.611308408293,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 8294.952375964296,
+     "entrada": 0.92388875,
+     "monto": 7663.613181939184,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -117412,10 +117816,14 @@
     [
      1798735576,
      63309.51
+    ],
+    [
+     1798738998,
+     58596.85
     ]
    ],
    "muerto": null,
-   "n_entradas": 517,
+   "n_entradas": 519,
    "operados": [
     "7493018",
     "7625927",
@@ -117933,11 +118341,13 @@
     "8156304",
     "8156310",
     "8156932",
-    "8156933"
+    "8156933",
+    "8159520",
+    "8159522"
    ]
   },
   "azar11": {
-   "efectivo": 43142.044879079716,
+   "efectivo": 29026.787798735408,
    "posiciones": {
     "8156940": {
      "lado": "NO",
@@ -117946,7 +118356,7 @@
      "monto": 7516.155906535336,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -117957,7 +118367,7 @@
      "monto": 7624.574026677606,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -117968,8 +118378,30 @@
      "monto": 87.58404496788899,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 7648.671180645209,
+     "entrada": 0.92388875,
+     "monto": 7066.521256247326,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159527": {
+     "lado": "NO",
+     "acciones": 7750.12185167343,
+     "entrada": 0.9095,
+     "monto": 7048.735824096984,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -125962,10 +126394,14 @@
     [
      1798735576,
      58211.29
+    ],
+    [
+     1798738998,
+     53883.78
     ]
    ],
    "muerto": null,
-   "n_entradas": 494,
+   "n_entradas": 496,
    "operados": [
     "7625926",
     "7626919",
@@ -126460,11 +126896,13 @@
     "8156931",
     "8156932",
     "8156939",
-    "8156940"
+    "8156940",
+    "8159522",
+    "8159527"
    ]
   },
   "azar12": {
-   "efectivo": 35060.24812893528,
+   "efectivo": 23590.451340075135,
    "posiciones": {
     "8156932": {
      "lado": "NO",
@@ -126473,7 +126911,7 @@
      "monto": 6125.0980193637515,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -126484,7 +126922,7 @@
      "monto": 6196.231684715771,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -126495,8 +126933,30 @@
      "monto": 54.20252188543964,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jordan Larsson: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159526": {
+     "lado": "NO",
+     "acciones": 6314.177450610446,
+     "entrada": 0.9095,
+     "monto": 5742.7443913302,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159531": {
+     "lado": "NO",
+     "acciones": 6296.9240214732745,
+     "entrada": 0.9095,
+     "monto": 5727.052397529943,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Shaquille Pinas: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -134697,10 +135157,14 @@
     [
      1798735576,
      47306.51
+    ],
+    [
+     1798738998,
+     43784.97
     ]
    ],
    "muerto": null,
-   "n_entradas": 510,
+   "n_entradas": 512,
    "operados": [
     "7597213",
     "7625927",
@@ -135211,11 +135675,13 @@
     "8156932",
     "8156933",
     "8156937",
-    "8156946"
+    "8156946",
+    "8159526",
+    "8159531"
    ]
   },
   "azar13": {
-   "efectivo": 42603.74066957002,
+   "efectivo": 28681.363348551167,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -135224,7 +135690,7 @@
      "monto": 7543.165328830731,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -135235,8 +135701,30 @@
      "monto": 7522.553702140011,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.915,
+     "ultimo": 0.65,
      "pregunta": "Turki Al Madani: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 7544.154922238782,
+     "entrada": 0.92388875,
+     "monto": 6969.9598609135355,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 7644.219307427508,
+     "entrada": 0.9095,
+     "monto": 6952.417460105318,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -143411,10 +143899,14 @@
     [
      1798735576,
      57518.29
+    ],
+    [
+     1798738998,
+     53147.48
     ]
    ],
    "muerto": null,
-   "n_entradas": 507,
+   "n_entradas": 509,
    "operados": [
     "7626911",
     "7682315",
@@ -143922,11 +144414,13 @@
     "8156928",
     "8156929",
     "8156931",
-    "8156944"
+    "8156944",
+    "8159522",
+    "8159524"
    ]
   },
   "azar14": {
-   "efectivo": 34855.973525062946,
+   "efectivo": 23448.804765804387,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -143935,7 +144429,7 @@
      "monto": 6171.391686849978,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -143946,8 +144440,30 @@
      "monto": 6154.5284184385855,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 6279.7004237227,
+     "entrada": 0.9095,
+     "monto": 5711.387535375796,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159528": {
+     "lado": "NO",
+     "acciones": 6262.541202729809,
+     "entrada": 0.9095,
+     "monto": 5695.781223882761,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -151966,10 +152482,14 @@
     [
      1798735576,
      47053.15
+    ],
+    [
+     1798738998,
+     43545.89
     ]
    ],
    "muerto": null,
-   "n_entradas": 495,
+   "n_entradas": 497,
    "operados": [
     "7597213",
     "7625926",
@@ -152465,11 +152985,13 @@
     "8156309",
     "8156336",
     "8156931",
-    "8156933"
+    "8156933",
+    "8159524",
+    "8159528"
    ]
   },
   "azar15": {
-   "efectivo": 38578.989212547815,
+   "efectivo": 27416.60343609812,
    "posiciones": {
     "8156974": {
      "lado": "NO",
@@ -152478,8 +153000,30 @@
      "monto": 5805.4898630939415,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Fashon Sakala: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159527": {
+     "lado": "NO",
+     "acciones": 6144.946232450017,
+     "entrada": 0.9095,
+     "monto": 5588.828598413291,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159528": {
+     "lado": "NO",
+     "acciones": 6128.15522598835,
+     "entrada": 0.9095,
+     "monto": 5573.557178036404,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -160446,10 +160990,14 @@
     [
      1798735576,
      44323.84
+    ],
+    [
+     1798738998,
+     42611.45
     ]
    ],
    "muerto": null,
-   "n_entradas": 490,
+   "n_entradas": 492,
    "operados": [
     "7493018",
     "7597213",
@@ -160940,11 +161488,13 @@
     "8156310",
     "8156927",
     "8156929",
-    "8156974"
+    "8156974",
+    "8159527",
+    "8159528"
    ]
   },
   "azar16": {
-   "efectivo": 38313.04540316353,
+   "efectivo": 25818.355441776817,
    "posiciones": {
     "8156933": {
      "lado": "SI",
@@ -160953,7 +161503,7 @@
      "monto": 6661.329964462291,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -160964,8 +161514,30 @@
      "monto": 6757.417496623035,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.915,
+     "ultimo": 0.65,
      "pregunta": "Turki Al Madani: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 6878.385995746752,
+     "entrada": 0.9095,
+     "monto": 6255.8920631316705,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159543": {
+     "lado": "NO",
+     "acciones": 6859.5908721880605,
+     "entrada": 0.9095,
+     "monto": 6238.797898255041,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Iker Kortajarena: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -168893,10 +169465,14 @@
     [
      1798735576,
      51597.2
+    ],
+    [
+     1798738998,
+     47697.41
     ]
    ],
    "muerto": null,
-   "n_entradas": 488,
+   "n_entradas": 490,
    "operados": [
     "7611715",
     "7625926",
@@ -169385,11 +169961,13 @@
     "8156339",
     "8156927",
     "8156933",
-    "8156944"
+    "8156944",
+    "8159524",
+    "8159543"
    ]
   },
   "azar17": {
-   "efectivo": 50069.10409919101,
+   "efectivo": 33689.14550550493,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -169398,7 +169976,7 @@
      "monto": 8624.621277780045,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -169409,7 +169987,7 @@
      "monto": 8848.988020475046,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -169420,8 +169998,30 @@
      "monto": 200.1869680622549,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 9017.24477757411,
+     "entrada": 0.9095,
+     "monto": 8201.184125203652,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 8852.5533712608,
+     "entrada": 0.92388875,
+     "monto": 8178.7744684824265,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -177752,10 +178352,14 @@
     [
      1798735576,
      67558.29
+    ],
+    [
+     1798738998,
+     62535.83
     ]
    ],
    "muerto": null,
-   "n_entradas": 520,
+   "n_entradas": 522,
    "operados": [
     "7597213",
     "7611715",
@@ -178276,11 +178880,13 @@
     "8156931",
     "8156932",
     "8156933",
-    "8156941"
+    "8156941",
+    "8159520",
+    "8159522"
    ]
   },
   "azar18": {
-   "efectivo": 42138.32844754001,
+   "efectivo": 28347.89383269485,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -178289,7 +178895,7 @@
      "monto": 7460.762204559102,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -178300,8 +178906,30 @@
      "monto": 7440.375743612681,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Lázaro: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 7591.699563826929,
+     "entrada": 0.9095,
+     "monto": 6904.6507533005915,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 7570.955317806011,
+     "entrada": 0.9095,
+     "monto": 6885.783861544567,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -186333,10 +186961,14 @@
     [
      1798735576,
      56883.82
+    ],
+    [
+     1798738998,
+     52643.8
     ]
    ],
    "muerto": null,
-   "n_entradas": 496,
+   "n_entradas": 498,
    "operados": [
     "7552648",
     "7597213",
@@ -186833,11 +187465,13 @@
     "8156929",
     "8156931",
     "8156934",
-    "8156967"
+    "8156967",
+    "8159520",
+    "8159524"
    ]
   },
   "azar19": {
-   "efectivo": 50217.404913005004,
+   "efectivo": 33782.964713457215,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -186846,7 +187480,7 @@
      "monto": 8891.195507491957,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -186857,8 +187491,30 @@
      "monto": 8866.900401307,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159526": {
+     "lado": "NO",
+     "acciones": 9047.237159613447,
+     "entrada": 0.9095,
+     "monto": 8228.46219666843,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159536": {
+     "lado": "NO",
+     "acciones": 9022.515671115294,
+     "entrada": 0.9095,
+     "monto": 8205.97800287936,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "John Buckley: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -195046,10 +195702,14 @@
     [
      1798735576,
      67790.01
+    ],
+    [
+     1798738998,
+     62737.07
     ]
    ],
    "muerto": null,
-   "n_entradas": 508,
+   "n_entradas": 510,
    "operados": [
     "7493018",
     "7611715",
@@ -195558,11 +196218,13 @@
     "8156930",
     "8156931",
     "8156932",
-    "8156935"
+    "8156935",
+    "8159526",
+    "8159536"
    ]
   },
   "azar20": {
-   "efectivo": 39429.48768553083,
+   "efectivo": 26528.908754062017,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -195571,7 +196233,7 @@
      "monto": 6869.358594148925,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -195582,7 +196244,7 @@
      "monto": 6968.44687206945,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -195593,8 +196255,30 @@
      "monto": 80.0470638837287,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Lázaro: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 6990.470363034819,
+     "entrada": 0.92388875,
+     "monto": 6458.416925616285,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159525": {
+     "lado": "NO",
+     "acciones": 7083.190770591018,
+     "entrada": 0.9095,
+     "monto": 6442.1620058525305,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -203522,10 +204206,14 @@
     [
      1798735576,
      53201.96
+    ],
+    [
+     1798738998,
+     49246.85
     ]
    ],
    "muerto": null,
-   "n_entradas": 489,
+   "n_entradas": 491,
    "operados": [
     "7597213",
     "7611715",
@@ -204015,11 +204703,13 @@
     "8156928",
     "8156931",
     "8156933",
-    "8156967"
+    "8156967",
+    "8159522",
+    "8159525"
    ]
   },
   "azar21": {
-   "efectivo": 33530.94538345139,
+   "efectivo": 22557.4130455443,
    "posiciones": {
     "8156946": {
      "lado": "NO",
@@ -204028,7 +204718,7 @@
      "monto": 5936.790072521116,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jordan Larsson: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -204039,8 +204729,30 @@
      "monto": 5920.567850763854,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Omar Colley: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 6040.981520165478,
+     "entrada": 0.9095,
+     "monto": 5494.272692590503,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 5930.648733753483,
+     "entrada": 0.92388875,
+     "monto": 5479.259645316588,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -212085,10 +212797,14 @@
     [
      1798735576,
      45264.45
+    ],
+    [
+     1798738998,
+     41895.04
     ]
    ],
    "muerto": null,
-   "n_entradas": 497,
+   "n_entradas": 499,
    "operados": [
     "7597213",
     "7625926",
@@ -212586,11 +213302,13 @@
     "8156936",
     "8156939",
     "8156946",
-    "8156984"
+    "8156984",
+    "8159520",
+    "8159522"
    ]
   },
   "azar22": {
-   "efectivo": 47860.925246163024,
+   "efectivo": 32202.282541874356,
    "posiciones": {
     "8156933": {
      "lado": "SI",
@@ -212599,7 +213317,7 @@
      "monto": 8221.451607039493,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -212610,7 +213328,7 @@
      "monto": 8458.76660062679,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -212621,8 +213339,30 @@
      "monto": 214.2014952300924,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.915,
+     "ultimo": 0.65,
      "pregunta": "Turki Al Madani: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 8484.989575364618,
+     "entrada": 0.92388875,
+     "monto": 7839.186412546648,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 8597.533031052253,
+     "entrada": 0.9095,
+     "monto": 7819.4562917420235,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -220654,10 +221394,14 @@
     [
      1798735576,
      64579.05
+    ],
+    [
+     1798738998,
+     59775.52
     ]
    ],
    "muerto": null,
-   "n_entradas": 497,
+   "n_entradas": 499,
    "operados": [
     "7552648",
     "7625926",
@@ -221155,11 +221899,13 @@
     "8156930",
     "8156931",
     "8156933",
-    "8156944"
+    "8156944",
+    "8159522",
+    "8159524"
    ]
   },
   "azar23": {
-   "efectivo": 45531.21288499531,
+   "efectivo": 30658.849400828025,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -221168,7 +221914,7 @@
      "monto": 7954.7004106944205,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -221179,7 +221925,7 @@
      "monto": 8047.082115477112,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.915,
+     "ultimo": 0.65,
      "pregunta": "Turki Al Madani: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -221190,8 +221936,30 @@
      "monto": 72.12833996807421,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jordan Larsson: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159527": {
+     "lado": "NO",
+     "acciones": 8187.306530157247,
+     "entrada": 0.9095,
+     "monto": 7446.3552891780155,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159529": {
+     "lado": "NO",
+     "acciones": 8164.934793830975,
+     "entrada": 0.9095,
+     "monto": 7426.008194989271,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Shaquille Pinas: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -229353,10 +230121,14 @@
     [
      1798735576,
      61443.86
+    ],
+    [
+     1798738998,
+     56773.98
     ]
    ],
    "muerto": null,
-   "n_entradas": 507,
+   "n_entradas": 509,
    "operados": [
     "7597213",
     "7625927",
@@ -229864,11 +230636,13 @@
     "8156931",
     "8156936",
     "8156944",
-    "8156947"
+    "8156947",
+    "8159527",
+    "8159529"
    ]
   },
   "azar24": {
-   "efectivo": 42179.87288944602,
+   "efectivo": 28379.42019603451,
    "posiciones": {
     "8156933": {
      "lado": "SI",
@@ -229877,7 +230651,7 @@
      "monto": 7348.527443321368,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -229888,7 +230662,7 @@
      "monto": 7454.527577050106,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jordan Larsson: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -229899,8 +230673,30 @@
      "monto": 85.63070884200351,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Fashon Sakala: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 7478.08730617745,
+     "entrada": 0.92388875,
+     "monto": 6908.920733695152,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159533": {
+     "lado": "NO",
+     "acciones": 7459.266020628956,
+     "entrada": 0.92388875,
+     "monto": 6891.531959716361,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Seydouba Cissé: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -238075,10 +238871,14 @@
     [
      1798735576,
      56913.04
+    ],
+    [
+     1798738998,
+     52687.72
     ]
    ],
    "muerto": null,
-   "n_entradas": 508,
+   "n_entradas": 510,
    "operados": [
     "7625926",
     "7626911",
@@ -238587,11 +239387,13 @@
     "8156927",
     "8156933",
     "8156947",
-    "8156974"
+    "8156974",
+    "8159522",
+    "8159533"
    ]
   },
   "azar25": {
-   "efectivo": 44291.69315535039,
+   "efectivo": 29801.857385027746,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -238600,7 +239402,7 @@
      "monto": 7716.446266121886,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -238611,7 +239413,7 @@
      "monto": 7827.75350997833,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -238622,8 +239424,30 @@
      "monto": 89.91798269866558,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jordan Larsson: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 7976.7232121217185,
+     "entrada": 0.9095,
+     "monto": 7254.829761424703,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159536": {
+     "lado": "NO",
+     "acciones": 7954.926892686021,
+     "entrada": 0.9095,
+     "monto": 7235.006008897936,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "John Buckley: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -246785,10 +247609,14 @@
     [
      1798735576,
      59762.51
+    ],
+    [
+     1798738998,
+     55313.71
     ]
    ],
    "muerto": null,
-   "n_entradas": 507,
+   "n_entradas": 509,
    "operados": [
     "7597213",
     "7626912",
@@ -247296,11 +248124,13 @@
     "8156929",
     "8156931",
     "8156940",
-    "8156946"
+    "8156946",
+    "8159524",
+    "8159536"
    ]
   },
   "azar26": {
-   "efectivo": 37673.697047634014,
+   "efectivo": 25348.85902998534,
    "posiciones": {
     "8156933": {
      "lado": "SI",
@@ -247309,7 +248139,7 @@
      "monto": 6489.458419826478,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -247320,7 +248150,7 @@
      "monto": 6658.279588967241,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -247331,8 +248161,30 @@
      "monto": 150.62748422102413,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jack Hendry: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159527": {
+     "lado": "NO",
+     "acciones": 6784.881696338877,
+     "entrada": 0.9095,
+     "monto": 6170.849902820209,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159530": {
+     "lado": "NO",
+     "acciones": 6766.342072378743,
+     "entrada": 0.9095,
+     "monto": 6153.988114828467,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Shaquille Pinas: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -255494,10 +256346,14 @@
     [
      1798735576,
      50833.16
+    ],
+    [
+     1798738998,
+     47049.01
     ]
    ],
    "muerto": null,
-   "n_entradas": 507,
+   "n_entradas": 509,
    "operados": [
     "7625926",
     "7682311",
@@ -256005,11 +256861,13 @@
     "8156932",
     "8156933",
     "8156936",
-    "8156940"
+    "8156940",
+    "8159527",
+    "8159530"
    ]
   },
   "azar27": {
-   "efectivo": 37487.86449029343,
+   "efectivo": 25219.367776021234,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -256018,7 +256876,7 @@
      "monto": 6637.378672175176,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -256029,8 +256887,30 @@
      "monto": 6619.242098809494,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 6753.865542010558,
+     "entrada": 0.9095,
+     "monto": 6142.640710458602,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159526": {
+     "lado": "NO",
+     "acciones": 6735.410669393728,
+     "entrada": 0.9095,
+     "monto": 6125.856003813596,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -264114,10 +264994,14 @@
     [
      1798735576,
      50606.02
+    ],
+    [
+     1798738998,
+     46833.94
     ]
    ],
    "muerto": null,
-   "n_entradas": 500,
+   "n_entradas": 502,
    "operados": [
     "7552648",
     "7597213",
@@ -264618,11 +265502,13 @@
     "8156929",
     "8156930",
     "8156931",
-    "8156932"
+    "8156932",
+    "8159524",
+    "8159526"
    ]
   },
   "azar28": {
-   "efectivo": 39528.03213892126,
+   "efectivo": 26596.607458268336,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -264631,7 +265517,7 @@
      "monto": 6886.526891977246,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -264642,7 +265528,7 @@
      "monto": 6985.8628170460925,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -264653,8 +265539,30 @@
      "monto": 80.24712212995291,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 7118.810526978875,
+     "entrada": 0.9095,
+     "monto": 6474.558174287286,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 6988.792218073483,
+     "entrada": 0.92388875,
+     "monto": 6456.866506365638,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -272712,10 +273620,14 @@
     [
      1798735576,
      53334.93
+    ],
+    [
+     1798738998,
+     49369.93
     ]
    ],
    "muerto": null,
-   "n_entradas": 499,
+   "n_entradas": 501,
    "operados": [
     "7625926",
     "7626911",
@@ -273215,11 +274127,13 @@
     "8156927",
     "8156931",
     "8156932",
-    "8156933"
+    "8156933",
+    "8159520",
+    "8159522"
    ]
   },
   "azar29": {
-   "efectivo": 33922.425382766865,
+   "efectivo": 22824.85069752502,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -273228,7 +274142,7 @@
      "monto": 5909.924729328831,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -273239,7 +274153,7 @@
      "monto": 5995.1734837857475,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -273250,8 +274164,30 @@
      "monto": 68.86700059005852,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Lázaro: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159529": {
+     "lado": "NO",
+     "acciones": 6109.267419809543,
+     "entrada": 0.9095,
+     "monto": 5556.378718316779,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Shaquille Pinas: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159530": {
+     "lado": "NO",
+     "acciones": 6092.573905360161,
+     "entrada": 0.9095,
+     "monto": 5541.195966925066,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Shaquille Pinas: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -281218,10 +282154,14 @@
     [
      1798735576,
      45771.32
+    ],
+    [
+     1798738998,
+     42364.04
     ]
    ],
    "muerto": null,
-   "n_entradas": 492,
+   "n_entradas": 494,
    "operados": [
     "7552648",
     "7611715",
@@ -281714,11 +282654,13 @@
     "8156928",
     "8156931",
     "8156933",
-    "8156967"
+    "8156967",
+    "8159529",
+    "8159530"
    ]
   },
   "azar30": {
-   "efectivo": 42141.82583137155,
+   "efectivo": 29948.574352902968,
    "posiciones": {
     "8156933": {
      "lado": "SI",
@@ -281727,8 +282669,30 @@
      "monto": 6341.6369290651155,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 6712.442683356383,
+     "entrada": 0.9095,
+     "monto": 6104.9666205126305,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159525": {
+     "lado": "NO",
+     "acciones": 6694.100998302313,
+     "entrada": 0.9095,
+     "monto": 6088.284857955954,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -289747,10 +290711,14 @@
     [
      1798735576,
      48417.22
+    ],
+    [
+     1798738998,
+     46546.69
     ]
    ],
    "muerto": null,
-   "n_entradas": 494,
+   "n_entradas": 496,
    "operados": [
     "7493018",
     "7611715",
@@ -290245,11 +291213,13 @@
     "8156309",
     "8156928",
     "8156930",
-    "8156933"
+    "8156933",
+    "8159524",
+    "8159525"
    ]
   },
   "azar31": {
-   "efectivo": 46057.59467741115,
+   "efectivo": 30982.89084253654,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -290258,7 +291228,7 @@
      "monto": 8154.684209411065,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -290269,8 +291239,30 @@
      "monto": 8132.40161326238,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 8168.569096706434,
+     "entrada": 0.92388875,
+     "monto": 7546.849092044737,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159525": {
+     "lado": "NO",
+     "acciones": 8276.91560509057,
+     "entrada": 0.9095,
+     "monto": 7527.854742829873,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -298523,10 +299515,14 @@
     [
      1798735576,
      62174.56
+    ],
+    [
+     1798738998,
+     57546.38
     ]
    ],
    "muerto": null,
-   "n_entradas": 513,
+   "n_entradas": 515,
    "operados": [
     "7493018",
     "7552648",
@@ -299040,11 +300036,13 @@
     "8156927",
     "8156928",
     "8156931",
-    "8156932"
+    "8156932",
+    "8159522",
+    "8159525"
    ]
   },
   "azar32": {
-   "efectivo": 38246.37877714333,
+   "efectivo": 25747.93361412682,
    "posiciones": {
     "8156933": {
      "lado": "SI",
@@ -299053,7 +300051,7 @@
      "monto": 6771.67670751355,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -299064,8 +300062,30 @@
      "monto": 6753.173166058341,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.915,
+     "ultimo": 0.65,
      "pregunta": "Turki Al Madani: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 6772.565088761882,
+     "entrada": 0.92388875,
+     "monto": 6257.096694149855,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159526": {
+     "lado": "NO",
+     "acciones": 6862.395237896263,
+     "entrada": 0.9095,
+     "monto": 6241.348468866651,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -307058,10 +308078,14 @@
     [
      1798735576,
      51635.52
+    ],
+    [
+     1798738998,
+     47711.74
     ]
    ],
    "muerto": null,
-   "n_entradas": 493,
+   "n_entradas": 495,
    "operados": [
     "7611715",
     "7682315",
@@ -307555,11 +308579,13 @@
     "8156927",
     "8156933",
     "8156935",
-    "8156944"
+    "8156944",
+    "8159522",
+    "8159526"
    ]
   },
   "azar33": {
-   "efectivo": 37576.11576320033,
+   "efectivo": 25283.252079129743,
    "posiciones": {
     "8156932": {
      "lado": "NO",
@@ -307568,7 +308594,7 @@
      "monto": 6546.466335330981,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -307579,7 +308605,7 @@
      "monto": 6640.896996759133,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -307590,8 +308616,30 @@
      "monto": 76.28447427439096,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jordan Larsson: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 6767.279674280983,
+     "entrada": 0.9095,
+     "monto": 6154.840863758554,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 6748.7881476767825,
+     "entrada": 0.9095,
+     "monto": 6138.022820312033,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -315753,10 +316801,14 @@
     [
      1798735576,
      50701.22
+    ],
+    [
+     1798738998,
+     46926.96
     ]
    ],
    "muerto": null,
-   "n_entradas": 507,
+   "n_entradas": 509,
    "operados": [
     "7626912",
     "7626917",
@@ -316264,11 +317316,13 @@
     "8156930",
     "8156932",
     "8156933",
-    "8156947"
+    "8156947",
+    "8159520",
+    "8159524"
    ]
   },
   "azar34": {
-   "efectivo": 43243.65260446209,
+   "efectivo": 29091.483172982724,
    "posiciones": {
     "8156933": {
      "lado": "SI",
@@ -316277,7 +317331,7 @@
      "monto": 7656.464336028721,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -316288,8 +317342,30 @@
      "monto": 7635.543120890843,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jack Hendry: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 7790.83629347769,
+     "entrada": 0.9095,
+     "monto": 7085.765608917958,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 7648.5440726076695,
+     "entrada": 0.92388875,
+     "monto": 7066.4038225614095,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -324555,10 +325631,14 @@
     [
      1798735576,
      58375.93
+    ],
+    [
+     1798738998,
+     54030.52
     ]
    ],
    "muerto": null,
-   "n_entradas": 514,
+   "n_entradas": 516,
    "operados": [
     "7625927",
     "7626913",
@@ -325073,11 +326153,13 @@
     "8156929",
     "8156930",
     "8156933",
-    "8156940"
+    "8156940",
+    "8159520",
+    "8159522"
    ]
   },
   "azar35": {
-   "efectivo": 33632.655342371516,
+   "efectivo": 22663.665286470936,
    "posiciones": {
     "8156933": {
      "lado": "SI",
@@ -325086,7 +326168,7 @@
      "monto": 5770.300490332926,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -325097,8 +326179,30 @@
      "monto": 5920.412997733438,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jack Hendry: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 6038.480972409682,
+     "entrada": 0.9095,
+     "monto": 5491.998444406606,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159526": {
+     "lado": "NO",
+     "acciones": 6021.980881246811,
+     "entrada": 0.9095,
+     "monto": 5476.991611493974,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -333169,10 +334273,14 @@
     [
      1798735576,
      45201.26
+    ],
+    [
+     1798738998,
+     41873.18
     ]
    ],
    "muerto": null,
-   "n_entradas": 499,
+   "n_entradas": 501,
    "operados": [
     "7625927",
     "7626911",
@@ -333672,11 +334780,13 @@
     "8156309",
     "8156933",
     "8156939",
-    "8156940"
+    "8156940",
+    "8159520",
+    "8159526"
    ]
   },
   "azar36": {
-   "efectivo": 43994.683867277345,
+   "efectivo": 29596.7275736909,
    "posiciones": {
     "8156932": {
      "lado": "NO",
@@ -333685,7 +334795,7 @@
      "monto": 7789.437471568022,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -333696,8 +334806,30 @@
      "monto": 7768.152908616576,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jack Hendry: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 7926.143125058186,
+     "entrada": 0.9095,
+     "monto": 7208.827172240421,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159526": {
+     "lado": "NO",
+     "acciones": 7904.4850152237805,
+     "entrada": 0.9095,
+     "monto": 7189.129121346028,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -341911,10 +343043,14 @@
     [
      1798735576,
      59389.77
+    ],
+    [
+     1798738998,
+     54962.97
     ]
    ],
    "muerto": null,
-   "n_entradas": 510,
+   "n_entradas": 512,
    "operados": [
     "7493018",
     "7552648",
@@ -342425,11 +343561,13 @@
     "8156927",
     "8156929",
     "8156932",
-    "8156940"
+    "8156940",
+    "8159524",
+    "8159526"
    ]
   },
   "azar37": {
-   "efectivo": 49509.13008004339,
+   "efectivo": 33310.60039392396,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -342438,7 +343576,7 @@
      "monto": 8504.5768540033,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -342449,7 +343587,7 @@
      "monto": 8750.064354026084,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Lázaro: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -342460,8 +343598,30 @@
      "monto": 221.57803335689823,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Fashon Sakala: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 8777.539542767248,
+     "entrada": 0.92388875,
+     "monto": 8109.470036242805,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 8893.963331365178,
+     "entrada": 0.9095,
+     "monto": 8089.059649876628,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -350701,10 +351861,14 @@
     [
      1798735576,
      66802.8
+    ],
+    [
+     1798738998,
+     61836.49
     ]
    ],
    "muerto": null,
-   "n_entradas": 513,
+   "n_entradas": 515,
    "operados": [
     "7493018",
     "7625926",
@@ -351218,11 +352382,13 @@
     "8156928",
     "8156931",
     "8156967",
-    "8156974"
+    "8156974",
+    "8159522",
+    "8159524"
    ]
   },
   "azar38": {
-   "efectivo": 34819.605273436784,
+   "efectivo": 23446.034288359304,
    "posiciones": {
     "8156933": {
      "lado": "SI",
@@ -351231,7 +352397,7 @@
      "monto": 5998.057264642024,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -351242,7 +352408,7 @@
      "monto": 6154.09479111672,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.915,
+     "ultimo": 0.65,
      "pregunta": "Turki Al Madani: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -351253,8 +352419,30 @@
      "monto": 140.54854237839572,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jordan Larsson: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 6261.204689924619,
+     "entrada": 0.9095,
+     "monto": 5694.565665486441,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159525": {
+     "lado": "NO",
+     "acciones": 6244.09600834639,
+     "entrada": 0.9095,
+     "monto": 5679.005319591041,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -359455,10 +360643,14 @@
     [
      1798735576,
      46988.98
+    ],
+    [
+     1798738998,
+     43417.63
     ]
    ],
    "muerto": null,
-   "n_entradas": 510,
+   "n_entradas": 512,
    "operados": [
     "7625926",
     "7625927",
@@ -359969,11 +361161,13 @@
     "8156933",
     "8156935",
     "8156944",
-    "8156946"
+    "8156946",
+    "8159520",
+    "8159525"
    ]
   },
   "azar39": {
-   "efectivo": 32530.493727066398,
+   "efectivo": 21901.07693484755,
    "posiciones": {
     "8156933": {
      "lado": "SI",
@@ -359982,7 +361176,7 @@
      "monto": 5759.656043231413,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -359993,8 +361187,30 @@
      "monto": 5743.917838505036,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.915,
+     "ultimo": 0.65,
      "pregunta": "Turki Al Madani: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 5851.5442826113185,
+     "entrada": 0.9095,
+     "monto": 5321.979525034994,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159526": {
+     "lado": "NO",
+     "acciones": 5835.554994154863,
+     "entrada": 0.9095,
+     "monto": 5307.437267183848,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -368143,10 +369359,14 @@
     [
      1798735576,
      43918.64
+    ],
+    [
+     1798738998,
+     40576.89
     ]
    ],
    "muerto": null,
-   "n_entradas": 505,
+   "n_entradas": 507,
    "operados": [
     "7682323",
     "7682325",
@@ -368652,11 +369872,13 @@
     "8156930",
     "8156933",
     "8156937",
-    "8156944"
+    "8156944",
+    "8159520",
+    "8159526"
    ]
   },
   "azar40": {
-   "efectivo": 40977.29421489526,
+   "efectivo": 27565.378578166914,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -368665,7 +369887,7 @@
      "monto": 7255.196377905603,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -368676,8 +369898,30 @@
      "monto": 7235.371623602831,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jack Hendry: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 7267.549717584499,
+     "entrada": 0.92388875,
+     "monto": 6714.407424141997,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 7363.945258478666,
+     "entrada": 0.9095,
+     "monto": 6697.508212586346,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -376956,10 +378200,14 @@
     [
      1798735576,
      55316.5
+    ],
+    [
+     1798738998,
+     51198.83
     ]
    ],
    "muerto": null,
-   "n_entradas": 515,
+   "n_entradas": 517,
    "operados": [
     "7493018",
     "7552648",
@@ -377475,11 +378723,13 @@
     "8156927",
     "8156930",
     "8156931",
-    "8156940"
+    "8156940",
+    "8159522",
+    "8159524"
    ]
   },
   "azar41": {
-   "efectivo": 66159.65942976727,
+   "efectivo": 44515.835162210096,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -377488,7 +378738,7 @@
      "monto": 11558.229635020956,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -377499,7 +378749,7 @@
      "monto": 11692.460832027138,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -377510,8 +378760,30 @@
      "monto": 102.28166027198677,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jack Hendry: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159526": {
+     "lado": "NO",
+     "acciones": 11915.027759508028,
+     "entrada": 0.9095,
+     "monto": 10836.71774727255,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159529": {
+     "lado": "NO",
+     "acciones": 11882.470060785734,
+     "entrada": 0.9095,
+     "monto": 10807.106520284624,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Shaquille Pinas: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -385868,10 +387140,14 @@
     [
      1798735576,
      89268.7
+    ],
+    [
+     1798738998,
+     82623.45
     ]
    ],
    "muerto": null,
-   "n_entradas": 522,
+   "n_entradas": 524,
    "operados": [
     "7493018",
     "7597213",
@@ -386394,11 +387670,13 @@
     "8156931",
     "8156933",
     "8156934",
-    "8156940"
+    "8156940",
+    "8159526",
+    "8159529"
    ]
   },
   "azar42": {
-   "efectivo": 45217.47414411011,
+   "efectivo": 30419.340387829005,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -386407,7 +387685,7 @@
      "monto": 8005.937456679054,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -386418,8 +387696,30 @@
      "monto": 7984.0613096011675,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 8146.442713420834,
+     "entrada": 0.9095,
+     "monto": 7409.189647856248,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 8124.182637080654,
+     "entrada": 0.9095,
+     "monto": 7388.944108424855,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -394711,10 +396011,14 @@
     [
      1798735576,
      61040.45
+    ],
+    [
+     1798738998,
+     56490.61
     ]
    ],
    "muerto": null,
-   "n_entradas": 516,
+   "n_entradas": 518,
    "operados": [
     "7552648",
     "7625926",
@@ -395231,11 +396535,13 @@
     "8156928",
     "8156929",
     "8156931",
-    "8156932"
+    "8156932",
+    "8159520",
+    "8159524"
    ]
   },
   "azar43": {
-   "efectivo": 43727.411564787966,
+   "efectivo": 29437.472848422956,
    "posiciones": {
     "8156944": {
      "lado": "NO",
@@ -395244,7 +396550,7 @@
      "monto": 7742.41141886542,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.915,
+     "ultimo": 0.65,
      "pregunta": "Turki Al Madani: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -395255,8 +396561,30 @@
      "monto": 7722.924866999676,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jordan Larsson: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 7743.326374497822,
+     "entrada": 0.92388875,
+     "monto": 7153.972124976825,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159528": {
+     "lado": "NO",
+     "acciones": 7846.0325358858545,
+     "entrada": 0.9095,
+     "monto": 7135.9665913881845,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -403366,10 +404694,14 @@
     [
      1798735576,
      59037.59
+    ],
+    [
+     1798738998,
+     54550.61
     ]
    ],
    "muerto": null,
-   "n_entradas": 502,
+   "n_entradas": 504,
    "operados": [
     "7552648",
     "7625926",
@@ -403872,11 +405204,13 @@
     "8156927",
     "8156929",
     "8156944",
-    "8156947"
+    "8156947",
+    "8159522",
+    "8159528"
    ]
   },
   "azar44": {
-   "efectivo": 40237.17786037695,
+   "efectivo": 27067.50315971691,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -403885,7 +405219,7 @@
      "monto": 7124.1557712132735,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -403896,8 +405230,30 @@
      "monto": 7104.68908410759,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jack Hendry: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 7136.2859895537695,
+     "entrada": 0.92388875,
+     "monto": 6593.134342531345,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159527": {
+     "lado": "NO",
+     "acciones": 7230.9404707297335,
+     "entrada": 0.9095,
+     "monto": 6576.540358128693,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -412202,10 +413558,14 @@
     [
      1798735576,
      54317.4
+    ],
+    [
+     1798738998,
+     50274.1
     ]
    ],
    "muerto": null,
-   "n_entradas": 517,
+   "n_entradas": 519,
    "operados": [
     "7552648",
     "7611715",
@@ -412723,11 +414083,13 @@
     "8156928",
     "8156929",
     "8156931",
-    "8156940"
+    "8156940",
+    "8159522",
+    "8159527"
    ]
   },
   "azar45": {
-   "efectivo": 51504.747554291636,
+   "efectivo": 34655.20941249736,
    "posiciones": {
     "8156933": {
      "lado": "SI",
@@ -412736,7 +414098,7 @@
      "monto": 8997.986154361024,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Álvaro Medrán: 1+ goals + assists",
      "categoria": "deportes"
     },
@@ -412747,7 +414109,7 @@
      "monto": 9102.484030790587,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -412758,8 +414120,30 @@
      "monto": 79.62542638742889,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jack Hendry: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 9275.75054262937,
+     "entrada": 0.9095,
+     "monto": 8436.295118521411,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159528": {
+     "lado": "NO",
+     "acciones": 9250.404643510572,
+     "entrada": 0.9095,
+     "monto": 8413.243023272866,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -420817,10 +422201,14 @@
     [
      1798735576,
      69494.95
+    ],
+    [
+     1798738998,
+     64321.67
     ]
    ],
    "muerto": null,
-   "n_entradas": 499,
+   "n_entradas": 501,
    "operados": [
     "7493018",
     "7625926",
@@ -421320,11 +422708,13 @@
     "8156932",
     "8156933",
     "8156937",
-    "8156940"
+    "8156940",
+    "8159520",
+    "8159528"
    ]
   },
   "azar46": {
-   "efectivo": 35225.7073748551,
+   "efectivo": 23701.781364759576,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -421333,7 +422723,7 @@
      "monto": 6154.004092582113,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -421344,7 +422734,7 @@
      "monto": 6225.473457858028,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 3+ goals + assists",
      "categoria": "deportes"
     },
@@ -421355,8 +422745,30 @@
      "monto": 54.45831894554976,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Fashon Sakala: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159520": {
+     "lado": "NO",
+     "acciones": 6343.975843244174,
+     "entrada": 0.9095,
+     "monto": 5769.846029430576,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159522": {
+     "lado": "NO",
+     "acciones": 6228.109153472153,
+     "entrada": 0.92388875,
+     "monto": 5754.079980664946,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.915,
+     "pregunta": "Ramzi Sawlan: 3+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -429297,10 +430709,14 @@
     [
      1798735576,
      47529.77
+    ],
+    [
+     1798738998,
+     43996.34
     ]
    ],
    "muerto": null,
-   "n_entradas": 490,
+   "n_entradas": 492,
    "operados": [
     "7625927",
     "7626911",
@@ -429791,11 +431207,13 @@
     "8156931",
     "8156932",
     "8156936",
-    "8156974"
+    "8156974",
+    "8159520",
+    "8159522"
    ]
   },
   "azar47": {
-   "efectivo": 36748.737088913054,
+   "efectivo": 24740.999168208775,
    "posiciones": {
     "8156940": {
      "lado": "NO",
@@ -429804,7 +431222,7 @@
      "monto": 6506.513163652739,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jack Hendry: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -429815,8 +431233,30 @@
      "monto": 6488.734179030081,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.915,
+     "ultimo": 0.65,
      "pregunta": "Turki Al Madani: 3+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159529": {
+     "lado": "NO",
+     "acciones": 6610.316591257213,
+     "entrada": 0.9095,
+     "monto": 6012.082939748435,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Shaquille Pinas: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159541": {
+     "lado": "NO",
+     "acciones": 6592.253964767284,
+     "entrada": 0.9095,
+     "monto": 5995.654980955845,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Iker Kortajarena: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -437913,10 +439353,14 @@
     [
      1798735576,
      49613.59
+    ],
+    [
+     1798738998,
+     45838.51
     ]
    ],
    "muerto": null,
-   "n_entradas": 501,
+   "n_entradas": 503,
    "operados": [
     "7625927",
     "7626913",
@@ -438418,11 +439862,13 @@
     "8156938",
     "8156940",
     "8156943",
-    "8156944"
+    "8156944",
+    "8159529",
+    "8159541"
    ]
   },
   "azar48": {
-   "efectivo": 47304.15195154018,
+   "efectivo": 31823.119871434064,
    "posiciones": {
     "8156967": {
      "lado": "NO",
@@ -438431,7 +439877,7 @@
      "monto": 8375.392237927632,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Lázaro: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -438442,8 +439888,30 @@
      "monto": 8352.506559214386,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Omar Colley: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159526": {
+     "lado": "NO",
+     "acciones": 8522.38147473729,
+     "entrada": 0.9095,
+     "monto": 7751.105951273566,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Julien Domingues: 1+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159530": {
+     "lado": "NO",
+     "acciones": 8499.094149348599,
+     "entrada": 0.9095,
+     "monto": 7729.92612883255,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Shaquille Pinas: 2+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -446852,10 +448320,14 @@
     [
      1798735576,
      63857.32
+    ],
+    [
+     1798738998,
+     59097.52
     ]
    ],
    "muerto": null,
-   "n_entradas": 525,
+   "n_entradas": 527,
    "operados": [
     "7611715",
     "7625927",
@@ -447381,11 +448853,13 @@
     "8156927",
     "8156928",
     "8156967",
-    "8156984"
+    "8156984",
+    "8159526",
+    "8159530"
    ]
   },
   "azar49": {
-   "efectivo": 37104.38313478938,
+   "efectivo": 25007.543815043486,
    "posiciones": {
     "8156931": {
      "lado": "NO",
@@ -447394,7 +448868,7 @@
      "monto": 6345.316404315807,
      "t_abre": 1798731932,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Pedro Henrique: 2+ goals + assists",
      "categoria": "deportes"
     },
@@ -447405,8 +448879,30 @@
      "monto": 6528.476117925289,
      "t_abre": 1798735576,
      "event_id": "1646283",
-     "ultimo": 0.9,
+     "ultimo": 0.65,
      "pregunta": "Jordan Larsson: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159524": {
+     "lado": "NO",
+     "acciones": 6659.367333393537,
+     "entrada": 0.9095,
+     "monto": 6056.694589721422,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
+     "categoria": "deportes"
+    },
+    "8159529": {
+     "lado": "NO",
+     "acciones": 6641.170676222619,
+     "entrada": 0.9095,
+     "monto": 6040.144730024472,
+     "t_abre": 1798738998,
+     "event_id": "1646684",
+     "ultimo": 0.9,
+     "pregunta": "Shaquille Pinas: 1+ goals + assists",
      "categoria": "deportes"
     }
    },
@@ -455529,10 +457025,14 @@
     [
      1798735576,
      49843.71
+    ],
+    [
+     1798738998,
+     46178.65
     ]
    ],
    "muerto": null,
-   "n_entradas": 503,
+   "n_entradas": 505,
    "operados": [
     "7493018",
     "7611715",
@@ -456036,7 +457536,9 @@
     "8156337",
     "8156927",
     "8156931",
-    "8156946"
+    "8156946",
+    "8159524",
+    "8159529"
    ]
   }
  },
@@ -457134,10 +458636,6 @@
   ]
  },
  "mercados": {
-  "8132870": {
-   "pregunta": "UTR: Raegan Farm vs. Gabrielle Villegas",
-   "evento": "1639343"
-  },
   "8033821": {
    "pregunta": "UTR: Nischal Spurling vs. Xavier Calvelo",
    "evento": "1615852"
@@ -457258,26 +458756,6 @@
    "pregunta": "UTR: Sophie Llewellyn vs. Raphaelle Leroux",
    "evento": "1638871"
   },
-  "8131006": {
-   "pregunta": "UTR: Addison Yang Comiskey vs. Amy Gray",
-   "evento": "1638872"
-  },
-  "8156927": {
-   "pregunta": "Sultan Harun: 1+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156928": {
-   "pregunta": "Sultan Harun: 2+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156929": {
-   "pregunta": "Sultan Harun: 3+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156930": {
-   "pregunta": "Pedro Henrique: 1+ goals + assists",
-   "evento": "1646283"
-  },
   "8156931": {
    "pregunta": "Pedro Henrique: 2+ goals + assists",
    "evento": "1646283"
@@ -457290,44 +458768,12 @@
    "pregunta": "Álvaro Medrán: 1+ goals + assists",
    "evento": "1646283"
   },
-  "8156934": {
-   "pregunta": "Álvaro Medrán: 2+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156935": {
-   "pregunta": "Álvaro Medrán: 3+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156936": {
-   "pregunta": "Bersant Celina: 1+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156937": {
-   "pregunta": "Bersant Celina: 2+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156938": {
-   "pregunta": "Bersant Celina: 3+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156939": {
-   "pregunta": "Jack Hendry: 1+ goals + assists",
-   "evento": "1646283"
-  },
   "8156940": {
    "pregunta": "Jack Hendry: 2+ goals + assists",
    "evento": "1646283"
   },
-  "8156941": {
-   "pregunta": "Jack Hendry: 3+ goals + assists",
-   "evento": "1646283"
-  },
   "8156942": {
    "pregunta": "Turki Al Madani: 1+ goals + assists",
-   "evento": "1646283"
-  },
-  "8156943": {
-   "pregunta": "Turki Al Madani: 2+ goals + assists",
    "evento": "1646283"
   },
   "8156944": {
@@ -457354,106 +458800,512 @@
    "pregunta": "Omar Colley: 1+ goals + assists",
    "evento": "1646283"
   },
-  "8141336": {
-   "pregunta": "UTR: Peter Alam vs. Marcel Zielinski",
-   "evento": "1642167"
+  "8159520": {
+   "pregunta": "Ramzi Sawlan: 1+ goals + assists",
+   "evento": "1646684"
   },
-  "8098230": {
-   "pregunta": "UTR: Kase Schinnerer vs. Sean Grosman",
-   "evento": "1632802"
+  "8159521": {
+   "pregunta": "Ramzi Sawlan: 2+ goals + assists",
+   "evento": "1646684"
   },
-  "8098229": {
-   "pregunta": "UTR: Tristan Stratton vs. Mikkel Zinder",
-   "evento": "1632801"
+  "8159522": {
+   "pregunta": "Ramzi Sawlan: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159523": {
+   "pregunta": "Abdulrahman Al Dosari: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159524": {
+   "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159525": {
+   "pregunta": "Abdulrahman Al Dosari: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159526": {
+   "pregunta": "Julien Domingues: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159527": {
+   "pregunta": "Julien Domingues: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159528": {
+   "pregunta": "Julien Domingues: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159529": {
+   "pregunta": "Shaquille Pinas: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159530": {
+   "pregunta": "Shaquille Pinas: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159531": {
+   "pregunta": "Shaquille Pinas: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159532": {
+   "pregunta": "Seydouba Cissé: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159533": {
+   "pregunta": "Seydouba Cissé: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159534": {
+   "pregunta": "Seydouba Cissé: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159535": {
+   "pregunta": "John Buckley: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159536": {
+   "pregunta": "John Buckley: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159537": {
+   "pregunta": "John Buckley: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159538": {
+   "pregunta": "Mohammed Somaili: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159539": {
+   "pregunta": "Mohammed Somaili: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159540": {
+   "pregunta": "Mohammed Somaili: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159541": {
+   "pregunta": "Iker Kortajarena: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159542": {
+   "pregunta": "Iker Kortajarena: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159543": {
+   "pregunta": "Iker Kortajarena: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159544": {
+   "pregunta": "Coba da Costa: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159545": {
+   "pregunta": "Coba da Costa: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159546": {
+   "pregunta": "Coba da Costa: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159547": {
+   "pregunta": "Mansour Camara: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159548": {
+   "pregunta": "Mansour Camara: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159549": {
+   "pregunta": "Mansour Camara: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159550": {
+   "pregunta": "Elton Acolatse: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159551": {
+   "pregunta": "Elton Acolatse: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159552": {
+   "pregunta": "Elton Acolatse: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159553": {
+   "pregunta": "Aboubacar Bah: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159554": {
+   "pregunta": "Aboubacar Bah: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159555": {
+   "pregunta": "Aboubacar Bah: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159556": {
+   "pregunta": "Ahmed Al Shamrani: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159557": {
+   "pregunta": "Ahmed Al Shamrani: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159558": {
+   "pregunta": "Ahmed Al Shamrani: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159559": {
+   "pregunta": "Saud Al Rashed: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159560": {
+   "pregunta": "Saud Al Rashed: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159561": {
+   "pregunta": "Saud Al Rashed: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159562": {
+   "pregunta": "Sultan Tanker: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159563": {
+   "pregunta": "Sultan Tanker: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159564": {
+   "pregunta": "Sultan Tanker: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159565": {
+   "pregunta": "Abdulrahman Al Dakheel: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159566": {
+   "pregunta": "Abdulrahman Al Dakheel: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159567": {
+   "pregunta": "Abdulrahman Al Dakheel: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159568": {
+   "pregunta": "Ahmed Al Nakhli: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159569": {
+   "pregunta": "Ahmed Al Nakhli: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159570": {
+   "pregunta": "Ahmed Al Nakhli: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159571": {
+   "pregunta": "Mory Konaté: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159572": {
+   "pregunta": "Mory Konaté: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159573": {
+   "pregunta": "Mory Konaté: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159574": {
+   "pregunta": "Afimico Pululu: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159575": {
+   "pregunta": "Afimico Pululu: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159576": {
+   "pregunta": "Afimico Pululu: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159577": {
+   "pregunta": "Amir Sayoud: 1+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159578": {
+   "pregunta": "Amir Sayoud: 2+ goals + assists",
+   "evento": "1646684"
+  },
+  "8159579": {
+   "pregunta": "Amir Sayoud: 3+ goals + assists",
+   "evento": "1646684"
+  },
+  "8083187": {
+   "pregunta": "Spread: Al Kholood Saudi Club (-1.5)",
+   "evento": "1628400"
+  },
+  "8083188": {
+   "pregunta": "Spread: Al Hazem SC (-1.5)",
+   "evento": "1628400"
+  },
+  "8083189": {
+   "pregunta": "Spread: Al Kholood Saudi Club (-2.5)",
+   "evento": "1628400"
+  },
+  "8083190": {
+   "pregunta": "Spread: Al Hazem SC (-2.5)",
+   "evento": "1628400"
+  },
+  "8083191": {
+   "pregunta": "Spread: Al Kholood Saudi Club (-3.5)",
+   "evento": "1628400"
+  },
+  "8083192": {
+   "pregunta": "Spread: Al Hazem SC (-3.5)",
+   "evento": "1628400"
+  },
+  "8083193": {
+   "pregunta": "Spread: Al Kholood Saudi Club (-4.5)",
+   "evento": "1628400"
+  },
+  "8083194": {
+   "pregunta": "Spread: Al Hazem SC (-4.5)",
+   "evento": "1628400"
+  },
+  "8083195": {
+   "pregunta": "Spread: Al Kholood Saudi Club (-5.5)",
+   "evento": "1628400"
+  },
+  "8083196": {
+   "pregunta": "Spread: Al Hazem SC (-5.5)",
+   "evento": "1628400"
+  },
+  "8083201": {
+   "pregunta": "Al Kholood Saudi Club vs. Al Hazem SC: O/U 4.5",
+   "evento": "1628400"
+  },
+  "8083202": {
+   "pregunta": "Al Kholood Saudi Club vs. Al Hazem SC: O/U 5.5",
+   "evento": "1628400"
+  },
+  "8083203": {
+   "pregunta": "Al Kholood Saudi Club vs. Al Hazem SC: O/U 6.5",
+   "evento": "1628400"
+  },
+  "8083204": {
+   "pregunta": "Al Kholood Saudi Club vs. Al Hazem SC: O/U 7.5",
+   "evento": "1628400"
+  },
+  "8083205": {
+   "pregunta": "Al Kholood Saudi Club vs. Al Hazem SC: O/U 8.5",
+   "evento": "1628400"
+  },
+  "8083214": {
+   "pregunta": "Al Kholood Saudi Club vs. Al Hazem SC: Al Kholood Saudi Club O/U 1.5",
+   "evento": "1628400"
+  },
+  "8083215": {
+   "pregunta": "Al Kholood Saudi Club vs. Al Hazem SC: Al Kholood Saudi Club O/U 2.5",
+   "evento": "1628400"
+  },
+  "8083216": {
+   "pregunta": "Al Kholood Saudi Club vs. Al Hazem SC: Al Kholood Saudi Club O/U 3.5",
+   "evento": "1628400"
+  },
+  "8083217": {
+   "pregunta": "Al Kholood Saudi Club vs. Al Hazem SC: Al Kholood Saudi Club O/U 4.5",
+   "evento": "1628400"
+  },
+  "8083218": {
+   "pregunta": "Al Kholood Saudi Club vs. Al Hazem SC: Al Kholood Saudi Club O/U 5.5",
+   "evento": "1628400"
+  },
+  "8083222": {
+   "pregunta": "Al Kholood Saudi Club vs. Al Hazem SC: Al Hazem SC O/U 3.5",
+   "evento": "1628400"
+  },
+  "8083223": {
+   "pregunta": "Al Kholood Saudi Club vs. Al Hazem SC: Al Hazem SC O/U 4.5",
+   "evento": "1628400"
+  },
+  "8083224": {
+   "pregunta": "Al Kholood Saudi Club vs. Al Hazem SC: Al Hazem SC O/U 5.5",
+   "evento": "1628400"
+  },
+  "8076590": {
+   "pregunta": "Al Kholood Saudi Club to score first vs. Al Hazem SC?",
+   "evento": "1626345"
+  },
+  "8076591": {
+   "pregunta": "Al Hazem SC to score first vs. Al Kholood Saudi Club?",
+   "evento": "1626345"
+  },
+  "8076592": {
+   "pregunta": "Al Kholood Saudi Club vs. Al Hazem SC: Neither team to score first?",
+   "evento": "1626345"
+  },
+  "8076553": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 0 - 0 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076554": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 0 - 1 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076555": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 1 - 0 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076556": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 0 - 2 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076557": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 1 - 1 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076558": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 2 - 0 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076559": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 0 - 3 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076560": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 1 - 2 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076561": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 2 - 1 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076562": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 3 - 0 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076563": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 0 - 4 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076564": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 1 - 3 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076565": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 2 - 2 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076566": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 3 - 1 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076567": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 4 - 0 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076568": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 0 - 5 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076569": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 1 - 4 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076570": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 2 - 3 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076571": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 3 - 2 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076572": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 4 - 1 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076573": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 5 - 0 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076574": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 1 - 5 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076575": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 2 - 4 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076576": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 3 - 3 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076577": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 4 - 2 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076578": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 5 - 1 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076579": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 2 - 5 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076580": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 3 - 4 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076581": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 4 - 3 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076582": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 5 - 2 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076583": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 3 - 5 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076584": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 4 - 4 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076585": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 5 - 3 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076586": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 4 - 5 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076587": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 5 - 4 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076588": {
+   "pregunta": "Exact Score: Al Kholood Saudi Club 5 - 5 Al Hazem SC?",
+   "evento": "1626344"
+  },
+  "8076589": {
+   "pregunta": "Exact Score: Any Other Score?",
+   "evento": "1626344"
+  },
+  "8076048": {
+   "pregunta": "Will Al Kholood Saudi Club win on 2026-12-31?",
+   "evento": "1626118"
+  },
+  "8076049": {
+   "pregunta": "Will Al Kholood Saudi Club vs. Al Hazem SC end in a draw?",
+   "evento": "1626118"
+  },
+  "8076050": {
+   "pregunta": "Will Al Hazem SC win on 2026-12-31?",
+   "evento": "1626118"
   }
  },
  "senales": [
-  {
-   "t": "2026-12-26 18:38",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "8053995",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 106.59,
-   "pregunta": "Leif Davis: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-26 19:34",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "8024645",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 5290.2,
-   "pregunta": "Regan Slater: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-26 19:34",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "8024646",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 5275.05,
-   "pregunta": "Sorba Thomas: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-26 19:34",
-   "bot": "caza-g1-0f844f",
-   "accion": "VENDER",
-   "mercado_id": "8023560",
-   "lado": "NO",
-   "motivo": "cortar_perdida"
-  },
-  {
-   "t": "2026-12-26 19:34",
-   "bot": "caza-g1-0f844f",
-   "accion": "VENDER",
-   "mercado_id": "8053628",
-   "lado": "NO",
-   "motivo": "cortar_perdida"
-  },
-  {
-   "t": "2026-12-26 21:30",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "8023561",
-   "lado": "NO",
-   "precio": 0.8995,
-   "monto": 5700.03,
-   "pregunta": "Emersonn: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-26 21:30",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8023561",
-   "lado": "NO",
-   "precio": 0.8995,
-   "monto": 492.65,
-   "pregunta": "Emersonn: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-26 21:30",
-   "bot": "caza-g2-4abd02",
-   "accion": "COMPRAR",
-   "mercado_id": "8023561",
-   "lado": "NO",
-   "precio": 0.8995,
-   "monto": 277.95,
-   "pregunta": "Emersonn: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-26 22:31",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "8023578",
-   "lado": "NO",
-   "precio": 0.9495,
-   "monto": 5658.88,
-   "pregunta": "Emersonn: 3+ goals"
-  },
   {
    "t": "2026-12-26 22:31",
    "bot": "caza-g1-0f844f",
@@ -460351,6 +462203,92 @@
    "precio": 0.9,
    "monto": 146.49,
    "pregunta": "Pedro Henrique: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8159520",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 14893.05,
+   "pregunta": "Ramzi Sawlan: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8159522",
+   "lado": "NO",
+   "precio": 0.915,
+   "monto": 14849.24,
+   "pregunta": "Ramzi Sawlan: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "8156931",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "8156932",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8159520",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 993.1,
+   "pregunta": "Ramzi Sawlan: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8159522",
+   "lado": "NO",
+   "precio": 0.915,
+   "monto": 992.11,
+   "pregunta": "Ramzi Sawlan: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8159524",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 753.17,
+   "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8159520",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 135.8,
+   "pregunta": "Ramzi Sawlan: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8159522",
+   "lado": "NO",
+   "precio": 0.915,
+   "monto": 135.43,
+   "pregunta": "Ramzi Sawlan: 3+ goals + assists"
   }
  ],
  "cementerio": [
@@ -460406,5 +462344,5 @@
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2026-12-31T16:46:16.821247+00:00"
+ "actualizado": "2026-12-31T17:43:18.678825+00:00"
 }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T16:46:16.821247+00:00",
+ "actualizado": "2026-12-31T17:43:18.678825+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 114663.05,
-   "abiertas": 2,
+   "valor": 105476.06,
+   "abiertas": 4,
    "cerradas": 501,
    "ganadas": 492,
    "perdidas": 9,
    "suerte": {
-    "pnl": 114163.05,
+    "pnl": 104976.06,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 501,
@@ -181,47 +181,21 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 11359.22,
-   "abiertas": 2,
-   "cerradas": 457,
+   "valor": 10459.93,
+   "abiertas": 3,
+   "cerradas": 459,
    "ganadas": 419,
-   "perdidas": 38,
+   "perdidas": 40,
    "suerte": {
-    "pnl": 10859.22,
+    "pnl": 9959.93,
     "percentil": 0.0,
     "color": "rojo",
-    "n_cerradas": 457,
+    "n_cerradas": 459,
     "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Boubacar Kamara: Anytime Goalscorer",
-     "lado": "NO",
-     "entrada": 0.91,
-     "salida": 1.0,
-     "monto": 1020.85,
-     "pnl": 100.99,
-     "motivo": "resolucion",
-     "abre": "2026-12-30 22:38",
-     "cierra": "2026-12-30 23:35"
-    },
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Matheus Cunha: 2+ goals",
-     "lado": "NO",
-     "entrada": 0.8999,
-     "salida": 0.93,
-     "monto": 1199.52,
-     "pnl": 40.13,
-     "motivo": "resolucion",
-     "abre": "2026-12-30 21:38",
-     "cierra": "2026-12-31 00:51"
-    },
     {
      "bot": "caza-g1-0f844f",
      "fase": "en vivo",
@@ -325,6 +299,32 @@
      "motivo": "resolucion",
      "abre": "2026-12-31 15:45",
      "cierra": "2026-12-31 16:46"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Pedro Henrique: 2+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 0.6336,
+     "monto": 1489.85,
+     "pnl": -451.91,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-31 16:46",
+     "cierra": "2026-12-31 17:43"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Pedro Henrique: 3+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 0.6336,
+     "monto": 1485.78,
+     "pnl": -450.68,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-31 16:46",
+     "cierra": "2026-12-31 17:43"
     }
    ]
   },
@@ -344,13 +344,13 @@
     "min_horas_desde_fin": 0.0479,
     "horas_max_desde_fin": 18.8561
    },
-   "valor": 1105.58,
-   "abiertas": 2,
+   "valor": 1022.21,
+   "abiertas": 4,
    "cerradas": 83,
    "ganadas": 80,
    "perdidas": 3,
    "suerte": {
-    "pnl": 605.58,
+    "pnl": 522.21,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 83,
@@ -493,6 +493,92 @@
   }
  ],
  "senales": [
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8159522",
+   "lado": "NO",
+   "precio": 0.915,
+   "monto": 135.43,
+   "pregunta": "Ramzi Sawlan: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8159520",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 135.8,
+   "pregunta": "Ramzi Sawlan: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8159524",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 753.17,
+   "pregunta": "Abdulrahman Al Dosari: 2+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8159522",
+   "lado": "NO",
+   "precio": 0.915,
+   "monto": 992.11,
+   "pregunta": "Ramzi Sawlan: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8159520",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 993.1,
+   "pregunta": "Ramzi Sawlan: 1+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "8156932",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "8156931",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8159522",
+   "lado": "NO",
+   "precio": 0.915,
+   "monto": 14849.24,
+   "pregunta": "Ramzi Sawlan: 3+ goals + assists"
+  },
+  {
+   "t": "2026-12-31 17:43",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8159520",
+   "lado": "NO",
+   "precio": 0.9,
+   "monto": 14893.05,
+   "pregunta": "Ramzi Sawlan: 1+ goals + assists"
+  },
   {
    "t": "2026-12-31 16:46",
    "bot": "caza-g2-778514",
@@ -1002,96 +1088,6 @@
    "precio": 0.905,
    "monto": 115.82,
    "pregunta": "Vitaly Janelt: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-30 21:38",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8096370",
-   "lado": "SI",
-   "precio": 0.905,
-   "monto": 116.14,
-   "pregunta": "Jack Rudoni: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-30 21:38",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8131029",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 792.94,
-   "pregunta": "Lorenzo Musetti vs. Novak Djokovic: Total Sets O/U 2.5"
-  },
-  {
-   "t": "2026-12-30 21:38",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8131020",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 1192.98,
-   "pregunta": "Exact Score: Lorenzo Musetti 2-1?"
-  },
-  {
-   "t": "2026-12-30 21:38",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8131018",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 1196.24,
-   "pregunta": "Exact Score: Lorenzo Musetti 2-0?"
-  },
-  {
-   "t": "2026-12-30 21:38",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8096412",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 1196.24,
-   "pregunta": "Rodrigo Muniz: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-30 21:38",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8096410",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 1199.43,
-   "pregunta": "Alex Iwobi: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-30 21:38",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8096398",
-   "lado": "NO",
-   "precio": 0.89,
-   "monto": 1199.52,
-   "pregunta": "Matheus Cunha: 2+ goals"
-  },
-  {
-   "t": "2026-12-30 21:38",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8096395",
-   "lado": "NO",
-   "precio": 0.9005,
-   "monto": 1202.8,
-   "pregunta": "Jules Ahoka: Anytime Goalscorer"
-  },
-  {
-   "t": "2026-12-30 21:38",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "8096410",
-   "lado": "NO",
-   "precio": 0.905,
-   "monto": 4278.7,
-   "pregunta": "Alex Iwobi: Anytime Goalscorer"
   }
  ],
  "radar": {
