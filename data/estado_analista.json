@@ -216,24 +216,6 @@
     "mov_7d": true
    }
   ],
-  "3128768": [
-   {
-    "t": "2026-12-13T09:02:01.116179+00:00",
-    "prob": 0.25,
-    "precio0": 0.3,
-    "pregunta": "Iran full airspace closure by December 31?",
-    "mov_24h": true,
-    "mov_7d": true
-   },
-   {
-    "t": "2026-12-14T18:45:36.920700+00:00",
-    "prob": 0.3,
-    "precio0": 0.255,
-    "pregunta": "Iran full airspace closure by December 31?",
-    "mov_24h": false,
-    "mov_7d": false
-   }
-  ],
   "2176270": [
    {
     "t": "2026-12-13T09:02:01.116179+00:00",
@@ -645,6 +627,26 @@
    "mov_7d": false,
    "mercado_id": "667086",
    "resultado": 1.0
+  },
+  {
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.25,
+   "precio0": 0.3,
+   "pregunta": "Iran full airspace closure by December 31?",
+   "mov_24h": true,
+   "mov_7d": true,
+   "mercado_id": "3128768",
+   "resultado": 0.0
+  },
+  {
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.3,
+   "precio0": 0.255,
+   "pregunta": "Iran full airspace closure by December 31?",
+   "mov_24h": false,
+   "mov_7d": false,
+   "mercado_id": "3128768",
+   "resultado": 0.0
   }
  ],
  "brier": [
@@ -1037,6 +1039,26 @@
    "resultado": 1.0,
    "b_analista": 0.000225,
    "b_mercado": 0.000121
+  },
+  {
+   "mercado_id": "3128768",
+   "pregunta": "Iran full airspace closure by December 31?",
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.25,
+   "precio": 0.3,
+   "resultado": 0.0,
+   "b_analista": 0.0625,
+   "b_mercado": 0.09
+  },
+  {
+   "mercado_id": "3128768",
+   "pregunta": "Iran full airspace closure by December 31?",
+   "t": "2026-12-14T18:45:36.920700+00:00",
+   "prob": 0.3,
+   "precio": 0.255,
+   "resultado": 0.0,
+   "b_analista": 0.09,
+   "b_mercado": 0.065025
   }
  ],
  "usados": [
@@ -1051,11 +1073,11 @@
   "3128768": 0.0005,
   "3215012": 0.07500000000000001,
   "3215013": 0.915,
-  "3215014": 0.0095,
+  "3215014": 0.009000000000000001,
   "679018": 0.4835,
   "679022": 0.2915,
   "679030": 0.095,
   "2853074": 0.0005
  },
- "actualizado": "2027-01-01T12:15:05.528098+00:00"
+ "actualizado": "2027-01-01T13:34:42.928368+00:00"
 }
