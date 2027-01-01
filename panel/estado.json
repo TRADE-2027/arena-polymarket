@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T18:57:07+00:00",
+ "actualizado": "2027-01-01T01:19:48+00:00",
  "fase": "en_vivo",
  "inicio_vivo": "2026-12-13T05:08",
  "aviso_sesgos": [
@@ -27,7 +27,7 @@
    "generacion": 6,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 532.35,
+   "valor": 532.98,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -214,14 +214,18 @@
     [
      1798743427,
      532.35
+    ],
+    [
+     1798766388,
+     532.98
     ]
    ],
    "suerte": {
     "percentil": 1.0,
     "color": "verde",
-    "n_cerradas": 41,
-    "pnl": 32.35,
-    "pnl_sin_top3": 23.12,
+    "n_cerradas": 43,
+    "pnl": 32.98,
+    "pnl_sin_top3": 24.39,
     "sigue_ganando_sin_top3": true,
     "le_gano_a": 100,
     "de": 100
@@ -245,13 +249,6 @@
      "abre": "2026-12-29 02:00"
     },
     {
-     "mercado": "Will Google have the best AI model at the end of December 2026?",
-     "lado": "NO",
-     "entrada": 0.923,
-     "monto": 10.6,
-     "abre": "2026-12-29 02:00"
-    },
-    {
      "mercado": "Iran full airspace closure by December 31?",
      "lado": "NO",
      "entrada": 0.973,
@@ -264,42 +261,9 @@
      "entrada": 0.978,
      "monto": 10.61,
      "abre": "2026-12-30 01:13"
-    },
-    {
-     "mercado": "Israel x Iran ceasefire continues through December 31?",
-     "lado": "SI",
-     "entrada": 0.965,
-     "monto": 10.61,
-     "abre": "2026-12-31 01:10"
     }
    ],
    "ultimas_cerradas": [
-    {
-     "bot": "cier-g6-c003ec",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026?",
-     "lado": "NO",
-     "entrada": 0.9165,
-     "salida": 1.0,
-     "monto": 10.44,
-     "pnl": 0.95,
-     "motivo": "resolucion",
-     "abre": "2026-12-25 07:19",
-     "cierra": "2026-12-26 01:13"
-    },
-    {
-     "bot": "cier-g6-c003ec",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.986,
-     "salida": 1.0,
-     "monto": 10.42,
-     "pnl": 0.15,
-     "motivo": "resolucion",
-     "abre": "2026-12-24 07:20",
-     "cierra": "2026-12-26 18:54"
-    },
     {
      "bot": "cier-g6-c003ec",
      "fase": "en vivo",
@@ -403,504 +367,32 @@
      "motivo": "resolucion",
      "abre": "2026-12-27 01:13",
      "cierra": "2026-12-31 01:10"
-    }
-   ]
-  },
-  {
-   "id": "impu-g0-ce9ff5",
-   "familia": "impulso",
-   "params": {
-    "tam_pct": 0.0256,
-    "max_abiertas": 9,
-    "tomar_ganancia": 0.231,
-    "cortar_perdida": 0.834,
-    "horas_max": 168.6548,
-    "horas": 25.3498,
-    "salto": 0.1369
-   },
-   "padres": [],
-   "generacion": 0,
-   "nacido": "",
-   "etiqueta": "variedad: mejor de impulso en el historial (397 USD)",
-   "valor": 511.93,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797139235,
-     499.12
-    ],
-    [
-     1797143505,
-     500.19
-    ],
-    [
-     1797149570,
-     500.22
-    ],
-    [
-     1797169174,
-     504.7
-    ],
-    [
-     1797189991,
-     486.84
-    ],
-    [
-     1797213415,
-     490.26
-    ],
-    [
-     1797237544,
-     496.03
-    ],
-    [
-     1797257111,
-     494.82
-    ],
-    [
-     1797277102,
-     509.48
-    ],
-    [
-     1797299682,
-     511.33
-    ],
-    [
-     1797322235,
-     520.73
-    ],
-    [
-     1797342879,
-     513.41
-    ],
-    [
-     1797363555,
-     506.88
-    ],
-    [
-     1797384315,
-     563.14
-    ],
-    [
-     1797405046,
-     562.67
-    ],
-    [
-     1797426524,
-     569.64
-    ],
-    [
-     1797447340,
-     556.47
-    ],
-    [
-     1797469907,
-     559.76
-    ],
-    [
-     1797491530,
-     550.82
-    ],
-    [
-     1797512613,
-     549.33
-    ],
-    [
-     1797533783,
-     553.91
-    ],
-    [
-     1797556178,
-     568.84
-    ],
-    [
-     1797578166,
-     565.45
-    ],
-    [
-     1797599089,
-     557.01
-    ],
-    [
-     1797620285,
-     548.21
-    ],
-    [
-     1797642598,
-     551.41
-    ],
-    [
-     1797663562,
-     527.47
-    ],
-    [
-     1797685006,
-     507.57
-    ],
-    [
-     1797706278,
-     502.16
-    ],
-    [
-     1797728815,
-     503.84
-    ],
-    [
-     1797750119,
-     488.53
-    ],
-    [
-     1797771578,
-     498.2
-    ],
-    [
-     1797793020,
-     502.31
-    ],
-    [
-     1797817135,
-     511.87
-    ],
-    [
-     1797838614,
-     519.88
-    ],
-    [
-     1797858925,
-     518.78
-    ],
-    [
-     1797879561,
-     545.34
-    ],
-    [
-     1797902080,
-     532.42
-    ],
-    [
-     1797924032,
-     528.67
-    ],
-    [
-     1797945011,
-     534.59
-    ],
-    [
-     1797966174,
-     507.13
-    ],
-    [
-     1797988664,
-     513.7
-    ],
-    [
-     1798010403,
-     512.88
-    ],
-    [
-     1798031512,
-     516.58
-    ],
-    [
-     1798052536,
-     516.38
-    ],
-    [
-     1798074980,
-     517.8
-    ],
-    [
-     1798096806,
-     502.44
-    ],
-    [
-     1798117824,
-     511.59
-    ],
-    [
-     1798138710,
-     507.29
-    ],
-    [
-     1798161417,
-     497.9
-    ],
-    [
-     1798183198,
-     501.78
-    ],
-    [
-     1798203642,
-     496.48
-    ],
-    [
-     1798224988,
-     506.4
-    ],
-    [
-     1798247620,
-     510.8
-    ],
-    [
-     1798268939,
-     510.6
-    ],
-    [
-     1798289911,
-     510.31
-    ],
-    [
-     1798311246,
-     510.24
-    ],
-    [
-     1798334008,
-     510.36
-    ],
-    [
-     1798355228,
-     511.11
-    ],
-    [
-     1798376395,
-     511.29
-    ],
-    [
-     1798397643,
-     511.31
-    ],
-    [
-     1798420968,
-     511.3
-    ],
-    [
-     1798443641,
-     512.47
-    ],
-    [
-     1798463729,
-     512.22
-    ],
-    [
-     1798484472,
-     512.23
-    ],
-    [
-     1798509612,
-     513.5
-    ],
-    [
-     1798529511,
-     513.42
-    ],
-    [
-     1798549776,
-     513.64
-    ],
-    [
-     1798571092,
-     513.64
-    ],
-    [
-     1798593181,
-     513.93
-    ],
-    [
-     1798615223,
-     513.93
-    ],
-    [
-     1798636054,
-     513.93
-    ],
-    [
-     1798657241,
-     513.92
-    ],
-    [
-     1798679435,
-     514.28
-    ],
-    [
-     1798701835,
-     514.29
-    ],
-    [
-     1798722361,
-     513.76
-    ],
-    [
-     1798743427,
-     511.93
-    ]
-   ],
-   "suerte": {
-    "percentil": 1.0,
-    "color": "verde",
-    "n_cerradas": 98,
-    "pnl": 11.93,
-    "pnl_sin_top3": -59.73,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 100,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 101,
-   "abiertas": [
-    {
-     "mercado": "Will Variational launch a token by December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.99,
-     "monto": 12.71,
-     "abre": "2026-12-25 13:00"
     },
     {
-     "mercado": "US x Iran effective ceasefire continues through December 31, 2026?",
+     "bot": "cier-g6-c003ec",
+     "fase": "en vivo",
+     "mercado": "Will Google have the best AI model at the end of December 2026?",
      "lado": "NO",
-     "entrada": 0.949,
-     "monto": 13.16,
-     "abre": "2026-12-31 13:06"
+     "entrada": 0.923,
+     "salida": 1.0,
+     "monto": 10.6,
+     "pnl": 0.88,
+     "motivo": "resolucion",
+     "abre": "2026-12-29 02:00",
+     "cierra": "2027-01-01 01:19"
     },
     {
-     "mercado": "Will Bitcoin reach $52,500 in December?",
+     "bot": "cier-g6-c003ec",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through December 31?",
      "lado": "SI",
-     "entrada": 0.244,
-     "monto": 13.13,
-     "abre": "2026-12-31 18:57"
-    }
-   ],
-   "ultimas_cerradas": [
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026?",
-     "lado": "SI",
-     "entrada": 0.435,
-     "salida": 0.575,
-     "monto": 13.02,
-     "pnl": 4.19,
-     "motivo": "tomar_ganancia",
-     "abre": "2026-12-24 18:58",
-     "cierra": "2026-12-25 18:56"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will \"Avengers: Doomsday\" gross at least $130M on its 2nd weekend?",
-     "lado": "NO",
-     "entrada": 0.495,
-     "salida": 0.62,
-     "monto": 13.0,
-     "pnl": 3.28,
-     "motivo": "tomar_ganancia",
-     "abre": "2026-12-24 18:58",
-     "cierra": "2026-12-25 18:56"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Dota 2: Kalmychata vs Natus Vincere - Game 2 Winner",
-     "lado": "NO",
-     "entrada": 0.79,
+     "entrada": 0.965,
      "salida": 1.0,
-     "monto": 12.97,
-     "pnl": 3.45,
+     "monto": 10.61,
+     "pnl": 0.38,
      "motivo": "resolucion",
-     "abre": "2026-12-25 18:56",
-     "cierra": "2026-12-26 01:13"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will there be at least 10000 measles cases in the U.S. in 2026?",
-     "lado": "SI",
-     "entrada": 0.8835,
-     "salida": 0.723,
-     "monto": 13.51,
-     "pnl": -2.45,
-     "motivo": "horas_max",
-     "abre": "2026-12-19 06:59",
-     "cierra": "2026-12-26 12:58"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "US strike on Cuba by December 31?",
-     "lado": "SI",
-     "entrada": 0.99,
-     "salida": 1.0,
-     "monto": 13.12,
-     "pnl": 0.13,
-     "motivo": "resolucion",
-     "abre": "2026-12-28 07:40",
-     "cierra": "2026-12-28 13:15"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will Russia announce a new forced mobilization by December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.99,
-     "salida": 0.972,
-     "monto": 13.33,
-     "pnl": -0.24,
-     "motivo": "horas_max",
-     "abre": "2026-12-21 07:36",
-     "cierra": "2026-12-28 13:15"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.92,
-     "salida": 1.0,
-     "monto": 13.55,
-     "pnl": 1.18,
-     "motivo": "resolucion",
-     "abre": "2026-12-22 07:20",
-     "cierra": "2026-12-29 02:00"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.9195,
-     "salida": 1.0,
-     "monto": 13.23,
-     "pnl": 1.16,
-     "motivo": "resolucion",
-     "abre": "2026-12-23 19:02",
-     "cierra": "2026-12-30 01:13"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.99,
-     "salida": 1.0,
-     "monto": 13.1,
-     "pnl": 0.13,
-     "motivo": "resolucion",
-     "abre": "2026-12-24 13:10",
-     "cierra": "2026-12-31 01:10"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will Edmundo González be the leader of Venezuela end of 2026?",
-     "lado": "NO",
-     "entrada": 0.99,
-     "salida": 0.9795,
-     "monto": 12.89,
-     "pnl": -0.14,
-     "motivo": "horas_max",
-     "abre": "2026-12-24 07:20",
-     "cierra": "2026-12-31 13:06"
+     "abre": "2026-12-31 01:10",
+     "cierra": "2027-01-01 01:19"
     }
    ]
   },
@@ -924,7 +416,7 @@
    "generacion": 6,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 506.01,
+   "valor": 506.56,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -1111,14 +603,18 @@
     [
      1798743427,
      506.01
+    ],
+    [
+     1798766388,
+     506.56
     ]
    ],
    "suerte": {
     "percentil": 0.99,
     "color": "verde",
-    "n_cerradas": 36,
-    "pnl": 6.01,
-    "pnl_sin_top3": -4.56,
+    "n_cerradas": 38,
+    "pnl": 6.56,
+    "pnl_sin_top3": -3.17,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 99,
     "de": 100
@@ -1142,54 +638,14 @@
      "abre": "2026-12-29 02:00"
     },
     {
-     "mercado": "Will Google have the best AI model at the end of December 2026?",
-     "lado": "NO",
-     "entrada": 0.923,
-     "monto": 11.68,
-     "abre": "2026-12-29 02:00"
-    },
-    {
      "mercado": "Will Israel strike 4 countries in 2026?",
      "lado": "SI",
      "entrada": 0.978,
      "monto": 11.69,
      "abre": "2026-12-30 01:13"
-    },
-    {
-     "mercado": "Israel x Iran ceasefire continues through December 31?",
-     "lado": "SI",
-     "entrada": 0.965,
-     "monto": 11.68,
-     "abre": "2026-12-31 01:10"
     }
    ],
    "ultimas_cerradas": [
-    {
-     "bot": "cier-g6-45c34d",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026?",
-     "lado": "NO",
-     "entrada": 0.9165,
-     "salida": 1.0,
-     "monto": 11.78,
-     "pnl": 1.07,
-     "motivo": "resolucion",
-     "abre": "2026-12-25 07:19",
-     "cierra": "2026-12-26 01:13"
-    },
-    {
-     "bot": "cier-g6-45c34d",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.986,
-     "salida": 1.0,
-     "monto": 11.8,
-     "pnl": 0.17,
-     "motivo": "resolucion",
-     "abre": "2026-12-25 13:00",
-     "cierra": "2026-12-26 18:54"
-    },
     {
      "bot": "cier-g6-45c34d",
      "fase": "en vivo",
@@ -1293,6 +749,1070 @@
      "motivo": "resolucion",
      "abre": "2026-12-27 01:13",
      "cierra": "2026-12-31 01:10"
+    },
+    {
+     "bot": "cier-g6-45c34d",
+     "fase": "en vivo",
+     "mercado": "Will Google have the best AI model at the end of December 2026?",
+     "lado": "NO",
+     "entrada": 0.923,
+     "salida": 1.0,
+     "monto": 11.68,
+     "pnl": 0.97,
+     "motivo": "resolucion",
+     "abre": "2026-12-29 02:00",
+     "cierra": "2027-01-01 01:19"
+    },
+    {
+     "bot": "cier-g6-45c34d",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through December 31?",
+     "lado": "SI",
+     "entrada": 0.965,
+     "salida": 1.0,
+     "monto": 11.68,
+     "pnl": 0.42,
+     "motivo": "resolucion",
+     "abre": "2026-12-31 01:10",
+     "cierra": "2027-01-01 01:19"
+    }
+   ]
+  },
+  {
+   "id": "cier-g4-4f2d47",
+   "familia": "cierre_cercano",
+   "params": {
+    "tam_pct": 0.02,
+    "max_abiertas": 7,
+    "tomar_ganancia": 0.2714,
+    "cortar_perdida": 0.6531,
+    "horas_max": 1967.7445,
+    "horas_cierre": 97.7322,
+    "p_min": 0.7815
+   },
+   "padres": [
+    "cier-g3-aaf915"
+   ],
+   "generacion": 4,
+   "nacido": "2026-05-31 15:00",
+   "etiqueta": "en prueba (no aprobó historial)",
+   "valor": 504.27,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797138516,
+     500.0
+    ],
+    [
+     1797138708,
+     498.43
+    ],
+    [
+     1797139235,
+     498.6
+    ],
+    [
+     1797143505,
+     496.81
+    ],
+    [
+     1797149570,
+     496.75
+    ],
+    [
+     1797169174,
+     497.46
+    ],
+    [
+     1797189991,
+     500.13
+    ],
+    [
+     1797213415,
+     495.15
+    ],
+    [
+     1797237544,
+     503.86
+    ],
+    [
+     1797257111,
+     500.81
+    ],
+    [
+     1797277102,
+     498.53
+    ],
+    [
+     1797299682,
+     498.67
+    ],
+    [
+     1797322235,
+     502.41
+    ],
+    [
+     1797342879,
+     503.2
+    ],
+    [
+     1797363555,
+     506.75
+    ],
+    [
+     1797384315,
+     488.38
+    ],
+    [
+     1797405046,
+     488.15
+    ],
+    [
+     1797426524,
+     489.18
+    ],
+    [
+     1797447340,
+     487.67
+    ],
+    [
+     1797469907,
+     487.93
+    ],
+    [
+     1797491530,
+     489.61
+    ],
+    [
+     1797512613,
+     491.15
+    ],
+    [
+     1797533783,
+     482.24
+    ],
+    [
+     1797556178,
+     480.81
+    ],
+    [
+     1797578166,
+     486.41
+    ],
+    [
+     1797599089,
+     482.2
+    ],
+    [
+     1797620285,
+     484.36
+    ],
+    [
+     1797642598,
+     477.38
+    ],
+    [
+     1797663562,
+     473.42
+    ],
+    [
+     1797685006,
+     474.23
+    ],
+    [
+     1797706278,
+     476.69
+    ],
+    [
+     1797728815,
+     478.16
+    ],
+    [
+     1797750119,
+     482.28
+    ],
+    [
+     1797771578,
+     482.29
+    ],
+    [
+     1797793020,
+     481.44
+    ],
+    [
+     1797817135,
+     481.69
+    ],
+    [
+     1797838614,
+     480.81
+    ],
+    [
+     1797858925,
+     480.87
+    ],
+    [
+     1797879561,
+     480.37
+    ],
+    [
+     1797902080,
+     483.3
+    ],
+    [
+     1797924032,
+     480.52
+    ],
+    [
+     1797945011,
+     480.93
+    ],
+    [
+     1797966174,
+     481.65
+    ],
+    [
+     1797988664,
+     484.24
+    ],
+    [
+     1798010403,
+     487.02
+    ],
+    [
+     1798031512,
+     487.04
+    ],
+    [
+     1798052536,
+     487.05
+    ],
+    [
+     1798074980,
+     487.63
+    ],
+    [
+     1798096806,
+     491.88
+    ],
+    [
+     1798117824,
+     490.8
+    ],
+    [
+     1798138710,
+     491.94
+    ],
+    [
+     1798161417,
+     491.99
+    ],
+    [
+     1798183198,
+     492.89
+    ],
+    [
+     1798203642,
+     493.84
+    ],
+    [
+     1798224988,
+     495.44
+    ],
+    [
+     1798247620,
+     496.73
+    ],
+    [
+     1798268939,
+     496.75
+    ],
+    [
+     1798289911,
+     497.51
+    ],
+    [
+     1798311246,
+     497.66
+    ],
+    [
+     1798334008,
+     498.08
+    ],
+    [
+     1798355228,
+     497.83
+    ],
+    [
+     1798376395,
+     498.49
+    ],
+    [
+     1798397643,
+     498.7
+    ],
+    [
+     1798420968,
+     499.22
+    ],
+    [
+     1798443641,
+     499.49
+    ],
+    [
+     1798463729,
+     499.75
+    ],
+    [
+     1798484472,
+     498.32
+    ],
+    [
+     1798509612,
+     500.77
+    ],
+    [
+     1798529511,
+     500.32
+    ],
+    [
+     1798549776,
+     500.94
+    ],
+    [
+     1798571092,
+     500.92
+    ],
+    [
+     1798593181,
+     501.58
+    ],
+    [
+     1798615223,
+     501.96
+    ],
+    [
+     1798636054,
+     502.08
+    ],
+    [
+     1798657241,
+     501.85
+    ],
+    [
+     1798679435,
+     501.34
+    ],
+    [
+     1798701835,
+     503.43
+    ],
+    [
+     1798722361,
+     503.75
+    ],
+    [
+     1798743427,
+     503.59
+    ],
+    [
+     1798766388,
+     504.27
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.99,
+    "color": "verde",
+    "n_cerradas": 63,
+    "pnl": 4.27,
+    "pnl_sin_top3": -3.62,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 99,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 68,
+   "abiertas": [
+    {
+     "mercado": "Will the U.S. invade Cuba in 2026?",
+     "lado": "NO",
+     "entrada": 0.971,
+     "monto": 10.0,
+     "abre": "2026-12-28 07:40"
+    },
+    {
+     "mercado": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
+     "lado": "NO",
+     "entrada": 0.968,
+     "monto": 9.99,
+     "abre": "2026-12-28 07:40"
+    },
+    {
+     "mercado": "Iran full airspace closure by December 31?",
+     "lado": "NO",
+     "entrada": 0.973,
+     "monto": 10.02,
+     "abre": "2026-12-29 02:00"
+    },
+    {
+     "mercado": "Russia military action against an EU country by December 31, 2026?",
+     "lado": "NO",
+     "entrada": 0.988,
+     "monto": 10.02,
+     "abre": "2026-12-29 02:00"
+    },
+    {
+     "mercado": "Will Israel strike 4 countries in 2026?",
+     "lado": "SI",
+     "entrada": 0.978,
+     "monto": 10.04,
+     "abre": "2026-12-30 01:13"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.98,
+     "salida": 1.0,
+     "monto": 9.84,
+     "pnl": 0.2,
+     "motivo": "resolucion",
+     "abre": "2026-12-24 07:20",
+     "cierra": "2026-12-27 01:13"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.9865,
+     "salida": 1.0,
+     "monto": 9.91,
+     "pnl": 0.14,
+     "motivo": "resolucion",
+     "abre": "2026-12-25 18:56",
+     "cierra": "2026-12-27 01:13"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.985,
+     "salida": 1.0,
+     "monto": 9.95,
+     "pnl": 0.15,
+     "motivo": "resolucion",
+     "abre": "2026-12-26 01:13",
+     "cierra": "2026-12-28 01:22"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through December 28?",
+     "lado": "SI",
+     "entrada": 0.9765,
+     "salida": 1.0,
+     "monto": 9.95,
+     "pnl": 0.24,
+     "motivo": "resolucion",
+     "abre": "2026-12-26 01:13",
+     "cierra": "2026-12-29 02:00"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.932,
+     "salida": 1.0,
+     "monto": 9.94,
+     "pnl": 0.73,
+     "motivo": "resolucion",
+     "abre": "2026-12-26 01:13",
+     "cierra": "2026-12-29 02:00"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.92,
+     "salida": 1.0,
+     "monto": 9.94,
+     "pnl": 0.86,
+     "motivo": "resolucion",
+     "abre": "2026-12-26 01:13",
+     "cierra": "2026-12-29 02:00"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.9275,
+     "salida": 1.0,
+     "monto": 9.96,
+     "pnl": 0.78,
+     "motivo": "resolucion",
+     "abre": "2026-12-26 18:54",
+     "cierra": "2026-12-30 01:13"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.921,
+     "salida": 1.0,
+     "monto": 9.97,
+     "pnl": 0.85,
+     "motivo": "resolucion",
+     "abre": "2026-12-27 01:13",
+     "cierra": "2026-12-31 01:10"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Will Google have the best AI model at the end of December 2026?",
+     "lado": "NO",
+     "entrada": 0.923,
+     "salida": 1.0,
+     "monto": 10.03,
+     "pnl": 0.84,
+     "motivo": "resolucion",
+     "abre": "2026-12-29 02:00",
+     "cierra": "2027-01-01 01:19"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through December 31?",
+     "lado": "SI",
+     "entrada": 0.965,
+     "salida": 1.0,
+     "monto": 10.03,
+     "pnl": 0.36,
+     "motivo": "resolucion",
+     "abre": "2026-12-31 01:10",
+     "cierra": "2027-01-01 01:19"
+    }
+   ]
+  },
+  {
+   "id": "cier-g5-6e6981",
+   "familia": "cierre_cercano",
+   "params": {
+    "tam_pct": 0.02,
+    "max_abiertas": 5,
+    "tomar_ganancia": 0.3527,
+    "cortar_perdida": 0.7081,
+    "horas_max": 2000,
+    "horas_cierre": 115.0574,
+    "p_min": 0.7707
+   },
+   "padres": [
+    "cier-g4-40497b"
+   ],
+   "generacion": 5,
+   "nacido": "2026-05-31 15:00",
+   "etiqueta": "en prueba (no aprobó historial)",
+   "valor": 503.94,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797138516,
+     500.0
+    ],
+    [
+     1797138708,
+     498.87
+    ],
+    [
+     1797139235,
+     499.3
+    ],
+    [
+     1797143505,
+     497.5
+    ],
+    [
+     1797149570,
+     497.44
+    ],
+    [
+     1797169174,
+     498.33
+    ],
+    [
+     1797189991,
+     498.93
+    ],
+    [
+     1797213415,
+     493.02
+    ],
+    [
+     1797237544,
+     501.59
+    ],
+    [
+     1797257111,
+     501.68
+    ],
+    [
+     1797277102,
+     499.96
+    ],
+    [
+     1797299682,
+     500.17
+    ],
+    [
+     1797322235,
+     500.56
+    ],
+    [
+     1797342879,
+     500.14
+    ],
+    [
+     1797363555,
+     502.68
+    ],
+    [
+     1797384315,
+     493.18
+    ],
+    [
+     1797405046,
+     493.13
+    ],
+    [
+     1797426524,
+     493.48
+    ],
+    [
+     1797447340,
+     491.85
+    ],
+    [
+     1797469907,
+     492.6
+    ],
+    [
+     1797491530,
+     492.32
+    ],
+    [
+     1797512613,
+     491.99
+    ],
+    [
+     1797533783,
+     481.24
+    ],
+    [
+     1797556178,
+     479.12
+    ],
+    [
+     1797578166,
+     483.65
+    ],
+    [
+     1797599089,
+     484.2
+    ],
+    [
+     1797620285,
+     484.35
+    ],
+    [
+     1797642598,
+     484.91
+    ],
+    [
+     1797663562,
+     488.2
+    ],
+    [
+     1797685006,
+     489.19
+    ],
+    [
+     1797706278,
+     491.17
+    ],
+    [
+     1797728815,
+     490.14
+    ],
+    [
+     1797750119,
+     495.72
+    ],
+    [
+     1797771578,
+     495.61
+    ],
+    [
+     1797793020,
+     495.58
+    ],
+    [
+     1797817135,
+     495.65
+    ],
+    [
+     1797838614,
+     495.28
+    ],
+    [
+     1797858925,
+     494.53
+    ],
+    [
+     1797879561,
+     494.26
+    ],
+    [
+     1797902080,
+     495.28
+    ],
+    [
+     1797924032,
+     504.58
+    ],
+    [
+     1797945011,
+     505.17
+    ],
+    [
+     1797966174,
+     505.9
+    ],
+    [
+     1797988664,
+     506.59
+    ],
+    [
+     1798010403,
+     509.31
+    ],
+    [
+     1798031512,
+     509.32
+    ],
+    [
+     1798052536,
+     509.26
+    ],
+    [
+     1798074980,
+     509.14
+    ],
+    [
+     1798096806,
+     513.54
+    ],
+    [
+     1798117824,
+     510.99
+    ],
+    [
+     1798138710,
+     503.52
+    ],
+    [
+     1798161417,
+     503.58
+    ],
+    [
+     1798183198,
+     504.39
+    ],
+    [
+     1798203642,
+     505.38
+    ],
+    [
+     1798224988,
+     506.65
+    ],
+    [
+     1798247620,
+     507.99
+    ],
+    [
+     1798268939,
+     508.06
+    ],
+    [
+     1798289911,
+     508.13
+    ],
+    [
+     1798311246,
+     508.26
+    ],
+    [
+     1798334008,
+     508.45
+    ],
+    [
+     1798355228,
+     508.36
+    ],
+    [
+     1798376395,
+     508.87
+    ],
+    [
+     1798397643,
+     509.09
+    ],
+    [
+     1798420968,
+     509.38
+    ],
+    [
+     1798443641,
+     500.03
+    ],
+    [
+     1798463729,
+     500.24
+    ],
+    [
+     1798484472,
+     500.47
+    ],
+    [
+     1798509612,
+     501.07
+    ],
+    [
+     1798529511,
+     500.66
+    ],
+    [
+     1798549776,
+     501.04
+    ],
+    [
+     1798571092,
+     501.05
+    ],
+    [
+     1798593181,
+     501.58
+    ],
+    [
+     1798615223,
+     501.82
+    ],
+    [
+     1798636054,
+     502.01
+    ],
+    [
+     1798657241,
+     501.67
+    ],
+    [
+     1798679435,
+     501.15
+    ],
+    [
+     1798701835,
+     503.1
+    ],
+    [
+     1798722361,
+     503.37
+    ],
+    [
+     1798743427,
+     503.47
+    ],
+    [
+     1798766388,
+     503.94
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.99,
+    "color": "verde",
+    "n_cerradas": 46,
+    "pnl": 3.94,
+    "pnl_sin_top3": -4.12,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 99,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 49,
+   "abiertas": [
+    {
+     "mercado": "Will the U.S. invade Cuba in 2026?",
+     "lado": "NO",
+     "entrada": 0.971,
+     "monto": 10.0,
+     "abre": "2026-12-28 07:40"
+    },
+    {
+     "mercado": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
+     "lado": "NO",
+     "entrada": 0.985,
+     "monto": 10.03,
+     "abre": "2026-12-29 02:00"
+    },
+    {
+     "mercado": "Will Israel strike 4 countries in 2026?",
+     "lado": "SI",
+     "entrada": 0.978,
+     "monto": 10.04,
+     "abre": "2026-12-30 01:13"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.99,
+     "salida": 1.0,
+     "monto": 10.17,
+     "pnl": 0.1,
+     "motivo": "resolucion",
+     "abre": "2026-12-26 01:13",
+     "cierra": "2026-12-27 01:13"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.987,
+     "salida": 1.0,
+     "monto": 10.17,
+     "pnl": 0.13,
+     "motivo": "resolucion",
+     "abre": "2026-12-26 01:13",
+     "cierra": "2026-12-27 01:13"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.985,
+     "salida": 1.0,
+     "monto": 10.16,
+     "pnl": 0.15,
+     "motivo": "resolucion",
+     "abre": "2026-12-26 01:13",
+     "cierra": "2026-12-28 01:22"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "US strike on Cuba by December 31?",
+     "lado": "NO",
+     "entrada": 0.8805,
+     "salida": 0.01,
+     "monto": 10.19,
+     "pnl": -10.08,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-28 01:22",
+     "cierra": "2026-12-28 07:40"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through December 28?",
+     "lado": "SI",
+     "entrada": 0.9765,
+     "salida": 1.0,
+     "monto": 10.18,
+     "pnl": 0.24,
+     "motivo": "resolucion",
+     "abre": "2026-12-26 01:13",
+     "cierra": "2026-12-29 02:00"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.92,
+     "salida": 1.0,
+     "monto": 10.17,
+     "pnl": 0.88,
+     "motivo": "resolucion",
+     "abre": "2026-12-26 18:54",
+     "cierra": "2026-12-29 02:00"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.9295,
+     "salida": 1.0,
+     "monto": 10.18,
+     "pnl": 0.77,
+     "motivo": "resolucion",
+     "abre": "2026-12-27 01:13",
+     "cierra": "2026-12-30 01:13"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.921,
+     "salida": 1.0,
+     "monto": 10.17,
+     "pnl": 0.87,
+     "motivo": "resolucion",
+     "abre": "2026-12-27 01:13",
+     "cierra": "2026-12-31 01:10"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Will Google have the best AI model at the end of December 2026?",
+     "lado": "NO",
+     "entrada": 0.923,
+     "salida": 1.0,
+     "monto": 10.03,
+     "pnl": 0.84,
+     "motivo": "resolucion",
+     "abre": "2026-12-29 02:00",
+     "cierra": "2027-01-01 01:19"
+    },
+    {
+     "bot": "cier-g5-6e6981",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through December 31?",
+     "lado": "SI",
+     "entrada": 0.965,
+     "salida": 1.0,
+     "monto": 10.03,
+     "pnl": 0.36,
+     "motivo": "resolucion",
+     "abre": "2026-12-31 01:10",
+     "cierra": "2027-01-01 01:19"
     }
    ]
   },
@@ -1630,6 +2150,10 @@
     [
      1798743427,
      503.9
+    ],
+    [
+     1798766388,
+     503.9
     ]
    ],
    "suerte": {
@@ -1663,1060 +2187,497 @@
    ]
   },
   {
-   "id": "cier-g4-4f2d47",
-   "familia": "cierre_cercano",
+   "id": "impu-g0-ce9ff5",
+   "familia": "impulso",
    "params": {
-    "tam_pct": 0.02,
-    "max_abiertas": 7,
-    "tomar_ganancia": 0.2714,
-    "cortar_perdida": 0.6531,
-    "horas_max": 1967.7445,
-    "horas_cierre": 97.7322,
-    "p_min": 0.7815
+    "tam_pct": 0.0256,
+    "max_abiertas": 9,
+    "tomar_ganancia": 0.231,
+    "cortar_perdida": 0.834,
+    "horas_max": 168.6548,
+    "horas": 25.3498,
+    "salto": 0.1369
    },
-   "padres": [
-    "cier-g3-aaf915"
-   ],
-   "generacion": 4,
-   "nacido": "2026-05-31 15:00",
-   "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 503.59,
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": "variedad: mejor de impulso en el historial (397 USD)",
+   "valor": 502.13,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
     [
-     1797138516,
-     500.0
-    ],
-    [
-     1797138708,
-     498.43
-    ],
-    [
      1797139235,
-     498.6
+     499.12
     ],
     [
      1797143505,
-     496.81
+     500.19
     ],
     [
      1797149570,
-     496.75
+     500.22
     ],
     [
      1797169174,
-     497.46
+     504.7
     ],
     [
      1797189991,
-     500.13
+     486.84
     ],
     [
      1797213415,
-     495.15
+     490.26
     ],
     [
      1797237544,
-     503.86
+     496.03
     ],
     [
      1797257111,
-     500.81
+     494.82
     ],
     [
      1797277102,
-     498.53
+     509.48
     ],
     [
      1797299682,
-     498.67
+     511.33
     ],
     [
      1797322235,
-     502.41
+     520.73
     ],
     [
      1797342879,
-     503.2
+     513.41
     ],
     [
      1797363555,
-     506.75
+     506.88
     ],
     [
      1797384315,
-     488.38
+     563.14
     ],
     [
      1797405046,
-     488.15
+     562.67
     ],
     [
      1797426524,
-     489.18
+     569.64
     ],
     [
      1797447340,
-     487.67
+     556.47
     ],
     [
      1797469907,
-     487.93
+     559.76
     ],
     [
      1797491530,
-     489.61
+     550.82
     ],
     [
      1797512613,
-     491.15
+     549.33
     ],
     [
      1797533783,
-     482.24
+     553.91
     ],
     [
      1797556178,
-     480.81
+     568.84
     ],
     [
      1797578166,
-     486.41
+     565.45
     ],
     [
      1797599089,
-     482.2
+     557.01
     ],
     [
      1797620285,
-     484.36
+     548.21
     ],
     [
      1797642598,
-     477.38
+     551.41
     ],
     [
      1797663562,
-     473.42
+     527.47
     ],
     [
      1797685006,
-     474.23
+     507.57
     ],
     [
      1797706278,
-     476.69
+     502.16
     ],
     [
      1797728815,
-     478.16
+     503.84
     ],
     [
      1797750119,
-     482.28
+     488.53
     ],
     [
      1797771578,
-     482.29
+     498.2
     ],
     [
      1797793020,
-     481.44
+     502.31
     ],
     [
      1797817135,
-     481.69
+     511.87
     ],
     [
      1797838614,
-     480.81
+     519.88
     ],
     [
      1797858925,
-     480.87
+     518.78
     ],
     [
      1797879561,
-     480.37
+     545.34
     ],
     [
      1797902080,
-     483.3
+     532.42
     ],
     [
      1797924032,
-     480.52
+     528.67
     ],
     [
      1797945011,
-     480.93
+     534.59
     ],
     [
      1797966174,
-     481.65
+     507.13
     ],
     [
      1797988664,
-     484.24
+     513.7
     ],
     [
      1798010403,
-     487.02
+     512.88
     ],
     [
      1798031512,
-     487.04
+     516.58
     ],
     [
      1798052536,
-     487.05
+     516.38
     ],
     [
      1798074980,
-     487.63
+     517.8
     ],
     [
      1798096806,
-     491.88
+     502.44
     ],
     [
      1798117824,
-     490.8
+     511.59
     ],
     [
      1798138710,
-     491.94
+     507.29
     ],
     [
      1798161417,
-     491.99
+     497.9
     ],
     [
      1798183198,
-     492.89
+     501.78
     ],
     [
      1798203642,
-     493.84
+     496.48
     ],
     [
      1798224988,
-     495.44
+     506.4
     ],
     [
      1798247620,
-     496.73
+     510.8
     ],
     [
      1798268939,
-     496.75
+     510.6
     ],
     [
      1798289911,
-     497.51
+     510.31
     ],
     [
      1798311246,
-     497.66
+     510.24
     ],
     [
      1798334008,
-     498.08
+     510.36
     ],
     [
      1798355228,
-     497.83
+     511.11
     ],
     [
      1798376395,
-     498.49
+     511.29
     ],
     [
      1798397643,
-     498.7
+     511.31
     ],
     [
      1798420968,
-     499.22
+     511.3
     ],
     [
      1798443641,
-     499.49
+     512.47
     ],
     [
      1798463729,
-     499.75
+     512.22
     ],
     [
      1798484472,
-     498.32
+     512.23
     ],
     [
      1798509612,
-     500.77
+     513.5
     ],
     [
      1798529511,
-     500.32
+     513.42
     ],
     [
      1798549776,
-     500.94
+     513.64
     ],
     [
      1798571092,
-     500.92
+     513.64
     ],
     [
      1798593181,
-     501.58
+     513.93
     ],
     [
      1798615223,
-     501.96
+     513.93
     ],
     [
      1798636054,
-     502.08
+     513.93
     ],
     [
      1798657241,
-     501.85
+     513.92
     ],
     [
      1798679435,
-     501.34
+     514.28
     ],
     [
      1798701835,
-     503.43
+     514.29
     ],
     [
      1798722361,
-     503.75
+     513.76
     ],
     [
      1798743427,
-     503.59
+     511.93
+    ],
+    [
+     1798766388,
+     502.13
     ]
    ],
    "suerte": {
     "percentil": 0.99,
     "color": "verde",
-    "n_cerradas": 61,
-    "pnl": 3.59,
-    "pnl_sin_top3": -4.82,
+    "n_cerradas": 99,
+    "pnl": 2.13,
+    "pnl_sin_top3": -72.33,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 99,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 68,
+   "n_entradas": 101,
    "abiertas": [
     {
-     "mercado": "Will the U.S. invade Cuba in 2026?",
+     "mercado": "Will Variational launch a token by December 31, 2026?",
      "lado": "NO",
-     "entrada": 0.971,
-     "monto": 10.0,
-     "abre": "2026-12-28 07:40"
+     "entrada": 0.99,
+     "monto": 12.71,
+     "abre": "2026-12-25 13:00"
     },
     {
-     "mercado": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
+     "mercado": "US x Iran effective ceasefire continues through December 31, 2026?",
      "lado": "NO",
-     "entrada": 0.968,
-     "monto": 9.99,
-     "abre": "2026-12-28 07:40"
-    },
-    {
-     "mercado": "Will Google have the best AI model at the end of December 2026?",
-     "lado": "NO",
-     "entrada": 0.923,
-     "monto": 10.03,
-     "abre": "2026-12-29 02:00"
-    },
-    {
-     "mercado": "Iran full airspace closure by December 31?",
-     "lado": "NO",
-     "entrada": 0.973,
-     "monto": 10.02,
-     "abre": "2026-12-29 02:00"
-    },
-    {
-     "mercado": "Russia military action against an EU country by December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.988,
-     "monto": 10.02,
-     "abre": "2026-12-29 02:00"
-    },
-    {
-     "mercado": "Will Israel strike 4 countries in 2026?",
-     "lado": "SI",
-     "entrada": 0.978,
-     "monto": 10.04,
-     "abre": "2026-12-30 01:13"
-    },
-    {
-     "mercado": "Israel x Iran ceasefire continues through December 31?",
-     "lado": "SI",
-     "entrada": 0.965,
-     "monto": 10.03,
-     "abre": "2026-12-31 01:10"
+     "entrada": 0.949,
+     "monto": 13.16,
+     "abre": "2026-12-31 13:06"
     }
    ],
    "ultimas_cerradas": [
     {
-     "bot": "cier-g4-4f2d47",
+     "bot": "impu-g0-ce9ff5",
      "fase": "en vivo",
-     "mercado": "Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026?",
+     "mercado": "Will \"Avengers: Doomsday\" gross at least $130M on its 2nd weekend?",
      "lado": "NO",
-     "entrada": 0.9165,
+     "entrada": 0.495,
+     "salida": 0.62,
+     "monto": 13.0,
+     "pnl": 3.28,
+     "motivo": "tomar_ganancia",
+     "abre": "2026-12-24 18:58",
+     "cierra": "2026-12-25 18:56"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Dota 2: Kalmychata vs Natus Vincere - Game 2 Winner",
+     "lado": "NO",
+     "entrada": 0.79,
      "salida": 1.0,
-     "monto": 9.86,
-     "pnl": 0.9,
+     "monto": 12.97,
+     "pnl": 3.45,
      "motivo": "resolucion",
-     "abre": "2026-12-25 07:19",
+     "abre": "2026-12-25 18:56",
      "cierra": "2026-12-26 01:13"
     },
     {
-     "bot": "cier-g4-4f2d47",
+     "bot": "impu-g0-ce9ff5",
      "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.925,
-     "salida": 1.0,
-     "monto": 9.69,
-     "pnl": 0.79,
-     "motivo": "resolucion",
-     "abre": "2026-12-23 01:17",
-     "cierra": "2026-12-26 18:54"
-    },
-    {
-     "bot": "cier-g4-4f2d47",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.98,
-     "salida": 1.0,
-     "monto": 9.84,
-     "pnl": 0.2,
-     "motivo": "resolucion",
-     "abre": "2026-12-24 07:20",
-     "cierra": "2026-12-27 01:13"
-    },
-    {
-     "bot": "cier-g4-4f2d47",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.9865,
-     "salida": 1.0,
-     "monto": 9.91,
-     "pnl": 0.14,
-     "motivo": "resolucion",
-     "abre": "2026-12-25 18:56",
-     "cierra": "2026-12-27 01:13"
-    },
-    {
-     "bot": "cier-g4-4f2d47",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.985,
-     "salida": 1.0,
-     "monto": 9.95,
-     "pnl": 0.15,
-     "motivo": "resolucion",
-     "abre": "2026-12-26 01:13",
-     "cierra": "2026-12-28 01:22"
-    },
-    {
-     "bot": "cier-g4-4f2d47",
-     "fase": "en vivo",
-     "mercado": "Israel x Iran ceasefire continues through December 28?",
+     "mercado": "Will there be at least 10000 measles cases in the U.S. in 2026?",
      "lado": "SI",
-     "entrada": 0.9765,
-     "salida": 1.0,
-     "monto": 9.95,
-     "pnl": 0.24,
-     "motivo": "resolucion",
-     "abre": "2026-12-26 01:13",
-     "cierra": "2026-12-29 02:00"
+     "entrada": 0.8835,
+     "salida": 0.723,
+     "monto": 13.51,
+     "pnl": -2.45,
+     "motivo": "horas_max",
+     "abre": "2026-12-19 06:59",
+     "cierra": "2026-12-26 12:58"
     },
     {
-     "bot": "cier-g4-4f2d47",
+     "bot": "impu-g0-ce9ff5",
      "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.932,
+     "mercado": "US strike on Cuba by December 31?",
+     "lado": "SI",
+     "entrada": 0.99,
      "salida": 1.0,
-     "monto": 9.94,
-     "pnl": 0.73,
+     "monto": 13.12,
+     "pnl": 0.13,
      "motivo": "resolucion",
-     "abre": "2026-12-26 01:13",
-     "cierra": "2026-12-29 02:00"
+     "abre": "2026-12-28 07:40",
+     "cierra": "2026-12-28 13:15"
     },
     {
-     "bot": "cier-g4-4f2d47",
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will Russia announce a new forced mobilization by December 31, 2026?",
+     "lado": "NO",
+     "entrada": 0.99,
+     "salida": 0.972,
+     "monto": 13.33,
+     "pnl": -0.24,
+     "motivo": "horas_max",
+     "abre": "2026-12-21 07:36",
+     "cierra": "2026-12-28 13:15"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
      "fase": "en vivo",
      "mercado": "Exact Score: Any Other Score?",
      "lado": "NO",
      "entrada": 0.92,
      "salida": 1.0,
-     "monto": 9.94,
-     "pnl": 0.86,
+     "monto": 13.55,
+     "pnl": 1.18,
      "motivo": "resolucion",
-     "abre": "2026-12-26 01:13",
+     "abre": "2026-12-22 07:20",
      "cierra": "2026-12-29 02:00"
     },
     {
-     "bot": "cier-g4-4f2d47",
+     "bot": "impu-g0-ce9ff5",
      "fase": "en vivo",
      "mercado": "Exact Score: Any Other Score?",
      "lado": "NO",
-     "entrada": 0.9275,
+     "entrada": 0.9195,
      "salida": 1.0,
-     "monto": 9.96,
-     "pnl": 0.78,
+     "monto": 13.23,
+     "pnl": 1.16,
      "motivo": "resolucion",
-     "abre": "2026-12-26 18:54",
+     "abre": "2026-12-23 19:02",
      "cierra": "2026-12-30 01:13"
     },
     {
-     "bot": "cier-g4-4f2d47",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.921,
-     "salida": 1.0,
-     "monto": 9.97,
-     "pnl": 0.85,
-     "motivo": "resolucion",
-     "abre": "2026-12-27 01:13",
-     "cierra": "2026-12-31 01:10"
-    }
-   ]
-  },
-  {
-   "id": "cier-g5-6e6981",
-   "familia": "cierre_cercano",
-   "params": {
-    "tam_pct": 0.02,
-    "max_abiertas": 5,
-    "tomar_ganancia": 0.3527,
-    "cortar_perdida": 0.7081,
-    "horas_max": 2000,
-    "horas_cierre": 115.0574,
-    "p_min": 0.7707
-   },
-   "padres": [
-    "cier-g4-40497b"
-   ],
-   "generacion": 5,
-   "nacido": "2026-05-31 15:00",
-   "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 503.47,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797138516,
-     500.0
-    ],
-    [
-     1797138708,
-     498.87
-    ],
-    [
-     1797139235,
-     499.3
-    ],
-    [
-     1797143505,
-     497.5
-    ],
-    [
-     1797149570,
-     497.44
-    ],
-    [
-     1797169174,
-     498.33
-    ],
-    [
-     1797189991,
-     498.93
-    ],
-    [
-     1797213415,
-     493.02
-    ],
-    [
-     1797237544,
-     501.59
-    ],
-    [
-     1797257111,
-     501.68
-    ],
-    [
-     1797277102,
-     499.96
-    ],
-    [
-     1797299682,
-     500.17
-    ],
-    [
-     1797322235,
-     500.56
-    ],
-    [
-     1797342879,
-     500.14
-    ],
-    [
-     1797363555,
-     502.68
-    ],
-    [
-     1797384315,
-     493.18
-    ],
-    [
-     1797405046,
-     493.13
-    ],
-    [
-     1797426524,
-     493.48
-    ],
-    [
-     1797447340,
-     491.85
-    ],
-    [
-     1797469907,
-     492.6
-    ],
-    [
-     1797491530,
-     492.32
-    ],
-    [
-     1797512613,
-     491.99
-    ],
-    [
-     1797533783,
-     481.24
-    ],
-    [
-     1797556178,
-     479.12
-    ],
-    [
-     1797578166,
-     483.65
-    ],
-    [
-     1797599089,
-     484.2
-    ],
-    [
-     1797620285,
-     484.35
-    ],
-    [
-     1797642598,
-     484.91
-    ],
-    [
-     1797663562,
-     488.2
-    ],
-    [
-     1797685006,
-     489.19
-    ],
-    [
-     1797706278,
-     491.17
-    ],
-    [
-     1797728815,
-     490.14
-    ],
-    [
-     1797750119,
-     495.72
-    ],
-    [
-     1797771578,
-     495.61
-    ],
-    [
-     1797793020,
-     495.58
-    ],
-    [
-     1797817135,
-     495.65
-    ],
-    [
-     1797838614,
-     495.28
-    ],
-    [
-     1797858925,
-     494.53
-    ],
-    [
-     1797879561,
-     494.26
-    ],
-    [
-     1797902080,
-     495.28
-    ],
-    [
-     1797924032,
-     504.58
-    ],
-    [
-     1797945011,
-     505.17
-    ],
-    [
-     1797966174,
-     505.9
-    ],
-    [
-     1797988664,
-     506.59
-    ],
-    [
-     1798010403,
-     509.31
-    ],
-    [
-     1798031512,
-     509.32
-    ],
-    [
-     1798052536,
-     509.26
-    ],
-    [
-     1798074980,
-     509.14
-    ],
-    [
-     1798096806,
-     513.54
-    ],
-    [
-     1798117824,
-     510.99
-    ],
-    [
-     1798138710,
-     503.52
-    ],
-    [
-     1798161417,
-     503.58
-    ],
-    [
-     1798183198,
-     504.39
-    ],
-    [
-     1798203642,
-     505.38
-    ],
-    [
-     1798224988,
-     506.65
-    ],
-    [
-     1798247620,
-     507.99
-    ],
-    [
-     1798268939,
-     508.06
-    ],
-    [
-     1798289911,
-     508.13
-    ],
-    [
-     1798311246,
-     508.26
-    ],
-    [
-     1798334008,
-     508.45
-    ],
-    [
-     1798355228,
-     508.36
-    ],
-    [
-     1798376395,
-     508.87
-    ],
-    [
-     1798397643,
-     509.09
-    ],
-    [
-     1798420968,
-     509.38
-    ],
-    [
-     1798443641,
-     500.03
-    ],
-    [
-     1798463729,
-     500.24
-    ],
-    [
-     1798484472,
-     500.47
-    ],
-    [
-     1798509612,
-     501.07
-    ],
-    [
-     1798529511,
-     500.66
-    ],
-    [
-     1798549776,
-     501.04
-    ],
-    [
-     1798571092,
-     501.05
-    ],
-    [
-     1798593181,
-     501.58
-    ],
-    [
-     1798615223,
-     501.82
-    ],
-    [
-     1798636054,
-     502.01
-    ],
-    [
-     1798657241,
-     501.67
-    ],
-    [
-     1798679435,
-     501.15
-    ],
-    [
-     1798701835,
-     503.1
-    ],
-    [
-     1798722361,
-     503.37
-    ],
-    [
-     1798743427,
-     503.47
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.99,
-    "color": "verde",
-    "n_cerradas": 44,
-    "pnl": 3.47,
-    "pnl_sin_top3": -5.32,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 99,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 49,
-   "abiertas": [
-    {
-     "mercado": "Will the U.S. invade Cuba in 2026?",
-     "lado": "NO",
-     "entrada": 0.971,
-     "monto": 10.0,
-     "abre": "2026-12-28 07:40"
-    },
-    {
-     "mercado": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
-     "lado": "NO",
-     "entrada": 0.985,
-     "monto": 10.03,
-     "abre": "2026-12-29 02:00"
-    },
-    {
-     "mercado": "Will Google have the best AI model at the end of December 2026?",
-     "lado": "NO",
-     "entrada": 0.923,
-     "monto": 10.03,
-     "abre": "2026-12-29 02:00"
-    },
-    {
-     "mercado": "Will Israel strike 4 countries in 2026?",
-     "lado": "SI",
-     "entrada": 0.978,
-     "monto": 10.04,
-     "abre": "2026-12-30 01:13"
-    },
-    {
-     "mercado": "Israel x Iran ceasefire continues through December 31?",
-     "lado": "SI",
-     "entrada": 0.965,
-     "monto": 10.03,
-     "abre": "2026-12-31 01:10"
-    }
-   ],
-   "ultimas_cerradas": [
-    {
-     "bot": "cier-g5-6e6981",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026?",
-     "lado": "NO",
-     "entrada": 0.9165,
-     "salida": 1.0,
-     "monto": 10.09,
-     "pnl": 0.92,
-     "motivo": "resolucion",
-     "abre": "2026-12-25 07:19",
-     "cierra": "2026-12-26 01:13"
-    },
-    {
-     "bot": "cier-g5-6e6981",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.986,
-     "salida": 1.0,
-     "monto": 10.11,
-     "pnl": 0.14,
-     "motivo": "resolucion",
-     "abre": "2026-12-25 13:00",
-     "cierra": "2026-12-26 18:54"
-    },
-    {
-     "bot": "cier-g5-6e6981",
+     "bot": "impu-g0-ce9ff5",
      "fase": "en vivo",
      "mercado": "Exact Score: Any Other Score?",
      "lado": "NO",
      "entrada": 0.99,
      "salida": 1.0,
-     "monto": 10.17,
-     "pnl": 0.1,
-     "motivo": "resolucion",
-     "abre": "2026-12-26 01:13",
-     "cierra": "2026-12-27 01:13"
-    },
-    {
-     "bot": "cier-g5-6e6981",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.987,
-     "salida": 1.0,
-     "monto": 10.17,
+     "monto": 13.1,
      "pnl": 0.13,
      "motivo": "resolucion",
-     "abre": "2026-12-26 01:13",
-     "cierra": "2026-12-27 01:13"
-    },
-    {
-     "bot": "cier-g5-6e6981",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.985,
-     "salida": 1.0,
-     "monto": 10.16,
-     "pnl": 0.15,
-     "motivo": "resolucion",
-     "abre": "2026-12-26 01:13",
-     "cierra": "2026-12-28 01:22"
-    },
-    {
-     "bot": "cier-g5-6e6981",
-     "fase": "en vivo",
-     "mercado": "US strike on Cuba by December 31?",
-     "lado": "NO",
-     "entrada": 0.8805,
-     "salida": 0.01,
-     "monto": 10.19,
-     "pnl": -10.08,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-28 01:22",
-     "cierra": "2026-12-28 07:40"
-    },
-    {
-     "bot": "cier-g5-6e6981",
-     "fase": "en vivo",
-     "mercado": "Israel x Iran ceasefire continues through December 28?",
-     "lado": "SI",
-     "entrada": 0.9765,
-     "salida": 1.0,
-     "monto": 10.18,
-     "pnl": 0.24,
-     "motivo": "resolucion",
-     "abre": "2026-12-26 01:13",
-     "cierra": "2026-12-29 02:00"
-    },
-    {
-     "bot": "cier-g5-6e6981",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.92,
-     "salida": 1.0,
-     "monto": 10.17,
-     "pnl": 0.88,
-     "motivo": "resolucion",
-     "abre": "2026-12-26 18:54",
-     "cierra": "2026-12-29 02:00"
-    },
-    {
-     "bot": "cier-g5-6e6981",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.9295,
-     "salida": 1.0,
-     "monto": 10.18,
-     "pnl": 0.77,
-     "motivo": "resolucion",
-     "abre": "2026-12-27 01:13",
-     "cierra": "2026-12-30 01:13"
-    },
-    {
-     "bot": "cier-g5-6e6981",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.921,
-     "salida": 1.0,
-     "monto": 10.17,
-     "pnl": 0.87,
-     "motivo": "resolucion",
-     "abre": "2026-12-27 01:13",
+     "abre": "2026-12-24 13:10",
      "cierra": "2026-12-31 01:10"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will Edmundo González be the leader of Venezuela end of 2026?",
+     "lado": "NO",
+     "entrada": 0.99,
+     "salida": 0.9795,
+     "monto": 12.89,
+     "pnl": -0.14,
+     "motivo": "horas_max",
+     "abre": "2026-12-24 07:20",
+     "cierra": "2026-12-31 13:06"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will Bitcoin reach $52,500 in December?",
+     "lado": "SI",
+     "entrada": 0.2445,
+     "salida": 0.01,
+     "monto": 13.13,
+     "pnl": -12.6,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-31 18:57",
+     "cierra": "2027-01-01 01:19"
     }
    ]
   },
@@ -2933,6 +2894,10 @@
     ],
     [
      1798743427,
+     500.0
+    ],
+    [
+     1798766388,
      500.0
     ]
    ],
@@ -3166,6 +3131,10 @@
     [
      1798743427,
      500.0
+    ],
+    [
+     1798766388,
+     500.0
     ]
    ],
    "suerte": {
@@ -3398,6 +3367,10 @@
     [
      1798743427,
      500.0
+    ],
+    [
+     1798766388,
+     500.0
     ]
    ],
    "suerte": {
@@ -3436,7 +3409,7 @@
    "generacion": 7,
    "nacido": "2026-12-27 07:07",
    "etiqueta": "nació en vivo",
-   "valor": 492.59,
+   "valor": 493.28,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -3511,16 +3484,20 @@
     [
      1798743427,
      492.59
+    ],
+    [
+     1798766388,
+     493.28
     ]
    ],
    "suerte": {
-    "percentil": 0.96,
+    "percentil": 0.97,
     "color": "gris",
-    "n_cerradas": 5,
-    "pnl": -7.41,
-    "pnl_sin_top3": -11.57,
+    "n_cerradas": 7,
+    "pnl": -6.72,
+    "pnl_sin_top3": -10.52,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 96,
+    "le_gano_a": 97,
     "de": 100
    },
    "aprobado": false,
@@ -3542,13 +3519,6 @@
      "abre": "2026-12-28 01:22"
     },
     {
-     "mercado": "Will Google have the best AI model at the end of December 2026?",
-     "lado": "NO",
-     "entrada": 0.926,
-     "monto": 10.25,
-     "abre": "2026-12-28 07:40"
-    },
-    {
      "mercado": "Iran full airspace closure by December 31?",
      "lado": "NO",
      "entrada": 0.973,
@@ -3561,13 +3531,6 @@
      "entrada": 0.978,
      "monto": 11.68,
      "abre": "2026-12-30 01:13"
-    },
-    {
-     "mercado": "Israel x Iran ceasefire continues through December 31?",
-     "lado": "SI",
-     "entrada": 0.965,
-     "monto": 11.67,
-     "abre": "2026-12-31 01:10"
     }
    ],
    "ultimas_cerradas": [
@@ -3635,279 +3598,32 @@
      "motivo": "resolucion",
      "abre": "2026-12-27 12:59",
      "cierra": "2026-12-31 01:10"
-    }
-   ]
-  },
-  {
-   "id": "sorp-g12-2d0b3d",
-   "familia": "sorpresa",
-   "params": {
-    "tam_pct": 0.0271,
-    "max_abiertas": 4,
-    "tomar_ganancia": 0.1162,
-    "cortar_perdida": 0.5769,
-    "horas_max": 1049.5657,
-    "memoria": 0.6296,
-    "freno_racha": 0.5164,
-    "p_max": 0.2,
-    "act_min": 4250.1574
-   },
-   "padres": [
-    "sorp-g11-a39c9e"
-   ],
-   "generacion": 12,
-   "nacido": "2026-12-27 07:07",
-   "etiqueta": "nació en vivo",
-   "valor": 490.39,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1798376395,
-     478.8
-    ],
-    [
-     1798397643,
-     473.93
-    ],
-    [
-     1798420968,
-     470.55
-    ],
-    [
-     1798443641,
-     538.95
-    ],
-    [
-     1798463729,
-     540.79
-    ],
-    [
-     1798484472,
-     542.27
-    ],
-    [
-     1798509612,
-     528.0
-    ],
-    [
-     1798529511,
-     524.08
-    ],
-    [
-     1798549776,
-     520.26
-    ],
-    [
-     1798571092,
-     513.88
-    ],
-    [
-     1798593181,
-     513.36
-    ],
-    [
-     1798615223,
-     502.85
-    ],
-    [
-     1798636054,
-     502.3
-    ],
-    [
-     1798657241,
-     504.28
-    ],
-    [
-     1798679435,
-     506.7
-    ],
-    [
-     1798701835,
-     500.47
-    ],
-    [
-     1798722361,
-     495.98
-    ],
-    [
-     1798743427,
-     490.39
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.96,
-    "color": "gris",
-    "n_cerradas": 14,
-    "pnl": -9.61,
-    "pnl_sin_top3": -73.0,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 96,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 18,
-   "abiertas": [
-    {
-     "mercado": "Will Minnesota Vikings win the 2027 NFL NFC Championship?",
-     "lado": "SI",
-     "entrada": 0.071,
-     "monto": 13.57,
-     "abre": "2026-12-28 07:40"
     },
     {
-     "mercado": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-     "lado": "SI",
-     "entrada": 0.145,
-     "monto": 8.55,
-     "abre": "2026-12-29 19:04"
-    },
-    {
-     "mercado": "Will Israel strike 4 countries in 2026?",
-     "lado": "NO",
-     "entrada": 0.056,
-     "monto": 7.26,
-     "abre": "2026-12-31 07:23"
-    },
-    {
-     "mercado": "Iran leadership change by December 31, 2026?",
-     "lado": "SI",
-     "entrada": 0.044,
-     "monto": 5.6,
-     "abre": "2026-12-31 18:57"
-    }
-   ],
-   "ultimas_cerradas": [
-    {
-     "bot": "sorp-g12-2d0b3d",
-     "fase": "en vivo",
-     "mercado": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-     "lado": "SI",
-     "entrada": 0.0445,
-     "salida": 0.01,
-     "monto": 13.72,
-     "pnl": -10.64,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-28 07:40",
-     "cierra": "2026-12-29 02:00"
-    },
-    {
-     "bot": "sorp-g12-2d0b3d",
-     "fase": "en vivo",
-     "mercado": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
-     "lado": "NO",
-     "entrada": 0.031,
-     "salida": 0.01,
-     "monto": 8.37,
-     "pnl": -5.67,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-29 02:00",
-     "cierra": "2026-12-29 07:31"
-    },
-    {
-     "bot": "sorp-g12-2d0b3d",
-     "fase": "en vivo",
-     "mercado": "Cuban regime falls by December 31, 2026?",
-     "lado": "SI",
-     "entrada": 0.0385,
-     "salida": 0.01,
-     "monto": 6.83,
-     "pnl": -5.06,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-29 07:31",
-     "cierra": "2026-12-29 13:09"
-    },
-    {
-     "bot": "sorp-g12-2d0b3d",
-     "fase": "en vivo",
-     "mercado": "Will the U.S. invade Cuba in 2026?",
-     "lado": "SI",
-     "entrada": 0.0735,
-     "salida": 0.01,
-     "monto": 13.07,
-     "pnl": -11.29,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-27 12:59",
-     "cierra": "2026-12-29 19:04"
-    },
-    {
-     "bot": "sorp-g12-2d0b3d",
-     "fase": "en vivo",
-     "mercado": "NATO x Russia military clash by December 31, 2026?",
-     "lado": "SI",
-     "entrada": 0.0385,
-     "salida": 0.01,
-     "monto": 13.55,
-     "pnl": -10.03,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-27 12:59",
-     "cierra": "2026-12-30 07:20"
-    },
-    {
-     "bot": "sorp-g12-2d0b3d",
+     "bot": "cier-g7-7c42ae",
      "fase": "en vivo",
      "mercado": "Will Google have the best AI model at the end of December 2026?",
-     "lado": "SI",
-     "entrada": 0.15,
-     "salida": 0.1475,
-     "monto": 5.65,
-     "pnl": -0.09,
-     "motivo": "tomar_ganancia",
-     "abre": "2026-12-29 13:09",
-     "cierra": "2026-12-31 01:10"
+     "lado": "NO",
+     "entrada": 0.9265,
+     "salida": 1.0,
+     "monto": 10.25,
+     "pnl": 0.81,
+     "motivo": "resolucion",
+     "abre": "2026-12-28 07:40",
+     "cierra": "2027-01-01 01:19"
     },
     {
-     "bot": "sorp-g12-2d0b3d",
+     "bot": "cier-g7-7c42ae",
      "fase": "en vivo",
      "mercado": "Israel x Iran ceasefire continues through December 31?",
-     "lado": "NO",
-     "entrada": 0.0395,
-     "salida": 0.035,
-     "monto": 7.35,
-     "pnl": -0.84,
-     "motivo": "tomar_ganancia",
-     "abre": "2026-12-30 07:20",
-     "cierra": "2026-12-31 01:10"
-    },
-    {
-     "bot": "sorp-g12-2d0b3d",
-     "fase": "en vivo",
-     "mercado": "US x Iran effective ceasefire continues through December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.09,
-     "salida": 0.09,
-     "monto": 5.23,
-     "pnl": 0.0,
-     "motivo": "tomar_ganancia",
-     "abre": "2026-12-31 01:10",
-     "cierra": "2026-12-31 07:23"
-    },
-    {
-     "bot": "sorp-g12-2d0b3d",
-     "fase": "en vivo",
-     "mercado": "Will Perplexity AI be acquired before 2027?",
      "lado": "SI",
-     "entrada": 0.03,
-     "salida": 0.01,
-     "monto": 7.23,
-     "pnl": -4.82,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-31 07:23",
-     "cierra": "2026-12-31 13:06"
-    },
-    {
-     "bot": "sorp-g12-2d0b3d",
-     "fase": "en vivo",
-     "mercado": "Will OpenAI have the best AI model at the end of December 2026?",
-     "lado": "NO",
-     "entrada": 0.0445,
-     "salida": 0.01,
-     "monto": 6.36,
-     "pnl": -4.93,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-31 13:06",
-     "cierra": "2026-12-31 18:57"
+     "entrada": 0.965,
+     "salida": 1.0,
+     "monto": 11.67,
+     "pnl": 0.42,
+     "motivo": "resolucion",
+     "abre": "2026-12-31 01:10",
+     "cierra": "2027-01-01 01:19"
     }
    ]
   },
@@ -3931,7 +3647,7 @@
    "generacion": 7,
    "nacido": "2026-12-27 07:07",
    "etiqueta": "nació en vivo",
-   "valor": 487.36,
+   "valor": 487.56,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -4006,21 +3722,25 @@
     [
      1798743427,
      487.36
+    ],
+    [
+     1798766388,
+     487.56
     ]
    ],
    "suerte": {
     "percentil": 0.95,
     "color": "gris",
-    "n_cerradas": 2,
-    "pnl": -12.64,
-    "pnl_sin_top3": 0,
+    "n_cerradas": 4,
+    "pnl": -12.44,
+    "pnl_sin_top3": -14.98,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 95,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 7,
+   "n_entradas": 8,
    "abiertas": [
     {
      "mercado": "Will the U.S. invade Cuba in 2026?",
@@ -4037,25 +3757,18 @@
      "abre": "2026-12-27 12:59"
     },
     {
-     "mercado": "Will Google have the best AI model at the end of December 2026?",
-     "lado": "NO",
-     "entrada": 0.958,
-     "monto": 15.12,
-     "abre": "2026-12-27 12:59"
-    },
-    {
-     "mercado": "Israel x Iran ceasefire continues through December 31?",
-     "lado": "SI",
-     "entrada": 0.97,
-     "monto": 15.11,
-     "abre": "2026-12-27 12:59"
-    },
-    {
      "mercado": "Iran full airspace closure by December 31?",
      "lado": "NO",
      "entrada": 0.973,
      "monto": 14.69,
      "abre": "2026-12-29 02:00"
+    },
+    {
+     "mercado": "Will 4 Jensen Huang affairs be reported by December 31?",
+     "lado": "SI",
+     "entrada": 0.769,
+     "monto": 14.78,
+     "abre": "2027-01-01 01:19"
     }
    ],
    "ultimas_cerradas": [
@@ -4084,6 +3797,32 @@
      "motivo": "resolucion",
      "abre": "2026-12-28 07:40",
      "cierra": "2026-12-29 02:00"
+    },
+    {
+     "bot": "cier-g7-3d97a6",
+     "fase": "en vivo",
+     "mercado": "Will Google have the best AI model at the end of December 2026?",
+     "lado": "NO",
+     "entrada": 0.9575,
+     "salida": 1.0,
+     "monto": 15.12,
+     "pnl": 0.67,
+     "motivo": "resolucion",
+     "abre": "2026-12-27 12:59",
+     "cierra": "2027-01-01 01:19"
+    },
+    {
+     "bot": "cier-g7-3d97a6",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through December 31?",
+     "lado": "SI",
+     "entrada": 0.97,
+     "salida": 1.0,
+     "monto": 15.11,
+     "pnl": 0.47,
+     "motivo": "resolucion",
+     "abre": "2026-12-27 12:59",
+     "cierra": "2027-01-01 01:19"
     }
    ]
   },
@@ -4181,6 +3920,10 @@
     ],
     [
      1798743427,
+     485.42
+    ],
+    [
+     1798766388,
      485.42
     ]
    ],
@@ -4347,6 +4090,276 @@
    ]
   },
   {
+   "id": "sorp-g12-2d0b3d",
+   "familia": "sorpresa",
+   "params": {
+    "tam_pct": 0.0271,
+    "max_abiertas": 4,
+    "tomar_ganancia": 0.1162,
+    "cortar_perdida": 0.5769,
+    "horas_max": 1049.5657,
+    "memoria": 0.6296,
+    "freno_racha": 0.5164,
+    "p_max": 0.2,
+    "act_min": 4250.1574
+   },
+   "padres": [
+    "sorp-g11-a39c9e"
+   ],
+   "generacion": 12,
+   "nacido": "2026-12-27 07:07",
+   "etiqueta": "nació en vivo",
+   "valor": 481.24,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1798376395,
+     478.8
+    ],
+    [
+     1798397643,
+     473.93
+    ],
+    [
+     1798420968,
+     470.55
+    ],
+    [
+     1798443641,
+     538.95
+    ],
+    [
+     1798463729,
+     540.79
+    ],
+    [
+     1798484472,
+     542.27
+    ],
+    [
+     1798509612,
+     528.0
+    ],
+    [
+     1798529511,
+     524.08
+    ],
+    [
+     1798549776,
+     520.26
+    ],
+    [
+     1798571092,
+     513.88
+    ],
+    [
+     1798593181,
+     513.36
+    ],
+    [
+     1798615223,
+     502.85
+    ],
+    [
+     1798636054,
+     502.3
+    ],
+    [
+     1798657241,
+     504.28
+    ],
+    [
+     1798679435,
+     506.7
+    ],
+    [
+     1798701835,
+     500.47
+    ],
+    [
+     1798722361,
+     495.98
+    ],
+    [
+     1798743427,
+     490.39
+    ],
+    [
+     1798766388,
+     481.24
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.94,
+    "color": "gris",
+    "n_cerradas": 16,
+    "pnl": -18.76,
+    "pnl_sin_top3": -83.31,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 94,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 19,
+   "abiertas": [
+    {
+     "mercado": "Will Minnesota Vikings win the 2027 NFL NFC Championship?",
+     "lado": "SI",
+     "entrada": 0.071,
+     "monto": 13.57,
+     "abre": "2026-12-28 07:40"
+    },
+    {
+     "mercado": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+     "lado": "SI",
+     "entrada": 0.145,
+     "monto": 8.55,
+     "abre": "2026-12-29 19:04"
+    },
+    {
+     "mercado": "Will the US officially declare war on Iran by December 31, 2026?",
+     "lado": "SI",
+     "entrada": 0.03,
+     "monto": 7.18,
+     "abre": "2027-01-01 01:19"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "sorp-g12-2d0b3d",
+     "fase": "en vivo",
+     "mercado": "Cuban regime falls by December 31, 2026?",
+     "lado": "SI",
+     "entrada": 0.0385,
+     "salida": 0.01,
+     "monto": 6.83,
+     "pnl": -5.06,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-29 07:31",
+     "cierra": "2026-12-29 13:09"
+    },
+    {
+     "bot": "sorp-g12-2d0b3d",
+     "fase": "en vivo",
+     "mercado": "Will the U.S. invade Cuba in 2026?",
+     "lado": "SI",
+     "entrada": 0.0735,
+     "salida": 0.01,
+     "monto": 13.07,
+     "pnl": -11.29,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-27 12:59",
+     "cierra": "2026-12-29 19:04"
+    },
+    {
+     "bot": "sorp-g12-2d0b3d",
+     "fase": "en vivo",
+     "mercado": "NATO x Russia military clash by December 31, 2026?",
+     "lado": "SI",
+     "entrada": 0.0385,
+     "salida": 0.01,
+     "monto": 13.55,
+     "pnl": -10.03,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-27 12:59",
+     "cierra": "2026-12-30 07:20"
+    },
+    {
+     "bot": "sorp-g12-2d0b3d",
+     "fase": "en vivo",
+     "mercado": "Will Google have the best AI model at the end of December 2026?",
+     "lado": "SI",
+     "entrada": 0.15,
+     "salida": 0.1475,
+     "monto": 5.65,
+     "pnl": -0.09,
+     "motivo": "tomar_ganancia",
+     "abre": "2026-12-29 13:09",
+     "cierra": "2026-12-31 01:10"
+    },
+    {
+     "bot": "sorp-g12-2d0b3d",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through December 31?",
+     "lado": "NO",
+     "entrada": 0.0395,
+     "salida": 0.035,
+     "monto": 7.35,
+     "pnl": -0.84,
+     "motivo": "tomar_ganancia",
+     "abre": "2026-12-30 07:20",
+     "cierra": "2026-12-31 01:10"
+    },
+    {
+     "bot": "sorp-g12-2d0b3d",
+     "fase": "en vivo",
+     "mercado": "US x Iran effective ceasefire continues through December 31, 2026?",
+     "lado": "NO",
+     "entrada": 0.09,
+     "salida": 0.09,
+     "monto": 5.23,
+     "pnl": 0.0,
+     "motivo": "tomar_ganancia",
+     "abre": "2026-12-31 01:10",
+     "cierra": "2026-12-31 07:23"
+    },
+    {
+     "bot": "sorp-g12-2d0b3d",
+     "fase": "en vivo",
+     "mercado": "Will Perplexity AI be acquired before 2027?",
+     "lado": "SI",
+     "entrada": 0.03,
+     "salida": 0.01,
+     "monto": 7.23,
+     "pnl": -4.82,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-31 07:23",
+     "cierra": "2026-12-31 13:06"
+    },
+    {
+     "bot": "sorp-g12-2d0b3d",
+     "fase": "en vivo",
+     "mercado": "Will OpenAI have the best AI model at the end of December 2026?",
+     "lado": "NO",
+     "entrada": 0.0445,
+     "salida": 0.01,
+     "monto": 6.36,
+     "pnl": -4.93,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-31 13:06",
+     "cierra": "2026-12-31 18:57"
+    },
+    {
+     "bot": "sorp-g12-2d0b3d",
+     "fase": "en vivo",
+     "mercado": "Iran leadership change by December 31, 2026?",
+     "lado": "SI",
+     "entrada": 0.044,
+     "salida": 0.01,
+     "monto": 5.6,
+     "pnl": -4.33,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-31 18:57",
+     "cierra": "2027-01-01 01:19"
+    },
+    {
+     "bot": "sorp-g12-2d0b3d",
+     "fase": "en vivo",
+     "mercado": "Will Israel strike 4 countries in 2026?",
+     "lado": "NO",
+     "entrada": 0.0565,
+     "salida": 0.01,
+     "monto": 7.26,
+     "pnl": -5.98,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-31 07:23",
+     "cierra": "2027-01-01 01:19"
+    }
+   ]
+  },
+  {
    "id": "volu-g7-81f9a5",
    "familia": "volumen",
    "params": {
@@ -4366,7 +4379,7 @@
    "generacion": 7,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 478.56,
+   "valor": 479.07,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -4553,14 +4566,18 @@
     [
      1798743427,
      478.56
+    ],
+    [
+     1798766388,
+     479.07
     ]
    ],
    "suerte": {
     "percentil": 0.92,
     "color": "gris",
-    "n_cerradas": 4,
-    "pnl": -21.44,
-    "pnl_sin_top3": -25.74,
+    "n_cerradas": 5,
+    "pnl": -20.93,
+    "pnl_sin_top3": -25.98,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 92,
     "de": 100
@@ -4569,13 +4586,6 @@
    "graduado": false,
    "n_entradas": 6,
    "abiertas": [
-    {
-     "mercado": "Israel x Iran ceasefire continues through December 31?",
-     "lado": "SI",
-     "entrada": 0.91,
-     "monto": 27.16,
-     "abre": "2026-12-22 13:10"
-    },
     {
      "mercado": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
      "lado": "SI",
@@ -4636,6 +4646,19 @@
      "motivo": "horas_max",
      "abre": "2026-12-21 01:38",
      "cierra": "2026-12-31 18:57"
+    },
+    {
+     "bot": "volu-g7-81f9a5",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through December 31?",
+     "lado": "SI",
+     "entrada": 0.91,
+     "salida": 1.0,
+     "monto": 27.16,
+     "pnl": 2.69,
+     "motivo": "resolucion",
+     "abre": "2026-12-22 13:10",
+     "cierra": "2027-01-01 01:19"
     }
    ]
   },
@@ -4845,6 +4868,10 @@
     ],
     [
      1798743427,
+     470.38
+    ],
+    [
+     1798766388,
      470.38
     ]
    ],
@@ -5322,6 +5349,10 @@
     [
      1798743427,
      469.01
+    ],
+    [
+     1798766388,
+     469.01
     ]
    ],
    "suerte": {
@@ -5489,7 +5520,7 @@
    "generacion": 4,
    "nacido": "2026-01-27 00:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 465.18,
+   "valor": 466.13,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -5808,16 +5839,20 @@
     [
      1798743427,
      465.18
+    ],
+    [
+     1798766388,
+     466.13
     ]
    ],
    "suerte": {
-    "percentil": 0.87,
+    "percentil": 0.88,
     "color": "amarillo",
-    "n_cerradas": 39,
-    "pnl": -34.82,
-    "pnl_sin_top3": -46.08,
+    "n_cerradas": 41,
+    "pnl": -33.87,
+    "pnl_sin_top3": -43.66,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 87,
+    "le_gano_a": 88,
     "de": 100
    },
    "aprobado": false,
@@ -5839,54 +5874,14 @@
      "abre": "2026-12-29 02:00"
     },
     {
-     "mercado": "Will Google have the best AI model at the end of December 2026?",
-     "lado": "NO",
-     "entrada": 0.923,
-     "monto": 20.23,
-     "abre": "2026-12-29 02:00"
-    },
-    {
      "mercado": "Will Israel strike 4 countries in 2026?",
      "lado": "SI",
      "entrada": 0.978,
      "monto": 20.27,
      "abre": "2026-12-30 01:13"
-    },
-    {
-     "mercado": "Israel x Iran ceasefire continues through December 31?",
-     "lado": "SI",
-     "entrada": 0.965,
-     "monto": 20.23,
-     "abre": "2026-12-31 01:10"
     }
    ],
    "ultimas_cerradas": [
-    {
-     "bot": "cier-g4-5e9953",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026?",
-     "lado": "NO",
-     "entrada": 0.8715,
-     "salida": 1.0,
-     "monto": 20.56,
-     "pnl": 3.03,
-     "motivo": "resolucion",
-     "abre": "2026-12-23 19:02",
-     "cierra": "2026-12-26 01:13"
-    },
-    {
-     "bot": "cier-g4-5e9953",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.986,
-     "salida": 1.0,
-     "monto": 20.65,
-     "pnl": 0.29,
-     "motivo": "resolucion",
-     "abre": "2026-12-24 18:58",
-     "cierra": "2026-12-26 18:54"
-    },
     {
      "bot": "cier-g4-5e9953",
      "fase": "en vivo",
@@ -5990,6 +5985,32 @@
      "motivo": "resolucion",
      "abre": "2026-12-27 01:13",
      "cierra": "2026-12-31 01:10"
+    },
+    {
+     "bot": "cier-g4-5e9953",
+     "fase": "en vivo",
+     "mercado": "Will Google have the best AI model at the end of December 2026?",
+     "lado": "NO",
+     "entrada": 0.923,
+     "salida": 1.0,
+     "monto": 20.23,
+     "pnl": 1.69,
+     "motivo": "resolucion",
+     "abre": "2026-12-29 02:00",
+     "cierra": "2027-01-01 01:19"
+    },
+    {
+     "bot": "cier-g4-5e9953",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through December 31?",
+     "lado": "SI",
+     "entrada": 0.965,
+     "salida": 1.0,
+     "monto": 20.23,
+     "pnl": 0.73,
+     "motivo": "resolucion",
+     "abre": "2026-12-31 01:10",
+     "cierra": "2027-01-01 01:19"
     }
    ]
   },
@@ -6013,7 +6034,7 @@
    "generacion": 4,
    "nacido": "2025-04-08 00:00",
    "etiqueta": "entrenado 4 años: mejor de cierre_cercano en el examen (472 USD)",
-   "valor": 464.01,
+   "valor": 465.39,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -6320,14 +6341,18 @@
     [
      1798743427,
      464.01
+    ],
+    [
+     1798766388,
+     465.39
     ]
    ],
    "suerte": {
     "percentil": 0.87,
     "color": "amarillo",
-    "n_cerradas": 110,
-    "pnl": -35.99,
-    "pnl_sin_top3": -42.59,
+    "n_cerradas": 111,
+    "pnl": -34.61,
+    "pnl_sin_top3": -41.72,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 87,
     "de": 100
@@ -6349,29 +6374,9 @@
      "entrada": 0.99,
      "monto": 9.29,
      "abre": "2026-12-31 18:57"
-    },
-    {
-     "mercado": "US x Iran effective ceasefire continues through December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.895,
-     "monto": 9.28,
-     "abre": "2026-12-31 18:57"
     }
    ],
    "ultimas_cerradas": [
-    {
-     "bot": "cier-g4-17d30f",
-     "fase": "en vivo",
-     "mercado": "Will Doumbe win by KO/TKO/DQ?",
-     "lado": "NO",
-     "entrada": 0.87,
-     "salida": 0.0,
-     "monto": 9.44,
-     "pnl": -9.44,
-     "motivo": "resolucion",
-     "abre": "2026-12-24 18:58",
-     "cierra": "2026-12-25 01:16"
-    },
     {
      "bot": "cier-g4-17d30f",
      "fase": "en vivo",
@@ -6488,6 +6493,19 @@
      "motivo": "resolucion",
      "abre": "2026-12-28 13:15",
      "cierra": "2026-12-29 02:00"
+    },
+    {
+     "bot": "cier-g4-17d30f",
+     "fase": "en vivo",
+     "mercado": "US x Iran effective ceasefire continues through December 31, 2026?",
+     "lado": "NO",
+     "entrada": 0.895,
+     "salida": 0.9785,
+     "monto": 9.28,
+     "pnl": 0.87,
+     "motivo": "tomar_ganancia",
+     "abre": "2026-12-31 18:57",
+     "cierra": "2027-01-01 01:19"
     }
    ]
   },
@@ -6820,6 +6838,10 @@
     [
      1798743427,
      462.33
+    ],
+    [
+     1798766388,
+     462.33
     ]
    ],
    "suerte": {
@@ -6989,7 +7011,7 @@
    "generacion": 8,
    "nacido": "2025-07-27 12:00",
    "etiqueta": "entrenado 4 años: mejor de favorito en el examen (508 USD)",
-   "valor": 461.96,
+   "valor": 462.07,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -7296,29 +7318,26 @@
     [
      1798743427,
      461.96
+    ],
+    [
+     1798766388,
+     462.07
     ]
    ],
    "suerte": {
     "percentil": 0.85,
     "color": "gris",
-    "n_cerradas": 2,
-    "pnl": -38.04,
-    "pnl_sin_top3": 0,
+    "n_cerradas": 4,
+    "pnl": -37.93,
+    "pnl_sin_top3": -26.17,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 85,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 13,
+   "n_entradas": 14,
    "abiertas": [
-    {
-     "mercado": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
-     "lado": "NO",
-     "entrada": 0.968,
-     "monto": 26.4,
-     "abre": "2026-12-13 06:31"
-    },
     {
      "mercado": "Will the U.S. invade Cuba in 2026?",
      "lado": "NO",
@@ -7355,13 +7374,6 @@
      "abre": "2026-12-13 06:31"
     },
     {
-     "mercado": "Israel x Iran ceasefire continues through December 31?",
-     "lado": "SI",
-     "entrada": 0.935,
-     "monto": 26.23,
-     "abre": "2026-12-13 06:31"
-    },
-    {
      "mercado": "Russia military action against an EU country by December 31, 2026?",
      "lado": "NO",
      "entrada": 0.961,
@@ -7388,6 +7400,13 @@
      "entrada": 0.968,
      "monto": 22.15,
      "abre": "2026-12-28 07:40"
+    },
+    {
+     "mercado": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+     "lado": "NO",
+     "entrada": 0.935,
+     "monto": 24.43,
+     "abre": "2027-01-01 01:19"
     }
    ],
    "ultimas_cerradas": [
@@ -7416,6 +7435,32 @@
      "motivo": "cortar_perdida",
      "abre": "2026-12-16 01:25",
      "cierra": "2026-12-28 07:40"
+    },
+    {
+     "bot": "favo-g8-207bbe",
+     "fase": "en vivo",
+     "mercado": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
+     "lado": "NO",
+     "entrada": 0.9675,
+     "salida": 1.0,
+     "monto": 26.4,
+     "pnl": 0.89,
+     "motivo": "resolucion",
+     "abre": "2026-12-13 06:31",
+     "cierra": "2027-01-01 01:19"
+    },
+    {
+     "bot": "favo-g8-207bbe",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through December 31?",
+     "lado": "SI",
+     "entrada": 0.935,
+     "salida": 1.0,
+     "monto": 26.23,
+     "pnl": 1.82,
+     "motivo": "resolucion",
+     "abre": "2026-12-13 06:31",
+     "cierra": "2027-01-01 01:19"
     }
    ]
   },
@@ -7626,6 +7671,10 @@
     [
      1798743427,
      458.55
+    ],
+    [
+     1798766388,
+     458.55
     ]
    ],
    "suerte": {
@@ -7795,7 +7844,7 @@
    "generacion": 21,
    "nacido": "2025-06-07 00:00",
    "etiqueta": "entrenado 4 años: mejor de impulso en el examen (466 USD)",
-   "valor": 458.34,
+   "valor": 452.02,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -8102,16 +8151,20 @@
     [
      1798743427,
      458.34
+    ],
+    [
+     1798766388,
+     452.02
     ]
    ],
    "suerte": {
-    "percentil": 0.83,
+    "percentil": 0.79,
     "color": "gris",
-    "n_cerradas": 28,
-    "pnl": -41.66,
-    "pnl_sin_top3": -59.82,
+    "n_cerradas": 29,
+    "pnl": -47.98,
+    "pnl_sin_top3": -67.93,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 83,
+    "le_gano_a": 79,
     "de": 100
    },
    "aprobado": false,
@@ -8131,29 +8184,9 @@
      "entrada": 0.949,
      "monto": 8.48,
      "abre": "2026-12-31 13:06"
-    },
-    {
-     "mercado": "Will Bitcoin reach $52,500 in December?",
-     "lado": "SI",
-     "entrada": 0.244,
-     "monto": 8.46,
-     "abre": "2026-12-31 18:57"
     }
    ],
    "ultimas_cerradas": [
-    {
-     "bot": "impu-g21-bd90b8",
-     "fase": "en vivo",
-     "mercado": "76ers vs. Hornets",
-     "lado": "NO",
-     "entrada": 0.485,
-     "salida": 1.0,
-     "monto": 7.71,
-     "pnl": 8.18,
-     "motivo": "resolucion",
-     "abre": "2026-12-21 07:36",
-     "cierra": "2026-12-22 07:20"
-    },
     {
      "bot": "impu-g21-bd90b8",
      "fase": "en vivo",
@@ -8270,6 +8303,19 @@
      "motivo": "cortar_perdida",
      "abre": "2026-12-24 18:58",
      "cierra": "2026-12-28 19:01"
+    },
+    {
+     "bot": "impu-g21-bd90b8",
+     "fase": "en vivo",
+     "mercado": "Will Bitcoin reach $52,500 in December?",
+     "lado": "SI",
+     "entrada": 0.2445,
+     "salida": 0.01,
+     "monto": 8.46,
+     "pnl": -8.12,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-31 18:57",
+     "cierra": "2027-01-01 01:19"
     }
    ]
   },
@@ -8367,6 +8413,10 @@
     ],
     [
      1798743427,
+     395.75
+    ],
+    [
+     1798766388,
      395.75
     ]
    ],
@@ -8520,6 +8570,10 @@
     ],
     [
      1798743427,
+     364.26
+    ],
+    [
+     1798766388,
      364.26
     ]
    ],
@@ -9547,102 +9601,6 @@
  "aprobados": [],
  "senales": [
   {
-   "hora": "2026-12-29 19:04",
-   "bot": "sorp-g12-2d0b3d",
-   "accion": "VENDER",
-   "lado": "SI",
-   "mercado": "Will the U.S. invade Cuba in 2026?",
-   "mercado_id": "1107878",
-   "monto": 13.07,
-   "precio": 0.017,
-   "motivo": "cortar_perdida",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-29 19:04",
-   "bot": "sorp-g12-2d0b3d",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-   "mercado_id": "3215012",
-   "monto": 8.55,
-   "precio": 0.125,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-29 19:04",
-   "bot": "sorp-g12-e9e263",
-   "accion": "VENDER",
-   "lado": "SI",
-   "mercado": "Will the U.S. invade Cuba in 2026?",
-   "mercado_id": "1107878",
-   "monto": 9.74,
-   "precio": 0.017,
-   "motivo": "cortar_perdida",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-29 19:04",
-   "bot": "sorp-g12-e9e263",
-   "accion": "VENDER",
-   "lado": "SI",
-   "mercado": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "mercado_id": "1339768",
-   "monto": 7.95,
-   "precio": 0.007,
-   "motivo": "cortar_perdida",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-29 19:04",
-   "bot": "sorp-g12-e9e263",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "US recession by end of 2026?",
-   "mercado_id": "609655",
-   "monto": 7.01,
-   "precio": 0.011,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-29 19:04",
-   "bot": "sorp-g12-e9e263",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Will Bitcoin dip to $40,000 in December?",
-   "mercado_id": "7494893",
-   "monto": 6.95,
-   "precio": 0.015,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-29 19:04",
-   "bot": "reve-g7-e97392",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Will there be at least 10000 measles cases in the U.S. in 2026?",
-   "mercado_id": "716942",
-   "monto": 39.47,
-   "precio": 0.035,
-   "motivo": "reversion",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-29 19:04",
-   "bot": "reve-g7-d1b5e5",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Will there be at least 10000 measles cases in the U.S. in 2026?",
-   "mercado_id": "716942",
-   "monto": 49.17,
-   "precio": 0.035,
-   "motivo": "reversion",
-   "graduado": false
-  },
-  {
    "hora": "2026-12-30 01:13",
    "bot": "cier-g6-c003ec",
    "accion": "COMPRAR",
@@ -10264,6 +10222,102 @@
    "monto": 5.6,
    "precio": 0.024,
    "motivo": "sorpresa",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-01 01:19",
+   "bot": "impu-g0-ce9ff5",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "Will Bitcoin reach $52,500 in December?",
+   "mercado_id": "7580708",
+   "monto": 13.13,
+   "precio": 0.002,
+   "motivo": "cortar_perdida",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-01 01:19",
+   "bot": "favo-g8-207bbe",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+   "mercado_id": "3215012",
+   "monto": 24.43,
+   "precio": 0.915,
+   "motivo": "favorito",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-01 01:19",
+   "bot": "cier-g4-17d30f",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "US x Iran effective ceasefire continues through December 31, 2026?",
+   "mercado_id": "7488575",
+   "monto": 9.28,
+   "precio": 0.999,
+   "motivo": "tomar_ganancia",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-01 01:19",
+   "bot": "impu-g21-bd90b8",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "Will Bitcoin reach $52,500 in December?",
+   "mercado_id": "7580708",
+   "monto": 8.46,
+   "precio": 0.002,
+   "motivo": "cortar_perdida",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-01 01:19",
+   "bot": "sorp-g12-2d0b3d",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "Iran leadership change by December 31, 2026?",
+   "mercado_id": "1535973",
+   "monto": 5.6,
+   "precio": 0.002,
+   "motivo": "cortar_perdida",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-01 01:19",
+   "bot": "sorp-g12-2d0b3d",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "Will Israel strike 4 countries in 2026?",
+   "mercado_id": "678747",
+   "monto": 7.26,
+   "precio": 0.01,
+   "motivo": "cortar_perdida",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-01 01:19",
+   "bot": "sorp-g12-2d0b3d",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the US officially declare war on Iran by December 31, 2026?",
+   "mercado_id": "1170144",
+   "monto": 7.18,
+   "precio": 0.01,
+   "motivo": "sorpresa",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-01 01:19",
+   "bot": "cier-g7-3d97a6",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will 4 Jensen Huang affairs be reported by December 31?",
+   "mercado_id": "6999516",
+   "monto": 14.78,
+   "precio": 0.749,
+   "motivo": "cierre_cercano",
    "graduado": false
   }
  ],
