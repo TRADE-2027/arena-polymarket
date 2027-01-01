@@ -244,16 +244,6 @@
     "mov_7d": true
    }
   ],
-  "2696747": [
-   {
-    "t": "2026-12-13T09:02:01.116179+00:00",
-    "prob": 0.005,
-    "precio0": 0.009,
-    "pregunta": "US-Iran Final Nuclear Deal by December 31, 2026?",
-    "mov_24h": true,
-    "mov_7d": true
-   }
-  ],
   "2853074": [
    {
     "t": "2026-12-13T15:35:02.270417+00:00",
@@ -262,16 +252,6 @@
     "pregunta": "Bab el-Mandeb Strait effectively closed by December 31?",
     "mov_24h": true,
     "mov_7d": true
-   }
-  ],
-  "667086": [
-   {
-    "t": "2026-12-13T15:35:02.270417+00:00",
-    "prob": 0.985,
-    "precio0": 0.989,
-    "pregunta": "Will Zelenskyy and Putin not meet before 2027?",
-    "mov_24h": false,
-    "mov_7d": false
    }
   ]
  },
@@ -645,6 +625,26 @@
    "mov_7d": true,
    "mercado_id": "666861",
    "resultado": 0.0
+  },
+  {
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.005,
+   "precio0": 0.009,
+   "pregunta": "US-Iran Final Nuclear Deal by December 31, 2026?",
+   "mov_24h": true,
+   "mov_7d": true,
+   "mercado_id": "2696747",
+   "resultado": 0.0
+  },
+  {
+   "t": "2026-12-13T15:35:02.270417+00:00",
+   "prob": 0.985,
+   "precio0": 0.989,
+   "pregunta": "Will Zelenskyy and Putin not meet before 2027?",
+   "mov_24h": false,
+   "mov_7d": false,
+   "mercado_id": "667086",
+   "resultado": 1.0
   }
  ],
  "brier": [
@@ -1017,6 +1017,26 @@
    "resultado": 0.0,
    "b_analista": 2.5e-05,
    "b_mercado": 4.2e-05
+  },
+  {
+   "mercado_id": "2696747",
+   "pregunta": "US-Iran Final Nuclear Deal by December 31, 2026?",
+   "t": "2026-12-13T09:02:01.116179+00:00",
+   "prob": 0.005,
+   "precio": 0.009,
+   "resultado": 0.0,
+   "b_analista": 2.5e-05,
+   "b_mercado": 8.1e-05
+  },
+  {
+   "mercado_id": "667086",
+   "pregunta": "Will Zelenskyy and Putin not meet before 2027?",
+   "t": "2026-12-13T15:35:02.270417+00:00",
+   "prob": 0.985,
+   "precio": 0.989,
+   "resultado": 1.0,
+   "b_analista": 0.000225,
+   "b_mercado": 0.000121
   }
  ],
  "usados": [
@@ -1027,19 +1047,17 @@
   "2026-12-15-0206.json"
  ],
  "precios": {
-  "2176270": 0.001,
+  "2176270": 0.0015,
   "2696747": 0.0005,
   "3128768": 0.0005,
   "3215012": 0.07500000000000001,
   "3215013": 0.915,
   "3215014": 0.0115,
   "679018": 0.4835,
-  "679022": 0.2905,
+  "679022": 0.2915,
   "679030": 0.095,
-  "2853074": 0.0015,
-  "667086": 0.9995,
-  "567621": 0.0005,
-  "666861": 0.0005
+  "2853074": 0.001,
+  "667086": 0.9995
  },
- "actualizado": "2027-01-01T07:47:06.875799+00:00"
+ "actualizado": "2027-01-01T09:23:48.348103+00:00"
 }
