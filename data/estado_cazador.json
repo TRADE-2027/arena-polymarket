@@ -73,7 +73,7 @@
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 48249.76145395411,
+   "efectivo": 27045.272014879225,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -97,17 +97,6 @@
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 21323.54523291861,
-     "entrada": 0.9621487500000001,
-     "monto": 20516.4223914211,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8083710": {
      "lado": "SI",
      "acciones": 23209.76197673492,
@@ -128,6 +117,39 @@
      "event_id": "1599200",
      "ultimo": 0.9,
      "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8113308": {
+     "lado": "NO",
+     "acciones": 228.87392391400815,
+     "entrada": 0.9099799875,
+     "monto": 208.27069042234507,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8154340": {
+     "lado": "SI",
+     "acciones": 23639.195346460816,
+     "entrada": 0.8965308875000001,
+     "monto": 21193.268783748386,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.8865000000000001,
+     "pregunta": "Karl-Anthony Towns: Points O/U 19.5",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 23228.691806292212,
+     "entrada": 0.9095,
+     "monto": 21126.495197822765,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
      "categoria": "deportes"
     }
    },
@@ -7047,6 +7069,19 @@
      "motivo": "resolucion",
      "t_abre": 1798779431,
      "t_cierra": 1798782909
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 20516.4223914211,
+     "pnl": 807.1228414975085,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -8709,10 +8744,14 @@
     [
      1798787166,
      149562.99
+    ],
+    [
+     1798791266,
+     150062.58
     ]
    ],
    "muerto": null,
-   "n_entradas": 537,
+   "n_entradas": 540,
    "operados": [
     "7626911",
     "7626912",
@@ -9198,6 +9237,7 @@
     "8109409",
     "8109410",
     "8109415",
+    "8113308",
     "8122488",
     "8122491",
     "8122494",
@@ -9231,6 +9271,7 @@
     "8154076",
     "8154090",
     "8154337",
+    "8154340",
     "8154347",
     "8156304",
     "8156305",
@@ -9238,6 +9279,7 @@
     "8156928",
     "8156931",
     "8156932",
+    "8157844",
     "8157875",
     "8157956",
     "8158070",
@@ -9254,7 +9296,7 @@
    ]
   },
   "caza-g1-0f844f": {
-   "efectivo": 3736.215020675034,
+   "efectivo": 2416.629586842942,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -9278,17 +9320,6 @@
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 1304.0249725089927,
-     "entrada": 0.9621487500000001,
-     "monto": 1254.665997268312,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8083710": {
      "lado": "SI",
      "acciones": 1432.6836204269357,
@@ -9309,6 +9340,39 @@
      "event_id": "1599200",
      "ultimo": 0.9,
      "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8113308": {
+     "lado": "NO",
+     "acciones": 12.965456717991918,
+     "entrada": 0.9099799875,
+     "monto": 11.798306142170077,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8154340": {
+     "lado": "SI",
+     "acciones": 1458.7562067871356,
+     "entrada": 0.8965308875000001,
+     "monto": 1307.8199967170044,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.8865000000000001,
+     "pregunta": "Karl-Anthony Towns: Points O/U 19.5",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 1433.7461280724683,
+     "entrada": 0.9095,
+     "monto": 1303.99210348191,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
      "categoria": "deportes"
     }
    },
@@ -15617,6 +15681,19 @@
      "motivo": "resolucion",
      "t_abre": 1798779431,
      "t_cierra": 1798782909
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 1254.665997268312,
+     "pnl": 49.35897524068082,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -17279,10 +17356,14 @@
     [
      1798787166,
      9940.07
+    ],
+    [
+     1798791266,
+     9970.37
     ]
    ],
    "muerto": null,
-   "n_entradas": 490,
+   "n_entradas": 493,
    "operados": [
     "7626911",
     "7626912",
@@ -17722,6 +17803,7 @@
     "8108028",
     "8108048",
     "8109415",
+    "8113308",
     "8122488",
     "8122491",
     "8122494",
@@ -17752,6 +17834,7 @@
     "8154076",
     "8154090",
     "8154337",
+    "8154340",
     "8154347",
     "8156304",
     "8156305",
@@ -17759,6 +17842,7 @@
     "8156928",
     "8156931",
     "8156932",
+    "8157844",
     "8157956",
     "8158070",
     "8158608",
@@ -20461,7 +20545,7 @@
    ]
   },
   "caza-g2-778514": {
-   "efectivo": 536.6228641577936,
+   "efectivo": 342.19349175693253,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -20485,17 +20569,6 @@
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 193.6674611400526,
-     "entrada": 0.9621487500000001,
-     "monto": 186.33690565157522,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8083710": {
      "lado": "SI",
      "acciones": 212.87999749083065,
@@ -20516,6 +20589,28 @@
      "event_id": "1599200",
      "ultimo": 0.9,
      "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8154340": {
+     "lado": "SI",
+     "acciones": 216.76499966220308,
+     "entrada": 0.8965308875000001,
+     "monto": 194.33651752609214,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.8865000000000001,
+     "pregunta": "Karl-Anthony Towns: Points O/U 19.5",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 213.0404794005735,
+     "entrada": 0.9095,
+     "monto": 193.7603160148216,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
      "categoria": "deportes"
     }
    },
@@ -22001,6 +22096,19 @@
      "motivo": "resolucion",
      "t_abre": 1798779431,
      "t_cierra": 1798782909
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 186.33690565157522,
+     "pnl": 7.330555488477387,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -22447,10 +22555,14 @@
     [
      1798787166,
      1457.98
+    ],
+    [
+     1798791266,
+     1462.49
     ]
    ],
    "muerto": null,
-   "n_entradas": 119,
+   "n_entradas": 121,
    "operados": [
     "7788414",
     "7788417",
@@ -22551,6 +22663,7 @@
     "8154076",
     "8154090",
     "8154337",
+    "8154340",
     "8154347",
     "8156304",
     "8156305",
@@ -22558,6 +22671,7 @@
     "8156928",
     "8156931",
     "8156932",
+    "8157844",
     "8157956",
     "8158070",
     "8158608",
@@ -23728,19 +23842,8 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 47757.54723575011,
+   "efectivo": 37697.66218692073,
    "posiciones": {
-    "7909639": {
-     "lado": "SI",
-     "acciones": 10295.865696777568,
-     "entrada": 0.9621487500000001,
-     "monto": 9906.154310322418,
-     "t_abre": 1798782909,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8136522": {
      "lado": "SI",
      "acciones": 11056.475789891807,
@@ -23761,6 +23864,28 @@
      "event_id": "1599200",
      "ultimo": 0.9,
      "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8152807": {
+     "lado": "SI",
+     "acciones": 11440.858155897002,
+     "entrada": 0.89028,
+     "monto": 10185.567199031982,
+     "t_abre": 1798791266,
+     "event_id": "1583725",
+     "ultimo": 0.88,
+     "pregunta": "Zion Williamson: Rebounds O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8154340": {
+     "lado": "SI",
+     "acciones": 11343.929906235348,
+     "entrada": 0.8965308875000001,
+     "monto": 10170.183546574968,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.8865000000000001,
+     "pregunta": "Karl-Anthony Towns: Points O/U 19.5",
      "categoria": "deportes"
     }
    },
@@ -30875,6 +31000,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 9906.154310322418,
+     "pnl": 389.7113864551502,
+     "motivo": "resolucion",
+     "t_abre": 1798782909,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -32537,10 +32675,14 @@
     [
      1798787166,
      77407.99
+    ],
+    [
+     1798791266,
+     77639.91
     ]
    ],
    "muerto": null,
-   "n_entradas": 550,
+   "n_entradas": 552,
    "operados": [
     "7597213",
     "7611715",
@@ -33063,10 +33205,12 @@
     "8151626",
     "8151984",
     "8152255",
+    "8152807",
     "8152961",
     "8153064",
     "8154221",
     "8154224",
+    "8154340",
     "8154369",
     "8154377",
     "8155845",
@@ -33095,7 +33239,7 @@
    ]
   },
   "azar1": {
-   "efectivo": 67564.3089321646,
+   "efectivo": 37165.76230944821,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -33106,6 +33250,39 @@
      "event_id": "1640322",
      "ultimo": 0.885,
      "pregunta": "UTR: Mathieu Perchicot vs. Hugh Winter",
+     "categoria": "deportes"
+    },
+    "8152807": {
+     "lado": "SI",
+     "acciones": 11403.495763903587,
+     "entrada": 0.89028,
+     "monto": 10152.304208688085,
+     "t_abre": 1798791266,
+     "event_id": "1583725",
+     "ultimo": 0.88,
+     "pregunta": "Zion Williamson: Rebounds O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 11145.652330511319,
+     "entrada": 0.9095,
+     "monto": 10136.970794600044,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
+     "categoria": "deportes"
+    },
+    "8157862": {
+     "lado": "NO",
+     "acciones": 11115.196942746847,
+     "entrada": 0.9095,
+     "monto": 10109.271619428257,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 30 Points",
      "categoria": "deportes"
     }
    },
@@ -41765,10 +41942,14 @@
     [
      1798787166,
      77617.0
+    ],
+    [
+     1798791266,
+     77288.3
     ]
    ],
    "muerto": null,
-   "n_entradas": 539,
+   "n_entradas": 542,
    "operados": [
     "7552648",
     "7625927",
@@ -42277,6 +42458,7 @@
     "8149972",
     "8150884",
     "8151278",
+    "8152807",
     "8152961",
     "8152967",
     "8153957",
@@ -42293,6 +42475,8 @@
     "8156932",
     "8156937",
     "8157777",
+    "8157844",
+    "8157862",
     "8157875",
     "8157956",
     "8158070",
@@ -42312,7 +42496,7 @@
    ]
   },
   "azar2": {
-   "efectivo": 22978.89774868872,
+   "efectivo": 22785.420424251464,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -42323,17 +42507,6 @@
      "event_id": "1640322",
      "ultimo": 0.885,
      "pregunta": "UTR: Mathieu Perchicot vs. Hugh Winter",
-     "categoria": "deportes"
-    },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 7941.798635815446,
-     "entrada": 0.9621487500000001,
-     "monto": 7641.191630201537,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
      "categoria": "deportes"
     },
     "8152807": {
@@ -42367,6 +42540,28 @@
      "event_id": "1599200",
      "ultimo": 0.9005,
      "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8083710": {
+     "lado": "SI",
+     "acciones": 78.72959445815782,
+     "entrada": 0.9099799875000001,
+     "monto": 71.64235538091452,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005000000000001,
+     "pregunta": "Baylor vs. Missouri: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 8866.007262091023,
+     "entrada": 0.9095,
+     "monto": 8063.633604871785,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
      "categoria": "deportes"
     }
    },
@@ -49130,6 +49325,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 7641.191630201537,
+     "pnl": 300.60700561390877,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -50792,10 +51000,14 @@
     [
      1798787166,
      61291.94
+    ],
+    [
+     1798791266,
+     61564.35
     ]
    ],
    "muerto": null,
-   "n_entradas": 525,
+   "n_entradas": 527,
    "operados": [
     "7597213",
     "7611715",
@@ -51226,6 +51438,7 @@
     "8075359",
     "8076103",
     "8080081",
+    "8083710",
     "8085341",
     "8085388",
     "8086105",
@@ -51309,6 +51522,7 @@
     "8156944",
     "8156995",
     "8157458",
+    "8157844",
     "8157875",
     "8158624",
     "8158644",
@@ -51325,7 +51539,7 @@
    ]
   },
   "azar3": {
-   "efectivo": 29654.16905606806,
+   "efectivo": 19529.615635123948,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -51349,17 +51563,6 @@
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 10823.15849010344,
-     "entrada": 0.9621487500000001,
-     "monto": 10413.488412304914,
-     "t_abre": 1798787166,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8083710": {
      "lado": "SI",
      "acciones": 11432.524110985696,
@@ -51380,6 +51583,39 @@
      "event_id": "1599200",
      "ultimo": 0.9,
      "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8113308": {
+     "lado": "NO",
+     "acciones": 108.86018593661412,
+     "entrada": 0.9099799875,
+     "monto": 99.06059063784778,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 11477.281286345535,
+     "entrada": 0.9095,
+     "monto": 10438.587329931264,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
+     "categoria": "deportes"
+    },
+    "8157862": {
+     "lado": "NO",
+     "acciones": 11445.919725649741,
+     "entrada": 0.9095,
+     "monto": 10410.063990478438,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 30 Points",
      "categoria": "deportes"
     }
    },
@@ -58338,6 +58574,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 10413.488412304914,
+     "pnl": 409.6700777985261,
+     "motivo": "resolucion",
+     "t_abre": 1798787166,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -60000,10 +60249,14 @@
     [
      1798787166,
      79319.7
+    ],
+    [
+     1798791266,
+     79587.94
     ]
    ],
    "muerto": null,
-   "n_entradas": 540,
+   "n_entradas": 543,
    "operados": [
     "7493018",
     "7552648",
@@ -60489,6 +60742,7 @@
     "8108048",
     "8109410",
     "8109417",
+    "8113308",
     "8122483",
     "8122494",
     "8122509",
@@ -60535,6 +60789,8 @@
     "8156931",
     "8156932",
     "8157458",
+    "8157844",
+    "8157862",
     "8158608",
     "8158628",
     "8159528",
@@ -60548,7 +60804,7 @@
    ]
   },
   "azar4": {
-   "efectivo": 37193.931853159986,
+   "efectivo": 37293.7933805623,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -60559,17 +60815,6 @@
      "event_id": "1640322",
      "ultimo": 0.885,
      "pregunta": "UTR: Mathieu Perchicot vs. Hugh Winter",
-     "categoria": "deportes"
-    },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 9915.327695371123,
-     "entrada": 0.9621487500000001,
-     "monto": 9540.020147941708,
-     "t_abre": 1798782909,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
      "categoria": "deportes"
     },
     "8152807": {
@@ -60592,6 +60837,17 @@
      "event_id": "1599200",
      "ultimo": 0.9005,
      "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8154340": {
+     "lado": "SI",
+     "acciones": 10948.274403952204,
+     "entrada": 0.8965308875000001,
+     "monto": 9815.466167968803,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.8865000000000001,
+     "pregunta": "Karl-Anthony Towns: Points O/U 19.5",
      "categoria": "deportes"
     }
    },
@@ -67537,6 +67793,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 9540.020147941708,
+     "pnl": 375.3075474294146,
+     "motivo": "resolucion",
+     "t_abre": 1798782909,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -69199,10 +69468,14 @@
     [
      1798787166,
      74595.6
+    ],
+    [
+     1798791266,
+     74931.97
     ]
    ],
    "muerto": null,
-   "n_entradas": 538,
+   "n_entradas": 539,
    "operados": [
     "7626913",
     "7682318",
@@ -69720,6 +69993,7 @@
     "8153957",
     "8154116",
     "8154162",
+    "8154340",
     "8154347",
     "8154513",
     "8156307",
@@ -69745,7 +70019,7 @@
    ]
   },
   "azar5": {
-   "efectivo": 60727.168645205464,
+   "efectivo": 49932.17383553885,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -69758,15 +70032,26 @@
      "pregunta": "UTR: Mathieu Perchicot vs. Hugh Winter",
      "categoria": "deportes"
     },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 10193.052754288676,
-     "entrada": 0.9621487500000001,
-     "monto": 9807.232966222908,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
+    "8129600": {
+     "lado": "NO",
+     "acciones": 11546.121371287107,
+     "entrada": 0.9095,
+     "monto": 10501.197387185623,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9,
+     "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157853": {
+     "lado": "NO",
+     "acciones": 11530.346538504304,
+     "entrada": 0.9095,
+     "monto": 10486.850176769663,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 20 Points",
      "categoria": "deportes"
     }
    },
@@ -76816,6 +77101,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 9807.232966222908,
+     "pnl": 385.8197880657681,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -78478,10 +78776,14 @@
     [
      1798787166,
      79825.7
+    ],
+    [
+     1798791266,
+     80065.16
     ]
    ],
    "muerto": null,
-   "n_entradas": 544,
+   "n_entradas": 546,
    "operados": [
     "7552648",
     "7626911",
@@ -78982,6 +79284,7 @@
     "8126615",
     "8126677",
     "8127740",
+    "8129600",
     "8131006",
     "8131139",
     "8131420",
@@ -79012,6 +79315,7 @@
     "8156931",
     "8156932",
     "8156933",
+    "8157853",
     "8157875",
     "8157956",
     "8158070",
@@ -79030,7 +79334,7 @@
    ]
   },
   "azar6": {
-   "efectivo": 60883.83165954513,
+   "efectivo": 35469.747193026495,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -79063,6 +79367,28 @@
      "event_id": "1599200",
      "ultimo": 0.9005,
      "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8154340": {
+     "lado": "SI",
+     "acciones": 14194.341718733567,
+     "entrada": 0.8965308875000001,
+     "monto": 12725.665778574481,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.8865000000000001,
+     "pregunta": "Karl-Anthony Towns: Points O/U 19.5",
+     "categoria": "deportes"
+    },
+    "8157862": {
+     "lado": "NO",
+     "acciones": 13950.982614562015,
+     "entrada": 0.9095,
+     "monto": 12688.418687944153,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 30 Points",
      "categoria": "deportes"
     }
    },
@@ -87800,10 +88126,14 @@
     [
      1798787166,
      97291.02
+    ],
+    [
+     1798791266,
+     97016.11
     ]
    ],
    "muerto": null,
-   "n_entradas": 547,
+   "n_entradas": 549,
    "operados": [
     "7626913",
     "7673673",
@@ -88331,6 +88661,7 @@
     "8154106",
     "8154116",
     "8154337",
+    "8154340",
     "8154369",
     "8155996",
     "8156305",
@@ -88340,6 +88671,7 @@
     "8156930",
     "8156940",
     "8156944",
+    "8157862",
     "8158628",
     "8159522",
     "8159527",
@@ -88355,7 +88687,7 @@
    ]
   },
   "azar7": {
-   "efectivo": 61989.81015992871,
+   "efectivo": 40586.86856065479,
    "posiciones": {
     "8152807": {
      "lado": "SI",
@@ -88368,15 +88700,37 @@
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "7909639": {
+    "8083710": {
      "lado": "SI",
-     "acciones": 11289.44380193344,
-     "entrada": 0.9621487500000001,
-     "monto": 10862.124242225507,
-     "t_abre": 1798787166,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
+     "acciones": 11998.085442110127,
+     "entrada": 0.9099799875000001,
+     "monto": 10918.017640635306,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005000000000001,
+     "pregunta": "Baylor vs. Missouri: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "8154340": {
+     "lado": "SI",
+     "acciones": 12161.477511028113,
+     "entrada": 0.8965308875000001,
+     "monto": 10903.140226273326,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.8865000000000001,
+     "pregunta": "Karl-Anthony Towns: Points O/U 19.5",
+     "categoria": "deportes"
+    },
+    "8157862": {
+     "lado": "NO",
+     "acciones": 11952.971450575851,
+     "entrada": 0.9095,
+     "monto": 10871.227534298736,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 30 Points",
      "categoria": "deportes"
     }
    },
@@ -95244,6 +95598,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 10862.124242225507,
+     "pnl": 427.31955970793206,
+     "motivo": "resolucion",
+     "t_abre": 1798787166,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -96906,10 +97273,14 @@
     [
      1798787166,
      82963.06
+    ],
+    [
+     1798791266,
+     83121.8
     ]
    ],
    "muerto": null,
-   "n_entradas": 530,
+   "n_entradas": 533,
    "operados": [
     "7493018",
     "7552648",
@@ -97351,6 +97722,7 @@
     "8075358",
     "8075384",
     "8080078",
+    "8083710",
     "8085380",
     "8085388",
     "8086138",
@@ -97419,6 +97791,7 @@
     "8153003",
     "8153082",
     "8154162",
+    "8154340",
     "8154508",
     "8154761",
     "8154767",
@@ -97430,6 +97803,7 @@
     "8156942",
     "8156974",
     "8157458",
+    "8157862",
     "8157956",
     "8158624",
     "8158632",
@@ -97444,7 +97818,7 @@
    ]
   },
   "azar8": {
-   "efectivo": 28226.890281755994,
+   "efectivo": 28291.147153177924,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -97468,17 +97842,6 @@
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 7489.303825124741,
-     "entrada": 0.9621487500000001,
-     "monto": 7205.824313713989,
-     "t_abre": 1798782909,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8129600": {
      "lado": "NO",
      "acciones": 8126.51227657284,
@@ -97488,6 +97851,17 @@
      "event_id": "1599200",
      "ultimo": 0.9,
      "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 8163.877904016286,
+     "entrada": 0.9095,
+     "monto": 7425.046953702812,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
      "categoria": "deportes"
     }
    },
@@ -104173,6 +104547,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 7205.824313713989,
+     "pnl": 283.4795114107519,
+     "motivo": "resolucion",
+     "t_abre": 1798782909,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -105835,10 +106222,14 @@
     [
      1798787166,
      56429.4
+    ],
+    [
+     1798791266,
+     56688.86
     ]
    ],
    "muerto": null,
-   "n_entradas": 518,
+   "n_entradas": 519,
    "operados": [
     "7493018",
     "7552648",
@@ -106348,6 +106739,7 @@
     "8156932",
     "8156933",
     "8156989",
+    "8157844",
     "8159527",
     "8159528",
     "8159550",
@@ -106361,7 +106753,7 @@
    ]
   },
   "azar9": {
-   "efectivo": 30777.841118873224,
+   "efectivo": 22918.41150810597,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -106385,17 +106777,6 @@
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 8008.081561480503,
-     "entrada": 0.9621487500000001,
-     "monto": 7704.965664276515,
-     "t_abre": 1798782909,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8083710": {
      "lado": "SI",
      "acciones": 8684.600002233501,
@@ -106405,6 +106786,28 @@
      "event_id": "1599200",
      "ultimo": 0.9005000000000001,
      "pregunta": "Baylor vs. Missouri: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "8129600": {
+     "lado": "NO",
+     "acciones": 8729.168794607993,
+     "entrada": 0.9095,
+     "monto": 7939.179018695969,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9,
+     "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 8717.242609732588,
+     "entrada": 0.9095,
+     "monto": 7928.332153551789,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
      "categoria": "deportes"
     }
    },
@@ -113207,6 +113610,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 7704.965664276515,
+     "pnl": 303.1158972039884,
+     "motivo": "resolucion",
+     "t_abre": 1798782909,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -114869,10 +115285,14 @@
     [
      1798787166,
      60336.72
+    ],
+    [
+     1798791266,
+     60531.35
     ]
    ],
    "muerto": null,
-   "n_entradas": 527,
+   "n_entradas": 529,
    "operados": [
     "7611715",
     "7625926",
@@ -115356,6 +115776,7 @@
     "8125253",
     "8125254",
     "8126681",
+    "8129600",
     "8131018",
     "8131111",
     "8131163",
@@ -115388,6 +115809,7 @@
     "8156940",
     "8156946",
     "8156989",
+    "8157844",
     "8158612",
     "8158644",
     "8159520",
@@ -115404,19 +115826,8 @@
    ]
   },
   "azar10": {
-   "efectivo": 53883.760384168825,
+   "efectivo": 54008.207684485955,
    "posiciones": {
-    "7909639": {
-     "lado": "SI",
-     "acciones": 11616.592397723716,
-     "entrada": 0.9621487500000001,
-     "monto": 11176.889854729377,
-     "t_abre": 1798782909,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8136522": {
      "lado": "SI",
      "acciones": 12474.771562596487,
@@ -115437,6 +115848,17 @@
      "event_id": "1599200",
      "ultimo": 0.9,
      "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8113308": {
+     "lado": "NO",
+     "acciones": 12629.008610375166,
+     "entrada": 0.9099799875,
+     "monto": 11492.145097406585,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 1Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -122499,6 +122921,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 11176.889854729377,
+     "pnl": 439.7025429943387,
+     "motivo": "resolucion",
+     "t_abre": 1798782909,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -124161,10 +124596,14 @@
     [
      1798787166,
      87337.69
+    ],
+    [
+     1798791266,
+     87740.71
     ]
    ],
    "muerto": null,
-   "n_entradas": 546,
+   "n_entradas": 547,
    "operados": [
     "7493018",
     "7625927",
@@ -124654,6 +125093,7 @@
     "8109411",
     "8109415",
     "8109417",
+    "8113308",
     "8122489",
     "8122491",
     "8122492",
@@ -124715,19 +125155,8 @@
    ]
   },
   "azar11": {
-   "efectivo": 59806.22208528703,
+   "efectivo": 49181.77827975015,
    "posiciones": {
-    "7909639": {
-     "lado": "SI",
-     "acciones": 10277.62461533539,
-     "entrada": 0.9621487500000001,
-     "monto": 9888.603676614177,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8152807": {
      "lado": "SI",
      "acciones": 11217.779399325556,
@@ -124737,6 +125166,28 @@
      "event_id": "1583725",
      "ultimo": 0.88,
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8129600": {
+     "lado": "NO",
+     "acciones": 11498.821801452868,
+     "entrada": 0.9095,
+     "monto": 10458.178428421383,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9,
+     "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 11483.111591479821,
+     "entrada": 0.9095,
+     "monto": 10443.889992450897,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
      "categoria": "deportes"
     }
    },
@@ -131487,6 +131938,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 9888.603676614177,
+     "pnl": 389.0209387212126,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -133149,10 +133613,14 @@
     [
      1798787166,
      79493.0
+    ],
+    [
+     1798791266,
+     79737.16
     ]
    ],
    "muerto": null,
-   "n_entradas": 521,
+   "n_entradas": 523,
    "operados": [
     "7625926",
     "7626919",
@@ -133625,6 +134093,7 @@
     "8125263",
     "8126635",
     "8127740",
+    "8129600",
     "8131024",
     "8131032",
     "8131033",
@@ -133664,6 +134133,7 @@
     "8156932",
     "8156939",
     "8156940",
+    "8157844",
     "8158608",
     "8158624",
     "8159522",
@@ -133678,7 +134148,7 @@
    ]
   },
   "azar12": {
-   "efectivo": 42153.757612164714,
+   "efectivo": 33459.29029025838,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -133711,6 +134181,17 @@
      "event_id": "1599200",
      "ultimo": 0.9005,
      "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157853": {
+     "lado": "NO",
+     "acciones": 9559.612228594102,
+     "entrada": 0.9095,
+     "monto": 8694.467321906335,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 20 Points",
      "categoria": "deportes"
     }
    },
@@ -142370,10 +142851,14 @@
     [
      1798787166,
      66471.46
+    ],
+    [
+     1798791266,
+     66380.65
     ]
    ],
    "muerto": null,
-   "n_entradas": 541,
+   "n_entradas": 542,
    "operados": [
     "7597213",
     "7625927",
@@ -142903,6 +143388,7 @@
     "8156937",
     "8156946",
     "8156991",
+    "8157853",
     "8158070",
     "8158608",
     "8158612",
@@ -142919,7 +143405,7 @@
    ]
   },
   "azar13": {
-   "efectivo": 47373.959376986895,
+   "efectivo": 37422.67075642661,
    "posiciones": {
     "8152807": {
      "lado": "SI",
@@ -142952,6 +143438,17 @@
      "event_id": "1599200",
      "ultimo": 0.9,
      "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157862": {
+     "lado": "NO",
+     "acciones": 10941.49381040163,
+     "entrada": 0.9095,
+     "monto": 9951.28862056028,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 30 Points",
      "categoria": "deportes"
     }
    },
@@ -151585,10 +152082,14 @@
     [
      1798787166,
      76080.19
+    ],
+    [
+     1798791266,
+     75976.24
     ]
    ],
    "muerto": null,
-   "n_entradas": 539,
+   "n_entradas": 540,
    "operados": [
     "7626911",
     "7682315",
@@ -152114,6 +152615,7 @@
     "8156929",
     "8156931",
     "8156944",
+    "8157862",
     "8158070",
     "8158608",
     "8158612",
@@ -152132,19 +152634,8 @@
    ]
   },
   "azar14": {
-   "efectivo": 38449.66592476816,
+   "efectivo": 38533.161923032785,
    "posiciones": {
-    "7909639": {
-     "lado": "SI",
-     "acciones": 8290.381747421958,
-     "entrada": 0.9621487500000001,
-     "monto": 7976.5804353048525,
-     "t_abre": 1798782909,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8152807": {
      "lado": "SI",
      "acciones": 8999.559227769974,
@@ -152165,6 +152656,17 @@
      "event_id": "1599200",
      "ultimo": 0.9005000000000001,
      "pregunta": "Baylor vs. Missouri: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "8129600": {
+     "lado": "NO",
+     "acciones": 9023.513742888768,
+     "entrada": 0.9095,
+     "monto": 8206.885749157334,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9,
+     "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -158967,6 +159469,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 7976.5804353048525,
+     "pnl": 313.8013121171052,
+     "motivo": "resolucion",
+     "t_abre": 1798782909,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -160629,10 +161144,14 @@
     [
      1798787166,
      62370.71
+    ],
+    [
+     1798791266,
+     62658.05
     ]
    ],
    "muerto": null,
-   "n_entradas": 526,
+   "n_entradas": 527,
    "operados": [
     "7597213",
     "7625926",
@@ -161118,6 +161637,7 @@
     "8125273",
     "8126625",
     "8127740",
+    "8129600",
     "8131024",
     "8131032",
     "8131099",
@@ -161163,7 +161683,7 @@
    ]
   },
   "azar15": {
-   "efectivo": 28453.687899276283,
+   "efectivo": 28259.76443649149,
    "posiciones": {
     "8152807": {
      "lado": "SI",
@@ -161174,17 +161694,6 @@
      "event_id": "1583725",
      "ultimo": 0.88,
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
-     "categoria": "deportes"
-    },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 7386.986931981555,
-     "entrada": 0.9621487500000001,
-     "monto": 7107.380242872389,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
      "categoria": "deportes"
     },
     "8129600": {
@@ -161207,6 +161716,28 @@
      "event_id": "1599200",
      "ultimo": 0.9005,
      "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8083710": {
+     "lado": "SI",
+     "acciones": 73.18763850261168,
+     "entrada": 0.9099799875000001,
+     "monto": 66.5992863697611,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005000000000001,
+     "pregunta": "Baylor vs. Missouri: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "8154340": {
+     "lado": "SI",
+     "acciones": 8381.54179980396,
+     "entrada": 0.8965308875000001,
+     "monto": 7514.311108396592,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.8865000000000001,
+     "pregunta": "Karl-Anthony Towns: Points O/U 19.5",
      "categoria": "deportes"
     }
    },
@@ -167957,6 +168488,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 7107.380242872389,
+     "pnl": 279.6066891091659,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -169619,10 +170163,14 @@
     [
      1798787166,
      57117.14
+    ],
+    [
+     1798791266,
+     57364.79
     ]
    ],
    "muerto": null,
-   "n_entradas": 523,
+   "n_entradas": 525,
    "operados": [
     "7493018",
     "7597213",
@@ -170053,6 +170601,7 @@
     "8075362",
     "8075392",
     "8080084",
+    "8083710",
     "8085320",
     "8085354",
     "8086359",
@@ -170121,6 +170670,7 @@
     "8153084",
     "8154076",
     "8154116",
+    "8154340",
     "8154349",
     "8154374",
     "8155885",
@@ -170150,19 +170700,8 @@
    ]
   },
   "azar16": {
-   "efectivo": 49134.56195561578,
+   "efectivo": 23320.736117661312,
    "posiciones": {
-    "7909639": {
-     "lado": "SI",
-     "acciones": 8737.75219226396,
-     "entrada": 0.9621487500000001,
-     "monto": 8407.01734959653,
-     "t_abre": 1798782909,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8152807": {
      "lado": "SI",
      "acciones": 9485.198723968253,
@@ -170172,6 +170711,50 @@
      "event_id": "1583725",
      "ultimo": 0.88,
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8083710": {
+     "lado": "SI",
+     "acciones": 9518.322516368868,
+     "entrada": 0.9099799875000001,
+     "monto": 8661.483004466312,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005000000000001,
+     "pregunta": "Baylor vs. Missouri: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "8113308": {
+     "lado": "NO",
+     "acciones": 9492.38227102984,
+     "entrada": 0.9099799875,
+     "monto": 8637.877900336955,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 9497.42723010854,
+     "entrada": 0.9095,
+     "monto": 8637.910065783717,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
+     "categoria": "deportes"
+    },
+    "8157862": {
+     "lado": "NO",
+     "acciones": 9471.47560157389,
+     "entrada": 0.9095,
+     "monto": 8614.307059631452,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 30 Points",
      "categoria": "deportes"
     }
    },
@@ -176896,6 +177479,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 8407.01734959653,
+     "pnl": 330.7348426674307,
+     "motivo": "resolucion",
+     "t_abre": 1798782909,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -178558,10 +179154,14 @@
     [
      1798787166,
      65826.09
+    ],
+    [
+     1798791266,
+     65858.86
     ]
    ],
    "muerto": null,
-   "n_entradas": 519,
+   "n_entradas": 523,
    "operados": [
     "7611715",
     "7625926",
@@ -178989,6 +179589,7 @@
     "8075372",
     "8075388",
     "8076105",
+    "8083710",
     "8085314",
     "8085317",
     "8085320",
@@ -179026,6 +179627,7 @@
     "8109414",
     "8109415",
     "8109422",
+    "8113308",
     "8122482",
     "8122494",
     "8122509",
@@ -179071,6 +179673,8 @@
     "8156933",
     "8156944",
     "8157458",
+    "8157844",
+    "8157862",
     "8158070",
     "8158612",
     "8158624",
@@ -179085,19 +179689,8 @@
    ]
   },
   "azar17": {
-   "efectivo": 46908.02141180844,
+   "efectivo": 46728.85343334237,
    "posiciones": {
-    "7909639": {
-     "lado": "SI",
-     "acciones": 12188.606662851314,
-     "entrada": 0.9621487500000001,
-     "monto": 11727.252664904065,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8136522": {
      "lado": "SI",
      "acciones": 13089.04354905368,
@@ -179129,6 +179722,17 @@
      "event_id": "1599200",
      "ultimo": 0.9005,
      "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8113308": {
+     "lado": "NO",
+     "acciones": 13591.260040009825,
+     "entrada": 0.9099799875,
+     "monto": 12367.77464131739,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 1Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -186230,6 +186834,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 11727.252664904065,
+     "pnl": 461.3539979472498,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -187892,10 +188509,14 @@
     [
      1798787166,
      94006.36
+    ],
+    [
+     1798791266,
+     94426.01
     ]
    ],
    "muerto": null,
-   "n_entradas": 550,
+   "n_entradas": 551,
    "operados": [
     "7597213",
     "7611715",
@@ -188391,6 +189012,7 @@
     "8109410",
     "8109411",
     "8109415",
+    "8113308",
     "8122485",
     "8122488",
     "8122509",
@@ -188450,7 +189072,7 @@
    ]
   },
   "azar18": {
-   "efectivo": 59280.84941579761,
+   "efectivo": 38776.14637128294,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -188472,6 +189094,28 @@
      "event_id": "1583725",
      "ultimo": 0.88,
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8129600": {
+     "lado": "NO",
+     "acciones": 11280.21981619476,
+     "entrada": 0.9095,
+     "monto": 10259.359922829133,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9,
+     "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157853": {
+     "lado": "NO",
+     "acciones": 11264.808270132524,
+     "entrada": 0.9095,
+     "monto": 10245.34312168553,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 20 Points",
      "categoria": "deportes"
     }
    },
@@ -196897,10 +197541,14 @@
     [
      1798787166,
      78435.47
+    ],
+    [
+     1798791266,
+     78221.3
     ]
    ],
    "muerto": null,
-   "n_entradas": 522,
+   "n_entradas": 524,
    "operados": [
     "7552648",
     "7597213",
@@ -197382,6 +198030,7 @@
     "8125274",
     "8126681",
     "8126685",
+    "8129600",
     "8131020",
     "8131022",
     "8131111",
@@ -197414,6 +198063,7 @@
     "8156931",
     "8156934",
     "8156967",
+    "8157853",
     "8159520",
     "8159524",
     "8159529",
@@ -197427,7 +198077,7 @@
    ]
   },
   "azar19": {
-   "efectivo": 65807.40617838745,
+   "efectivo": 42942.45874848215,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -197449,6 +198099,28 @@
      "event_id": "1599200",
      "ultimo": 0.9,
      "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8083710": {
+     "lado": "SI",
+     "acciones": 12563.388108370367,
+     "entrada": 0.9099799875000001,
+     "monto": 11432.431753812516,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005000000000001,
+     "pregunta": "Baylor vs. Missouri: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "8157862": {
+     "lado": "NO",
+     "acciones": 12570.110693889805,
+     "entrada": 0.9095,
+     "monto": 11432.515676092777,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 30 Points",
      "categoria": "deportes"
     }
    },
@@ -206121,10 +206793,14 @@
     [
      1798787166,
      87523.65
+    ],
+    [
+     1798791266,
+     87285.14
     ]
    ],
    "muerto": null,
-   "n_entradas": 541,
+   "n_entradas": 543,
    "operados": [
     "7493018",
     "7611715",
@@ -206569,6 +207245,7 @@
     "8076103",
     "8077171",
     "8080084",
+    "8083710",
     "8085281",
     "8085317",
     "8085354",
@@ -206654,6 +207331,7 @@
     "8156932",
     "8156935",
     "8157464",
+    "8157862",
     "8157875",
     "8157956",
     "8158624",
@@ -206670,7 +207348,7 @@
    ]
   },
   "azar20": {
-   "efectivo": 46023.450367955586,
+   "efectivo": 17530.051044555403,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -206703,6 +207381,39 @@
      "event_id": "1599200",
      "ultimo": 0.9005000000000001,
      "pregunta": "Baylor vs. Missouri: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "8129600": {
+     "lado": "NO",
+     "acciones": 10452.399935986592,
+     "entrada": 0.9095,
+     "monto": 9506.457741779805,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9,
+     "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 10452.401258509082,
+     "entrada": 0.9095,
+     "monto": 9506.45894461401,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
+     "categoria": "deportes"
+    },
+    "8157862": {
+     "lado": "NO",
+     "acciones": 10423.84017262932,
+     "entrada": 0.9095,
+     "monto": 9480.482637006366,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 30 Points",
      "categoria": "deportes"
     }
    },
@@ -215050,10 +215761,14 @@
     [
      1798787166,
      72778.65
+    ],
+    [
+     1798791266,
+     72481.03
     ]
    ],
    "muerto": null,
-   "n_entradas": 517,
+   "n_entradas": 520,
    "operados": [
     "7597213",
     "7611715",
@@ -215530,6 +216245,7 @@
     "8126625",
     "8126635",
     "8127740",
+    "8129600",
     "8131022",
     "8131151",
     "8131164",
@@ -215560,6 +216276,8 @@
     "8156931",
     "8156933",
     "8156967",
+    "8157844",
+    "8157862",
     "8158644",
     "8159522",
     "8159525",
@@ -215575,7 +216293,7 @@
    ]
   },
   "azar21": {
-   "efectivo": 47600.75509207133,
+   "efectivo": 22744.82238714349,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -215588,15 +216306,48 @@
      "pregunta": "UTR: Mathieu Perchicot vs. Hugh Winter",
      "categoria": "deportes"
     },
-    "7909639": {
+    "8129600": {
+     "lado": "NO",
+     "acciones": 9086.161467744225,
+     "entrada": 0.9095,
+     "monto": 8263.863854913372,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9,
+     "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8137561": {
+     "lado": "NO",
+     "acciones": 9056.554033759709,
+     "entrada": 0.9099799875,
+     "monto": 8241.282926433734,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8152807": {
      "lado": "SI",
-     "acciones": 8119.453706402333,
-     "entrada": 0.9621487500000001,
-     "monto": 7812.122234297873,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
+     "acciones": 9257.024108577103,
+     "entrada": 0.89028,
+     "monto": 8241.343423384023,
+     "t_abre": 1798791266,
+     "event_id": "1583725",
+     "ultimo": 0.88,
+     "pregunta": "Zion Williamson: Rebounds O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8157853": {
+     "lado": "NO",
+     "acciones": 9047.714355798847,
+     "entrada": 0.9095,
+     "monto": 8228.89620659905,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 20 Points",
      "categoria": "deportes"
     }
    },
@@ -222399,6 +223150,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 7812.122234297873,
+     "pnl": 307.3314721044608,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -224061,10 +224825,14 @@
     [
      1798787166,
      62814.01
+    ],
+    [
+     1798791266,
+     62826.1
     ]
    ],
    "muerto": null,
-   "n_entradas": 525,
+   "n_entradas": 529,
    "operados": [
     "7597213",
     "7625926",
@@ -224539,6 +225307,7 @@
     "8125261",
     "8126635",
     "8126681",
+    "8129600",
     "8131006",
     "8131022",
     "8131029",
@@ -224550,6 +225319,7 @@
     "8136522",
     "8136984",
     "8136989",
+    "8137561",
     "8143034",
     "8143036",
     "8143037",
@@ -224563,6 +225333,7 @@
     "8150884",
     "8151270",
     "8152400",
+    "8152807",
     "8153082",
     "8153084",
     "8153957",
@@ -224578,6 +225349,7 @@
     "8156946",
     "8156984",
     "8157470",
+    "8157853",
     "8157875",
     "8158070",
     "8158628",
@@ -224594,19 +225366,8 @@
    ]
   },
   "azar22": {
-   "efectivo": 54874.29545472094,
+   "efectivo": 31717.963753380063,
    "posiciones": {
-    "7909639": {
-     "lado": "SI",
-     "acciones": 12268.668037786361,
-     "entrada": 0.9621487500000001,
-     "monto": 11804.2836167211,
-     "t_abre": 1798787166,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8136522": {
      "lado": "SI",
      "acciones": 13175.019481505076,
@@ -224627,6 +225388,39 @@
      "event_id": "1583725",
      "ultimo": 0.88,
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8129600": {
+     "lado": "NO",
+     "acciones": 13006.986645846426,
+     "entrada": 0.9095,
+     "monto": 11829.854354397325,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9,
+     "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8137561": {
+     "lado": "NO",
+     "acciones": 12964.603126708946,
+     "entrada": 0.9099799875,
+     "monto": 11797.529391185068,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 12971.540399719464,
+     "entrada": 0.9095,
+     "monto": 11797.615993544852,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
      "categoria": "deportes"
     }
    },
@@ -231429,6 +232223,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 11804.2836167211,
+     "pnl": 464.38442106526054,
+     "motivo": "resolucion",
+     "t_abre": 1798787166,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -233091,10 +233898,14 @@
     [
      1798787166,
      89890.22
+    ],
+    [
+     1798791266,
+     90072.61
     ]
    ],
    "muerto": null,
-   "n_entradas": 526,
+   "n_entradas": 529,
    "operados": [
     "7552648",
     "7625926",
@@ -233578,6 +234389,7 @@
     "8125298",
     "8126613",
     "8126617",
+    "8129600",
     "8131006",
     "8131024",
     "8131099",
@@ -233585,6 +234397,7 @@
     "8136522",
     "8136987",
     "8136988",
+    "8137561",
     "8144453",
     "8144458",
     "8144460",
@@ -233610,6 +234423,7 @@
     "8156933",
     "8156944",
     "8156989",
+    "8157844",
     "8158070",
     "8159522",
     "8159524",
@@ -233625,7 +234439,7 @@
    ]
   },
   "azar23": {
-   "efectivo": 53268.48133457269,
+   "efectivo": 42048.28673954695,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -233649,15 +234463,26 @@
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 10575.71535275867,
-     "entrada": 0.9621487500000001,
-     "monto": 10175.411307012566,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
+    "8113308": {
+     "lado": "NO",
+     "acciones": 11984.203195680513,
+     "entrada": 0.9099799875,
+     "monto": 10905.385074202813,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157862": {
+     "lado": "NO",
+     "acciones": 11974.188975900597,
+     "entrada": 0.9095,
+     "monto": 10890.524873581593,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 30 Points",
      "categoria": "deportes"
     }
    },
@@ -240577,6 +241402,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 10175.411307012566,
+     "pnl": 400.30404574610475,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -242239,10 +243077,14 @@
     [
      1798787166,
      82898.6
+    ],
+    [
+     1798791266,
+     83147.14
     ]
    ],
    "muerto": null,
-   "n_entradas": 535,
+   "n_entradas": 537,
    "operados": [
     "7597213",
     "7625927",
@@ -242729,6 +243571,7 @@
     "8108048",
     "8109412",
     "8109416",
+    "8113308",
     "8122482",
     "8122485",
     "8122531",
@@ -242767,6 +243610,7 @@
     "8156936",
     "8156944",
     "8156947",
+    "8157862",
     "8157956",
     "8158608",
     "8158628",
@@ -242782,7 +243626,7 @@
    ]
   },
   "azar24": {
-   "efectivo": 47905.02292314633,
+   "efectivo": 37919.931477253034,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -242795,17 +243639,6 @@
      "pregunta": "UTR: Mathieu Perchicot vs. Hugh Winter",
      "categoria": "deportes"
     },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 10189.05849902632,
-     "entrada": 0.9621487500000001,
-     "monto": 9803.38989851505,
-     "t_abre": 1798782909,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8129600": {
      "lado": "NO",
      "acciones": 11048.32768649079,
@@ -242815,6 +243648,28 @@
      "event_id": "1599200",
      "ultimo": 0.9,
      "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8152807": {
+     "lado": "SI",
+     "acciones": 11338.790242626372,
+     "entrada": 0.89028,
+     "monto": 10094.698177205406,
+     "t_abre": 1798791266,
+     "event_id": "1583725",
+     "ultimo": 0.88,
+     "pregunta": "Zion Williamson: Rebounds O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8157862": {
+     "lado": "NO",
+     "acciones": 11082.409860048603,
+     "entrada": 0.9095,
+     "monto": 10079.451767714205,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 30 Points",
      "categoria": "deportes"
     }
    },
@@ -249734,6 +250589,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 9803.38989851505,
+     "pnl": 385.6686005112697,
+     "motivo": "resolucion",
+     "t_abre": 1798782909,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -251396,10 +252264,14 @@
     [
      1798787166,
      76718.08
+    ],
+    [
+     1798791266,
+     76954.75
     ]
    ],
    "muerto": null,
-   "n_entradas": 535,
+   "n_entradas": 537,
    "operados": [
     "7625926",
     "7626911",
@@ -251910,6 +252782,7 @@
     "8151270",
     "8152255",
     "8152259",
+    "8152807",
     "8152949",
     "8152961",
     "8153084",
@@ -251926,6 +252799,7 @@
     "8156933",
     "8156947",
     "8156974",
+    "8157862",
     "8158612",
     "8159522",
     "8159533",
@@ -251939,17 +252813,28 @@
    ]
   },
   "azar25": {
-   "efectivo": 72071.3926338891,
+   "efectivo": 60887.726174025665,
    "posiciones": {
-    "7909639": {
-     "lado": "SI",
-     "acciones": 10347.819587497437,
-     "entrada": 0.9621487500000001,
-     "monto": 9956.141681336176,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
+    "8113308": {
+     "lado": "NO",
+     "acciones": 11846.890158732595,
+     "entrada": 0.9099799875,
+     "monto": 10780.43295855736,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8129600": {
+     "lado": "NO",
+     "acciones": 11820.839020124811,
+     "entrada": 0.9095,
+     "monto": 10751.053088803515,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9,
+     "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -258921,6 +259806,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 9956.141681336176,
+     "pnl": 391.6779061612615,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -260583,10 +261481,14 @@
     [
      1798787166,
      81953.56
+    ],
+    [
+     1798791266,
+     82194.61
     ]
    ],
    "muerto": null,
-   "n_entradas": 537,
+   "n_entradas": 539,
    "operados": [
     "7597213",
     "7626912",
@@ -261068,6 +261970,7 @@
     "8108048",
     "8109410",
     "8109411",
+    "8113308",
     "8122494",
     "8122504",
     "8122516",
@@ -261079,6 +261982,7 @@
     "8125298",
     "8126615",
     "8126635",
+    "8129600",
     "8131020",
     "8131022",
     "8131033",
@@ -261128,7 +262032,7 @@
    ]
   },
   "azar26": {
-   "efectivo": 62303.661623777756,
+   "efectivo": 34611.42195329,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -261139,6 +262043,39 @@
      "event_id": "1640322",
      "ultimo": 0.885,
      "pregunta": "UTR: Mathieu Perchicot vs. Hugh Winter",
+     "categoria": "deportes"
+    },
+    "8113308": {
+     "lado": "NO",
+     "acciones": 10162.376029738125,
+     "entrada": 0.9099799875,
+     "monto": 9247.558812511399,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157853": {
+     "lado": "NO",
+     "acciones": 10153.884162119874,
+     "entrada": 0.9095,
+     "monto": 9234.957645448025,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 20 Points",
+     "categoria": "deportes"
+    },
+    "8157862": {
+     "lado": "NO",
+     "acciones": 10126.138771334057,
+     "entrada": 0.9095,
+     "monto": 9209.723212528324,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 30 Points",
      "categoria": "deportes"
     }
    },
@@ -269720,10 +270657,14 @@
     [
      1798787166,
      70699.99
+    ],
+    [
+     1798791266,
+     70410.99
     ]
    ],
    "muerto": null,
-   "n_entradas": 533,
+   "n_entradas": 536,
    "operados": [
     "7625926",
     "7682311",
@@ -270198,6 +271139,7 @@
     "8108048",
     "8109409",
     "8109411",
+    "8113308",
     "8117604",
     "8122486",
     "8122488",
@@ -270247,6 +271189,8 @@
     "8156933",
     "8156936",
     "8156940",
+    "8157853",
+    "8157862",
     "8158612",
     "8159527",
     "8159530",
@@ -278847,6 +279791,10 @@
     [
      1798787166,
      66991.07
+    ],
+    [
+     1798791266,
+     66991.07
     ]
    ],
    "muerto": null,
@@ -279388,7 +280336,7 @@
    ]
   },
   "azar28": {
-   "efectivo": 45137.90834420151,
+   "efectivo": 26140.338402746987,
    "posiciones": {
     "8152807": {
      "lado": "SI",
@@ -279401,17 +280349,6 @@
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 10031.171748039125,
-     "entrada": 0.9621487500000001,
-     "monto": 9651.479358411161,
-     "t_abre": 1798787166,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8137561": {
      "lado": "NO",
      "acciones": 10595.946920278335,
@@ -279421,6 +280358,50 @@
      "event_id": "1599200",
      "ultimo": 0.9005,
      "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8113308": {
+     "lado": "NO",
+     "acciones": 10646.39274350292,
+     "entrada": 0.9099799875,
+     "monto": 9688.004335652877,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8129600": {
+     "lado": "NO",
+     "acciones": 21.442563036526018,
+     "entrada": 0.9095,
+     "monto": 19.50201108172041,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9,
+     "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8154340": {
+     "lado": "SI",
+     "acciones": 10791.347500418651,
+     "entrada": 0.8965308875000001,
+     "monto": 9674.776351871242,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.8865000000000001,
+     "pregunta": "Karl-Anthony Towns: Points O/U 19.5",
+     "categoria": "deportes"
+    },
+    "8157853": {
+     "lado": "NO",
+     "acciones": 10606.332040558342,
+     "entrada": 0.9095,
+     "monto": 9646.458990887812,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 20 Points",
      "categoria": "deportes"
     }
    },
@@ -286262,6 +287243,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 9651.479358411161,
+     "pnl": 379.6923896279641,
+     "motivo": "resolucion",
+     "t_abre": 1798787166,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -287924,10 +288918,14 @@
     [
      1798787166,
      73615.91
+    ],
+    [
+     1798791266,
+     73757.17
     ]
    ],
    "muerto": null,
-   "n_entradas": 529,
+   "n_entradas": 533,
    "operados": [
     "7625926",
     "7626911",
@@ -288401,6 +289399,7 @@
     "8108048",
     "8109411",
     "8109414",
+    "8113308",
     "8122482",
     "8122488",
     "8122489",
@@ -288413,6 +289412,7 @@
     "8125273",
     "8126613",
     "8126635",
+    "8129600",
     "8131024",
     "8131032",
     "8131036",
@@ -288434,6 +289434,7 @@
     "8153993",
     "8154076",
     "8154337",
+    "8154340",
     "8154374",
     "8154548",
     "8155846",
@@ -288445,6 +289446,7 @@
     "8156932",
     "8156933",
     "8157475",
+    "8157853",
     "8158608",
     "8158612",
     "8159520",
@@ -288461,7 +289463,7 @@
    ]
   },
   "azar29": {
-   "efectivo": 37487.41831557367,
+   "efectivo": 29896.956074783942,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -288485,15 +289487,26 @@
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "7909639": {
+    "8129600": {
+     "lado": "NO",
+     "acciones": 8651.9075968503,
+     "entrada": 0.9095,
+     "monto": 7868.9099593353485,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9,
+     "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8154340": {
      "lado": "SI",
-     "acciones": 8136.606817501125,
-     "entrada": 0.9621487500000001,
-     "monto": 7828.626078700187,
-     "t_abre": 1798787166,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
+     "acciones": 8765.07347211225,
+     "entrada": 0.8965308875000001,
+     "monto": 7858.159098955503,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.8865000000000001,
+     "pregunta": "Karl-Anthony Towns: Points O/U 19.5",
      "categoria": "deportes"
     }
    },
@@ -295270,6 +296283,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 7828.626078700187,
+     "pnl": 307.9807388009385,
+     "motivo": "resolucion",
+     "t_abre": 1798787166,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -296932,10 +297958,14 @@
     [
      1798787166,
      59793.71
+    ],
+    [
+     1798791266,
+     59989.75
     ]
    ],
    "muerto": null,
-   "n_entradas": 524,
+   "n_entradas": 526,
    "operados": [
     "7552648",
     "7611715",
@@ -297412,6 +298442,7 @@
     "8125266",
     "8126613",
     "8126615",
+    "8129600",
     "8131032",
     "8131033",
     "8131036",
@@ -297436,6 +298467,7 @@
     "8153070",
     "8154162",
     "8154170",
+    "8154340",
     "8154369",
     "8154374",
     "8155885",
@@ -297464,7 +298496,7 @@
    ]
   },
   "azar30": {
-   "efectivo": 34356.135453656614,
+   "efectivo": 25238.152634767892,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -297488,17 +298520,6 @@
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 8603.040506046455,
-     "entrada": 0.9621487500000001,
-     "monto": 8277.404669091964,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8083710": {
      "lado": "SI",
      "acciones": 9693.293118470483,
@@ -297508,6 +298529,39 @@
      "event_id": "1599200",
      "ultimo": 0.9005000000000001,
      "pregunta": "Baylor vs. Missouri: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "8113308": {
+     "lado": "NO",
+     "acciones": 9735.731396700101,
+     "entrada": 0.9099799875,
+     "monto": 8859.320734672516,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8137561": {
+     "lado": "NO",
+     "acciones": 15.90552936016556,
+     "entrada": 0.9099799875,
+     "monto": 14.473713408344338,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 9727.574356079514,
+     "entrada": 0.9095,
+     "monto": 8847.228876854319,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
      "categoria": "deportes"
     }
    },
@@ -304271,6 +305325,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 8277.404669091964,
+     "pnl": 325.6358369544905,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -305933,10 +307000,14 @@
     [
      1798787166,
      67344.67
+    ],
+    [
+     1798791266,
+     67546.95
     ]
    ],
    "muerto": null,
-   "n_entradas": 524,
+   "n_entradas": 527,
    "operados": [
     "7493018",
     "7611715",
@@ -306406,6 +307477,7 @@
     "8109415",
     "8109416",
     "8109417",
+    "8113308",
     "8122488",
     "8122491",
     "8122497",
@@ -306427,6 +307499,7 @@
     "8136522",
     "8136985",
     "8136987",
+    "8137561",
     "8144448",
     "8144453",
     "8144465",
@@ -306450,6 +307523,7 @@
     "8156928",
     "8156930",
     "8156933",
+    "8157844",
     "8157956",
     "8158070",
     "8159524",
@@ -306465,7 +307539,7 @@
    ]
   },
   "azar31": {
-   "efectivo": 55460.9570031882,
+   "efectivo": 43664.447880519154,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -306478,17 +307552,6 @@
      "pregunta": "UTR: Mathieu Perchicot vs. Hugh Winter",
      "categoria": "deportes"
     },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 11419.240330616352,
-     "entrada": 0.9621487500000001,
-     "monto": 10987.007810052111,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8137561": {
      "lado": "NO",
      "acciones": 12697.429540006297,
@@ -306498,6 +307561,39 @@
      "event_id": "1599200",
      "ultimo": 0.9005,
      "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8113308": {
+     "lado": "NO",
+     "acciones": 12753.990190331113,
+     "entrada": 0.9099799875,
+     "monto": 11605.875833972628,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8129600": {
+     "lado": "NO",
+     "acciones": 21.813759248796487,
+     "entrada": 0.9095,
+     "monto": 19.839614036780404,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9,
+     "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157853": {
+     "lado": "NO",
+     "acciones": 12743.302919489823,
+     "entrada": 0.9095,
+     "monto": 11590.034005275993,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 20 Points",
      "categoria": "deportes"
     }
    },
@@ -313534,6 +314630,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 10987.007810052111,
+     "pnl": 432.232520564241,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -315196,10 +316305,14 @@
     [
      1798787166,
      88216.07
+    ],
+    [
+     1798791266,
+     88487.76
     ]
    ],
    "muerto": null,
-   "n_entradas": 544,
+   "n_entradas": 547,
    "operados": [
     "7493018",
     "7552648",
@@ -315683,6 +316796,7 @@
     "8109409",
     "8109415",
     "8109416",
+    "8113308",
     "8117604",
     "8122483",
     "8122488",
@@ -315695,6 +316809,7 @@
     "8126643",
     "8126685",
     "8127740",
+    "8129600",
     "8131029",
     "8131036",
     "8131595",
@@ -315731,6 +316846,7 @@
     "8156931",
     "8156932",
     "8156989",
+    "8157853",
     "8158070",
     "8158612",
     "8158632",
@@ -315748,7 +316864,7 @@
    ]
   },
   "azar32": {
-   "efectivo": 42589.385535530906,
+   "efectivo": 51931.353036140594,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -315759,17 +316875,6 @@
      "event_id": "1640322",
      "ultimo": 0.885,
      "pregunta": "UTR: Mathieu Perchicot vs. Hugh Winter",
-     "categoria": "deportes"
-    },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 9341.96750060969,
-     "entrada": 0.9621487500000001,
-     "monto": 8988.362353252238,
-     "t_abre": 1798787166,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
      "categoria": "deportes"
     },
     "8083710": {
@@ -322505,6 +323610,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 8988.362353252238,
+     "pnl": 353.60514735745164,
+     "motivo": "resolucion",
+     "t_abre": 1798787166,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -324167,6 +325285,10 @@
     [
      1798787166,
      68558.04
+    ],
+    [
+     1798791266,
+     68978.42
     ]
    ],
    "muerto": null,
@@ -324695,7 +325817,7 @@
    ]
   },
   "azar33": {
-   "efectivo": 52419.36590561496,
+   "efectivo": 43255.528511347205,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -324717,6 +325839,17 @@
      "event_id": "1599200",
      "ultimo": 0.9,
      "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8113308": {
+     "lado": "NO",
+     "acciones": 10070.372447908096,
+     "entrada": 0.9099799875,
+     "monto": 9163.837394267754,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 1Q Moneyline",
      "categoria": "deportes"
     }
    },
@@ -333298,10 +334431,14 @@
     [
      1798787166,
      70155.9
+    ],
+    [
+     1798791266,
+     70060.43
     ]
    ],
    "muerto": null,
-   "n_entradas": 534,
+   "n_entradas": 535,
    "operados": [
     "7626912",
     "7626917",
@@ -333785,6 +334922,7 @@
     "8108048",
     "8109410",
     "8109411",
+    "8113308",
     "8117604",
     "8122489",
     "8122492",
@@ -333840,7 +334978,7 @@
    ]
   },
   "azar34": {
-   "efectivo": 40232.443262039764,
+   "efectivo": 50564.46489289348,
    "posiciones": {
     "8152807": {
      "lado": "SI",
@@ -333851,17 +334989,6 @@
      "event_id": "1583725",
      "ultimo": 0.88,
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
-     "categoria": "deportes"
-    },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 10332.021630853713,
-     "entrada": 0.9621487500000001,
-     "monto": 9940.941697098862,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
      "categoria": "deportes"
     },
     "8136522": {
@@ -340907,6 +342034,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 9940.941697098862,
+     "pnl": 391.0799337548506,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -342569,6 +343709,10 @@
     [
      1798787166,
      79808.85
+    ],
+    [
+     1798791266,
+     80273.79
     ]
    ],
    "muerto": null,
@@ -343121,7 +344265,7 @@
    ]
   },
   "azar35": {
-   "efectivo": 28675.25370402328,
+   "efectivo": 13537.318886344978,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -343132,17 +344276,6 @@
      "event_id": "1640322",
      "ultimo": 0.885,
      "pregunta": "UTR: Mathieu Perchicot vs. Hugh Winter",
-     "categoria": "deportes"
-    },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 7698.976324434042,
-     "entrada": 0.9621487500000001,
-     "monto": 7407.560446833809,
-     "t_abre": 1798782909,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
      "categoria": "deportes"
     },
     "8152807": {
@@ -343165,6 +344298,50 @@
      "event_id": "1599200",
      "ultimo": 0.9005,
      "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8083710": {
+     "lado": "SI",
+     "acciones": 8375.389271299377,
+     "entrada": 0.9099799875000001,
+     "monto": 7621.436624404642,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005000000000001,
+     "pregunta": "Baylor vs. Missouri: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "8129600": {
+     "lado": "NO",
+     "acciones": 15.621586632024448,
+     "entrada": 0.9095,
+     "monto": 14.207833041826234,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9,
+     "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 8368.369299642301,
+     "entrada": 0.9095,
+     "monto": 7611.031878024673,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
+     "categoria": "deportes"
+    },
+    "8157853": {
+     "lado": "NO",
+     "acciones": 8345.502811040351,
+     "entrada": 0.9095,
+     "monto": 7590.2348066412,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 20 Points",
      "categoria": "deportes"
     }
    },
@@ -350032,6 +351209,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 7407.560446833809,
+     "pnl": 291.4158776002332,
+     "motivo": "resolucion",
+     "t_abre": 1798782909,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -351694,10 +352884,14 @@
     [
      1798787166,
      57921.41
+    ],
+    [
+     1798791266,
+     58029.54
     ]
    ],
    "muerto": null,
-   "n_entradas": 532,
+   "n_entradas": 536,
    "operados": [
     "7625927",
     "7626911",
@@ -352134,6 +353328,7 @@
     "8075383",
     "8075388",
     "8076105",
+    "8083710",
     "8085281",
     "8085292",
     "8085314",
@@ -352179,6 +353374,7 @@
     "8125260",
     "8126613",
     "8126635",
+    "8129600",
     "8131006",
     "8131032",
     "8131033",
@@ -352220,6 +353416,8 @@
     "8156991",
     "8157475",
     "8157479",
+    "8157844",
+    "8157853",
     "8157875",
     "8158070",
     "8159520",
@@ -352234,7 +353432,7 @@
    ]
   },
   "azar36": {
-   "efectivo": 40409.5331366522,
+   "efectivo": 29567.133746066924,
    "posiciones": {
     "8152807": {
      "lado": "SI",
@@ -352245,17 +353443,6 @@
      "event_id": "1583725",
      "ultimo": 0.88,
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
-     "categoria": "deportes"
-    },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 10515.479121453103,
-     "entrada": 0.9621487500000001,
-     "monto": 10117.455092357202,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
      "categoria": "deportes"
     },
     "8129600": {
@@ -352278,6 +353465,28 @@
      "event_id": "1640322",
      "ultimo": 0.885,
      "pregunta": "UTR: Mathieu Perchicot vs. Hugh Winter",
+     "categoria": "deportes"
+    },
+    "8083710": {
+     "lado": "SI",
+     "acciones": 11743.357195460656,
+     "entrada": 0.9099799875000001,
+     "monto": 10686.220033933323,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005000000000001,
+     "pregunta": "Baylor vs. Missouri: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "8157853": {
+     "lado": "NO",
+     "acciones": 11733.544231011605,
+     "entrada": 0.9095,
+     "monto": 10671.658478105055,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 20 Points",
      "categoria": "deportes"
     }
    },
@@ -359262,6 +360471,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 10117.455092357202,
+     "pnl": 398.0240290959009,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -360924,10 +362146,14 @@
     [
      1798787166,
      81225.73
+    ],
+    [
+     1798791266,
+     81476.13
     ]
    ],
    "muerto": null,
-   "n_entradas": 541,
+   "n_entradas": 543,
    "operados": [
     "7493018",
     "7552648",
@@ -361377,6 +362603,7 @@
     "8075361",
     "8076113",
     "8080077",
+    "8083710",
     "8085320",
     "8085380",
     "8086305",
@@ -361458,6 +362685,7 @@
     "8156929",
     "8156932",
     "8156940",
+    "8157853",
     "8158608",
     "8158624",
     "8159522",
@@ -361473,7 +362701,7 @@
    ]
   },
   "azar37": {
-   "efectivo": 67190.65369775624,
+   "efectivo": 43831.73820347003,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -361495,6 +362723,28 @@
      "event_id": "1599200",
      "ultimo": 0.9005,
      "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8083710": {
+     "lado": "SI",
+     "acciones": 12834.82731689471,
+     "entrada": 0.9099799875000001,
+     "monto": 11679.436001392509,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005000000000001,
+     "pregunta": "Baylor vs. Missouri: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 12841.648700267946,
+     "entrada": 0.9095,
+     "monto": 11679.479492893697,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
      "categoria": "deportes"
     }
    },
@@ -370141,10 +371391,14 @@
     [
      1798787166,
      89414.33
+    ],
+    [
+     1798791266,
+     89170.66
     ]
    ],
    "muerto": null,
-   "n_entradas": 539,
+   "n_entradas": 541,
    "operados": [
     "7493018",
     "7625926",
@@ -370593,6 +371847,7 @@
     "8080077",
     "8080078",
     "8080084",
+    "8083710",
     "8085314",
     "8085320",
     "8086176",
@@ -370675,6 +371930,7 @@
     "8156931",
     "8156967",
     "8156974",
+    "8157844",
     "8158624",
     "8159522",
     "8159524",
@@ -370688,7 +371944,7 @@
    ]
   },
   "azar38": {
-   "efectivo": 40959.091943637104,
+   "efectivo": 23796.918599213546,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -370721,6 +371977,28 @@
      "event_id": "1583725",
      "ultimo": 0.88,
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8137561": {
+     "lado": "NO",
+     "acciones": 9422.771633634033,
+     "entrada": 0.9099799875,
+     "monto": 8574.53361338965,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157853": {
+     "lado": "NO",
+     "acciones": 9442.154734506774,
+     "entrada": 0.9095,
+     "monto": 8587.63973103391,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 20 Points",
      "categoria": "deportes"
     }
    },
@@ -379354,10 +380632,14 @@
     [
      1798787166,
      65744.07
+    ],
+    [
+     1798791266,
+     65565.04
     ]
    ],
    "muerto": null,
-   "n_entradas": 539,
+   "n_entradas": 541,
    "operados": [
     "7625926",
     "7625927",
@@ -379861,6 +381143,7 @@
     "8136522",
     "8136984",
     "8136993",
+    "8137561",
     "8143968",
     "8144455",
     "8144458",
@@ -379885,6 +381168,7 @@
     "8156944",
     "8156946",
     "8157850",
+    "8157853",
     "8157956",
     "8158612",
     "8159520",
@@ -379901,7 +381185,7 @@
    ]
   },
   "azar39": {
-   "efectivo": 37372.116320493915,
+   "efectivo": 21650.16280839809,
    "posiciones": {
     "8152807": {
      "lado": "SI",
@@ -379934,6 +381218,28 @@
      "event_id": "1599200",
      "ultimo": 0.9,
      "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8137561": {
+     "lado": "NO",
+     "acciones": 8638.594267480219,
+     "entrada": 0.9099799875,
+     "monto": 7860.947903539221,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157862": {
+     "lado": "NO",
+     "acciones": 8643.216721887415,
+     "entrada": 0.9095,
+     "monto": 7861.005608556604,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 30 Points",
      "categoria": "deportes"
     }
    },
@@ -388489,10 +389795,14 @@
     [
      1798787166,
      60181.33
+    ],
+    [
+     1798791266,
+     60017.32
     ]
    ],
    "muerto": null,
-   "n_entradas": 533,
+   "n_entradas": 535,
    "operados": [
     "7682323",
     "7682325",
@@ -388992,6 +390302,7 @@
     "8136522",
     "8136985",
     "8136988",
+    "8137561",
     "8143030",
     "8144446",
     "8144470",
@@ -389016,6 +390327,7 @@
     "8156933",
     "8156937",
     "8156944",
+    "8157862",
     "8157956",
     "8158608",
     "8158612",
@@ -389030,19 +390342,8 @@
    ]
   },
   "azar40": {
-   "efectivo": 28297.279988342987,
+   "efectivo": 38357.66577456776,
    "posiciones": {
-    "7909639": {
-     "lado": "SI",
-     "acciones": 10060.38578622477,
-     "entrada": 0.9621487500000001,
-     "monto": 9679.587608733931,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8152807": {
      "lado": "SI",
      "acciones": 11338.394816506858,
@@ -396134,6 +397435,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 9679.587608733931,
+     "pnl": 380.7981774908385,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -397796,6 +399110,10 @@
     [
      1798787166,
      78357.07
+    ],
+    [
+     1798791266,
+     78809.79
     ]
    ],
    "muerto": null,
@@ -398351,19 +399669,8 @@
    ]
   },
   "azar41": {
-   "efectivo": 92710.58358985902,
+   "efectivo": 76185.97387201483,
    "posiciones": {
-    "7909639": {
-     "lado": "SI",
-     "acciones": 15683.09096651813,
-     "entrada": 0.9621487500000001,
-     "monto": 15089.466369571712,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8136522": {
      "lado": "SI",
      "acciones": 16841.683903884812,
@@ -398373,6 +399680,28 @@
      "event_id": "1640322",
      "ultimo": 0.885,
      "pregunta": "UTR: Mathieu Perchicot vs. Hugh Winter",
+     "categoria": "deportes"
+    },
+    "8154340": {
+     "lado": "SI",
+     "acciones": 17988.730229130033,
+     "entrada": 0.8965308875000001,
+     "monto": 16127.452277320028,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.8865000000000001,
+     "pregunta": "Karl-Anthony Towns: Points O/U 19.5",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 17680.317105049242,
+     "entrada": 0.9095,
+     "monto": 16080.248407042285,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
      "categoria": "deportes"
     }
    },
@@ -405513,6 +406842,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 15089.466369571712,
+     "pnl": 593.624596946418,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -407175,10 +408517,14 @@
     [
      1798787166,
      122592.83
+    ],
+    [
+     1798791266,
+     122950.16
     ]
    ],
    "muerto": null,
-   "n_entradas": 551,
+   "n_entradas": 553,
    "operados": [
     "7493018",
     "7597213",
@@ -407708,6 +409054,7 @@
     "8154106",
     "8154224",
     "8154337",
+    "8154340",
     "8154377",
     "8155846",
     "8156018",
@@ -407718,6 +409065,7 @@
     "8156934",
     "8156940",
     "8157479",
+    "8157844",
     "8157875",
     "8158628",
     "8158644",
@@ -407734,7 +409082,7 @@
    ]
   },
   "azar42": {
-   "efectivo": 53068.77849676909,
+   "efectivo": 41973.19372326622,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -407767,6 +409115,17 @@
      "event_id": "1599200",
      "ultimo": 0.9005000000000001,
      "pregunta": "Baylor vs. Missouri: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 12199.653406820096,
+     "entrada": 0.9095,
+     "monto": 11095.584773502876,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
      "categoria": "deportes"
     }
    },
@@ -416478,10 +417837,14 @@
     [
      1798787166,
      84828.63
+    ],
+    [
+     1798791266,
+     84712.73
     ]
    ],
    "muerto": null,
-   "n_entradas": 545,
+   "n_entradas": 546,
    "operados": [
     "7552648",
     "7625926",
@@ -417016,6 +418379,7 @@
     "8156929",
     "8156931",
     "8156932",
+    "8157844",
     "8158628",
     "8158644",
     "8159520",
@@ -417031,7 +418395,7 @@
    ]
   },
   "azar43": {
-   "efectivo": 48623.3553447488,
+   "efectivo": 28542.416599797878,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -417055,15 +418419,37 @@
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 10178.328630147973,
-     "entrada": 0.9621487500000001,
-     "monto": 9793.066168586085,
-     "t_abre": 1798782909,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
+    "8137561": {
+     "lado": "NO",
+     "acciones": 11104.41253972889,
+     "entrada": 0.9099799875,
+     "monto": 10104.793184097338,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157853": {
+     "lado": "NO",
+     "acciones": 11095.133489141714,
+     "entrada": 0.9095,
+     "monto": 10091.023908374389,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 20 Points",
+     "categoria": "deportes"
+    },
+    "8157862": {
+     "lado": "NO",
+     "acciones": 11064.81614362526,
+     "entrada": 0.9095,
+     "monto": 10063.450282627173,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 30 Points",
      "categoria": "deportes"
     }
    },
@@ -423931,6 +425317,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 9793.066168586085,
+     "pnl": 385.2624615618879,
+     "motivo": "resolucion",
+     "t_abre": 1798782909,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -425593,10 +426992,14 @@
     [
      1798787166,
      76795.75
+    ],
+    [
+     1798791266,
+     76937.98
     ]
    ],
    "muerto": null,
-   "n_entradas": 531,
+   "n_entradas": 534,
    "operados": [
     "7552648",
     "7625926",
@@ -426093,6 +427496,7 @@
     "8136522",
     "8136992",
     "8136995",
+    "8137561",
     "8144454",
     "8144457",
     "8144470",
@@ -426119,6 +427523,8 @@
     "8156929",
     "8156944",
     "8156947",
+    "8157853",
+    "8157862",
     "8157956",
     "8158644",
     "8159522",
@@ -426132,7 +427538,7 @@
    ]
   },
   "azar44": {
-   "efectivo": 35635.37179392767,
+   "efectivo": 26441.764280282296,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -426156,17 +427562,6 @@
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 9349.835369452994,
-     "entrada": 0.9621487500000001,
-     "monto": 8995.932413424987,
-     "t_abre": 1798782909,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8129600": {
      "lado": "NO",
      "acciones": 10145.178192749288,
@@ -426176,6 +427571,39 @@
      "event_id": "1599200",
      "ultimo": 0.9,
      "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8113308": {
+     "lado": "NO",
+     "acciones": 10186.450720014067,
+     "entrada": 0.9099799875,
+     "monto": 9269.466298867766,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8137561": {
+     "lado": "NO",
+     "acciones": 18.862715981177583,
+     "entrada": 0.9099799875,
+     "monto": 17.164694052768027,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8154340": {
+     "lado": "SI",
+     "acciones": 10325.145535131198,
+     "entrada": 0.8965308875000001,
+     "monto": 9256.811890177836,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.8865000000000001,
+     "pregunta": "Karl-Anthony Towns: Points O/U 19.5",
      "categoria": "deportes"
     }
    },
@@ -433264,6 +434692,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 8995.932413424987,
+     "pnl": 353.9029560280069,
+     "motivo": "resolucion",
+     "t_abre": 1798782909,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -434926,10 +436367,14 @@
     [
      1798787166,
      70446.74
+    ],
+    [
+     1798791266,
+     70667.16
     ]
    ],
    "muerto": null,
-   "n_entradas": 549,
+   "n_entradas": 552,
    "operados": [
     "7552648",
     "7611715",
@@ -435418,6 +436863,7 @@
     "8108028",
     "8109412",
     "8109413",
+    "8113308",
     "8122488",
     "8122489",
     "8122494",
@@ -435442,6 +436888,7 @@
     "8136522",
     "8136984",
     "8136987",
+    "8137561",
     "8144446",
     "8144460",
     "8144464",
@@ -435453,6 +436900,7 @@
     "8152807",
     "8154162",
     "8154224",
+    "8154340",
     "8154347",
     "8154359",
     "8155846",
@@ -435483,17 +436931,39 @@
    ]
   },
   "azar45": {
-   "efectivo": 79509.23933336546,
+   "efectivo": 55931.26213582032,
    "posiciones": {
-    "7909639": {
+    "8129600": {
+     "lado": "NO",
+     "acciones": 13223.059349338238,
+     "entrada": 0.9095,
+     "monto": 12026.372478223127,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9,
+     "pregunta": "Baylor vs. Missouri: 2Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8137561": {
+     "lado": "NO",
+     "acciones": 13179.971753091057,
+     "entrada": 0.9099799875,
+     "monto": 11993.510531128153,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8154340": {
      "lado": "SI",
-     "acciones": 12435.504383936739,
-     "entrada": 0.9621487500000001,
-     "monto": 11964.804998624255,
-     "t_abre": 1798787166,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
+     "acciones": 13377.78624178256,
+     "entrada": 0.8965308875000001,
+     "monto": 11993.59857213061,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.8865000000000001,
+     "pregunta": "Karl-Anthony Towns: Points O/U 19.5",
      "categoria": "deportes"
     }
    },
@@ -442335,6 +443805,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 11964.804998624255,
+     "pnl": 470.6993853124841,
+     "motivo": "resolucion",
+     "t_abre": 1798787166,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -443997,10 +445480,14 @@
     [
      1798787166,
      91385.15
+    ],
+    [
+     1798791266,
+     91559.99
     ]
    ],
    "muerto": null,
-   "n_entradas": 527,
+   "n_entradas": 530,
    "operados": [
     "7493018",
     "7625926",
@@ -444487,12 +445974,14 @@
     "8125260",
     "8126625",
     "8126685",
+    "8129600",
     "8131020",
     "8131099",
     "8131111",
     "8136002",
     "8136987",
     "8136988",
+    "8137561",
     "8144449",
     "8144454",
     "8144460",
@@ -444507,6 +445996,7 @@
     "8153957",
     "8154076",
     "8154090",
+    "8154340",
     "8154349",
     "8154756",
     "8156307",
@@ -444532,7 +446022,7 @@
    ]
   },
   "azar46": {
-   "efectivo": 33640.86978320041,
+   "efectivo": 33951.82761174072,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -444556,17 +446046,6 @@
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 9089.649168010998,
-     "entrada": 0.9621487500000001,
-     "monto": 8745.594584940322,
-     "t_abre": 1798787166,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8083710": {
      "lado": "SI",
      "acciones": 9601.414722763948,
@@ -444576,6 +446055,17 @@
      "event_id": "1599200",
      "ultimo": 0.9005000000000001,
      "pregunta": "Baylor vs. Missouri: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 9652.216975778654,
+     "entrada": 0.9095,
+     "monto": 8778.691339470686,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
      "categoria": "deportes"
     }
    },
@@ -451313,6 +452803,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 8745.594584940322,
+     "pnl": 344.054583070676,
+     "motivo": "resolucion",
+     "t_abre": 1798787166,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -452975,10 +454478,14 @@
     [
      1798787166,
      66706.34
+    ],
+    [
+     1798791266,
+     67023.68
     ]
    ],
    "muerto": null,
-   "n_entradas": 522,
+   "n_entradas": 523,
    "operados": [
     "7625927",
     "7626911",
@@ -453488,6 +454995,7 @@
     "8156936",
     "8156974",
     "8156991",
+    "8157844",
     "8157956",
     "8158070",
     "8158624",
@@ -453505,7 +455013,7 @@
    ]
   },
   "azar47": {
-   "efectivo": 43500.779445345426,
+   "efectivo": 25433.876745623656,
    "posiciones": {
     "8136522": {
      "lado": "SI",
@@ -453518,17 +455026,6 @@
      "pregunta": "UTR: Mathieu Perchicot vs. Hugh Winter",
      "categoria": "deportes"
     },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 9538.812565690976,
-     "entrada": 0.9621487500000001,
-     "monto": 9177.756586563866,
-     "t_abre": 1798787166,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
-     "categoria": "deportes"
-    },
     "8137561": {
      "lado": "NO",
      "acciones": 10075.866924350394,
@@ -453538,6 +455035,50 @@
      "event_id": "1599200",
      "ultimo": 0.9005,
      "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8083710": {
+     "lado": "SI",
+     "acciones": 10123.83671936017,
+     "entrada": 0.9099799875000001,
+     "monto": 9212.48881133541,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005000000000001,
+     "pregunta": "Baylor vs. Missouri: 2H Moneyline",
+     "categoria": "deportes"
+    },
+    "8113308": {
+     "lado": "NO",
+     "acciones": 20.379344295289076,
+     "entrada": 0.9099799875,
+     "monto": 18.54479546708535,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 1Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8157844": {
+     "lado": "SI",
+     "acciones": 10115.349271368585,
+     "entrada": 0.9095,
+     "monto": 9199.910162309727,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 10 Points",
+     "categoria": "deportes"
+    },
+    "8157853": {
+     "lado": "NO",
+     "acciones": 10087.709176801016,
+     "entrada": 0.9095,
+     "monto": 9174.771496300524,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.9,
+     "pregunta": "Knicks vs. Suns: Race to 20 Points",
      "categoria": "deportes"
     }
    },
@@ -460418,6 +461959,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 9177.756586563866,
+     "pnl": 361.0559791271098,
+     "motivo": "resolucion",
+     "t_abre": 1798787166,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -462080,10 +463634,14 @@
     [
      1798787166,
      70002.63
+    ],
+    [
+     1798791266,
+     70143.78
     ]
    ],
    "muerto": null,
-   "n_entradas": 532,
+   "n_entradas": 536,
    "operados": [
     "7625927",
     "7626913",
@@ -462523,6 +464081,7 @@
     "8076103",
     "8080078",
     "8080081",
+    "8083710",
     "8085281",
     "8085317",
     "8085344",
@@ -462557,6 +464116,7 @@
     "8108048",
     "8109411",
     "8109413",
+    "8113308",
     "8122483",
     "8122488",
     "8122494",
@@ -462604,6 +464164,8 @@
     "8156943",
     "8156944",
     "8156991",
+    "8157844",
+    "8157853",
     "8157956",
     "8158070",
     "8158624",
@@ -462620,7 +464182,7 @@
    ]
   },
   "azar48": {
-   "efectivo": 55714.309185957405,
+   "efectivo": 67049.6249767213,
    "posiciones": {
     "8152807": {
      "lado": "SI",
@@ -462631,17 +464193,6 @@
      "event_id": "1583725",
      "ultimo": 0.88,
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
-     "categoria": "deportes"
-    },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 11335.31579076389,
-     "entrada": 0.9621487500000001,
-     "monto": 10906.25991893874,
-     "t_abre": 1798779431,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
      "categoria": "deportes"
     },
     "8136522": {
@@ -469793,6 +471344,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 10906.25991893874,
+     "pnl": 429.05587182515046,
+     "motivo": "resolucion",
+     "t_abre": 1798779431,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -471455,6 +473019,10 @@
     [
      1798787166,
      87677.26
+    ],
+    [
+     1798791266,
+     88187.35
     ]
    ],
    "muerto": null,
@@ -472015,7 +473583,7 @@
    ]
   },
   "azar49": {
-   "efectivo": 31299.370600709597,
+   "efectivo": 22975.382251738203,
    "posiciones": {
     "8152807": {
      "lado": "SI",
@@ -472026,17 +473594,6 @@
      "event_id": "1583725",
      "ultimo": 0.88,
      "pregunta": "Zion Williamson: Rebounds O/U 1.5",
-     "categoria": "deportes"
-    },
-    "7909639": {
-     "lado": "SI",
-     "acciones": 8505.82262361252,
-     "entrada": 0.9621487500000001,
-     "monto": 8183.866605030506,
-     "t_abre": 1798782909,
-     "event_id": "1583841",
-     "ultimo": 0.9550000000000001,
-     "pregunta": "Exact Margin: Bengals by 7-13",
      "categoria": "deportes"
     },
     "8083710": {
@@ -472059,6 +473616,28 @@
      "event_id": "1640322",
      "ultimo": 0.885,
      "pregunta": "UTR: Mathieu Perchicot vs. Hugh Winter",
+     "categoria": "deportes"
+    },
+    "8137561": {
+     "lado": "NO",
+     "acciones": 9253.656989936384,
+     "entrada": 0.9099799875,
+     "monto": 8420.642672031598,
+     "t_abre": 1798791266,
+     "event_id": "1599200",
+     "ultimo": 0.9005,
+     "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
+     "categoria": "deportes"
+    },
+    "8154340": {
+     "lado": "SI",
+     "acciones": 9379.67494237873,
+     "entrada": 0.8965308875000001,
+     "monto": 8409.168300552315,
+     "t_abre": 1798791266,
+     "event_id": "1583685",
+     "ultimo": 0.8865000000000001,
+     "pregunta": "Karl-Anthony Towns: Points O/U 19.5",
      "categoria": "deportes"
     }
    },
@@ -478939,6 +480518,19 @@
      "motivo": "resolucion",
      "t_abre": 1798782909,
      "t_cierra": 1798787166
+    },
+    {
+     "mercado_id": "7909639",
+     "pregunta": "Exact Margin: Bengals by 7-13",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9621487500000001,
+     "salida": 1.0,
+     "monto": 8183.866605030506,
+     "pnl": 321.9560185820128,
+     "motivo": "resolucion",
+     "t_abre": 1798782909,
+     "t_cierra": 1798791266
     }
    ],
    "curva": [
@@ -480601,10 +482193,14 @@
     [
      1798787166,
      63995.24
+    ],
+    [
+     1798791266,
+     64196.19
     ]
    ],
    "muerto": null,
-   "n_entradas": 533,
+   "n_entradas": 535,
    "operados": [
     "7493018",
     "7611715",
@@ -481102,6 +482698,7 @@
     "8136522",
     "8136984",
     "8136986",
+    "8137561",
     "8143028",
     "8143033",
     "8144454",
@@ -481119,6 +482716,7 @@
     "8153993",
     "8154224",
     "8154337",
+    "8154340",
     "8154347",
     "8154508",
     "8155885",
@@ -482328,18 +483926,6 @@
    "pregunta": "UTR: Mathieu Perchicot vs. Hugh Winter",
    "evento": "1640322"
   },
-  "8146939": {
-   "pregunta": "Spread: Idaho Vandals (-16.5)",
-   "evento": "1575339"
-  },
-  "8146949": {
-   "pregunta": "Spread: Idaho Vandals (-18.5)",
-   "evento": "1575339"
-  },
-  "8147075": {
-   "pregunta": "Utah Tech Trailblazers vs. Idaho Vandals: O/U 171.5",
-   "evento": "1575339"
-  },
   "8155460": {
    "pregunta": "Andrew Wiggins: Points O/U 4.5",
    "evento": "1583726"
@@ -482632,444 +484218,8 @@
    "pregunta": "UTR: Corey Gaal vs. Stefan Vujic",
    "evento": "1640325"
   },
-  "7909531": {
-   "pregunta": "Ravens vs. Bengals",
-   "evento": "1583841"
-  },
-  "7909631": {
-   "pregunta": "Ravens vs. Bengals: 2H Moneyline",
-   "evento": "1583841"
-  },
-  "7909632": {
-   "pregunta": "Exact Margin: Ravens by 25+",
-   "evento": "1583841"
-  },
-  "7909633": {
-   "pregunta": "Exact Margin: Ravens by 19-24",
-   "evento": "1583841"
-  },
-  "7909634": {
-   "pregunta": "Exact Margin: Ravens by 13-18",
-   "evento": "1583841"
-  },
-  "7909635": {
-   "pregunta": "Exact Margin: Ravens by 7-12",
-   "evento": "1583841"
-  },
-  "7909636": {
-   "pregunta": "Exact Margin: Ravens by 1-6",
-   "evento": "1583841"
-  },
-  "7909637": {
-   "pregunta": "Exact Margin: Tie",
-   "evento": "1583841"
-  },
-  "7909638": {
-   "pregunta": "Exact Margin: Bengals by 1-6",
-   "evento": "1583841"
-  },
   "7909639": {
    "pregunta": "Exact Margin: Bengals by 7-13",
-   "evento": "1583841"
-  },
-  "7909640": {
-   "pregunta": "Exact Margin: Bengals by 14-20",
-   "evento": "1583841"
-  },
-  "7909641": {
-   "pregunta": "Exact Margin: Bengals by 21+",
-   "evento": "1583841"
-  },
-  "7985506": {
-   "pregunta": "Spread: Ravens (-1.5)",
-   "evento": "1583841"
-  },
-  "7985509": {
-   "pregunta": "Spread: Ravens (-2.5)",
-   "evento": "1583841"
-  },
-  "7985513": {
-   "pregunta": "Spread: Ravens (-3.5)",
-   "evento": "1583841"
-  },
-  "7985516": {
-   "pregunta": "Spread: Ravens (-4.5)",
-   "evento": "1583841"
-  },
-  "7985519": {
-   "pregunta": "Spread: Ravens (-5.5)",
-   "evento": "1583841"
-  },
-  "7985521": {
-   "pregunta": "Spread: Ravens (-6.5)",
-   "evento": "1583841"
-  },
-  "7985525": {
-   "pregunta": "Spread: Ravens (-7.5)",
-   "evento": "1583841"
-  },
-  "7985537": {
-   "pregunta": "Spread: Ravens (-8.5)",
-   "evento": "1583841"
-  },
-  "7985541": {
-   "pregunta": "Spread: Ravens (-9.5)",
-   "evento": "1583841"
-  },
-  "7985547": {
-   "pregunta": "Spread: Ravens (-10.5)",
-   "evento": "1583841"
-  },
-  "7985553": {
-   "pregunta": "Spread: Ravens (-13.5)",
-   "evento": "1583841"
-  },
-  "7985555": {
-   "pregunta": "Spread: Ravens (-14.5)",
-   "evento": "1583841"
-  },
-  "7985565": {
-   "pregunta": "Spread: Ravens (-16.5)",
-   "evento": "1583841"
-  },
-  "7985566": {
-   "pregunta": "Spread: Ravens (-17.5)",
-   "evento": "1583841"
-  },
-  "7985577": {
-   "pregunta": "Spread: Ravens (-19.5)",
-   "evento": "1583841"
-  },
-  "7985578": {
-   "pregunta": "Spread: Ravens (-20.5)",
-   "evento": "1583841"
-  },
-  "7985581": {
-   "pregunta": "Spread: Ravens (-21.5)",
-   "evento": "1583841"
-  },
-  "7985591": {
-   "pregunta": "Spread: Bengals (-1.5)",
-   "evento": "1583841"
-  },
-  "7985593": {
-   "pregunta": "Spread: Bengals (-2.5)",
-   "evento": "1583841"
-  },
-  "7985605": {
-   "pregunta": "Spread: Bengals (-3.5)",
-   "evento": "1583841"
-  },
-  "7985608": {
-   "pregunta": "Spread: Bengals (-4.5)",
-   "evento": "1583841"
-  },
-  "7985615": {
-   "pregunta": "Spread: Bengals (-5.5)",
-   "evento": "1583841"
-  },
-  "7985625": {
-   "pregunta": "Spread: Bengals (-6.5)",
-   "evento": "1583841"
-  },
-  "7985628": {
-   "pregunta": "Spread: Bengals (-7.5)",
-   "evento": "1583841"
-  },
-  "7985631": {
-   "pregunta": "Spread: Bengals (-8.5)",
-   "evento": "1583841"
-  },
-  "7985634": {
-   "pregunta": "Spread: Bengals (-9.5)",
-   "evento": "1583841"
-  },
-  "7985637": {
-   "pregunta": "Spread: Bengals (-10.5)",
-   "evento": "1583841"
-  },
-  "7985639": {
-   "pregunta": "Spread: Bengals (-13.5)",
-   "evento": "1583841"
-  },
-  "7985642": {
-   "pregunta": "Spread: Bengals (-14.5)",
-   "evento": "1583841"
-  },
-  "7985644": {
-   "pregunta": "Spread: Bengals (-16.5)",
-   "evento": "1583841"
-  },
-  "7985645": {
-   "pregunta": "Spread: Bengals (-17.5)",
-   "evento": "1583841"
-  },
-  "7985646": {
-   "pregunta": "Spread: Bengals (-19.5)",
-   "evento": "1583841"
-  },
-  "7985647": {
-   "pregunta": "Spread: Bengals (-20.5)",
-   "evento": "1583841"
-  },
-  "7985648": {
-   "pregunta": "Spread: Bengals (-21.5)",
-   "evento": "1583841"
-  },
-  "7985721": {
-   "pregunta": "2H Spread: Ravens (-1.5)",
-   "evento": "1583841"
-  },
-  "7985723": {
-   "pregunta": "2H Spread: Ravens (-2.5)",
-   "evento": "1583841"
-  },
-  "7985725": {
-   "pregunta": "2H Spread: Ravens (-3.5)",
-   "evento": "1583841"
-  },
-  "7985727": {
-   "pregunta": "2H Spread: Ravens (-4.5)",
-   "evento": "1583841"
-  },
-  "7985729": {
-   "pregunta": "2H Spread: Ravens (-5.5)",
-   "evento": "1583841"
-  },
-  "7985730": {
-   "pregunta": "2H Spread: Ravens (-6.5)",
-   "evento": "1583841"
-  },
-  "7985731": {
-   "pregunta": "2H Spread: Ravens (-7.5)",
-   "evento": "1583841"
-  },
-  "7985732": {
-   "pregunta": "2H Spread: Ravens (-8.5)",
-   "evento": "1583841"
-  },
-  "7985733": {
-   "pregunta": "2H Spread: Ravens (-9.5)",
-   "evento": "1583841"
-  },
-  "7985734": {
-   "pregunta": "2H Spread: Ravens (-10.5)",
-   "evento": "1583841"
-  },
-  "7985735": {
-   "pregunta": "2H Spread: Ravens (-13.5)",
-   "evento": "1583841"
-  },
-  "7985736": {
-   "pregunta": "2H Spread: Ravens (-14.5)",
-   "evento": "1583841"
-  },
-  "7985737": {
-   "pregunta": "2H Spread: Ravens (-16.5)",
-   "evento": "1583841"
-  },
-  "7985738": {
-   "pregunta": "2H Spread: Ravens (-17.5)",
-   "evento": "1583841"
-  },
-  "7985739": {
-   "pregunta": "2H Spread: Ravens (-20.5)",
-   "evento": "1583841"
-  },
-  "7985740": {
-   "pregunta": "2H Spread: Ravens (-21.5)",
-   "evento": "1583841"
-  },
-  "7985741": {
-   "pregunta": "2H Spread: Bengals (-1.5)",
-   "evento": "1583841"
-  },
-  "7985742": {
-   "pregunta": "2H Spread: Bengals (-2.5)",
-   "evento": "1583841"
-  },
-  "7985743": {
-   "pregunta": "2H Spread: Bengals (-3.5)",
-   "evento": "1583841"
-  },
-  "7985744": {
-   "pregunta": "2H Spread: Bengals (-4.5)",
-   "evento": "1583841"
-  },
-  "7985745": {
-   "pregunta": "2H Spread: Bengals (-5.5)",
-   "evento": "1583841"
-  },
-  "7985746": {
-   "pregunta": "2H Spread: Bengals (-6.5)",
-   "evento": "1583841"
-  },
-  "7985747": {
-   "pregunta": "2H Spread: Bengals (-7.5)",
-   "evento": "1583841"
-  },
-  "7985748": {
-   "pregunta": "2H Spread: Bengals (-8.5)",
-   "evento": "1583841"
-  },
-  "7985749": {
-   "pregunta": "2H Spread: Bengals (-9.5)",
-   "evento": "1583841"
-  },
-  "7985750": {
-   "pregunta": "2H Spread: Bengals (-10.5)",
-   "evento": "1583841"
-  },
-  "7985751": {
-   "pregunta": "2H Spread: Bengals (-13.5)",
-   "evento": "1583841"
-  },
-  "7985752": {
-   "pregunta": "2H Spread: Bengals (-14.5)",
-   "evento": "1583841"
-  },
-  "7985753": {
-   "pregunta": "2H Spread: Bengals (-16.5)",
-   "evento": "1583841"
-  },
-  "7985754": {
-   "pregunta": "2H Spread: Bengals (-17.5)",
-   "evento": "1583841"
-  },
-  "7985755": {
-   "pregunta": "2H Spread: Bengals (-20.5)",
-   "evento": "1583841"
-  },
-  "7985756": {
-   "pregunta": "2H Spread: Bengals (-21.5)",
-   "evento": "1583841"
-  },
-  "7985811": {
-   "pregunta": "4Q Spread: Ravens (-2.5)",
-   "evento": "1583841"
-  },
-  "7985812": {
-   "pregunta": "4Q Spread: Ravens (-3.5)",
-   "evento": "1583841"
-  },
-  "7985813": {
-   "pregunta": "4Q Spread: Ravens (-4.5)",
-   "evento": "1583841"
-  },
-  "7985814": {
-   "pregunta": "4Q Spread: Ravens (-6.5)",
-   "evento": "1583841"
-  },
-  "7985815": {
-   "pregunta": "4Q Spread: Ravens (-7.5)",
-   "evento": "1583841"
-  },
-  "7985816": {
-   "pregunta": "4Q Spread: Ravens (-9.5)",
-   "evento": "1583841"
-  },
-  "7985817": {
-   "pregunta": "4Q Spread: Ravens (-10.5)",
-   "evento": "1583841"
-  },
-  "7985818": {
-   "pregunta": "4Q Spread: Ravens (-13.5)",
-   "evento": "1583841"
-  },
-  "7985819": {
-   "pregunta": "4Q Spread: Ravens (-14.5)",
-   "evento": "1583841"
-  },
-  "7985820": {
-   "pregunta": "4Q Spread: Bengals (-2.5)",
-   "evento": "1583841"
-  },
-  "7985821": {
-   "pregunta": "4Q Spread: Bengals (-3.5)",
-   "evento": "1583841"
-  },
-  "7985822": {
-   "pregunta": "4Q Spread: Bengals (-4.5)",
-   "evento": "1583841"
-  },
-  "7985823": {
-   "pregunta": "4Q Spread: Bengals (-6.5)",
-   "evento": "1583841"
-  },
-  "7985824": {
-   "pregunta": "4Q Spread: Bengals (-7.5)",
-   "evento": "1583841"
-  },
-  "7985825": {
-   "pregunta": "4Q Spread: Bengals (-9.5)",
-   "evento": "1583841"
-  },
-  "7985826": {
-   "pregunta": "4Q Spread: Bengals (-10.5)",
-   "evento": "1583841"
-  },
-  "7985827": {
-   "pregunta": "4Q Spread: Bengals (-13.5)",
-   "evento": "1583841"
-  },
-  "7985828": {
-   "pregunta": "4Q Spread: Bengals (-14.5)",
-   "evento": "1583841"
-  },
-  "7985882": {
-   "pregunta": "Ravens vs. Bengals: 4Q O/U 13.5",
-   "evento": "1583841"
-  },
-  "7985883": {
-   "pregunta": "Ravens vs. Bengals: 4Q O/U 14.5",
-   "evento": "1583841"
-  },
-  "7985893": {
-   "pregunta": "Ravens Team Total: O/U 30.5",
-   "evento": "1583841"
-  },
-  "7985894": {
-   "pregunta": "Ravens Team Total: O/U 34.5",
-   "evento": "1583841"
-  },
-  "7985925": {
-   "pregunta": "Ravens 2H Team Total: O/U 13.5",
-   "evento": "1583841"
-  },
-  "7985926": {
-   "pregunta": "Ravens 2H Team Total: O/U 16.5",
-   "evento": "1583841"
-  },
-  "7985927": {
-   "pregunta": "Ravens 2H Team Total: O/U 17.5",
-   "evento": "1583841"
-  },
-  "7985928": {
-   "pregunta": "Ravens 2H Team Total: O/U 19.5",
-   "evento": "1583841"
-  },
-  "7985929": {
-   "pregunta": "Ravens 2H Team Total: O/U 20.5",
-   "evento": "1583841"
-  },
-  "7985937": {
-   "pregunta": "Bengals 2H Team Total: O/U 20.5",
-   "evento": "1583841"
-  },
-  "8084010": {
-   "pregunta": "Ravens vs. Bengals: 1H Moneyline",
-   "evento": "1583841"
-  },
-  "8084883": {
-   "pregunta": "Ravens vs. Bengals: 4Q Moneyline",
-   "evento": "1583841"
-  },
-  "8088704": {
-   "pregunta": "Ravens Total Touchdowns: O/U 2.5",
-   "evento": "1583841"
-  },
-  "8088705": {
-   "pregunta": "Bengals Total Touchdowns: O/U 3.5",
    "evento": "1583841"
   },
   "8154340": {
@@ -483238,10 +484388,6 @@
   },
   "8156811": {
    "pregunta": "Dejounte Murray: Assists O/U 7.5",
-   "evento": "1583685"
-  },
-  "8157817": {
-   "pregunta": "Knicks vs. Suns: Team to Score First",
    "evento": "1583685"
   },
   "8157844": {
@@ -483488,74 +484634,6 @@
    "pregunta": "Baylor vs. Missouri: 4Q Moneyline",
    "evento": "1599200"
   },
-  "8147300": {
-   "pregunta": "Spread: UC Santa Barbara Gauchos (-8.5)",
-   "evento": "1575331"
-  },
-  "8147304": {
-   "pregunta": "Spread: UC Santa Barbara Gauchos (-6.5)",
-   "evento": "1575331"
-  },
-  "8147478": {
-   "pregunta": "UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 122.5",
-   "evento": "1575331"
-  },
-  "8167481": {
-   "pregunta": "Lachlan Brook: 1+ goals + assists",
-   "evento": "1649062"
-  },
-  "8167482": {
-   "pregunta": "Lachlan Brook: 2+ goals + assists",
-   "evento": "1649062"
-  },
-  "8167483": {
-   "pregunta": "Lachlan Brook: 3+ goals + assists",
-   "evento": "1649062"
-  },
-  "8167484": {
-   "pregunta": "Jonty Bidois: 1+ goals + assists",
-   "evento": "1649062"
-  },
-  "8167485": {
-   "pregunta": "Jonty Bidois: 2+ goals + assists",
-   "evento": "1649062"
-  },
-  "8167486": {
-   "pregunta": "Jonty Bidois: 3+ goals + assists",
-   "evento": "1649062"
-  },
-  "8167487": {
-   "pregunta": "Lachlan Bayliss: 1+ goals + assists",
-   "evento": "1649062"
-  },
-  "8167488": {
-   "pregunta": "Lachlan Bayliss: 2+ goals + assists",
-   "evento": "1649062"
-  },
-  "8167489": {
-   "pregunta": "Lachlan Bayliss: 3+ goals + assists",
-   "evento": "1649062"
-  },
-  "8167490": {
-   "pregunta": "Marley Leuluai: 1+ goals + assists",
-   "evento": "1649062"
-  },
-  "8167491": {
-   "pregunta": "Marley Leuluai: 2+ goals + assists",
-   "evento": "1649062"
-  },
-  "8167492": {
-   "pregunta": "Marley Leuluai: 3+ goals + assists",
-   "evento": "1649062"
-  },
-  "8167493": {
-   "pregunta": "Francis de Vries: 1+ goals + assists",
-   "evento": "1649062"
-  },
-  "8167494": {
-   "pregunta": "Francis de Vries: 2+ goals + assists",
-   "evento": "1649062"
-  },
   "8167496": {
    "pregunta": "Cam Howieson: 1+ goals + assists",
    "evento": "1649062"
@@ -483566,10 +484644,6 @@
   },
   "8167498": {
    "pregunta": "Cam Howieson: 3+ goals + assists",
-   "evento": "1649062"
-  },
-  "8167499": {
-   "pregunta": "Logan Rogerson: 1+ goals + assists",
    "evento": "1649062"
   },
   "8167532": {
@@ -483584,120 +484658,16 @@
    "pregunta": "Ethan Alagich: 3+ goals + assists",
    "evento": "1649062"
   },
-  "8161046": {
-   "pregunta": "Brisbane International, Qualification: Maria Timofeeva vs Teodora Kostovic",
-   "evento": "1647086"
+  "8156896": {
+   "pregunta": "W35 Pune: Elina Nepliy vs Ekaterina Yashina",
+   "evento": "1646256"
   },
-  "8161661": {
-   "pregunta": "Set 2 Winner: Maria Timofeeva vs Teodora Kostovic",
-   "evento": "1647086"
-  },
-  "8161664": {
-   "pregunta": "Maria Timofeeva vs. Teodora Kostovic: Total Sets O/U 2.5",
-   "evento": "1647086"
-  },
-  "8161667": {
-   "pregunta": "Timofeeva vs. Kostovic: Match O/U 21.5",
-   "evento": "1647086"
-  },
-  "8161671": {
-   "pregunta": "Timofeeva vs. Kostovic: Match O/U 22.5",
-   "evento": "1647086"
-  },
-  "8161673": {
-   "pregunta": "Timofeeva vs. Kostovic: Match O/U 23.5",
-   "evento": "1647086"
-  },
-  "8161678": {
-   "pregunta": "Set Handicap: Maria Timofeeva (-1.5) vs Teodora Kostovic (+1.5)",
-   "evento": "1647086"
-  },
-  "8161684": {
-   "pregunta": "Game Spread: Maria Timofeeva (-4.5) vs Teodora Kostovic (+4.5)",
-   "evento": "1647086"
+  "8069314": {
+   "pregunta": "UTR: Kurumi Tamura vs. Alice Pesci",
+   "evento": "1624823"
   }
  },
  "senales": [
-  {
-   "t": "2026-12-27 23:30",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8063886",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 843.93,
-   "pregunta": "Kenrich Williams: Assists O/U 2.5"
-  },
-  {
-   "t": "2026-12-27 23:30",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8075350",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 842.77,
-   "pregunta": "Edgar Antunes: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-27 23:30",
-   "bot": "caza-g1-0f844f",
-   "accion": "COMPRAR",
-   "mercado_id": "8075351",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 840.47,
-   "pregunta": "Edgar Antunes: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-27 23:30",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8063886",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 68.46,
-   "pregunta": "Kenrich Williams: Assists O/U 2.5"
-  },
-  {
-   "t": "2026-12-27 23:30",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8075350",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 68.36,
-   "pregunta": "Edgar Antunes: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-27 23:30",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8075351",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 68.17,
-   "pregunta": "Edgar Antunes: 2+ goals + assists"
-  },
-  {
-   "t": "2026-12-28 09:56",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8087476",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 71.16,
-   "pregunta": "Rhyan Grant: 1+ goals + assists"
-  },
-  {
-   "t": "2026-12-28 09:56",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8087477",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 70.96,
-   "pregunta": "Rhyan Grant: 2+ goals + assists"
-  },
   {
    "t": "2026-12-28 12:55",
    "bot": "caza-g0-1ca35c",
@@ -486593,6 +487563,86 @@
    "precio": 0.9,
    "monto": 193.18,
    "pregunta": "Baylor vs. Missouri: 2Q Moneyline"
+  },
+  {
+   "t": "2027-01-01 08:14",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8113308",
+   "lado": "NO",
+   "precio": 0.9005,
+   "monto": 208.27,
+   "pregunta": "Baylor vs. Missouri: 1Q Moneyline"
+  },
+  {
+   "t": "2027-01-01 08:14",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8154340",
+   "lado": "SI",
+   "precio": 0.8865,
+   "monto": 21193.27,
+   "pregunta": "Karl-Anthony Towns: Points O/U 19.5"
+  },
+  {
+   "t": "2027-01-01 08:14",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8157844",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 21126.5,
+   "pregunta": "Knicks vs. Suns: Race to 10 Points"
+  },
+  {
+   "t": "2027-01-01 08:14",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8113308",
+   "lado": "NO",
+   "precio": 0.9005,
+   "monto": 11.8,
+   "pregunta": "Baylor vs. Missouri: 1Q Moneyline"
+  },
+  {
+   "t": "2027-01-01 08:14",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8154340",
+   "lado": "SI",
+   "precio": 0.8865,
+   "monto": 1307.82,
+   "pregunta": "Karl-Anthony Towns: Points O/U 19.5"
+  },
+  {
+   "t": "2027-01-01 08:14",
+   "bot": "caza-g1-0f844f",
+   "accion": "COMPRAR",
+   "mercado_id": "8157844",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 1303.99,
+   "pregunta": "Knicks vs. Suns: Race to 10 Points"
+  },
+  {
+   "t": "2027-01-01 08:14",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8154340",
+   "lado": "SI",
+   "precio": 0.8865,
+   "monto": 194.34,
+   "pregunta": "Karl-Anthony Towns: Points O/U 19.5"
+  },
+  {
+   "t": "2027-01-01 08:14",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8157844",
+   "lado": "SI",
+   "precio": 0.9,
+   "monto": 193.76,
+   "pregunta": "Knicks vs. Suns: Race to 10 Points"
   }
  ],
  "cementerio": [
@@ -486648,5 +487698,5 @@
   "fecha": "2027-01-02",
   "resultado": null
  },
- "actualizado": "2027-01-01T07:06:06.131623+00:00"
+ "actualizado": "2027-01-01T08:14:26.531833+00:00"
 }
