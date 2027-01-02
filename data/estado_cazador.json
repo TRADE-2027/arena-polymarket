@@ -73,7 +73,7 @@
  ],
  "libros": {
   "caza-g0-1ca35c": {
-   "efectivo": 0.0,
+   "efectivo": 39271.83760969424,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -115,7 +115,7 @@
      "monto": 5623.985194549969,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -141,37 +141,15 @@
      "pregunta": "Darius Garland: Assists O/U 1.5",
      "categoria": "deportes"
     },
-    "8169685": {
+    "8169458": {
      "lado": "SI",
-     "acciones": 29251.586451108436,
-     "entrada": 0.88546875,
-     "monto": 25901.365690379924,
-     "t_abre": 1798865091,
+     "acciones": 25459.189130885163,
+     "entrada": 0.87583875,
+     "monto": 22298.144384408046,
+     "t_abre": 1798872631,
      "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 28439.471226861282,
-     "entrada": 0.9095,
-     "monto": 25865.699080830334,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 8559.178148309918,
-     "entrada": 0.9095,
-     "monto": 7784.57252588787,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "ultimo": 0.865,
+     "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     }
    },
@@ -7455,6 +7433,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 25865.699080830334,
+     "pnl": 2573.7721460309476,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 7784.57252588787,
+     "pnl": 774.6056224220483,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 25901.365690379924,
+     "pnl": -1330.0330714488373,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -9205,10 +9222,14 @@
     [
      1798868408,
      183353.76
+    ],
+    [
+     1798872631,
+     184309.09
     ]
    ],
    "muerto": null,
-   "n_entradas": 569,
+   "n_entradas": 570,
    "operados": [
     "7626911",
     "7626912",
@@ -9769,6 +9790,7 @@
     "8168414",
     "8169232",
     "8169252",
+    "8169458",
     "8169536",
     "8169597",
     "8169685",
@@ -9782,7 +9804,7 @@
    ]
   },
   "caza-g1-0f844f": {
-   "efectivo": 3107.6390354513123,
+   "efectivo": 8703.23599847824,
    "posiciones": {
     "8168414": {
      "lado": "SI",
@@ -9826,39 +9848,6 @@
      "event_id": "1583729",
      "ultimo": 0.9299999999999999,
      "pregunta": "Darius Garland: Assists O/U 1.5",
-     "categoria": "deportes"
-    },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 2010.107194262316,
-     "entrada": 0.88546875,
-     "monto": 1779.88710466946,
-     "t_abre": 1798865091,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 1956.2261444830874,
-     "entrada": 0.9095,
-     "monto": 1779.187678407368,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 1950.880775363495,
-     "entrada": 0.9095,
-     "monto": 1774.3260651930987,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
      "categoria": "deportes"
     }
    },
@@ -16570,6 +16559,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 1779.187678407368,
+     "pnl": 177.0384660757195,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 1774.3260651930987,
+     "pnl": 176.55471017039645,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 1779.88710466946,
+     "pnl": -91.39706148911478,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -18320,6 +18348,10 @@
     [
      1798868408,
      13565.23
+    ],
+    [
+     1798872631,
+     13885.59
     ]
    ],
    "muerto": null,
@@ -21535,7 +21567,7 @@
    ]
   },
   "caza-g2-778514": {
-   "efectivo": 0.0,
+   "efectivo": 516.7202521733624,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -21577,7 +21609,7 @@
      "monto": 76.54134437278924,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -21599,7 +21631,7 @@
      "monto": 257.331218558432,
      "t_abre": 1798865091,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
@@ -21612,28 +21644,6 @@
      "event_id": "1583729",
      "ultimo": 0.9299999999999999,
      "pregunta": "Darius Garland: Assists O/U 1.5",
-     "categoria": "deportes"
-    },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 281.8806164572394,
-     "entrada": 0.9095,
-     "monto": 256.3704206678592,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 234.83963571612298,
-     "entrada": 0.9095,
-     "monto": 213.58664868381385,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
      "categoria": "deportes"
     }
    },
@@ -23483,6 +23493,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 256.3704206678592,
+     "pnl": 25.51019578938019,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 213.58664868381385,
+     "pnl": 21.252987032309136,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -24017,6 +24053,10 @@
     [
      1798868408,
      1929.96
+    ],
+    [
+     1798872631,
+     1963.45
     ]
    ],
    "muerto": null,
@@ -25330,7 +25370,7 @@
  ],
  "libros_azar": {
   "azar0": {
-   "efectivo": 0.0,
+   "efectivo": 27016.54645892858,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -25372,7 +25412,7 @@
      "monto": 11354.287461109241,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -25394,30 +25434,8 @@
      "monto": 12339.94257216533,
      "t_abre": 1798865091,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
-     "categoria": "deportes"
-    },
-    "8166828": {
-     "lado": "NO",
-     "acciones": 13526.754092174502,
-     "entrada": 0.9095,
-     "monto": 12302.582846832709,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 7.5",
-     "categoria": "deportes"
-    },
-    "8166935": {
-     "lado": "NO",
-     "acciones": 13489.792366754078,
-     "entrada": 0.9095,
-     "monto": 12268.966157562834,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Jaren Jackson Jr.: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
     "8169597": {
@@ -32816,6 +32834,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166828",
+     "pregunta": "Derrick White: Assists O/U 7.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 12302.582846832709,
+     "pnl": 1224.171245341793,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166935",
+     "pregunta": "Jaren Jackson Jr.: Rebounds O/U 1.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 12268.966157562834,
+     "pnl": 1220.8262091912438,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -34566,6 +34610,10 @@
     [
      1798868408,
      93704.32
+    ],
+    [
+     1798872631,
+     93559.93
     ]
    ],
    "muerto": null,
@@ -35151,7 +35199,7 @@
    ]
   },
   "azar1": {
-   "efectivo": 10974.287973648836,
+   "efectivo": 25862.227823528156,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -35171,7 +35219,7 @@
      "monto": 11949.990188951628,
      "t_abre": 1798861450,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
@@ -35182,7 +35230,7 @@
      "monto": 9679.412674650923,
      "t_abre": 1798861450,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -35195,28 +35243,6 @@
      "event_id": "1583727",
      "ultimo": 0.9199999999999999,
      "pregunta": "Stephon Castle: Rebounds O/U 1.5",
-     "categoria": "deportes"
-    },
-    "8166821": {
-     "lado": "SI",
-     "acciones": 13795.466499165665,
-     "entrada": 0.9095,
-     "monto": 12546.976780991172,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Rebounds O/U 7.5",
-     "categoria": "deportes"
-    },
-    "8166927": {
-     "lado": "SI",
-     "acciones": 13614.144661484881,
-     "entrada": 0.9190949999999999,
-     "monto": 12512.692287647445,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9099999999999999,
-     "pregunta": "Brice Sensabaugh: Rebounds O/U 5.5",
      "categoria": "deportes"
     },
     "8168414": {
@@ -35239,6 +35265,17 @@
      "event_id": "1583729",
      "ultimo": 0.9299999999999999,
      "pregunta": "Darius Garland: Assists O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8145078": {
+     "lado": "NO",
+     "acciones": 12792.394353909061,
+     "entrada": 0.9788371875,
+     "monto": 12521.671310771226,
+     "t_abre": 1798872631,
+     "event_id": "1643430",
+     "ultimo": 0.9725,
+     "pregunta": "Thierno Barry: 3+ goals",
      "categoria": "deportes"
     }
    },
@@ -42535,6 +42572,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166821",
+     "pregunta": "Paul George: Rebounds O/U 7.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 12546.976780991172,
+     "pnl": 1248.4897181744927,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166927",
+     "pregunta": "Brice Sensabaugh: Rebounds O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9190949999999999,
+     "salida": 1.0,
+     "monto": 12512.692287647445,
+     "pnl": 1101.4523738374355,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -44285,10 +44348,14 @@
     [
      1798868408,
      95531.02
+    ],
+    [
+     1798872631,
+     95650.36
     ]
    ],
    "muerto": null,
-   "n_entradas": 569,
+   "n_entradas": 570,
    "operados": [
     "7552648",
     "7625927",
@@ -44794,6 +44861,7 @@
     "8144448",
     "8144464",
     "8145077",
+    "8145078",
     "8147782",
     "8149968",
     "8149972",
@@ -44862,7 +44930,7 @@
    ]
   },
   "azar2": {
-   "efectivo": 12626.746563843548,
+   "efectivo": 26644.204465070572,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -44904,41 +44972,30 @@
      "monto": 7829.4260035110665,
      "t_abre": 1798861450,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
-    "8166821": {
+    "8169458": {
      "lado": "SI",
-     "acciones": 10768.481152113205,
-     "entrada": 0.9095,
-     "monto": 9793.93360784696,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Rebounds O/U 7.5",
-     "categoria": "deportes"
-    },
-    "8166927": {
-     "lado": "SI",
-     "acciones": 10626.94474291312,
-     "entrada": 0.9190949999999999,
-     "monto": 9767.171778487733,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9099999999999999,
-     "pregunta": "Brice Sensabaugh: Rebounds O/U 5.5",
-     "categoria": "deportes"
-    },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 11031.344249473075,
-     "entrada": 0.88546875,
-     "monto": 9767.910603400613,
-     "t_abre": 1798868408,
+     "acciones": 9508.521288177866,
+     "entrada": 0.87583875,
+     "monto": 8327.931399386092,
+     "t_abre": 1798872631,
      "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "ultimo": 0.865,
+     "pregunta": "Darius Garland: Points O/U 9.5",
+     "categoria": "deportes"
+    },
+    "8172042": {
+     "lado": "NO",
+     "acciones": 9086.36029043017,
+     "entrada": 0.9152582,
+     "monto": 8316.365763970594,
+     "t_abre": 1798872631,
+     "event_id": "1650534",
+     "ultimo": 0.906,
+     "pregunta": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
      "categoria": "deportes"
     }
    },
@@ -52001,6 +52058,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166821",
+     "pregunta": "Paul George: Rebounds O/U 7.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 9793.93360784696,
+     "pnl": 974.5475442662446,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166927",
+     "pregunta": "Brice Sensabaugh: Rebounds O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9190949999999999,
+     "salida": 1.0,
+     "monto": 9767.171778487733,
+     "pnl": 859.7729644253868,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 9767.910603400613,
+     "pnl": -501.5814338432301,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -53751,10 +53847,14 @@
     [
      1798868408,
      74562.73
+    ],
+    [
+     1798872631,
+     74022.37
     ]
    ],
    "muerto": null,
-   "n_entradas": 550,
+   "n_entradas": 552,
    "operados": [
     "7597213",
     "7611715",
@@ -54296,10 +54396,12 @@
     "8168406",
     "8169200",
     "8169252",
+    "8169458",
     "8169536",
     "8169546",
     "8169567",
     "8169685",
+    "8172042",
     "8172636",
     "8172643",
     "8172644",
@@ -54309,7 +54411,7 @@
    ]
   },
   "azar3": {
-   "efectivo": 11771.897029258585,
+   "efectivo": 27281.656866491765,
    "posiciones": {
     "8145078": {
      "lado": "NO",
@@ -54340,7 +54442,7 @@
      "monto": 11913.865823752709,
      "t_abre": 1798861450,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
@@ -54351,30 +54453,8 @@
      "monto": 12912.306087362116,
      "t_abre": 1798865091,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 14164.137174150414,
-     "entrada": 0.9095,
-     "monto": 12882.2827598898,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
-     "categoria": "deportes"
-    },
-    "8166796": {
-     "lado": "NO",
-     "acciones": 14125.433805590543,
-     "entrada": 0.9095,
-     "monto": 12847.082046184598,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
      "categoria": "deportes"
     },
     "8169597": {
@@ -54386,6 +54466,17 @@
      "event_id": "1583729",
      "ultimo": 0.9299999999999999,
      "pregunta": "Darius Garland: Assists O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8181599": {
+     "lado": "NO",
+     "acciones": 14753.90162189425,
+     "entrada": 0.86619875,
+     "monto": 12779.811142507773,
+     "t_abre": 1798872631,
+     "event_id": "1652139",
+     "ultimo": 0.855,
+     "pregunta": "Set 2 Winner: Aishi Das vs Gabriela Knutson",
      "categoria": "deportes"
     }
    },
@@ -61721,6 +61812,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 12882.2827598898,
+     "pnl": 1281.8544142606133,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 12847.082046184598,
+     "pnl": 1278.351759405945,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -63471,10 +63588,14 @@
     [
      1798868408,
      98106.62
+    ],
+    [
+     1798872631,
+     97539.75
     ]
    ],
    "muerto": null,
-   "n_entradas": 571,
+   "n_entradas": 572,
    "operados": [
     "7493018",
     "7552648",
@@ -64046,11 +64167,12 @@
     "8175186",
     "8177212",
     "8179590",
+    "8181599",
     "8181846"
    ]
   },
   "azar4": {
-   "efectivo": 22995.617283152464,
+   "efectivo": 48005.32047254968,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -64081,41 +64203,19 @@
      "monto": 7727.2013060716945,
      "t_abre": 1798861450,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
-    "8166794": {
+    "8169458": {
      "lado": "SI",
-     "acciones": 12073.211174482862,
-     "entrada": 0.9095,
-     "monto": 10980.585563192162,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
-     "categoria": "deportes"
-    },
-    "8166927": {
-     "lado": "SI",
-     "acciones": 11914.525939953259,
-     "entrada": 0.9190949999999999,
-     "monto": 10950.581218781339,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9099999999999999,
-     "pregunta": "Brice Sensabaugh: Rebounds O/U 5.5",
-     "categoria": "deportes"
-    },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 12367.923273577873,
-     "entrada": 0.88546875,
-     "monto": 10951.409561150907,
-     "t_abre": 1798868408,
+     "acciones": 10694.993199198272,
+     "entrada": 0.87583875,
+     "monto": 9367.089474844315,
+     "t_abre": 1798872631,
      "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "ultimo": 0.865,
+     "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     }
    },
@@ -71347,6 +71447,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10980.585563192162,
+     "pnl": 1092.6256112906995,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166927",
+     "pregunta": "Brice Sensabaugh: Rebounds O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9190949999999999,
+     "salida": 1.0,
+     "monto": 10950.581218781339,
+     "pnl": 963.9447211719198,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 10951.409561150907,
+     "pnl": -562.3540113454947,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -73097,10 +73236,14 @@
     [
      1798868408,
      83596.9
+    ],
+    [
+     1798872631,
+     83353.49
     ]
    ],
    "muerto": null,
-   "n_entradas": 562,
+   "n_entradas": 563,
    "operados": [
     "7626913",
     "7682318",
@@ -73654,6 +73797,7 @@
     "8168406",
     "8169232",
     "8169252",
+    "8169458",
     "8169521",
     "8169528",
     "8169536",
@@ -73667,7 +73811,7 @@
    ]
   },
   "azar5": {
-   "efectivo": 15714.891337093379,
+   "efectivo": 45728.232517877,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -73720,41 +73864,19 @@
      "monto": 10366.738385686574,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
-    "8166821": {
+    "8169458": {
      "lado": "SI",
-     "acciones": 14408.180315866031,
-     "entrada": 0.9095,
-     "monto": 13104.239997280156,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Rebounds O/U 7.5",
-     "categoria": "deportes"
-    },
-    "8166903": {
-     "lado": "SI",
-     "acciones": 14368.810101769284,
-     "entrada": 0.9095,
-     "monto": 13068.432787559164,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Lauri Markkanen: Assists O/U 1.5",
-     "categoria": "deportes"
-    },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 14758.828822572454,
-     "entrada": 0.88546875,
-     "monto": 13068.481708987203,
-     "t_abre": 1798868408,
+     "acciones": 12743.288017129358,
+     "entrada": 0.87583875,
+     "monto": 11161.065447812556,
+     "t_abre": 1798872631,
      "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "ultimo": 0.865,
+     "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     }
    },
@@ -81142,6 +81264,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166821",
+     "pregunta": "Paul George: Rebounds O/U 7.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 13104.239997280156,
+     "pnl": 1303.9403185858755,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166903",
+     "pregunta": "Lauri Markkanen: Assists O/U 1.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 13068.432787559164,
+     "pnl": 1300.37731421012,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 13068.481708987203,
+     "pnl": -671.0654980263425,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -82892,10 +83053,14 @@
     [
      1798868408,
      99757.43
+    ],
+    [
+     1798872631,
+     99317.27
     ]
    ],
    "muerto": null,
-   "n_entradas": 576,
+   "n_entradas": 577,
    "operados": [
     "7552648",
     "7626911",
@@ -83462,6 +83627,7 @@
     "8169210",
     "8169232",
     "8169252",
+    "8169458",
     "8169528",
     "8169536",
     "8169685",
@@ -83476,7 +83642,7 @@
    ]
   },
   "azar6": {
-   "efectivo": 27398.805192474487,
+   "efectivo": 51003.699911385236,
    "posiciones": {
     "8169536": {
      "lado": "SI",
@@ -83485,7 +83651,7 @@
      "monto": 15126.932242316803,
      "t_abre": 1798861450,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -83522,37 +83688,26 @@
      "pregunta": "Stephon Castle: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "8169685": {
+    "8169458": {
      "lado": "SI",
-     "acciones": 18431.329708352507,
-     "entrada": 0.88546875,
-     "monto": 16320.366477692758,
-     "t_abre": 1798865091,
+     "acciones": 15788.3842064203,
+     "entrada": 0.87583875,
+     "monto": 13828.078687870897,
+     "t_abre": 1798872631,
      "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "ultimo": 0.865,
+     "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
-    "8166790": {
+    "8169597": {
      "lado": "SI",
-     "acciones": 17904.227078582695,
-     "entrada": 0.9095,
-     "monto": 16283.89452797096,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 17855.303950341146,
-     "entrada": 0.9095,
-     "monto": 16239.39894283527,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "acciones": 14717.613630791519,
+     "entrada": 0.938255,
+     "monto": 13808.874577158296,
+     "t_abre": 1798872631,
+     "event_id": "1583729",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Darius Garland: Assists O/U 1.5",
      "categoria": "deportes"
     }
    },
@@ -90953,6 +91108,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 16283.89452797096,
+     "pnl": 1620.3325506117344,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 16239.39894283527,
+     "pnl": 1615.905007505875,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 16320.366477692758,
+     "pnl": -838.0495226766525,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -92703,10 +92897,14 @@
     [
      1798868408,
      124154.89
+    ],
+    [
+     1798872631,
+     122928.32
     ]
    ],
    "muerto": null,
-   "n_entradas": 576,
+   "n_entradas": 578,
    "operados": [
     "7626913",
     "7673673",
@@ -93271,10 +93469,12 @@
     "8169252",
     "8169272",
     "8169410",
+    "8169458",
     "8169521",
     "8169531",
     "8169536",
     "8169546",
+    "8169597",
     "8169685",
     "8172636",
     "8172644",
@@ -93287,7 +93487,7 @@
    ]
   },
   "azar7": {
-   "efectivo": 13108.363757365705,
+   "efectivo": 56021.91755574639,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -93329,7 +93529,7 @@
      "monto": 50.07131865087649,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -93342,39 +93542,6 @@
      "event_id": "1583729",
      "ultimo": 0.9299999999999999,
      "pregunta": "Darius Garland: Assists O/U 1.5",
-     "categoria": "deportes"
-    },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 15037.36510792375,
-     "entrada": 0.9095,
-     "monto": 13676.48356565665,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
-     "categoria": "deportes"
-    },
-    "8166821": {
-     "lado": "SI",
-     "acciones": 14996.27565243589,
-     "entrada": 0.9095,
-     "monto": 13639.112705890442,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Rebounds O/U 7.5",
-     "categoria": "deportes"
-    },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 15333.229807167907,
-     "entrada": 0.88546875,
-     "monto": 13577.095830815708,
-     "t_abre": 1798868408,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     }
    },
@@ -100515,6 +100682,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 13676.48356565665,
+     "pnl": 1360.8815422670996,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166821",
+     "pregunta": "Paul George: Rebounds O/U 7.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 13639.112705890442,
+     "pnl": 1357.162946545448,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 13577.095830815708,
+     "pnl": -697.182792794667,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -102265,6 +102471,10 @@
     [
      1798868408,
      104114.43
+    ],
+    [
+     1798872631,
+     106568.27
     ]
    ],
    "muerto": null,
@@ -102830,7 +103040,7 @@
    ]
   },
   "azar8": {
-   "efectivo": 0.0,
+   "efectivo": 12947.95548957444,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -102872,7 +103082,7 @@
      "monto": 6112.4283228046825,
      "t_abre": 1798861450,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
@@ -102894,7 +103104,7 @@
      "monto": 5758.766912549323,
      "t_abre": 1798865091,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -102909,37 +103119,15 @@
      "pregunta": "Darius Garland: Assists O/U 1.5",
      "categoria": "deportes"
     },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 9829.65527889029,
-     "entrada": 0.9095,
-     "monto": 8940.071476150719,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166796": {
+    "8172042": {
      "lado": "NO",
-     "acciones": 9802.795840408597,
-     "entrada": 0.9095,
-     "monto": 8915.642816851618,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
-     "categoria": "deportes"
-    },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 1211.6696932607686,
-     "entrada": 0.88546875,
-     "monto": 1072.8956487044961,
-     "t_abre": 1798868408,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "acciones": 8415.437493008521,
+     "entrada": 0.9152582,
+     "monto": 7702.2981720634925,
+     "t_abre": 1798872631,
+     "event_id": "1650534",
+     "ultimo": 0.906,
+     "pregunta": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
      "categoria": "deportes"
     }
    },
@@ -109924,6 +110112,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8940.071476150719,
+     "pnl": 889.5838027395712,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 8915.642816851618,
+     "pnl": 887.153023556979,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 1072.8956487044961,
+     "pnl": -55.09310636545058,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -111674,10 +111901,14 @@
     [
      1798868408,
      68149.98
+    ],
+    [
+     1798872631,
+     68556.67
     ]
    ],
    "muerto": null,
-   "n_entradas": 547,
+   "n_entradas": 548,
    "operados": [
     "7493018",
     "7552648",
@@ -112220,6 +112451,7 @@
     "8169546",
     "8169597",
     "8169685",
+    "8172042",
     "8172635",
     "8172642",
     "8172689",
@@ -112229,7 +112461,7 @@
    ]
   },
   "azar9": {
-   "efectivo": 13123.202993930896,
+   "efectivo": 26037.97124195199,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -112264,39 +112496,6 @@
      "pregunta": "Stephon Castle: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 10458.592607645494,
-     "entrada": 0.88546875,
-     "monto": 9260.756923051096,
-     "t_abre": 1798865091,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166796": {
-     "lado": "NO",
-     "acciones": 10159.290813436144,
-     "entrada": 0.9095,
-     "monto": 9239.874994820173,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
-     "categoria": "deportes"
-    },
-    "8166828": {
-     "lado": "NO",
-     "acciones": 10131.530649027618,
-     "entrada": 0.9095,
-     "monto": 9214.627125290619,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 7.5",
-     "categoria": "deportes"
-    },
     "8169458": {
      "lado": "SI",
      "acciones": 10526.240863689392,
@@ -112304,8 +112503,30 @@
      "monto": 9168.566317090736,
      "t_abre": 1798868408,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
+     "categoria": "deportes"
+    },
+    "8168414": {
+     "lado": "SI",
+     "acciones": 8889.911272264222,
+     "entrada": 0.9094999999999999,
+     "monto": 8085.374302124308,
+     "t_abre": 1798872631,
+     "event_id": "1583727",
+     "ultimo": 0.8999999999999999,
+     "pregunta": "Stephon Castle: Points O/U 9.5",
+     "categoria": "deportes"
+    },
+    "8181599": {
+     "lado": "NO",
+     "acciones": 9323.376075918588,
+     "entrada": 0.86619875,
+     "monto": 8075.896702740586,
+     "t_abre": 1798872631,
+     "event_id": "1652139",
+     "ultimo": 0.855,
+     "pregunta": "Set 2 Winner: Aishi Das vs Gabriela Knutson",
      "categoria": "deportes"
     }
    },
@@ -119524,6 +119745,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 9239.874994820173,
+     "pnl": 919.4158186159711,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166828",
+     "pregunta": "Derrick White: Assists O/U 7.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 9214.627125290619,
+     "pnl": 916.903523736999,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 9260.756923051096,
+     "pnl": -475.5391326288809,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -121274,10 +121534,14 @@
     [
      1798868408,
      70332.48
+    ],
+    [
+     1798872631,
+     71859.28
     ]
    ],
    "muerto": null,
-   "n_entradas": 562,
+   "n_entradas": 564,
    "operados": [
     "7611715",
     "7625926",
@@ -121821,6 +122085,7 @@
     "8168051",
     "8168066",
     "8168406",
+    "8168414",
     "8169190",
     "8169232",
     "8169252",
@@ -121839,12 +122104,13 @@
     "8172687",
     "8175188",
     "8175202",
+    "8181599",
     "8181840",
     "8181845"
    ]
   },
   "azar10": {
-   "efectivo": 0.0,
+   "efectivo": 17380.755975487773,
    "posiciones": {
     "8145078": {
      "lado": "NO",
@@ -121886,7 +122152,7 @@
      "monto": 13775.12305578464,
      "t_abre": 1798865091,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
@@ -121897,41 +122163,30 @@
      "monto": 13710.685316684607,
      "t_abre": 1798865091,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 15456.373559159263,
-     "entrada": 0.88546875,
-     "monto": 13686.135774961804,
-     "t_abre": 1798865091,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166821": {
-     "lado": "SI",
-     "acciones": 15051.768301531909,
-     "entrada": 0.9095,
-     "monto": 13689.58327024327,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Rebounds O/U 7.5",
-     "categoria": "deportes"
-    },
-    "8166947": {
+    "8172042": {
      "lado": "NO",
-     "acciones": 12492.449014088388,
-     "entrada": 0.9095,
-     "monto": 11361.882378313388,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Keyonte George: Rebounds O/U 3.5",
+     "acciones": 12652.145785721512,
+     "entrada": 0.9152582,
+     "monto": 11579.980177977057,
+     "t_abre": 1798872631,
+     "event_id": "1650534",
+     "ultimo": 0.906,
+     "pregunta": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
+     "categoria": "deportes"
+    },
+    "8181599": {
+     "lado": "NO",
+     "acciones": 13353.557658504182,
+     "entrada": 0.86619875,
+     "monto": 11566.834951849249,
+     "t_abre": 1798872631,
+     "event_id": "1652139",
+     "ultimo": 0.855,
+     "pregunta": "Set 2 Winner: Aishi Das vs Gabriela Knutson",
      "categoria": "deportes"
     }
    },
@@ -129319,6 +129574,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166821",
+     "pregunta": "Paul George: Rebounds O/U 7.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 13689.58327024327,
+     "pnl": 1362.1850312886381,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166947",
+     "pregunta": "Keyonte George: Rebounds O/U 3.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11361.882378313388,
+     "pnl": 1130.5666357749997,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 13686.135774961804,
+     "pnl": -702.7819852680241,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -131069,10 +131363,14 @@
     [
      1798868408,
      104398.75
+    ],
+    [
+     1798872631,
+     102921.63
     ]
    ],
    "muerto": null,
-   "n_entradas": 576,
+   "n_entradas": 578,
    "operados": [
     "7493018",
     "7625927",
@@ -131640,6 +131938,7 @@
     "8169458",
     "8169536",
     "8169685",
+    "8172042",
     "8172635",
     "8172637",
     "8172650",
@@ -131649,11 +131948,12 @@
     "8175190",
     "8176937",
     "8179590",
+    "8181599",
     "8181657"
    ]
   },
   "azar11": {
-   "efectivo": 0.0,
+   "efectivo": 28296.519121536927,
    "posiciones": {
     "8145078": {
      "lado": "NO",
@@ -131706,7 +132006,7 @@
      "monto": 1100.76036940439,
      "t_abre": 1798865091,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -131721,37 +132021,15 @@
      "pregunta": "Darius Garland: Assists O/U 1.5",
      "categoria": "deportes"
     },
-    "8166796": {
-     "lado": "NO",
-     "acciones": 13846.186465458351,
-     "entrada": 0.9095,
-     "monto": 12593.10659033437,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
-     "categoria": "deportes"
-    },
-    "8166813": {
-     "lado": "NO",
-     "acciones": 13808.351894151087,
-     "entrada": 0.9095,
-     "monto": 12558.696047730413,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
-     "categoria": "deportes"
-    },
-    "8169685": {
+    "8169458": {
      "lado": "SI",
-     "acciones": 13839.416067322001,
-     "entrada": 0.88546875,
-     "monto": 12254.370445861528,
-     "t_abre": 1798868408,
+     "acciones": 12540.126518292318,
+     "entrada": 0.87583875,
+     "monto": 10983.128734622996,
+     "t_abre": 1798872631,
      "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "ultimo": 0.865,
+     "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     }
    },
@@ -138879,6 +139157,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 12593.10659033437,
+     "pnl": 1253.0798751239818,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166813",
+     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 12558.696047730413,
+     "pnl": 1249.6558464206737,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 12254.370445861528,
+     "pnl": -629.2609493110485,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -140629,10 +140946,14 @@
     [
      1798868408,
      95869.97
+    ],
+    [
+     1798872631,
+     97733.89
     ]
    ],
    "muerto": null,
-   "n_entradas": 557,
+   "n_entradas": 558,
    "operados": [
     "7625926",
     "7626919",
@@ -141175,6 +141496,7 @@
     "8168414",
     "8169232",
     "8169252",
+    "8169458",
     "8169536",
     "8169546",
     "8169567",
@@ -141194,7 +141516,7 @@
    ]
   },
   "azar12": {
-   "efectivo": 0.0,
+   "efectivo": 31588.868898235713,
    "posiciones": {
     "8145078": {
      "lado": "NO",
@@ -141236,30 +141558,8 @@
      "monto": 9693.806575539853,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166796": {
-     "lado": "NO",
-     "acciones": 11533.543554301174,
-     "entrada": 0.9095,
-     "monto": 10489.757862636918,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
-     "categoria": "deportes"
-    },
-    "8166821": {
-     "lado": "SI",
-     "acciones": 11502.02825749947,
-     "entrada": 0.9095,
-     "monto": 10461.094700195768,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Rebounds O/U 7.5",
      "categoria": "deportes"
     },
     "8168414": {
@@ -141282,17 +141582,6 @@
      "event_id": "1583729",
      "ultimo": 0.9299999999999999,
      "pregunta": "Darius Garland: Assists O/U 1.5",
-     "categoria": "deportes"
-    },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 10182.496531470317,
-     "entrada": 0.88546875,
-     "monto": 9016.282475600357,
-     "t_abre": 1798868408,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     }
    },
@@ -148563,6 +148852,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10489.757862636918,
+     "pnl": 1043.7856916642559,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166821",
+     "pregunta": "Paul George: Rebounds O/U 7.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10461.094700195768,
+     "pnl": 1040.9335573037024,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 9016.282475600357,
+     "pnl": -462.98538916529105,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -150313,6 +150641,10 @@
     [
      1798868408,
      79763.69
+    ],
+    [
+     1798872631,
+     79220.55
     ]
    ],
    "muerto": null,
@@ -150889,7 +151221,7 @@
    ]
   },
   "azar13": {
-   "efectivo": 11405.296775757959,
+   "efectivo": 38669.91761003463,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -150920,7 +151252,7 @@
      "monto": 11925.335967951,
      "t_abre": 1798865091,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -150935,37 +151267,15 @@
      "pregunta": "Darius Garland: Assists O/U 1.5",
      "categoria": "deportes"
     },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 13415.56033718887,
-     "entrada": 0.88546875,
-     "monto": 11879.059442320207,
-     "t_abre": 1798865091,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 13037.024275380563,
-     "entrada": 0.9095,
-     "monto": 11857.173578458622,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166813": {
+    "8181599": {
      "lado": "NO",
-     "acciones": 13001.400731973003,
-     "entrada": 0.9095,
-     "monto": 11824.773965729446,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
+     "acciones": 11594.192275520538,
+     "entrada": 0.86619875,
+     "monto": 10042.874856315546,
+     "t_abre": 1798872631,
+     "event_id": "1652139",
+     "ultimo": 0.855,
+     "pregunta": "Set 2 Winner: Aishi Das vs Gabriela Knutson",
      "categoria": "deportes"
     }
    },
@@ -158275,6 +158585,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11857.173578458622,
+     "pnl": 1179.8506969219416,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166813",
+     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11824.773965729446,
+     "pnl": 1176.6267662435566,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 11879.059442320207,
+     "pnl": -609.988759081556,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -160025,10 +160374,14 @@
     [
      1798868408,
      90403.81
+    ],
+    [
+     1798872631,
+     89361.44
     ]
    ],
    "muerto": null,
-   "n_entradas": 569,
+   "n_entradas": 570,
    "operados": [
     "7626911",
     "7682315",
@@ -160598,11 +160951,12 @@
     "8172658",
     "8172685",
     "8175186",
-    "8175189"
+    "8175189",
+    "8181599"
    ]
   },
   "azar14": {
-   "efectivo": 15316.092913934815,
+   "efectivo": 27395.990300476347,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -160644,7 +160998,7 @@
      "monto": 6646.061776690558,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -160659,28 +161013,6 @@
      "pregunta": "Stephon Castle: Points O/U 9.5",
      "categoria": "deportes"
     },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 11131.170224221974,
-     "entrada": 0.9095,
-     "monto": 10123.799318929885,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 11100.754408673607,
-     "entrada": 0.9095,
-     "monto": 10096.136134688646,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
-     "categoria": "deportes"
-    },
     "8169597": {
      "lado": "SI",
      "acciones": 10760.586332480027,
@@ -160690,6 +161022,17 @@
      "event_id": "1583729",
      "ultimo": 0.9299999999999999,
      "pregunta": "Darius Garland: Assists O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8172042": {
+     "lado": "NO",
+     "acciones": 11091.981744991797,
+     "entrada": 0.9152582,
+     "monto": 10152.027246354051,
+     "t_abre": 1798872631,
+     "event_id": "1650534",
+     "ultimo": 0.906,
+     "pregunta": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
      "categoria": "deportes"
     }
    },
@@ -167817,6 +168160,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10123.799318929885,
+     "pnl": 1007.3709052920894,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10096.136134688646,
+     "pnl": 1004.618273984961,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -169567,10 +169936,14 @@
     [
      1798868408,
      77099.05
+    ],
+    [
+     1798872631,
+     77512.2
     ]
    ],
    "muerto": null,
-   "n_entradas": 556,
+   "n_entradas": 557,
    "operados": [
     "7597213",
     "7625926",
@@ -170120,6 +170493,7 @@
     "8169262",
     "8169536",
     "8169597",
+    "8172042",
     "8172636",
     "8172637",
     "8172643",
@@ -170131,7 +170505,7 @@
    ]
   },
   "azar15": {
-   "efectivo": 0.0,
+   "efectivo": 21245.987883401278,
    "posiciones": {
     "8169252": {
      "lado": "SI",
@@ -170173,30 +170547,8 @@
      "monto": 9696.74559705531,
      "t_abre": 1798865091,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
-     "categoria": "deportes"
-    },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 10637.527412357698,
-     "entrada": 0.9095,
-     "monto": 9674.831181539326,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166813": {
-     "lado": "NO",
-     "acciones": 10608.46047104358,
-     "entrada": 0.9095,
-     "monto": 9648.394798414136,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
      "categoria": "deportes"
     },
     "8169536": {
@@ -170206,7 +170558,7 @@
      "monto": 9648.430916995412,
      "t_abre": 1798868408,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -177307,6 +177659,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 9674.831181539326,
+     "pnl": 962.696230818372,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166813",
+     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 9648.394798414136,
+     "pnl": 960.0656726294437,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -179057,6 +179435,10 @@
     [
      1798868408,
      73563.87
+    ],
+    [
+     1798872631,
+     73265.48
     ]
    ],
    "muerto": null,
@@ -179618,7 +180000,7 @@
    ]
   },
   "azar16": {
-   "efectivo": 21828.354827911855,
+   "efectivo": 34709.46299488584,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -179653,28 +180035,6 @@
      "pregunta": "Stephon Castle: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "8166796": {
-     "lado": "NO",
-     "acciones": 12095.561738744756,
-     "entrada": 0.9095,
-     "monto": 11000.913401388356,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
-     "categoria": "deportes"
-    },
-    "8166903": {
-     "lado": "SI",
-     "acciones": 12062.510732661045,
-     "entrada": 0.9095,
-     "monto": 10970.85351135522,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Lauri Markkanen: Assists O/U 1.5",
-     "categoria": "deportes"
-    },
     "8169458": {
      "lado": "SI",
      "acciones": 12595.45656877613,
@@ -179682,8 +180042,19 @@
      "monto": 10970.894580535385,
      "t_abre": 1798868408,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
+     "categoria": "deportes"
+    },
+    "8172042": {
+     "lado": "NO",
+     "acciones": 12321.07432026483,
+     "entrada": 0.9152582,
+     "monto": 11276.964304431813,
+     "t_abre": 1798872631,
+     "event_id": "1650534",
+     "ultimo": 0.906,
+     "pregunta": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
      "categoria": "deportes"
     }
    },
@@ -186733,6 +187104,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11000.913401388356,
+     "pnl": 1094.6483373564006,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166903",
+     "pregunta": "Lauri Markkanen: Assists O/U 1.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10970.85351135522,
+     "pnl": 1091.6572213058244,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -188483,10 +188880,14 @@
     [
      1798868408,
      83736.54
+    ],
+    [
+     1798872631,
+     86101.25
     ]
    ],
    "muerto": null,
-   "n_entradas": 548,
+   "n_entradas": 549,
    "operados": [
     "7611715",
     "7625926",
@@ -189029,6 +189430,7 @@
     "8169405",
     "8169458",
     "8169521",
+    "8172042",
     "8172641",
     "8172646",
     "8172683",
@@ -189039,7 +189441,7 @@
    ]
   },
   "azar17": {
-   "efectivo": 12591.670692178823,
+   "efectivo": 35944.53525307831,
    "posiciones": {
     "8145078": {
      "lado": "NO",
@@ -189070,7 +189472,7 @@
      "monto": 12163.309060370511,
      "t_abre": 1798861450,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
@@ -189083,39 +189485,6 @@
      "event_id": "1583729",
      "ultimo": 0.9299999999999999,
      "pregunta": "Darius Garland: Assists O/U 1.5",
-     "categoria": "deportes"
-    },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 3626.3220333221275,
-     "entrada": 0.88546875,
-     "monto": 3210.9948379432026,
-     "t_abre": 1798865091,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166903": {
-     "lado": "SI",
-     "acciones": 16918.166093176053,
-     "entrada": 0.9095,
-     "monto": 15387.072061743618,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Lauri Markkanen: Assists O/U 1.5",
-     "categoria": "deportes"
-    },
-    "8166971": {
-     "lado": "NO",
-     "acciones": 16871.93736709055,
-     "entrada": 0.9095,
-     "monto": 15345.027035368856,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Cam Thomas: Assists O/U 3.5",
      "categoria": "deportes"
     },
     "8168414": {
@@ -189136,8 +189505,19 @@
      "monto": 1224.414258304405,
      "t_abre": 1798868408,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
+     "categoria": "deportes"
+    },
+    "8181599": {
+     "lado": "NO",
+     "acciones": 15566.115060034093,
+     "entrada": 0.86619875,
+     "monto": 13483.349407357708,
+     "t_abre": 1798872631,
+     "event_id": "1652139",
+     "ultimo": 0.855,
+     "pregunta": "Set 2 Winner: Aishi Das vs Gabriela Knutson",
      "categoria": "deportes"
     }
    },
@@ -196525,6 +196905,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166903",
+     "pregunta": "Lauri Markkanen: Assists O/U 1.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 15387.072061743618,
+     "pnl": 1531.0940314324343,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166971",
+     "pregunta": "Cam Thomas: Assists O/U 3.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 15345.027035368856,
+     "pnl": 1526.910331721696,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 3210.9948379432026,
+     "pnl": -164.88432995261564,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -198275,10 +198694,14 @@
     [
      1798868408,
      117141.72
+    ],
+    [
+     1798872631,
+     119974.77
     ]
    ],
    "muerto": null,
-   "n_entradas": 577,
+   "n_entradas": 578,
    "operados": [
     "7597213",
     "7611715",
@@ -198856,11 +199279,12 @@
     "8172650",
     "8172691",
     "8175186",
-    "8175193"
+    "8175193",
+    "8181599"
    ]
   },
   "azar18": {
-   "efectivo": 27148.213379940207,
+   "efectivo": 16158.280601263055,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -198902,7 +199326,7 @@
      "monto": 10340.612061217907,
      "t_abre": 1798861450,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
@@ -198913,30 +199337,41 @@
      "monto": 566.5747909050042,
      "t_abre": 1798861450,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
-    "8166790": {
+    "8169597": {
      "lado": "SI",
-     "acciones": 13800.316566995642,
-     "entrada": 0.9095,
-     "monto": 12551.387917682536,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
+     "acciones": 13713.213877975502,
+     "entrada": 0.938255,
+     "monto": 12866.491487079904,
+     "t_abre": 1798872631,
+     "event_id": "1583729",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Darius Garland: Assists O/U 1.5",
      "categoria": "deportes"
     },
-    "8166796": {
+    "8172042": {
      "lado": "NO",
-     "acciones": 13762.607334744624,
-     "entrada": 0.9095,
-     "monto": 12517.091370950235,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
+     "acciones": 14041.594589966311,
+     "entrada": 0.9152582,
+     "monto": 12851.684589542305,
+     "t_abre": 1798872631,
+     "event_id": "1650534",
+     "ultimo": 0.906,
+     "pregunta": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
+     "categoria": "deportes"
+    },
+    "8181599": {
+     "lado": "NO",
+     "acciones": 14817.246739036751,
+     "entrada": 0.86619875,
+     "monto": 12834.68060379521,
+     "t_abre": 1798872631,
+     "event_id": "1652139",
+     "ultimo": 0.855,
+     "pregunta": "Set 2 Winner: Aishi Das vs Gabriela Knutson",
      "categoria": "deportes"
     }
    },
@@ -205973,6 +206408,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 12551.387917682536,
+     "pnl": 1248.9286493131058,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 12517.091370950235,
+     "pnl": 1245.5159637943889,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -207723,10 +208184,14 @@
     [
      1798868408,
      95696.78
+    ],
+    [
+     1798872631,
+     97958.53
     ]
    ],
    "muerto": null,
-   "n_entradas": 548,
+   "n_entradas": 551,
    "operados": [
     "7552648",
     "7597213",
@@ -208268,6 +208733,8 @@
     "8169528",
     "8169531",
     "8169536",
+    "8169597",
+    "8172042",
     "8172636",
     "8172642",
     "8172643",
@@ -208275,11 +208742,12 @@
     "8172684",
     "8172689",
     "8175184",
-    "8175186"
+    "8175186",
+    "8181599"
    ]
   },
   "azar19": {
-   "efectivo": 0.0,
+   "efectivo": 27877.421296922545,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -208321,7 +208789,7 @@
      "monto": 13320.351486044845,
      "t_abre": 1798865091,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -208336,37 +208804,15 @@
      "pregunta": "Darius Garland: Assists O/U 1.5",
      "categoria": "deportes"
     },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 15005.46270131058,
-     "entrada": 0.88546875,
-     "monto": 13286.868301301103,
-     "t_abre": 1798865091,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166828": {
+    "8181599": {
      "lado": "NO",
-     "acciones": 14581.94680594926,
-     "entrada": 0.9095,
-     "monto": 13262.280620010852,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 7.5",
-     "categoria": "deportes"
-    },
-    "8166935": {
-     "lado": "NO",
-     "acciones": 11897.530419278255,
-     "entrada": 0.9095,
-     "monto": 10820.803916333572,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Jaren Jackson Jr.: Rebounds O/U 1.5",
+     "acciones": 12937.72889582888,
+     "entrada": 0.86619875,
+     "monto": 11206.644597405855,
+     "t_abre": 1798872631,
+     "event_id": "1652139",
+     "ultimo": 0.855,
+     "pregunta": "Set 2 Winner: Aishi Das vs Gabriela Knutson",
      "categoria": "deportes"
     }
    },
@@ -215663,6 +216109,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166828",
+     "pregunta": "Derrick White: Assists O/U 7.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 13262.280620010852,
+     "pnl": 1319.6661859384076,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166935",
+     "pregunta": "Jaren Jackson Jr.: Rebounds O/U 1.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10820.803916333572,
+     "pnl": 1076.7265029446826,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 13286.868301301103,
+     "pnl": -682.2796322002159,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -217413,10 +217898,14 @@
     [
      1798868408,
      101142.03
+    ],
+    [
+     1798872631,
+     99716.66
     ]
    ],
    "muerto": null,
-   "n_entradas": 569,
+   "n_entradas": 570,
    "operados": [
     "7493018",
     "7611715",
@@ -217986,11 +218475,12 @@
     "8172689",
     "8175186",
     "8175189",
-    "8176937"
+    "8176937",
+    "8181599"
    ]
   },
   "azar20": {
-   "efectivo": 32377.37689723522,
+   "efectivo": 57810.705748880864,
    "posiciones": {
     "8168414": {
      "lado": "SI",
@@ -218010,7 +218500,7 @@
      "monto": 10759.389503627643,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -218025,28 +218515,6 @@
      "pregunta": "Stephon Castle: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 12734.062277153875,
-     "entrada": 0.9095,
-     "monto": 11581.62964107145,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
-     "categoria": "deportes"
-    },
-    "8166947": {
-     "lado": "NO",
-     "acciones": 12699.266574491772,
-     "entrada": 0.9095,
-     "monto": 11549.982949500267,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Keyonte George: Rebounds O/U 3.5",
-     "categoria": "deportes"
-    },
     "8169458": {
      "lado": "SI",
      "acciones": 13260.345556520395,
@@ -218054,7 +218522,7 @@
      "monto": 11550.026186640394,
      "t_abre": 1798868408,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     }
@@ -225053,6 +225521,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11581.62964107145,
+     "pnl": 1152.4326360824252,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166947",
+     "pregunta": "Keyonte George: Rebounds O/U 3.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11549.982949500267,
+     "pnl": 1149.2836249915053,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -226803,6 +227297,10 @@
     [
      1798868408,
      88156.82
+    ],
+    [
+     1798872631,
+     88002.41
     ]
    ],
    "muerto": null,
@@ -227355,7 +227853,7 @@
    ]
   },
   "azar21": {
-   "efectivo": 0.0,
+   "efectivo": 30708.679467232385,
    "posiciones": {
     "8168414": {
      "lado": "SI",
@@ -227397,7 +227895,7 @@
      "monto": 275.670223560508,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -227412,28 +227910,6 @@
      "pregunta": "Thierno Barry: 3+ goals",
      "categoria": "deportes"
     },
-    "8166796": {
-     "lado": "NO",
-     "acciones": 11213.311813074028,
-     "entrada": 0.9095,
-     "monto": 10198.507093990827,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
-     "categoria": "deportes"
-    },
-    "8166813": {
-     "lado": "NO",
-     "acciones": 11182.67154642438,
-     "entrada": 0.9095,
-     "monto": 10170.639771472974,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
-     "categoria": "deportes"
-    },
     "8169597": {
      "lado": "SI",
      "acciones": 10839.993226860835,
@@ -227443,17 +227919,6 @@
      "event_id": "1583729",
      "ultimo": 0.9299999999999999,
      "pregunta": "Darius Garland: Assists O/U 1.5",
-     "categoria": "deportes"
-    },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 9896.0667949214,
-     "entrada": 0.88546875,
-     "monto": 8762.657894815558,
-     "t_abre": 1798868408,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     }
    },
@@ -234555,6 +235020,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10198.507093990827,
+     "pnl": 1014.8047190832003,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166813",
+     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10170.639771472974,
+     "pnl": 1012.031774951407,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 8762.657894815558,
+     "pnl": -449.96178708158186,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -236305,6 +236809,10 @@
     [
      1798868408,
      77564.39
+    ],
+    [
+     1798872631,
+     79386.81
     ]
    ],
    "muerto": null,
@@ -236868,7 +237376,7 @@
    ]
   },
   "azar22": {
-   "efectivo": 14411.468305128978,
+   "efectivo": 9278.912543898416,
    "posiciones": {
     "8145078": {
      "lado": "NO",
@@ -236914,37 +237422,48 @@
      "pregunta": "Darius Garland: Assists O/U 1.5",
      "categoria": "deportes"
     },
-    "8169685": {
+    "8169252": {
      "lado": "SI",
-     "acciones": 16510.18498654459,
-     "entrada": 0.88546875,
-     "monto": 14619.252862304405,
-     "t_abre": 1798865091,
+     "acciones": 13772.484963084198,
+     "entrada": 0.92868,
+     "monto": 12790.231335517032,
+     "t_abre": 1798872631,
+     "event_id": "1583727",
+     "ultimo": 0.9199999999999999,
+     "pregunta": "Stephon Castle: Rebounds O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8169458": {
+     "lado": "SI",
+     "acciones": 14588.091425261482,
+     "entrada": 0.87583875,
+     "monto": 12776.815758786735,
+     "t_abre": 1798872631,
      "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "ultimo": 0.865,
+     "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 16056.735180052232,
-     "entrada": 0.9095,
-     "monto": 14603.600646257504,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+    "8172042": {
+     "lado": "NO",
+     "acciones": 13940.406780649073,
+     "entrada": 0.9152582,
+     "monto": 12759.071617324666,
+     "t_abre": 1798872631,
+     "event_id": "1650534",
+     "ultimo": 0.906,
+     "pregunta": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
      "categoria": "deportes"
     },
-    "8166903": {
-     "lado": "SI",
-     "acciones": 16012.860305649301,
-     "entrada": 0.9095,
-     "monto": 14563.696447988039,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Lauri Markkanen: Assists O/U 1.5",
+    "8181599": {
+     "lado": "NO",
+     "acciones": 14713.237491974114,
+     "entrada": 0.86619875,
+     "monto": 12744.587924001113,
+     "t_abre": 1798872631,
+     "event_id": "1652139",
+     "ultimo": 0.855,
+     "pregunta": "Set 2 Winner: Aishi Das vs Gabriela Knutson",
      "categoria": "deportes"
     }
    },
@@ -244085,6 +244604,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 14603.600646257504,
+     "pnl": 1453.1345337947278,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166903",
+     "pregunta": "Lauri Markkanen: Assists O/U 1.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 14563.696447988039,
+     "pnl": 1449.1638576612622,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 14619.252862304405,
+     "pnl": -750.6974736069496,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -245835,10 +246393,14 @@
     [
      1798868408,
      111343.66
+    ],
+    [
+     1798872631,
+     113401.27
     ]
    ],
    "muerto": null,
-   "n_entradas": 556,
+   "n_entradas": 560,
    "operados": [
     "7552648",
     "7625926",
@@ -246383,10 +246945,13 @@
     "8168414",
     "8169152",
     "8169200",
+    "8169252",
     "8169262",
+    "8169458",
     "8169521",
     "8169597",
     "8169685",
+    "8172042",
     "8172635",
     "8172643",
     "8172650",
@@ -246395,11 +246960,12 @@
     "8175184",
     "8175201",
     "8177212",
+    "8181599",
     "8181657"
    ]
   },
   "azar23": {
-   "efectivo": 0.0,
+   "efectivo": 19506.850995017045,
    "posiciones": {
     "8145078": {
      "lado": "NO",
@@ -246441,41 +247007,8 @@
      "monto": 12419.613759736632,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 15219.199118943121,
-     "entrada": 0.88546875,
-     "monto": 13476.125219851667,
-     "t_abre": 1798865091,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 14774.092370223007,
-     "entrada": 0.9095,
-     "monto": 13437.037010717824,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166903": {
-     "lado": "SI",
-     "acciones": 14733.722304958046,
-     "entrada": 0.9095,
-     "monto": 13400.320436359343,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Lauri Markkanen: Assists O/U 1.5",
      "categoria": "deportes"
     },
     "8169252": {
@@ -246496,8 +247029,30 @@
      "monto": 12425.53673177075,
      "t_abre": 1798868408,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
+     "categoria": "deportes"
+    },
+    "8169597": {
+     "lado": "SI",
+     "acciones": 12148.267255295894,
+     "entrada": 0.938255,
+     "monto": 11398.172493617649,
+     "t_abre": 1798872631,
+     "event_id": "1583729",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Darius Garland: Assists O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8172042": {
+     "lado": "NO",
+     "acciones": 12441.208881229997,
+     "entrada": 0.9152582,
+     "monto": 11386.918446458581,
+     "t_abre": 1798872631,
+     "event_id": "1650534",
+     "ultimo": 0.906,
+     "pregunta": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
      "categoria": "deportes"
     }
    },
@@ -253716,6 +254271,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 13437.037010717824,
+     "pnl": 1337.0553595051824,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166903",
+     "pregunta": "Lauri Markkanen: Assists O/U 1.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 13400.320436359343,
+     "pnl": 1333.401868598703,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 13476.125219851667,
+     "pnl": -691.9979599394464,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -255466,10 +256060,14 @@
     [
      1798868408,
      102269.36
+    ],
+    [
+     1798872631,
+     101352.77
     ]
    ],
    "muerto": null,
-   "n_entradas": 564,
+   "n_entradas": 566,
    "operados": [
     "7597213",
     "7625927",
@@ -256027,7 +256625,9 @@
     "8169405",
     "8169458",
     "8169536",
+    "8169597",
     "8169685",
+    "8172042",
     "8172635",
     "8172641",
     "8172643",
@@ -256038,7 +256638,7 @@
    ]
   },
   "azar24": {
-   "efectivo": 16826.66761372197,
+   "efectivo": 54119.0937211633,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -256069,41 +256669,8 @@
      "monto": 6359.5319191677945,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 13417.727355562878,
-     "entrada": 0.88546875,
-     "monto": 11880.978269371068,
-     "t_abre": 1798865091,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 13028.56778244524,
-     "entrada": 0.9095,
-     "monto": 11849.482398133945,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
-     "categoria": "deportes"
-    },
-    "8166796": {
-     "lado": "NO",
-     "acciones": 12992.967346323274,
-     "entrada": 0.9095,
-     "monto": 11817.103801481016,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
      "categoria": "deportes"
     },
     "8169597": {
@@ -263385,6 +263952,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11849.482398133945,
+     "pnl": 1179.0853843112945,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11817.103801481016,
+     "pnl": 1175.8635448422574,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 11880.978269371068,
+     "pnl": -610.0872906982513,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -265135,6 +265741,10 @@
     [
      1798868408,
      90241.76
+    ],
+    [
+     1798872631,
+     90740.55
     ]
    ],
    "muerto": null,
@@ -265709,7 +266319,7 @@
    ]
   },
   "azar25": {
-   "efectivo": 12029.035646368156,
+   "efectivo": 53899.37592842172,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -265751,41 +266361,8 @@
      "monto": 8774.990404685415,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 15065.513741888213,
-     "entrada": 0.88546875,
-     "monto": 13340.04162113758,
-     "t_abre": 1798865091,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166965": {
-     "lado": "NO",
-     "acciones": 14627.639311278921,
-     "entrada": 0.9095,
-     "monto": 13303.837953608177,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Brice Sensabaugh: Assists O/U 3.5",
-     "categoria": "deportes"
-    },
-    "8166971": {
-     "lado": "NO",
-     "acciones": 14587.669427588553,
-     "entrada": 0.9095,
-     "monto": 13267.48534439179,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Cam Thomas: Assists O/U 3.5",
      "categoria": "deportes"
     },
     "8169252": {
@@ -273080,6 +273657,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166965",
+     "pregunta": "Brice Sensabaugh: Assists O/U 3.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 13303.837953608177,
+     "pnl": 1323.8013576707435,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166971",
+     "pregunta": "Cam Thomas: Assists O/U 3.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 13267.48534439179,
+     "pnl": 1320.1840831967638,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 13340.04162113758,
+     "pnl": -685.0100779514814,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -274830,6 +275446,10 @@
     [
      1798868408,
      101378.4
+    ],
+    [
+     1798872631,
+     101518.37
     ]
    ],
    "muerto": null,
@@ -275406,7 +276026,7 @@
    ]
   },
   "azar26": {
-   "efectivo": 20806.094910278764,
+   "efectivo": 47591.12081548747,
    "posiciones": {
     "8168414": {
      "lado": "SI",
@@ -275430,39 +276050,6 @@
      "pregunta": "Stephon Castle: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 13338.903764559582,
-     "entrada": 0.88546875,
-     "monto": 11811.182442774867,
-     "t_abre": 1798865091,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 12966.374178244927,
-     "entrada": 0.9095,
-     "monto": 11792.91731511376,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 12930.943685548085,
-     "entrada": 0.9095,
-     "monto": 11760.693282005983,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
-     "categoria": "deportes"
-    },
     "8169597": {
      "lado": "SI",
      "acciones": 12480.927011417532,
@@ -275472,6 +276059,17 @@
      "event_id": "1583729",
      "ultimo": 0.9299999999999999,
      "pregunta": "Darius Garland: Assists O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8169458": {
+     "lado": "SI",
+     "acciones": 11779.53261466721,
+     "entrada": 0.87583875,
+     "monto": 10316.971120814362,
+     "t_abre": 1798872631,
+     "event_id": "1583729",
+     "ultimo": 0.865,
+     "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     }
    },
@@ -282703,6 +283301,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11792.91731511376,
+     "pnl": 1173.4568631311668,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11760.693282005983,
+     "pnl": 1170.2504035421025,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 11811.182442774867,
+     "pnl": -606.5032805448191,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -284453,10 +285090,14 @@
     [
      1798868408,
      89810.86
+    ],
+    [
+     1798872631,
+     91806.06
     ]
    ],
    "muerto": null,
-   "n_entradas": 562,
+   "n_entradas": 563,
    "operados": [
     "7625926",
     "7682311",
@@ -285008,6 +285649,7 @@
     "8169232",
     "8169252",
     "8169405",
+    "8169458",
     "8169546",
     "8169585",
     "8169597",
@@ -285023,7 +285665,7 @@
    ]
   },
   "azar27": {
-   "efectivo": 0.0,
+   "efectivo": 34416.806979778936,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -285076,41 +285718,8 @@
      "monto": 10985.049679917862,
      "t_abre": 1798865091,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
-     "categoria": "deportes"
-    },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 12364.854485555095,
-     "entrada": 0.88546875,
-     "monto": 10948.692245256363,
-     "t_abre": 1798865091,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 12031.60272530373,
-     "entrada": 0.9095,
-     "monto": 10942.742678663742,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
-     "categoria": "deportes"
-    },
-    "8166951": {
-     "lado": "SI",
-     "acciones": 11998.72648660893,
-     "entrada": 0.9095,
-     "monto": 10912.841739570822,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Lauri Markkanen: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
     "8169536": {
@@ -285120,7 +285729,7 @@
      "monto": 9717.458124510735,
      "t_abre": 1798868408,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     }
@@ -292314,6 +292923,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10942.742678663742,
+     "pnl": 1088.8600466399876,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166951",
+     "pregunta": "Lauri Markkanen: Rebounds O/U 1.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10912.841739570822,
+     "pnl": 1085.884747038108,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 10948.692245256363,
+     "pnl": -562.2144773900836,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -294064,6 +294712,10 @@
     [
      1798868408,
      83311.57
+    ],
+    [
+     1798872631,
+     82848.51
     ]
    ],
    "muerto": null,
@@ -294634,7 +295286,7 @@
    ]
   },
   "azar28": {
-   "efectivo": 26075.99031911105,
+   "efectivo": 40791.298974678284,
    "posiciones": {
     "8168414": {
      "lado": "SI",
@@ -294669,28 +295321,6 @@
      "pregunta": "Thierno Barry: 3+ goals",
      "categoria": "deportes"
     },
-    "8166796": {
-     "lado": "NO",
-     "acciones": 13815.000782277188,
-     "entrada": 0.9095,
-     "monto": 12564.743211481102,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
-     "categoria": "deportes"
-    },
-    "8166828": {
-     "lado": "NO",
-     "acciones": 13777.25142554919,
-     "entrada": 0.9095,
-     "monto": 12530.410171536987,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 7.5",
-     "categoria": "deportes"
-    },
     "8169597": {
      "lado": "SI",
      "acciones": 13355.065604646561,
@@ -294700,6 +295330,17 @@
      "event_id": "1583729",
      "ultimo": 0.9299999999999999,
      "pregunta": "Darius Garland: Assists O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8172042": {
+     "lado": "NO",
+     "acciones": 14069.192226039762,
+     "entrada": 0.9152582,
+     "monto": 12876.943552259147,
+     "t_abre": 1798872631,
+     "event_id": "1650534",
+     "ultimo": 0.906,
+     "pregunta": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
      "categoria": "deportes"
     }
    },
@@ -301918,6 +302559,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 12564.743211481102,
+     "pnl": 1250.257570796086,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166828",
+     "pregunta": "Derrick White: Assists O/U 7.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 12530.410171536987,
+     "pnl": 1246.8412540122026,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -303668,10 +304335,14 @@
     [
      1798868408,
      95688.36
+    ],
+    [
+     1798872631,
+     98317.33
     ]
    ],
    "muerto": null,
-   "n_entradas": 561,
+   "n_entradas": 562,
    "operados": [
     "7625926",
     "7626911",
@@ -304226,6 +304897,7 @@
     "8169277",
     "8169531",
     "8169597",
+    "8172042",
     "8172650",
     "8172651",
     "8172687",
@@ -304237,7 +304909,7 @@
    ]
   },
   "azar29": {
-   "efectivo": 1493.5636758610672,
+   "efectivo": 22243.30958520635,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -304290,7 +304962,7 @@
      "monto": 7483.870162000204,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -304301,30 +304973,8 @@
      "monto": 9476.66324781124,
      "t_abre": 1798865091,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
-     "categoria": "deportes"
-    },
-    "8166813": {
-     "lado": "NO",
-     "acciones": 10389.066967442011,
-     "entrada": 0.9095,
-     "monto": 9448.85640688851,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
-     "categoria": "deportes"
-    },
-    "8166821": {
-     "lado": "SI",
-     "acciones": 10360.678941903268,
-     "entrada": 0.9095,
-     "monto": 9423.037497661022,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Rebounds O/U 7.5",
      "categoria": "deportes"
     },
     "8169597": {
@@ -311398,6 +312048,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166813",
+     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 9448.85640688851,
+     "pnl": 940.2105605535016,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166821",
+     "pregunta": "Paul George: Rebounds O/U 7.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 9423.037497661022,
+     "pnl": 937.6414442422465,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -313148,6 +313824,10 @@
     [
      1798868408,
      71959.41
+    ],
+    [
+     1798872631,
+     72166.2
     ]
    ],
    "muerto": null,
@@ -313708,7 +314388,7 @@
    ]
   },
   "azar30": {
-   "efectivo": 21003.74803933718,
+   "efectivo": 34566.5809025402,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -313739,7 +314419,7 @@
      "monto": 11019.750820825499,
      "t_abre": 1798861450,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
@@ -313754,28 +314434,6 @@
      "pregunta": "Stephon Castle: Points O/U 9.5",
      "categoria": "deportes"
     },
-    "8166796": {
-     "lado": "NO",
-     "acciones": 12735.018060723025,
-     "entrada": 0.9095,
-     "monto": 11582.49892622759,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
-     "categoria": "deportes"
-    },
-    "8166813": {
-     "lado": "NO",
-     "acciones": 12700.21974639151,
-     "entrada": 0.9095,
-     "monto": 11550.84985934308,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
-     "categoria": "deportes"
-    },
     "8169536": {
      "lado": "SI",
      "acciones": 630.6847180228482,
@@ -313783,8 +314441,19 @@
      "monto": 552.3781150772338,
      "t_abre": 1798868408,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
+     "categoria": "deportes"
+    },
+    "8172042": {
+     "lado": "NO",
+     "acciones": 12971.645535556541,
+     "entrada": 0.9152582,
+     "monto": 11872.404943911517,
+     "t_abre": 1798872631,
+     "event_id": "1650534",
+     "ultimo": 0.906,
+     "pregunta": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
      "categoria": "deportes"
     }
    },
@@ -320912,6 +321581,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11582.49892622759,
+     "pnl": 1152.5191344954346,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166813",
+     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11550.84985934308,
+     "pnl": 1149.3698870484313,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -322662,10 +323357,14 @@
     [
      1798868408,
      88302.74
+    ],
+    [
+     1798872631,
+     90647.53
     ]
    ],
    "muerto": null,
-   "n_entradas": 555,
+   "n_entradas": 556,
    "operados": [
     "7493018",
     "7611715",
@@ -323212,6 +323911,7 @@
     "8169458",
     "8169528",
     "8169536",
+    "8172042",
     "8172635",
     "8172642",
     "8172643",
@@ -323225,7 +323925,7 @@
    ]
   },
   "azar31": {
-   "efectivo": 0.0,
+   "efectivo": 38918.22250897935,
    "posiciones": {
     "8145078": {
      "lado": "NO",
@@ -323249,17 +323949,6 @@
      "pregunta": "Thierno Barry: 2+ goals",
      "categoria": "deportes"
     },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 8467.98046675896,
-     "entrada": 0.88546875,
-     "monto": 7498.132078925473,
-     "t_abre": 1798861450,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
     "8168414": {
      "lado": "SI",
      "acciones": 15991.949564785484,
@@ -323278,7 +323967,7 @@
      "monto": 14524.806532643193,
      "t_abre": 1798865091,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
@@ -323291,28 +323980,6 @@
      "event_id": "1583729",
      "ultimo": 0.9299999999999999,
      "pregunta": "Darius Garland: Assists O/U 1.5",
-     "categoria": "deportes"
-    },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 15924.31597855531,
-     "entrada": 0.9095,
-     "monto": 14483.165382496054,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
-     "categoria": "deportes"
-    },
-    "8166796": {
-     "lado": "NO",
-     "acciones": 15880.802938346513,
-     "entrada": 0.9095,
-     "monto": 14443.590272426152,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
      "categoria": "deportes"
     },
     "8169252": {
@@ -330685,6 +331352,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 14483.165382496054,
+     "pnl": 1441.1505960592567,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 14443.590272426152,
+     "pnl": 1437.2126659203605,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 7498.132078925473,
+     "pnl": -385.02848684794753,
+     "motivo": "resolucion",
+     "t_abre": 1798861450,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -332435,6 +333141,10 @@
     [
      1798868408,
      110297.44
+    ],
+    [
+     1798872631,
+     113264.95
     ]
    ],
    "muerto": null,
@@ -333018,7 +333728,7 @@
    ]
   },
   "azar32": {
-   "efectivo": 21728.72292375884,
+   "efectivo": 46282.1524906594,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -333062,28 +333772,6 @@
      "event_id": "1643430",
      "ultimo": 0.9725,
      "pregunta": "Thierno Barry: 3+ goals",
-     "categoria": "deportes"
-    },
-    "8166796": {
-     "lado": "NO",
-     "acciones": 12293.510733353818,
-     "entrada": 0.9095,
-     "monto": 11180.948011985298,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
-     "categoria": "deportes"
-    },
-    "8166813": {
-     "lado": "NO",
-     "acciones": 12259.918833546744,
-     "entrada": 0.9095,
-     "monto": 11150.396179110763,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
      "categoria": "deportes"
     }
    },
@@ -340107,6 +340795,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11180.948011985298,
+     "pnl": 1112.5627213685202,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166813",
+     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11150.396179110763,
+     "pnl": 1109.5226544359812,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -341857,6 +342571,10 @@
     [
      1798868408,
      85248.0
+    ],
+    [
+     1798872631,
+     87703.34
     ]
    ],
    "muerto": null,
@@ -342411,7 +343129,7 @@
    ]
   },
   "azar33": {
-   "efectivo": 11290.959772316739,
+   "efectivo": 34693.82241580784,
    "posiciones": {
     "8145078": {
      "lado": "NO",
@@ -342464,41 +343182,19 @@
      "monto": 10692.24715067664,
      "t_abre": 1798865091,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 11132.059324610957,
-     "entrada": 0.88546875,
-     "monto": 9857.090655089109,
-     "t_abre": 1798865091,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166796": {
+    "8181599": {
      "lado": "NO",
-     "acciones": 11711.806565662308,
-     "entrada": 0.9095,
-     "monto": 10651.888071469868,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
-     "categoria": "deportes"
-    },
-    "8166813": {
-     "lado": "NO",
-     "acciones": 11679.804166897065,
-     "entrada": 0.9095,
-     "monto": 10622.781889792881,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
+     "acciones": 10782.372892758707,
+     "entrada": 0.86619875,
+     "monto": 9339.677921741477,
+     "t_abre": 1798872631,
+     "event_id": "1652139",
+     "ultimo": 0.855,
+     "pregunta": "Set 2 Winner: Aishi Das vs Gabriela Knutson",
      "categoria": "deportes"
     }
    },
@@ -349717,6 +350413,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10651.888071469868,
+     "pnl": 1059.9184941924395,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166813",
+     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10622.781889792881,
+     "pnl": 1057.0222771041845,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 9857.090655089109,
+     "pnl": -506.1608224159063,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -351467,10 +352202,14 @@
     [
      1798868408,
      81214.23
+    ],
+    [
+     1798872631,
+     83104.4
     ]
    ],
    "muerto": null,
-   "n_entradas": 563,
+   "n_entradas": 564,
    "operados": [
     "7626912",
     "7626917",
@@ -352034,11 +352773,12 @@
     "8172684",
     "8175184",
     "8175185",
+    "8181599",
     "8181657"
    ]
   },
   "azar34": {
-   "efectivo": 15930.227240706761,
+   "efectivo": 38170.68343504945,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -352073,17 +352813,6 @@
      "pregunta": "Stephon Castle: Rebounds O/U 1.5",
      "categoria": "deportes"
     },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 7393.478918128759,
-     "entrada": 0.88546875,
-     "monto": 6546.694535786824,
-     "t_abre": 1798861450,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
     "8169458": {
      "lado": "SI",
      "acciones": 13751.870922025428,
@@ -352091,7 +352820,7 @@
      "monto": 11978.154610502588,
      "t_abre": 1798865091,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
@@ -352102,30 +352831,19 @@
      "monto": 11097.66305025946,
      "t_abre": 1798865091,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 13111.802317582045,
-     "entrada": 0.9095,
-     "monto": 11925.18420784087,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166813": {
+    "8145078": {
      "lado": "NO",
-     "acciones": 13075.974443893583,
-     "entrada": 0.9095,
-     "monto": 11892.598756721214,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
+     "acciones": 10377.459079078044,
+     "entrada": 0.9788371875,
+     "monto": 10157.842858361093,
+     "t_abre": 1798872631,
+     "event_id": "1643430",
+     "ultimo": 0.9725,
+     "pregunta": "Thierno Barry: 3+ goals",
      "categoria": "deportes"
     }
    },
@@ -359461,6 +360179,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11925.18420784087,
+     "pnl": 1186.6181097411754,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166813",
+     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11892.598756721214,
+     "pnl": 1183.375687172369,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 6546.694535786824,
+     "pnl": -336.17224455866744,
+     "motivo": "resolucion",
+     "t_abre": 1798861450,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -361211,10 +361968,14 @@
     [
      1798868408,
      90922.35
+    ],
+    [
+     1798872631,
+     90449.99
     ]
    ],
    "muerto": null,
-   "n_entradas": 572,
+   "n_entradas": 573,
    "operados": [
     "7625927",
     "7626913",
@@ -361730,6 +362491,7 @@
     "8144463",
     "8144476",
     "8145077",
+    "8145078",
     "8146623",
     "8149968",
     "8151278",
@@ -361791,7 +362553,7 @@
    ]
   },
   "azar35": {
-   "efectivo": 19060.513446020603,
+   "efectivo": 40642.72238824216,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -361833,41 +362595,19 @@
      "monto": 7586.780066475135,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 10651.547159068416,
-     "entrada": 0.88546875,
-     "monto": 9431.612148506361,
-     "t_abre": 1798865091,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166796": {
+    "8172042": {
      "lado": "NO",
-     "acciones": 10340.706159107702,
-     "entrada": 0.9095,
-     "monto": 9404.872251708455,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
-     "categoria": "deportes"
-    },
-    "8166951": {
-     "lado": "SI",
-     "acciones": 10312.450279012473,
-     "entrada": 0.9095,
-     "monto": 9379.173528761845,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Lauri Markkanen: Rebounds O/U 1.5",
+     "acciones": 8760.63946711003,
+     "entrada": 0.9152582,
+     "monto": 8018.247109516085,
+     "t_abre": 1798872631,
+     "event_id": "1650534",
+     "ultimo": 0.906,
+     "pregunta": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
      "categoria": "deportes"
     }
    },
@@ -369060,6 +369800,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 9404.872251708455,
+     "pnl": 935.8339073992465,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166951",
+     "pregunta": "Lauri Markkanen: Rebounds O/U 1.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 9379.173528761845,
+     "pnl": 933.2767502506285,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 9431.612148506361,
+     "pnl": -484.3125348888934,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -370810,10 +371589,14 @@
     [
      1798868408,
      71706.49
+    ],
+    [
+     1798872631,
+     71368.87
     ]
    ],
    "muerto": null,
-   "n_entradas": 560,
+   "n_entradas": 561,
    "operados": [
     "7625927",
     "7626911",
@@ -371369,6 +372152,7 @@
     "8169252",
     "8169536",
     "8169685",
+    "8172042",
     "8172655",
     "8172658",
     "8172691",
@@ -371378,7 +372162,7 @@
    ]
   },
   "azar36": {
-   "efectivo": 35062.01155731696,
+   "efectivo": 64468.787370419224,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -371409,7 +372193,7 @@
      "monto": 465.83434242052317,
      "t_abre": 1798854823,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -371420,30 +372204,8 @@
      "monto": 3308.8449471848,
      "t_abre": 1798861450,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
-     "categoria": "deportes"
-    },
-    "8166796": {
-     "lado": "NO",
-     "acciones": 14723.503822824077,
-     "entrada": 0.9095,
-     "monto": 13391.026726858498,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
-     "categoria": "deportes"
-    },
-    "8166828": {
-     "lado": "NO",
-     "acciones": 14683.271990278192,
-     "entrada": 0.9095,
-     "monto": 13354.435875158015,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 7.5",
      "categoria": "deportes"
     },
     "8169252": {
@@ -378751,6 +379513,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 13391.026726858498,
+     "pnl": 1332.4770959655798,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166828",
+     "pregunta": "Derrick White: Assists O/U 7.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 13354.435875158015,
+     "pnl": 1328.836115120177,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -380501,6 +381289,10 @@
     [
      1798868408,
      101973.7
+    ],
+    [
+     1798872631,
+     104813.7
     ]
    ],
    "muerto": null,
@@ -381077,7 +381869,7 @@
    ]
   },
   "azar37": {
-   "efectivo": 12544.379335365778,
+   "efectivo": 42428.61663395689,
    "posiciones": {
     "8145078": {
      "lado": "NO",
@@ -381119,7 +381911,7 @@
      "monto": 10640.225046765116,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -381130,7 +381922,7 @@
      "monto": 13654.653032567157,
      "t_abre": 1798865091,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
@@ -381143,28 +381935,6 @@
      "event_id": "1583729",
      "ultimo": 0.9299999999999999,
      "pregunta": "Darius Garland: Assists O/U 1.5",
-     "categoria": "deportes"
-    },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 14962.56117652805,
-     "entrada": 0.9095,
-     "monto": 13608.449390052261,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166821": {
-     "lado": "SI",
-     "acciones": 14921.67612206306,
-     "entrada": 0.9095,
-     "monto": 13571.264433016353,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Rebounds O/U 7.5",
      "categoria": "deportes"
     }
    },
@@ -388448,6 +389218,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 13608.449390052261,
+     "pnl": 1354.111786475789,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166821",
+     "pregunta": "Paul George: Rebounds O/U 7.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 13571.264433016353,
+     "pnl": 1350.4116890467067,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -390198,6 +390994,10 @@
     [
      1798868408,
      103756.23
+    ],
+    [
+     1798872631,
+     104089.6
     ]
    ],
    "muerto": null,
@@ -390774,7 +391574,7 @@
    ]
   },
   "azar38": {
-   "efectivo": 8607.972750289098,
+   "efectivo": 20878.610441148092,
    "posiciones": {
     "8168414": {
      "lado": "SI",
@@ -390805,7 +391605,7 @@
      "monto": 10540.36135183554,
      "t_abre": 1798865091,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
@@ -390831,26 +391631,15 @@
      "pregunta": "Thierno Barry: 3+ goals",
      "categoria": "deportes"
     },
-    "8166790": {
+    "8169252": {
      "lado": "SI",
-     "acciones": 11538.63617457905,
-     "entrada": 0.9095,
-     "monto": 10494.389600779645,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166828": {
-     "lado": "NO",
-     "acciones": 11507.106962241434,
-     "entrada": 0.9095,
-     "monto": 10465.713782158584,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 7.5",
+     "acciones": 11602.6030989808,
+     "entrada": 0.92868,
+     "monto": 10775.10544596149,
+     "t_abre": 1798872631,
+     "event_id": "1583727",
+     "ultimo": 0.9199999999999999,
+     "pregunta": "Stephon Castle: Rebounds O/U 1.5",
      "categoria": "deportes"
     }
    },
@@ -398082,6 +398871,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10494.389600779645,
+     "pnl": 1044.2465737994044,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166828",
+     "pregunta": "Derrick White: Assists O/U 7.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10465.713782158584,
+     "pnl": 1041.3931800828504,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -399832,10 +400647,14 @@
     [
      1798868408,
      80013.4
+    ],
+    [
+     1798872631,
+     82277.77
     ]
    ],
    "muerto": null,
-   "n_entradas": 563,
+   "n_entradas": 564,
    "operados": [
     "7625926",
     "7625927",
@@ -400390,6 +401209,7 @@
     "8168406",
     "8168414",
     "8169127",
+    "8169252",
     "8169277",
     "8169458",
     "8169531",
@@ -400403,7 +401223,7 @@
    ]
   },
   "azar39": {
-   "efectivo": 17996.432496555994,
+   "efectivo": 29686.01000269482,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -400423,7 +401243,7 @@
      "monto": 234.4598285669017,
      "t_abre": 1798854823,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -400445,30 +401265,8 @@
      "monto": 10004.206711089908,
      "t_abre": 1798865091,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
-     "categoria": "deportes"
-    },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 10974.099321603591,
-     "entrada": 0.9095,
-     "monto": 9980.943332998466,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 10944.112700785507,
-     "entrada": 0.9095,
-     "monto": 9953.670501364419,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
      "categoria": "deportes"
     },
     "8169597": {
@@ -400480,6 +401278,17 @@
      "event_id": "1583729",
      "ultimo": 0.9299999999999999,
      "pregunta": "Darius Garland: Assists O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8145078": {
+     "lado": "NO",
+     "acciones": 10449.781278104809,
+     "entrada": 0.9788371875,
+     "monto": 10228.634516250268,
+     "t_abre": 1798872631,
+     "event_id": "1643430",
+     "ultimo": 0.9725,
+     "pregunta": "Thierno Barry: 3+ goals",
      "categoria": "deportes"
     }
    },
@@ -407685,6 +408494,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 9980.943332998466,
+     "pnl": 993.1559886051255,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 9953.670501364419,
+     "pnl": 990.4421994210879,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -409435,10 +410270,14 @@
     [
      1798868408,
      76011.55
+    ],
+    [
+     1798872631,
+     78134.35
     ]
    ],
    "muerto": null,
-   "n_entradas": 561,
+   "n_entradas": 562,
    "operados": [
     "7682323",
     "7682325",
@@ -409947,6 +410786,7 @@
     "8144446",
     "8144470",
     "8145077",
+    "8145078",
     "8150856",
     "8151270",
     "8151278",
@@ -410004,7 +410844,7 @@
    ]
   },
   "azar40": {
-   "efectivo": 0.0,
+   "efectivo": 13562.366612008935,
    "posiciones": {
     "8145077": {
      "lado": "NO",
@@ -410046,7 +410886,7 @@
      "monto": 11665.38066297195,
      "t_abre": 1798865091,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
@@ -410057,30 +410897,8 @@
      "monto": 11646.076093233367,
      "t_abre": 1798865091,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166935": {
-     "lado": "NO",
-     "acciones": 12765.727786751566,
-     "entrada": 0.9095,
-     "monto": 11610.429422050549,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Jaren Jackson Jr.: Rebounds O/U 1.5",
-     "categoria": "deportes"
-    },
-    "8166947": {
-     "lado": "NO",
-     "acciones": 12730.845558389132,
-     "entrada": 0.9095,
-     "monto": 11578.704035354915,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Keyonte George: Rebounds O/U 3.5",
      "categoria": "deportes"
     },
     "8169597": {
@@ -410092,6 +410910,28 @@
      "event_id": "1583729",
      "ultimo": 0.9299999999999999,
      "pregunta": "Darius Garland: Assists O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8169252": {
+     "lado": "SI",
+     "acciones": 445.3913812067375,
+     "entrada": 0.92868,
+     "monto": 413.62606789907295,
+     "t_abre": 1798872631,
+     "event_id": "1583727",
+     "ultimo": 0.9199999999999999,
+     "pregunta": "Stephon Castle: Rebounds O/U 1.5",
+     "categoria": "deportes"
+    },
+    "8181599": {
+     "lado": "NO",
+     "acciones": 13300.158497380296,
+     "entrada": 0.86619875,
+     "monto": 11520.580665232692,
+     "t_abre": 1798872631,
+     "event_id": "1652139",
+     "ultimo": 0.855,
+     "pregunta": "Set 2 Winner: Aishi Das vs Gabriela Knutson",
      "categoria": "deportes"
     }
    },
@@ -417414,6 +418254,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166935",
+     "pregunta": "Jaren Jackson Jr.: Rebounds O/U 1.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11610.429422050549,
+     "pnl": 1155.298364701017,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166947",
+     "pregunta": "Keyonte George: Rebounds O/U 3.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11578.704035354915,
+     "pnl": 1152.1415230342172,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -419164,10 +420030,14 @@
     [
      1798868408,
      88440.55
+    ],
+    [
+     1798872631,
+     87928.89
     ]
    ],
    "muerto": null,
-   "n_entradas": 571,
+   "n_entradas": 573,
    "operados": [
     "7493018",
     "7552648",
@@ -419729,6 +420599,7 @@
     "8168406",
     "8168414",
     "8169127",
+    "8169252",
     "8169277",
     "8169458",
     "8169536",
@@ -419739,11 +420610,12 @@
     "8172683",
     "8172685",
     "8175184",
-    "8175185"
+    "8175185",
+    "8181599"
    ]
   },
   "azar41": {
-   "efectivo": 15186.780805268092,
+   "efectivo": 44394.91889159706,
    "posiciones": {
     "8168414": {
      "lado": "SI",
@@ -419774,7 +420646,7 @@
      "monto": 16359.334786715217,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -419800,37 +420672,26 @@
      "pregunta": "Darius Garland: Assists O/U 1.5",
      "categoria": "deportes"
     },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 22911.594286627627,
-     "entrada": 0.88546875,
-     "monto": 20287.500753487308,
-     "t_abre": 1798865091,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+    "8172042": {
+     "lado": "NO",
+     "acciones": 18865.046157574776,
+     "entrada": 0.9152582,
+     "monto": 17266.388189098805,
+     "t_abre": 1798872631,
+     "event_id": "1650534",
+     "ultimo": 0.906,
+     "pregunta": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
      "categoria": "deportes"
     },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 22268.21134045451,
-     "entrada": 0.9095,
-     "monto": 20252.938214143374,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
-     "categoria": "deportes"
-    },
-    "8166821": {
-     "lado": "SI",
-     "acciones": 22207.363667201844,
-     "entrada": 0.9095,
-     "monto": 20197.597255320077,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Rebounds O/U 7.5",
+    "8181599": {
+     "lado": "NO",
+     "acciones": 19910.889888718706,
+     "entrada": 0.86619875,
+     "monto": 17246.787932995783,
+     "t_abre": 1798872631,
+     "event_id": "1652139",
+     "ultimo": 0.855,
+     "pregunta": "Set 2 Winner: Aishi Das vs Gabriela Knutson",
      "categoria": "deportes"
     }
    },
@@ -427296,6 +428157,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 20252.938214143374,
+     "pnl": 2015.2731263111345,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166821",
+     "pregunta": "Paul George: Rebounds O/U 7.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 20197.597255320077,
+     "pnl": 2009.7664118817665,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 20287.500753487308,
+     "pnl": -1041.7615527201015,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -429046,10 +429946,14 @@
     [
      1798868408,
      154416.46
+    ],
+    [
+     1798872631,
+     153461.82
     ]
    ],
    "muerto": null,
-   "n_entradas": 582,
+   "n_entradas": 584,
    "operados": [
     "7493018",
     "7597213",
@@ -429626,17 +430530,19 @@
     "8169536",
     "8169597",
     "8169685",
+    "8172042",
     "8172637",
     "8172642",
     "8172644",
     "8172683",
     "8175184",
     "8175185",
-    "8179590"
+    "8179590",
+    "8181599"
    ]
   },
   "azar42": {
-   "efectivo": 518.865073639332,
+   "efectivo": 18343.71666325607,
    "posiciones": {
     "8145078": {
      "lado": "NO",
@@ -429682,28 +430588,6 @@
      "pregunta": "Thierno Barry: 2+ goals",
      "categoria": "deportes"
     },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 13514.404495343568,
-     "entrada": 0.9095,
-     "monto": 12291.350888514975,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166947": {
-     "lado": "NO",
-     "acciones": 13477.476515077677,
-     "entrada": 0.9095,
-     "monto": 12257.764890463146,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Keyonte George: Rebounds O/U 3.5",
-     "categoria": "deportes"
-    },
     "8169536": {
      "lado": "SI",
      "acciones": 13401.75033971531,
@@ -429711,7 +430595,7 @@
      "monto": 11737.772265348332,
      "t_abre": 1798868408,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -429726,15 +430610,26 @@
      "pregunta": "Darius Garland: Assists O/U 1.5",
      "categoria": "deportes"
     },
-    "8169685": {
+    "8169458": {
      "lado": "SI",
-     "acciones": 13790.031426523792,
-     "entrada": 0.88546875,
-     "monto": 12210.641889704739,
-     "t_abre": 1798868408,
+     "acciones": 11854.393770005569,
+     "entrada": 0.87583875,
+     "monto": 10382.537421529465,
+     "t_abre": 1798872631,
      "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "ultimo": 0.865,
+     "pregunta": "Darius Garland: Points O/U 9.5",
+     "categoria": "deportes"
+    },
+    "8172042": {
+     "lado": "NO",
+     "acciones": 11328.080313899434,
+     "entrada": 0.9152582,
+     "monto": 10368.118397555032,
+     "t_abre": 1798872631,
+     "event_id": "1650534",
+     "ultimo": 0.906,
+     "pregunta": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
      "categoria": "deportes"
     }
    },
@@ -437044,6 +437939,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 12291.350888514975,
+     "pnl": 1223.0536068285928,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166947",
+     "pregunta": "Keyonte George: Rebounds O/U 3.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 12257.764890463146,
+     "pnl": 1219.7116246145306,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 12210.641889704739,
+     "pnl": -627.0154914247541,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -438794,10 +439728,14 @@
     [
      1798868408,
      93316.85
+    ],
+    [
+     1798872631,
+     92284.63
     ]
    ],
    "muerto": null,
-   "n_entradas": 571,
+   "n_entradas": 573,
    "operados": [
     "7552648",
     "7625926",
@@ -439363,9 +440301,11 @@
     "8169152",
     "8169190",
     "8169252",
+    "8169458",
     "8169536",
     "8169597",
     "8169685",
+    "8172042",
     "8172643",
     "8172655",
     "8175187",
@@ -439373,7 +440313,7 @@
    ]
   },
   "azar43": {
-   "efectivo": 25206.72828044212,
+   "efectivo": 53709.64188694979,
    "posiciones": {
     "8145078": {
      "lado": "NO",
@@ -439417,28 +440357,6 @@
      "event_id": "1583727",
      "ultimo": 0.9199999999999999,
      "pregunta": "Stephon Castle: Rebounds O/U 1.5",
-     "categoria": "deportes"
-    },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 14270.954426090404,
-     "entrada": 0.9095,
-     "monto": 12979.433050529222,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166821": {
-     "lado": "SI",
-     "acciones": 14231.959180417265,
-     "entrada": 0.9095,
-     "monto": 12943.966874589501,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Rebounds O/U 7.5",
      "categoria": "deportes"
     }
    },
@@ -446657,6 +447575,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 12979.433050529222,
+     "pnl": 1291.5213755611821,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166821",
+     "pregunta": "Paul George: Rebounds O/U 7.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 12943.966874589501,
+     "pnl": 1287.9923058277636,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -448407,6 +449351,10 @@
     [
      1798868408,
      98960.36
+    ],
+    [
+     1798872631,
+     101810.65
     ]
    ],
    "muerto": null,
@@ -448976,7 +449924,7 @@
    ]
   },
   "azar44": {
-   "efectivo": 15356.235660283266,
+   "efectivo": 41413.69523164696,
    "posiciones": {
     "8169252": {
      "lado": "SI",
@@ -449018,30 +449966,8 @@
      "monto": 11380.473448101864,
      "t_abre": 1798865091,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 12477.424521746132,
-     "entrada": 0.9095,
-     "monto": 11348.217602528106,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 12443.330079281652,
-     "entrada": 0.9095,
-     "monto": 11317.208707106662,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
      "categoria": "deportes"
     },
     "8168414": {
@@ -449055,15 +449981,15 @@
      "pregunta": "Stephon Castle: Points O/U 9.5",
      "categoria": "deportes"
     },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 12764.104435081195,
-     "entrada": 0.88546875,
-     "monto": 11302.215599000803,
-     "t_abre": 1798868408,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+    "8172042": {
+     "lado": "NO",
+     "acciones": 10472.610630674808,
+     "entrada": 0.9152582,
+     "monto": 9585.14275513229,
+     "t_abre": 1798872631,
+     "event_id": "1650534",
+     "ultimo": 0.906,
+     "pregunta": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
      "categoria": "deportes"
     }
    },
@@ -456503,6 +457429,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11348.217602528106,
+     "pnl": 1129.206919218026,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11317.208707106662,
+     "pnl": 1126.12137217499,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 11302.215599000803,
+     "pnl": -580.3678735325993,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -458253,10 +459218,14 @@
     [
      1798868408,
      86274.75
+    ],
+    [
+     1798872631,
+     85315.51
     ]
    ],
    "muerto": null,
-   "n_entradas": 580,
+   "n_entradas": 581,
    "operados": [
     "7552648",
     "7611715",
@@ -458829,6 +459798,7 @@
     "8169597",
     "8169685",
     "8169902",
+    "8172042",
     "8172641",
     "8172643",
     "8172650",
@@ -458841,7 +459811,7 @@
    ]
   },
   "azar45": {
-   "efectivo": 28269.314887502263,
+   "efectivo": 62694.17922172208,
    "posiciones": {
     "8168414": {
      "lado": "SI",
@@ -458883,41 +459853,19 @@
      "monto": 43.685695168667735,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
-    "8169685": {
+    "8169458": {
      "lado": "SI",
-     "acciones": 17157.44571078444,
-     "entrada": 0.88546875,
-     "monto": 15192.38200672116,
-     "t_abre": 1798865091,
+     "acciones": 15156.27079486515,
+     "entrada": 0.87583875,
+     "monto": 13274.449267636199,
+     "t_abre": 1798872631,
      "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
-    "8166813": {
-     "lado": "NO",
-     "acciones": 16666.299854404133,
-     "entrada": 0.9095,
-     "monto": 15157.999717580558,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
-     "categoria": "deportes"
-    },
-    "8166951": {
-     "lado": "SI",
-     "acciones": 16620.759350392957,
-     "entrada": 0.9095,
-     "monto": 15116.580629182394,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Lauri Markkanen: Rebounds O/U 1.5",
+     "ultimo": 0.865,
+     "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     }
    },
@@ -466045,6 +466993,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166813",
+     "pregunta": "Neemias Queta: Rebounds O/U 5.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 15157.999717580558,
+     "pnl": 1508.3001368235746,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166951",
+     "pregunta": "Lauri Markkanen: Rebounds O/U 1.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 15116.580629182394,
+     "pnl": 1504.1787212105628,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 15192.38200672116,
+     "pnl": -780.1276096622314,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -467795,10 +468782,14 @@
     [
      1798868408,
      115570.62
+    ],
+    [
+     1798872631,
+     118123.32
     ]
    ],
    "muerto": null,
-   "n_entradas": 555,
+   "n_entradas": 556,
    "operados": [
     "7493018",
     "7625926",
@@ -468346,6 +469337,7 @@
     "8169190",
     "8169252",
     "8169405",
+    "8169458",
     "8169536",
     "8169685",
     "8172641",
@@ -468358,7 +469350,7 @@
    ]
   },
   "azar46": {
-   "efectivo": 9529.40106270906,
+   "efectivo": 22451.382381385607,
    "posiciones": {
     "8145078": {
      "lado": "NO",
@@ -468404,28 +469396,6 @@
      "pregunta": "Stephon Castle: Points O/U 9.5",
      "categoria": "deportes"
     },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 11972.515864251765,
-     "entrada": 0.9095,
-     "monto": 10889.003178536981,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 11939.801079836336,
-     "entrada": 0.9095,
-     "monto": 10859.249082111148,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
-     "categoria": "deportes"
-    },
     "8169458": {
      "lado": "SI",
      "acciones": 12467.325358203323,
@@ -468433,7 +469403,7 @@
      "monto": 10859.289733502259,
      "t_abre": 1798868408,
      "event_id": "1583729",
-     "ultimo": 0.86,
+     "ultimo": 0.865,
      "pregunta": "Darius Garland: Points O/U 9.5",
      "categoria": "deportes"
     },
@@ -468444,8 +469414,19 @@
      "monto": 4880.934727742322,
      "t_abre": 1798868408,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
+     "categoria": "deportes"
+    },
+    "8169597": {
+     "lado": "SI",
+     "acciones": 11713.591321561362,
+     "entrada": 0.938255,
+     "monto": 10990.335625411555,
+     "t_abre": 1798872631,
+     "event_id": "1583729",
+     "ultimo": 0.9299999999999999,
+     "pregunta": "Darius Garland: Assists O/U 1.5",
      "categoria": "deportes"
     }
    },
@@ -475521,6 +476502,32 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10889.003178536981,
+     "pnl": 1083.5126857147843,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10859.249082111148,
+     "pnl": 1080.551997725188,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -477271,10 +478278,14 @@
     [
      1798868408,
      82824.3
+    ],
+    [
+     1798872631,
+     83927.28
     ]
    ],
    "muerto": null,
-   "n_entradas": 552,
+   "n_entradas": 553,
    "operados": [
     "7625927",
     "7626911",
@@ -477818,6 +478829,7 @@
     "8169410",
     "8169458",
     "8169536",
+    "8169597",
     "8172646",
     "8172650",
     "8172656",
@@ -477831,7 +478843,7 @@
    ]
   },
   "azar47": {
-   "efectivo": 8729.165033609284,
+   "efectivo": 35476.02436379636,
    "posiciones": {
     "8168414": {
      "lado": "SI",
@@ -477866,28 +478878,6 @@
      "pregunta": "Thierno Barry: 2+ goals",
      "categoria": "deportes"
     },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 12958.35006105255,
-     "entrada": 0.9095,
-     "monto": 11785.619380527294,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
-     "categoria": "deportes"
-    },
-    "8166796": {
-     "lado": "NO",
-     "acciones": 12922.94149417874,
-     "entrada": 0.9095,
-     "monto": 11753.415288955564,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
-     "categoria": "deportes"
-    },
     "8169536": {
      "lado": "SI",
      "acciones": 1458.6021382580248,
@@ -477895,7 +478885,7 @@
      "monto": 1277.5002735192356,
      "t_abre": 1798868408,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -477910,15 +478900,15 @@
      "pregunta": "Darius Garland: Assists O/U 1.5",
      "categoria": "deportes"
     },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 13240.833353360755,
-     "entrada": 0.88546875,
-     "monto": 11724.344158358655,
-     "t_abre": 1798868408,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+    "8145078": {
+     "lado": "NO",
+     "acciones": 10478.486486668398,
+     "entrada": 0.9788371875,
+     "monto": 10256.732241867252,
+     "t_abre": 1798872631,
+     "event_id": "1643430",
+     "ultimo": 0.9725,
+     "pregunta": "Thierno Barry: 3+ goals",
      "categoria": "deportes"
     }
    },
@@ -485111,6 +486101,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11785.619380527294,
+     "pnl": 1172.7306805252556,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 11753.415288955564,
+     "pnl": 1169.5262052231756,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 11724.344158358655,
+     "pnl": -602.0441415356217,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -486861,10 +487890,14 @@
     [
      1798868408,
      89600.44
+    ],
+    [
+     1798872631,
+     91330.55
     ]
    ],
    "muerto": null,
-   "n_entradas": 561,
+   "n_entradas": 562,
    "operados": [
     "7625927",
     "7626913",
@@ -487371,6 +488404,7 @@
     "8144453",
     "8144455",
     "8145077",
+    "8145078",
     "8146623",
     "8149972",
     "8151406",
@@ -487430,7 +488464,7 @@
    ]
   },
   "azar48": {
-   "efectivo": 13116.362931175185,
+   "efectivo": 34091.76613325227,
    "posiciones": {
     "8145078": {
      "lado": "NO",
@@ -487472,7 +488506,7 @@
      "monto": 13413.08166792191,
      "t_abre": 1798857927,
      "event_id": "1583727",
-     "ultimo": 0.865,
+     "ultimo": 0.64,
      "pregunta": "Stephon Castle: 3-Pointers Made O/U 0.5",
      "categoria": "deportes"
     },
@@ -487487,37 +488521,26 @@
      "pregunta": "Stephon Castle: Points O/U 9.5",
      "categoria": "deportes"
     },
-    "8166790": {
+    "8169458": {
      "lado": "SI",
-     "acciones": 15931.845252555438,
-     "entrada": 0.9095,
-     "monto": 14490.01325719917,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166796": {
-     "lado": "NO",
-     "acciones": 15888.311638677867,
-     "entrada": 0.9095,
-     "monto": 14450.41943537752,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Paul George: Assists O/U 4.5",
-     "categoria": "deportes"
-    },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 16319.574835640586,
-     "entrada": 0.88546875,
-     "monto": 14450.473530246125,
-     "t_abre": 1798868408,
+     "acciones": 14026.701747003199,
+     "entrada": 0.87583875,
+     "monto": 12285.128924718098,
+     "t_abre": 1798872631,
      "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "ultimo": 0.865,
+     "pregunta": "Darius Garland: Points O/U 9.5",
+     "categoria": "deportes"
+    },
+    "8172042": {
+     "lado": "NO",
+     "acciones": 13403.941779900153,
+     "entrada": 0.9152582,
+     "monto": 12268.06762637621,
+     "t_abre": 1798872631,
+     "event_id": "1650534",
+     "ultimo": 0.906,
+     "pregunta": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
      "categoria": "deportes"
     }
    },
@@ -494944,6 +495967,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 14490.01325719917,
+     "pnl": 1441.8319953562677,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166796",
+     "pregunta": "Paul George: Assists O/U 4.5",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 14450.41943537752,
+     "pnl": 1437.8922033003473,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 14450.473530246125,
+     "pnl": -742.0306683080344,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -496694,10 +497756,14 @@
     [
      1798868408,
      110306.78
+    ],
+    [
+     1798872631,
+     109195.71
     ]
    ],
    "muerto": null,
-   "n_entradas": 579,
+   "n_entradas": 581,
    "operados": [
     "7611715",
     "7625927",
@@ -497267,8 +498333,10 @@
     "8168414",
     "8169190",
     "8169252",
+    "8169458",
     "8169536",
     "8169685",
+    "8172042",
     "8172636",
     "8172641",
     "8172643",
@@ -497281,7 +498349,7 @@
    ]
   },
   "azar49": {
-   "efectivo": 17792.751930511142,
+   "efectivo": 49327.29551510443,
    "posiciones": {
     "8168414": {
      "lado": "SI",
@@ -497316,17 +498384,6 @@
      "pregunta": "Darius Garland: Assists O/U 1.5",
      "categoria": "deportes"
     },
-    "8169685": {
-     "lado": "SI",
-     "acciones": 11334.861372114621,
-     "entrada": 0.88546875,
-     "monto": 10036.665530589618,
-     "t_abre": 1798865091,
-     "event_id": "1583729",
-     "ultimo": 0.875,
-     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-     "categoria": "deportes"
-    },
     "8145078": {
      "lado": "NO",
      "acciones": 10249.632564362679,
@@ -497336,28 +498393,6 @@
      "event_id": "1643430",
      "ultimo": 0.9725,
      "pregunta": "Thierno Barry: 3+ goals",
-     "categoria": "deportes"
-    },
-    "8166790": {
-     "lado": "SI",
-     "acciones": 11021.688344691414,
-     "entrada": 0.9095,
-     "monto": 10024.225549496841,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Derrick White: Assists O/U 6.5",
-     "categoria": "deportes"
-    },
-    "8166794": {
-     "lado": "SI",
-     "acciones": 10991.571687325586,
-     "entrada": 0.9095,
-     "monto": 9996.83444962262,
-     "t_abre": 1798868408,
-     "event_id": "1583732",
-     "ultimo": 0.9,
-     "pregunta": "Payton Pritchard: Assists O/U 5.5",
      "categoria": "deportes"
     }
    },
@@ -504576,6 +505611,45 @@
      "motivo": "resolucion",
      "t_abre": 1798861450,
      "t_cierra": 1798865091
+    },
+    {
+     "mercado_id": "8166790",
+     "pregunta": "Derrick White: Assists O/U 6.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 10024.225549496841,
+     "pnl": 997.4627951945731,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8166794",
+     "pregunta": "Payton Pritchard: Assists O/U 5.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.9095,
+     "salida": 1.0,
+     "monto": 9996.83444962262,
+     "pnl": 994.737237702966,
+     "motivo": "resolucion",
+     "t_abre": 1798868408,
+     "t_cierra": 1798872631
+    },
+    {
+     "mercado_id": "8169685",
+     "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.88546875,
+     "salida": 0.84,
+     "monto": 10036.665530589618,
+     "pnl": -515.3819780133363,
+     "motivo": "resolucion",
+     "t_abre": 1798865091,
+     "t_cierra": 1798872631
     }
    ],
    "curva": [
@@ -506326,6 +507400,10 @@
     [
      1798868408,
      76428.68
+    ],
+    [
+     1798872631,
+     78233.29
     ]
    ],
    "muerto": null,
@@ -508008,18 +509086,6 @@
    "pregunta": "UTR: Aryan Jit Singh vs. Natsuki Yamamoto",
    "evento": "1624808"
   },
-  "8172668": {
-   "pregunta": "Merih Demiral: 1+ goals + assists",
-   "evento": "1650684"
-  },
-  "8172669": {
-   "pregunta": "Merih Demiral: 2+ goals + assists",
-   "evento": "1650684"
-  },
-  "8172670": {
-   "pregunta": "Merih Demiral: 3+ goals + assists",
-   "evento": "1650684"
-  },
   "8165836": {
    "pregunta": "UTR: Ryan Corcoran vs. Anirudh Nallaparaju",
    "evento": "1648522"
@@ -508108,34 +509174,6 @@
    "pregunta": "Game Spread: Gabriela Knutson (-6.5) vs Aishi Das (+6.5)",
    "evento": "1652139"
   },
-  "8169403": {
-   "pregunta": "VJ Edgecombe: Points O/U 12.5",
-   "evento": "1583730"
-  },
-  "8169413": {
-   "pregunta": "VJ Edgecombe: Rebounds O/U 5.5",
-   "evento": "1583730"
-  },
-  "8169428": {
-   "pregunta": "VJ Edgecombe: Assists O/U 3.5",
-   "evento": "1583730"
-  },
-  "8178413": {
-   "pregunta": "Ryan Rollins: Points O/U 13.5",
-   "evento": "1583730"
-  },
-  "8178416": {
-   "pregunta": "Ryan Rollins: Rebounds O/U 3.5",
-   "evento": "1583730"
-  },
-  "8178418": {
-   "pregunta": "Ryan Rollins: Assists O/U 4.5",
-   "evento": "1583730"
-  },
-  "8183228": {
-   "pregunta": "Kentavious Caldwell-Pope: Points O/U 5.5",
-   "evento": "1583730"
-  },
   "8138451": {
    "pregunta": "Super Smash: Wellington Firebirds vs Otago Volts",
    "evento": "1641282"
@@ -508152,104 +509190,16 @@
    "pregunta": "Darius Garland: Points O/U 9.5",
    "evento": "1583729"
   },
-  "8169462": {
-   "pregunta": "Darius Garland: Points O/U 14.5",
-   "evento": "1583729"
-  },
-  "8169466": {
-   "pregunta": "Darius Garland: Points O/U 19.5",
-   "evento": "1583729"
-  },
-  "8169470": {
-   "pregunta": "Darius Garland: Points O/U 24.5",
-   "evento": "1583729"
-  },
-  "8169474": {
-   "pregunta": "Darius Garland: Points O/U 29.5",
-   "evento": "1583729"
-  },
   "8169597": {
    "pregunta": "Darius Garland: Assists O/U 1.5",
-   "evento": "1583729"
-  },
-  "8169638": {
-   "pregunta": "Darius Garland: Assists O/U 3.5",
    "evento": "1583729"
   },
   "8169642": {
    "pregunta": "Darius Garland: Assists O/U 5.5",
    "evento": "1583729"
   },
-  "8169646": {
-   "pregunta": "Darius Garland: Assists O/U 7.5",
-   "evento": "1583729"
-  },
-  "8169649": {
-   "pregunta": "Darius Garland: Assists O/U 9.5",
-   "evento": "1583729"
-  },
   "8169685": {
    "pregunta": "Darius Garland: 3-Pointers Made O/U 0.5",
-   "evento": "1583729"
-  },
-  "8169688": {
-   "pregunta": "Darius Garland: 3-Pointers Made O/U 1.5",
-   "evento": "1583729"
-  },
-  "8169691": {
-   "pregunta": "Darius Garland: 3-Pointers Made O/U 2.5",
-   "evento": "1583729"
-  },
-  "8169884": {
-   "pregunta": "Jakob Poeltl: Points O/U 12.5",
-   "evento": "1583729"
-  },
-  "8169886": {
-   "pregunta": "Jakob Poeltl: Rebounds O/U 7.5",
-   "evento": "1583729"
-  },
-  "8169893": {
-   "pregunta": "Jakob Poeltl: Assists O/U 1.5",
-   "evento": "1583729"
-  },
-  "8169937": {
-   "pregunta": "Darius Garland: Points O/U 16.5",
-   "evento": "1583729"
-  },
-  "8169939": {
-   "pregunta": "Darius Garland: Rebounds O/U 2.5",
-   "evento": "1583729"
-  },
-  "8169944": {
-   "pregunta": "Darius Garland: Rebounds O/U 1.5",
-   "evento": "1583729"
-  },
-  "8169945": {
-   "pregunta": "Darius Garland: Rebounds O/U 3.5",
-   "evento": "1583729"
-  },
-  "8169946": {
-   "pregunta": "Darius Garland: Rebounds O/U 5.5",
-   "evento": "1583729"
-  },
-  "8170594": {
-   "pregunta": "Darius Garland: 3-Pointers Made O/U 3.5",
-   "evento": "1583729"
-  },
-  "8170596": {
-   "pregunta": "Darius Garland: 3-Pointers Made O/U 4.5",
-   "evento": "1583729"
-  },
-  "8170928": {
-   "pregunta": "Darius Garland: Steals O/U 0.5",
-   "evento": "1583729"
-  },
-  "8170929": {
-   "pregunta": "Darius Garland: Steals O/U 1.5",
-   "evento": "1583729"
-  },
-  "8176329": {
-   "pregunta": "Jakob Poeltl: Rebounds O/U 8.5",
    "evento": "1583729"
   },
   "8171427": {
@@ -508259,114 +509209,6 @@
   "8171428": {
    "pregunta": "UTR: Alice Pesci vs. Yuna Sugiyama",
    "evento": "1650345"
-  },
-  "8176843": {
-   "pregunta": "Marcus Smart: Points O/U 4.5",
-   "evento": "1583731"
-  },
-  "8176845": {
-   "pregunta": "Marcus Smart: Points O/U 9.5",
-   "evento": "1583731"
-  },
-  "8176846": {
-   "pregunta": "Marcus Smart: Points O/U 14.5",
-   "evento": "1583731"
-  },
-  "8170075": {
-   "pregunta": "M25 Bali: Aziz Dougaz vs Moez Echargui",
-   "evento": "1649716"
-  },
-  "8179646": {
-   "pregunta": "Brisbane International, Qualification: Shuai Zhang vs Elizara Yaneva",
-   "evento": "1652145"
-  },
-  "8181548": {
-   "pregunta": "Set 2 Winner: Shuai Zhang vs Elizara Yaneva",
-   "evento": "1652145"
-  },
-  "8181553": {
-   "pregunta": "Shuai Zhang vs. Elizara Yaneva: Total Sets O/U 2.5",
-   "evento": "1652145"
-  },
-  "8181559": {
-   "pregunta": "Zhang vs. Yaneva: Match O/U 21.5",
-   "evento": "1652145"
-  },
-  "8181565": {
-   "pregunta": "Zhang vs. Yaneva: Match O/U 22.5",
-   "evento": "1652145"
-  },
-  "8181570": {
-   "pregunta": "Zhang vs. Yaneva: Match O/U 23.5",
-   "evento": "1652145"
-  },
-  "8181576": {
-   "pregunta": "Set Handicap: Shuai Zhang (-1.5) vs Elizara Yaneva (+1.5)",
-   "evento": "1652145"
-  },
-  "8181580": {
-   "pregunta": "Game Spread: Shuai Zhang (-3.5) vs Elizara Yaneva (+3.5)",
-   "evento": "1652145"
-  },
-  "8172153": {
-   "pregunta": "UTR: Eita Suzuki vs. Kango Endoh",
-   "evento": "1650624"
-  },
-  "8180164": {
-   "pregunta": "Brisbane International, Qualification: Zachary Svajda vs Grigor Dimitrov",
-   "evento": "1652175"
-  },
-  "8181456": {
-   "pregunta": "Svajda vs. Dimitrov: Match O/U 21.5",
-   "evento": "1652175"
-  },
-  "8181462": {
-   "pregunta": "Svajda vs. Dimitrov: Match O/U 22.5",
-   "evento": "1652175"
-  },
-  "8181468": {
-   "pregunta": "Svajda vs. Dimitrov: Match O/U 23.5",
-   "evento": "1652175"
-  },
-  "8181473": {
-   "pregunta": "Set Handicap: Grigor Dimitrov (-1.5) vs Zachary Svajda (+1.5)",
-   "evento": "1652175"
-  },
-  "8181480": {
-   "pregunta": "Game Spread: Grigor Dimitrov (-1.5) vs Zachary Svajda (+1.5)",
-   "evento": "1652175"
-  },
-  "8179636": {
-   "pregunta": "Brisbane International, Qualification: Rebecca Sramkova vs Lucia Bronzetti",
-   "evento": "1652144"
-  },
-  "8181569": {
-   "pregunta": "Sramkova vs. Bronzetti: Match O/U 22.5",
-   "evento": "1652144"
-  },
-  "8181575": {
-   "pregunta": "Sramkova vs. Bronzetti: Match O/U 23.5",
-   "evento": "1652144"
-  },
-  "8181583": {
-   "pregunta": "Game Spread: Rebecca Sramkova (-3.5) vs Lucia Bronzetti (+3.5)",
-   "evento": "1652144"
-  },
-  "8166743": {
-   "pregunta": "Jayson Tatum: Points O/U 27.5",
-   "evento": "1583732"
-  },
-  "8166770": {
-   "pregunta": "Jayson Tatum: Rebounds O/U 7.5",
-   "evento": "1583732"
-  },
-  "8166782": {
-   "pregunta": "Payton Pritchard: Rebounds O/U 3.5",
-   "evento": "1583732"
-  },
-  "8166786": {
-   "pregunta": "Jayson Tatum: Assists O/U 6.5",
-   "evento": "1583732"
   },
   "8166790": {
    "pregunta": "Derrick White: Assists O/U 6.5",
@@ -508378,10 +509220,6 @@
   },
   "8166796": {
    "pregunta": "Paul George: Assists O/U 4.5",
-   "evento": "1583732"
-  },
-  "8166810": {
-   "pregunta": "Derrick White: Rebounds O/U 9.5",
    "evento": "1583732"
   },
   "8166813": {
@@ -508404,10 +509242,6 @@
    "pregunta": "Brice Sensabaugh: Rebounds O/U 5.5",
    "evento": "1583732"
   },
-  "8166933": {
-   "pregunta": "Cam Thomas: Rebounds O/U 5.5",
-   "evento": "1583732"
-  },
   "8166935": {
    "pregunta": "Jaren Jackson Jr.: Rebounds O/U 1.5",
    "evento": "1583732"
@@ -508428,226 +509262,48 @@
    "pregunta": "Cam Thomas: Assists O/U 3.5",
    "evento": "1583732"
   },
-  "8166977": {
-   "pregunta": "Jaren Jackson Jr.: Assists O/U 1.5",
-   "evento": "1583732"
+  "8172042": {
+   "pregunta": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
+   "evento": "1650534"
   },
-  "8166985": {
-   "pregunta": "Keyonte George: Assists O/U 5.5",
-   "evento": "1583732"
+  "8180171": {
+   "pregunta": "Brisbane International, Qualification: Aidan Mayo vs Benjamin Bonzi",
+   "evento": "1652182"
   },
-  "8167065": {
-   "pregunta": "Neemias Queta: Assists O/U 1.5",
-   "evento": "1583732"
+  "8181392": {
+   "pregunta": "Set 1 Winner: Aidan Mayo vs Benjamin Bonzi",
+   "evento": "1652182"
   },
-  "8167069": {
-   "pregunta": "Paul George: Assists O/U 3.5",
-   "evento": "1583732"
+  "8181395": {
+   "pregunta": "Set 2 Winner: Aidan Mayo vs Benjamin Bonzi",
+   "evento": "1652182"
   },
-  "8167112": {
-   "pregunta": "Derrick White: Steals O/U 0.5",
-   "evento": "1583732"
+  "8181399": {
+   "pregunta": "Aidan Mayo vs. Benjamin Bonzi: Total Sets O/U 2.5",
+   "evento": "1652182"
   },
-  "8167113": {
-   "pregunta": "Derrick White: Steals O/U 1.5",
-   "evento": "1583732"
+  "8181404": {
+   "pregunta": "Mayo vs. Bonzi: Match O/U 21.5",
+   "evento": "1652182"
   },
-  "8167115": {
-   "pregunta": "Paul George: Steals O/U 0.5",
-   "evento": "1583732"
+  "8181410": {
+   "pregunta": "Mayo vs. Bonzi: Match O/U 22.5",
+   "evento": "1652182"
   },
-  "8167116": {
-   "pregunta": "Paul George: Steals O/U 1.5",
-   "evento": "1583732"
+  "8181416": {
+   "pregunta": "Mayo vs. Bonzi: Match O/U 23.5",
+   "evento": "1652182"
   },
-  "8167119": {
-   "pregunta": "Neemias Queta: Blocks O/U 1.5",
-   "evento": "1583732"
+  "8181421": {
+   "pregunta": "Set Handicap: Benjamin Bonzi (-1.5) vs Aidan Mayo (+1.5)",
+   "evento": "1652182"
   },
-  "8167120": {
-   "pregunta": "Neemias Queta: Blocks O/U 2.5",
-   "evento": "1583732"
-  },
-  "8169144": {
-   "pregunta": "Josh Okogie: Rebounds O/U 3.5",
-   "evento": "1583732"
-  },
-  "8169169": {
-   "pregunta": "Svi Mykhailiuk: Rebounds O/U 3.5",
-   "evento": "1583732"
-  },
-  "8169184": {
-   "pregunta": "Josh Okogie: Assists O/U 3.5",
-   "evento": "1583732"
-  },
-  "8169194": {
-   "pregunta": "Svi Mykhailiuk: Assists O/U 3.5",
-   "evento": "1583732"
-  },
-  "8169239": {
-   "pregunta": "Keyonte George: Steals O/U 0.5",
-   "evento": "1583732"
-  },
-  "8169251": {
-   "pregunta": "Lauri Markkanen: Steals O/U 0.5",
-   "evento": "1583732"
-  },
-  "8169255": {
-   "pregunta": "Lauri Markkanen: Steals O/U 1.5",
-   "evento": "1583732"
-  },
-  "8169419": {
-   "pregunta": "Jordan Walsh: Rebounds O/U 3.5",
-   "evento": "1583732"
-  },
-  "8169448": {
-   "pregunta": "Mo Bamba: Rebounds O/U 9.5",
-   "evento": "1583732"
-  },
-  "8169464": {
-   "pregunta": "Mo Bamba: Assists O/U 1.5",
-   "evento": "1583732"
-  },
-  "8170689": {
-   "pregunta": "Brice Sensabaugh: Steals O/U 0.5",
-   "evento": "1583732"
-  },
-  "8170690": {
-   "pregunta": "Brice Sensabaugh: Steals O/U 1.5",
-   "evento": "1583732"
-  },
-  "8170691": {
-   "pregunta": "Payton Pritchard: Steals O/U 0.5",
-   "evento": "1583732"
-  },
-  "8170693": {
-   "pregunta": "Jaren Jackson Jr.: Blocks O/U 0.5",
-   "evento": "1583732"
-  },
-  "8170694": {
-   "pregunta": "Jaren Jackson Jr.: Blocks O/U 1.5",
-   "evento": "1583732"
-  },
-  "8170695": {
-   "pregunta": "Mo Bamba: Blocks O/U 0.5",
-   "evento": "1583732"
-  },
-  "8170696": {
-   "pregunta": "Mo Bamba: Blocks O/U 1.5",
-   "evento": "1583732"
-  },
-  "8171419": {
-   "pregunta": "Josh Okogie: Steals O/U 1.5",
-   "evento": "1583732"
-  },
-  "8171421": {
-   "pregunta": "Josh Okogie: Steals O/U 2.5",
-   "evento": "1583732"
-  },
-  "8173629": {
-   "pregunta": "Jaren Jackson Jr.: Steals O/U 0.5",
-   "evento": "1583732"
-  },
-  "8173632": {
-   "pregunta": "Jaren Jackson Jr.: Steals O/U 1.5",
-   "evento": "1583732"
-  },
-  "8173634": {
-   "pregunta": "Neemias Queta: Steals O/U 0.5",
-   "evento": "1583732"
-  },
-  "8173638": {
-   "pregunta": "Svi Mykhailiuk: Steals O/U 0.5",
-   "evento": "1583732"
-  },
-  "8173640": {
-   "pregunta": "Svi Mykhailiuk: Steals O/U 1.5",
-   "evento": "1583732"
-  },
-  "8173642": {
-   "pregunta": "Cam Thomas: Blocks O/U 0.5",
-   "evento": "1583732"
-  },
-  "8173644": {
-   "pregunta": "Cam Thomas: Blocks O/U 1.5",
-   "evento": "1583732"
-  },
-  "8173646": {
-   "pregunta": "Derrick White: Blocks O/U 0.5",
-   "evento": "1583732"
-  },
-  "8173648": {
-   "pregunta": "Derrick White: Blocks O/U 1.5",
-   "evento": "1583732"
-  },
-  "8173650": {
-   "pregunta": "Josh Okogie: Blocks O/U 0.5",
-   "evento": "1583732"
-  },
-  "8173654": {
-   "pregunta": "Lauri Markkanen: Blocks O/U 0.5",
-   "evento": "1583732"
-  },
-  "8173657": {
-   "pregunta": "Paul George: Blocks O/U 0.5",
-   "evento": "1583732"
-  },
-  "8178189": {
-   "pregunta": "Baylor Scheierman: Rebounds O/U 5.5",
-   "evento": "1583732"
-  },
-  "8178195": {
-   "pregunta": "Sam Hauser: Rebounds O/U 1.5",
-   "evento": "1583732"
-  },
-  "8178203": {
-   "pregunta": "Baylor Scheierman: Assists O/U 3.5",
-   "evento": "1583732"
-  },
-  "8178778": {
-   "pregunta": "Svi Mykhailiuk: Assists O/U 2.5",
-   "evento": "1583732"
-  },
-  "8178779": {
-   "pregunta": "Cam Thomas: Assists O/U 2.5",
-   "evento": "1583732"
-  },
-  "8178782": {
-   "pregunta": "Jordan Walsh: Steals O/U 0.5",
-   "evento": "1583732"
-  },
-  "8178783": {
-   "pregunta": "Jordan Walsh: Steals O/U 1.5",
-   "evento": "1583732"
-  },
-  "8178784": {
-   "pregunta": "Sam Hauser: Steals O/U 0.5",
-   "evento": "1583732"
-  },
-  "8184832": {
-   "pregunta": "Sam Hauser: Assists O/U 3.5",
-   "evento": "1583732"
-  },
-  "8187836": {
-   "pregunta": "Baylor Scheierman: Steals O/U 0.5",
-   "evento": "1583732"
-  },
-  "8187838": {
-   "pregunta": "Luka Garza: Blocks O/U 0.5",
-   "evento": "1583732"
+  "8181427": {
+   "pregunta": "Game Spread: Benjamin Bonzi (-2.5) vs Aidan Mayo (+2.5)",
+   "evento": "1652182"
   }
  },
  "senales": [
-  {
-   "t": "2026-12-30 02:48",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8043603",
-   "lado": "SI",
-   "precio": 0.9035,
-   "monto": 101.2,
-   "pregunta": "Oklahoma State vs. Clemson: 2H Moneyline"
-  },
   {
    "t": "2026-12-30 02:48",
    "bot": "caza-g2-778514",
@@ -511611,6 +512267,16 @@
    "precio": 0.9,
    "monto": 213.59,
    "pregunta": "Payton Pritchard: Assists O/U 5.5"
+  },
+  {
+   "t": "2027-01-02 06:50",
+   "bot": "caza-g0-1ca35c",
+   "accion": "COMPRAR",
+   "mercado_id": "8169458",
+   "lado": "SI",
+   "precio": 0.865,
+   "monto": 22298.14,
+   "pregunta": "Darius Garland: Points O/U 9.5"
   }
  ],
  "cementerio": [
@@ -511670,5 +512336,5 @@
    "caza-g2-778514": "no se gradúa"
   }
  },
- "actualizado": "2027-01-02T05:40:08.115684+00:00"
+ "actualizado": "2027-01-02T06:50:31.397146+00:00"
 }
