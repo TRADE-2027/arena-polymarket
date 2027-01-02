@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T11:29:38.383607+00:00",
+ "actualizado": "2027-01-02T12:42:27.036358+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 175283.31,
+   "valor": 164488.41,
    "abiertas": 9,
    "cerradas": 563,
    "ganadas": 549,
    "perdidas": 14,
    "suerte": {
-    "pnl": 174783.31,
+    "pnl": 163988.41,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 563,
@@ -181,60 +181,21 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 13797.75,
-   "abiertas": 6,
-   "cerradas": 520,
+   "valor": 12739.8,
+   "abiertas": 3,
+   "cerradas": 523,
    "ganadas": 471,
-   "perdidas": 49,
+   "perdidas": 52,
    "suerte": {
-    "pnl": 13297.75,
+    "pnl": 12239.8,
     "percentil": 0.0,
     "color": "rojo",
-    "n_cerradas": 520,
+    "n_cerradas": 523,
     "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Jalen Suggs: Rebounds O/U 4.5",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 1425.14,
-     "pnl": 141.81,
-     "motivo": "resolucion",
-     "abre": "2027-01-02 03:44",
-     "cierra": "2027-01-02 04:44"
-    },
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Tristan da Silva: Rebounds O/U 3.5",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 450.85,
-     "pnl": 44.86,
-     "motivo": "resolucion",
-     "abre": "2027-01-02 03:44",
-     "cierra": "2027-01-02 04:44"
-    },
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "LeBron James: Points O/U 16.5",
-     "lado": "SI",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 1422.94,
-     "pnl": 141.59,
-     "motivo": "resolucion",
-     "abre": "2027-01-02 03:44",
-     "cierra": "2027-01-02 04:44"
-    },
     {
      "bot": "caza-g1-0f844f",
      "fase": "en vivo",
@@ -325,6 +286,45 @@
      "motivo": "cortar_perdida",
      "abre": "2027-01-02 01:53",
      "cierra": "2027-01-02 07:51"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Tyrese Francois: 1+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 0.6336,
+     "monto": 1310.1,
+     "pnl": -397.39,
+     "motivo": "cortar_perdida",
+     "abre": "2027-01-02 11:29",
+     "cierra": "2027-01-02 12:42"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Tate Russell: 1+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 0.6336,
+     "monto": 1308.8,
+     "pnl": -396.99,
+     "motivo": "cortar_perdida",
+     "abre": "2027-01-02 11:29",
+     "cierra": "2027-01-02 12:42"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Milorad Stajić: 1+ goals + assists",
+     "lado": "NO",
+     "entrada": 0.9095,
+     "salida": 0.6336,
+     "monto": 993.3,
+     "pnl": -301.29,
+     "motivo": "cortar_perdida",
+     "abre": "2027-01-02 11:29",
+     "cierra": "2027-01-02 12:42"
     }
    ]
   },
@@ -344,13 +344,13 @@
     "min_horas_desde_fin": 0.0479,
     "horas_max_desde_fin": 18.8561
    },
-   "valor": 1867.18,
+   "valor": 1794.82,
    "abiertas": 10,
    "cerradas": 144,
    "ganadas": 138,
    "perdidas": 6,
    "suerte": {
-    "pnl": 1367.18,
+    "pnl": 1294.82,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 144,
@@ -493,6 +493,30 @@
   }
  ],
  "senales": [
+  {
+   "t": "2027-01-02 12:42",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "8194185",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2027-01-02 12:42",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "8194173",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
+  {
+   "t": "2027-01-02 12:42",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "8194170",
+   "lado": "NO",
+   "motivo": "cortar_perdida"
+  },
   {
    "t": "2027-01-02 11:29",
    "bot": "caza-g2-778514",
@@ -1056,36 +1080,6 @@
    "tipo": "propuesto",
    "pregunta": "Will USD be between 2.5M and 3.0M Iranian rials on December 31?",
    "monto": 36.4
-  },
-  {
-   "t": "2027-01-02 00:52",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8172683",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 160.45,
-   "pregunta": "Saleh Waheeb: 1+ goals + assists"
-  },
-  {
-   "t": "2027-01-02 00:52",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8172644",
-   "lado": "NO",
-   "precio": 0.9,
-   "monto": 233.61,
-   "pregunta": "Abdulmalik Al Oyayri: 1+ goals + assists"
-  },
-  {
-   "t": "2027-01-02 00:52",
-   "bot": "caza-g2-778514",
-   "accion": "COMPRAR",
-   "mercado_id": "8168414",
-   "lado": "SI",
-   "precio": 0.89,
-   "monto": 233.63,
-   "pregunta": "Stephon Castle: Points O/U 9.5"
   }
  ],
  "radar": {
