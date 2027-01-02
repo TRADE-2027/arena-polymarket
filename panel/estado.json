@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T07:07:12+00:00",
+ "actualizado": "2027-01-02T12:58:02+00:00",
  "fase": "en_vivo",
  "inicio_vivo": "2026-12-13T05:08",
  "aviso_sesgos": [
@@ -7,494 +7,6 @@
   "En vivo hasta el 2-ene solo cierran mercados cortos o ventas anticipadas: favorece a bots de corto plazo."
  ],
  "bots": [
-  {
-   "id": "reve-g7-d1b5e5",
-   "familia": "reversion",
-   "params": {
-    "tam_pct": 0.1356,
-    "max_abiertas": 3,
-    "tomar_ganancia": 0.7571,
-    "cortar_perdida": 0.6744,
-    "horas_max": 1877.4799,
-    "memoria": 0.5761,
-    "freno_racha": 0.3452,
-    "horas": 65.2971,
-    "caida": 0.3
-   },
-   "padres": [
-    "reve-g6-29a9b4"
-   ],
-   "generacion": 7,
-   "nacido": "2026-12-27 07:07",
-   "etiqueta": "nació en vivo",
-   "valor": 553.81,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1798376395,
-     436.93
-    ],
-    [
-     1798397643,
-     436.93
-    ],
-    [
-     1798420968,
-     436.93
-    ],
-    [
-     1798443641,
-     384.27
-    ],
-    [
-     1798463729,
-     377.68
-    ],
-    [
-     1798484472,
-     377.68
-    ],
-    [
-     1798509612,
-     377.68
-    ],
-    [
-     1798529511,
-     377.68
-    ],
-    [
-     1798549776,
-     404.49
-    ],
-    [
-     1798571092,
-     386.61
-    ],
-    [
-     1798593181,
-     412.53
-    ],
-    [
-     1798615223,
-     382.14
-    ],
-    [
-     1798636054,
-     364.26
-    ],
-    [
-     1798657241,
-     364.26
-    ],
-    [
-     1798679435,
-     364.26
-    ],
-    [
-     1798701835,
-     364.26
-    ],
-    [
-     1798722361,
-     364.26
-    ],
-    [
-     1798743427,
-     364.26
-    ],
-    [
-     1798766388,
-     364.26
-    ],
-    [
-     1798788331,
-     364.26
-    ],
-    [
-     1798808716,
-     364.26
-    ],
-    [
-     1798829865,
-     353.95
-    ],
-    [
-     1798852237,
-     298.01
-    ],
-    [
-     1798873632,
-     553.81
-    ]
-   ],
-   "suerte": {
-    "percentil": 1.0,
-    "color": "gris",
-    "n_cerradas": 7,
-    "pnl": 53.81,
-    "pnl_sin_top3": -177.46,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 100,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 8,
-   "abiertas": [
-    {
-     "mercado": "Iran leadership change by February 28, 2027?",
-     "lado": "NO",
-     "entrada": 0.3,
-     "monto": 31.96,
-     "abre": "2027-01-02 07:07"
-    }
-   ],
-   "ultimas_cerradas": [
-    {
-     "bot": "reve-g7-d1b5e5",
-     "fase": "en vivo",
-     "mercado": "US strike on Cuba by December 31?",
-     "lado": "NO",
-     "entrada": 0.0225,
-     "salida": 0.0,
-     "monto": 59.25,
-     "pnl": -59.25,
-     "motivo": "resolucion",
-     "abre": "2026-12-28 07:40",
-     "cierra": "2026-12-28 13:15"
-    },
-    {
-     "bot": "reve-g7-d1b5e5",
-     "fase": "en vivo",
-     "mercado": "Will Variational launch a token by December 31, 2026?",
-     "lado": "SI",
-     "entrada": 0.0215,
-     "salida": 0.01,
-     "monto": 67.8,
-     "pnl": -36.27,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-27 12:59",
-     "cierra": "2026-12-29 13:09"
-    },
-    {
-     "bot": "reve-g7-d1b5e5",
-     "fase": "en vivo",
-     "mercado": "Will there be at least 10000 measles cases in the U.S. in 2026?",
-     "lado": "SI",
-     "entrada": 0.055,
-     "salida": 0.01,
-     "monto": 49.17,
-     "pnl": -40.23,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-29 19:04",
-     "cierra": "2026-12-30 13:07"
-    },
-    {
-     "bot": "reve-g7-d1b5e5",
-     "fase": "en vivo",
-     "mercado": "Israel x Iran ceasefire continues through January 31, 2027?",
-     "lado": "SI",
-     "entrada": 0.345,
-     "salida": 0.0,
-     "monto": 41.72,
-     "pnl": -41.72,
-     "motivo": "resolucion",
-     "abre": "2027-01-01 18:57",
-     "cierra": "2027-01-02 01:10"
-    },
-    {
-     "bot": "reve-g7-d1b5e5",
-     "fase": "en vivo",
-     "mercado": "Israeli airspace closed by January 31, 2027?",
-     "lado": "NO",
-     "entrada": 0.042,
-     "salida": 0.0,
-     "monto": 14.16,
-     "pnl": -14.16,
-     "motivo": "resolucion",
-     "abre": "2027-01-02 01:10",
-     "cierra": "2027-01-02 07:07"
-    },
-    {
-     "bot": "reve-g7-d1b5e5",
-     "fase": "en vivo",
-     "mercado": "Will Bitcoin dip to $46,000 December 28-January 3?",
-     "lado": "SI",
-     "entrada": 0.105,
-     "salida": 0.465,
-     "monto": 41.44,
-     "pnl": 142.09,
-     "motivo": "tomar_ganancia",
-     "abre": "2027-01-01 18:57",
-     "cierra": "2027-01-02 07:07"
-    },
-    {
-     "bot": "reve-g7-d1b5e5",
-     "fase": "en vivo",
-     "mercado": "Will Ethereum dip to $1,500 December 28-January 3?",
-     "lado": "SI",
-     "entrada": 0.11,
-     "salida": 0.465,
-     "monto": 32.68,
-     "pnl": 105.47,
-     "motivo": "tomar_ganancia",
-     "abre": "2027-01-02 01:10",
-     "cierra": "2027-01-02 07:07"
-    }
-   ]
-  },
-  {
-   "id": "reve-g7-e97392",
-   "familia": "reversion",
-   "params": {
-    "tam_pct": 0.0998,
-    "max_abiertas": 4,
-    "tomar_ganancia": 0.9657,
-    "cortar_perdida": 0.6925,
-    "horas_max": 1818.3922,
-    "memoria": 0.581,
-    "freno_racha": 0.2536,
-    "horas": 72,
-    "caida": 0.2618
-   },
-   "padres": [
-    "reve-g6-29a9b4"
-   ],
-   "generacion": 7,
-   "nacido": "2026-12-27 07:07",
-   "etiqueta": "nació en vivo",
-   "valor": 528.69,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1798376395,
-     453.58
-    ],
-    [
-     1798397643,
-     453.58
-    ],
-    [
-     1798420968,
-     453.58
-    ],
-    [
-     1798443641,
-     413.34
-    ],
-    [
-     1798463729,
-     408.31
-    ],
-    [
-     1798484472,
-     408.31
-    ],
-    [
-     1798509612,
-     408.31
-    ],
-    [
-     1798529511,
-     408.31
-    ],
-    [
-     1798549776,
-     428.04
-    ],
-    [
-     1798571092,
-     413.69
-    ],
-    [
-     1798593181,
-     434.5
-    ],
-    [
-     1798615223,
-     410.1
-    ],
-    [
-     1798636054,
-     395.75
-    ],
-    [
-     1798657241,
-     395.75
-    ],
-    [
-     1798679435,
-     395.75
-    ],
-    [
-     1798701835,
-     395.75
-    ],
-    [
-     1798722361,
-     395.75
-    ],
-    [
-     1798743427,
-     395.75
-    ],
-    [
-     1798766388,
-     395.75
-    ],
-    [
-     1798788331,
-     395.75
-    ],
-    [
-     1798808716,
-     391.55
-    ],
-    [
-     1798829865,
-     354.67
-    ],
-    [
-     1798852237,
-     334.77
-    ],
-    [
-     1798873632,
-     528.69
-    ]
-   ],
-   "suerte": {
-    "percentil": 1.0,
-    "color": "gris",
-    "n_cerradas": 7,
-    "pnl": 28.69,
-    "pnl_sin_top3": -139.24,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 100,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 10,
-   "abiertas": [
-    {
-     "mercado": "US x Cuba effective ceasefire continues through January 5, 2027?",
-     "lado": "NO",
-     "entrada": 0.24,
-     "monto": 34.87,
-     "abre": "2027-01-01 13:05"
-    },
-    {
-     "mercado": "Iran leadership change by February 28, 2027?",
-     "lado": "NO",
-     "entrada": 0.3,
-     "monto": 22.36,
-     "abre": "2027-01-02 07:07"
-    },
-    {
-     "mercado": "ASB Classic, Qualification: Justina Mikulskyte vs Emiliana Arango",
-     "lado": "SI",
-     "entrada": 0.235,
-     "monto": 53.22,
-     "abre": "2027-01-02 07:07"
-    }
-   ],
-   "ultimas_cerradas": [
-    {
-     "bot": "reve-g7-e97392",
-     "fase": "en vivo",
-     "mercado": "US strike on Cuba by December 31?",
-     "lado": "NO",
-     "entrada": 0.0225,
-     "salida": 0.0,
-     "monto": 45.27,
-     "pnl": -45.27,
-     "motivo": "resolucion",
-     "abre": "2026-12-28 07:40",
-     "cierra": "2026-12-28 13:15"
-    },
-    {
-     "bot": "reve-g7-e97392",
-     "fase": "en vivo",
-     "mercado": "Will Variational launch a token by December 31, 2026?",
-     "lado": "SI",
-     "entrada": 0.0215,
-     "salida": 0.01,
-     "monto": 49.9,
-     "pnl": -26.69,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-27 12:59",
-     "cierra": "2026-12-29 13:09"
-    },
-    {
-     "bot": "reve-g7-e97392",
-     "fase": "en vivo",
-     "mercado": "Will there be at least 10000 measles cases in the U.S. in 2026?",
-     "lado": "SI",
-     "entrada": 0.055,
-     "salida": 0.01,
-     "monto": 39.47,
-     "pnl": -32.29,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-29 19:04",
-     "cierra": "2026-12-30 13:07"
-    },
-    {
-     "bot": "reve-g7-e97392",
-     "fase": "en vivo",
-     "mercado": "Israel x Iran ceasefire continues through January 31, 2027?",
-     "lado": "SI",
-     "entrada": 0.54,
-     "salida": 0.0,
-     "monto": 34.99,
-     "pnl": -34.99,
-     "motivo": "resolucion",
-     "abre": "2027-01-01 13:05",
-     "cierra": "2027-01-02 01:10"
-    },
-    {
-     "bot": "reve-g7-e97392",
-     "fase": "en vivo",
-     "mercado": "Israeli airspace closed by January 31, 2027?",
-     "lado": "NO",
-     "entrada": 0.042,
-     "salida": 0.0,
-     "monto": 12.26,
-     "pnl": -12.26,
-     "motivo": "resolucion",
-     "abre": "2027-01-02 01:10",
-     "cierra": "2027-01-02 07:07"
-    },
-    {
-     "bot": "reve-g7-e97392",
-     "fase": "en vivo",
-     "mercado": "Will Bitcoin dip to $46,000 December 28-January 3?",
-     "lado": "SI",
-     "entrada": 0.105,
-     "salida": 0.465,
-     "monto": 31.89,
-     "pnl": 109.35,
-     "motivo": "tomar_ganancia",
-     "abre": "2027-01-01 18:57",
-     "cierra": "2027-01-02 07:07"
-    },
-    {
-     "bot": "reve-g7-e97392",
-     "fase": "en vivo",
-     "mercado": "Will Ethereum dip to $1,500 December 28-January 3?",
-     "lado": "SI",
-     "entrada": 0.11,
-     "salida": 0.465,
-     "monto": 28.77,
-     "pnl": 92.84,
-     "motivo": "tomar_ganancia",
-     "abre": "2027-01-02 01:10",
-     "cierra": "2027-01-02 07:07"
-    }
-   ]
-  },
   {
    "id": "favo-g8-eb9ed2",
    "familia": "favorito_largo",
@@ -853,6 +365,10 @@
     [
      1798873632,
      503.9
+    ],
+    [
+     1798894682,
+     503.9
     ]
    ],
    "suerte": {
@@ -882,6 +398,268 @@
      "motivo": "resolucion",
      "abre": "2026-12-17 01:11",
      "cierra": "2026-12-17 07:12"
+    }
+   ]
+  },
+  {
+   "id": "reve-g7-e97392",
+   "familia": "reversion",
+   "params": {
+    "tam_pct": 0.0998,
+    "max_abiertas": 4,
+    "tomar_ganancia": 0.9657,
+    "cortar_perdida": 0.6925,
+    "horas_max": 1818.3922,
+    "memoria": 0.581,
+    "freno_racha": 0.2536,
+    "horas": 72,
+    "caida": 0.2618
+   },
+   "padres": [
+    "reve-g6-29a9b4"
+   ],
+   "generacion": 7,
+   "nacido": "2026-12-27 07:07",
+   "etiqueta": "nació en vivo",
+   "valor": 501.0,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1798376395,
+     453.58
+    ],
+    [
+     1798397643,
+     453.58
+    ],
+    [
+     1798420968,
+     453.58
+    ],
+    [
+     1798443641,
+     413.34
+    ],
+    [
+     1798463729,
+     408.31
+    ],
+    [
+     1798484472,
+     408.31
+    ],
+    [
+     1798509612,
+     408.31
+    ],
+    [
+     1798529511,
+     408.31
+    ],
+    [
+     1798549776,
+     428.04
+    ],
+    [
+     1798571092,
+     413.69
+    ],
+    [
+     1798593181,
+     434.5
+    ],
+    [
+     1798615223,
+     410.1
+    ],
+    [
+     1798636054,
+     395.75
+    ],
+    [
+     1798657241,
+     395.75
+    ],
+    [
+     1798679435,
+     395.75
+    ],
+    [
+     1798701835,
+     395.75
+    ],
+    [
+     1798722361,
+     395.75
+    ],
+    [
+     1798743427,
+     395.75
+    ],
+    [
+     1798766388,
+     395.75
+    ],
+    [
+     1798788331,
+     395.75
+    ],
+    [
+     1798808716,
+     391.55
+    ],
+    [
+     1798829865,
+     354.67
+    ],
+    [
+     1798852237,
+     334.77
+    ],
+    [
+     1798873632,
+     528.69
+    ],
+    [
+     1798894682,
+     501.0
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.98,
+    "color": "gris",
+    "n_cerradas": 7,
+    "pnl": 1.0,
+    "pnl_sin_top3": -139.24,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 98,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 11,
+   "abiertas": [
+    {
+     "mercado": "US x Cuba effective ceasefire continues through January 5, 2027?",
+     "lado": "NO",
+     "entrada": 0.24,
+     "monto": 34.87,
+     "abre": "2027-01-01 13:05"
+    },
+    {
+     "mercado": "Iran leadership change by February 28, 2027?",
+     "lado": "NO",
+     "entrada": 0.3,
+     "monto": 22.36,
+     "abre": "2027-01-02 07:07"
+    },
+    {
+     "mercado": "ASB Classic, Qualification: Justina Mikulskyte vs Emiliana Arango",
+     "lado": "SI",
+     "entrada": 0.235,
+     "monto": 53.22,
+     "abre": "2027-01-02 07:07"
+    },
+    {
+     "mercado": "Adelaide 36ers vs. South East Melbourne Phoenix",
+     "lado": "SI",
+     "entrada": 0.021,
+     "monto": 55.39,
+     "abre": "2027-01-02 12:58"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "reve-g7-e97392",
+     "fase": "en vivo",
+     "mercado": "US strike on Cuba by December 31?",
+     "lado": "NO",
+     "entrada": 0.0225,
+     "salida": 0.0,
+     "monto": 45.27,
+     "pnl": -45.27,
+     "motivo": "resolucion",
+     "abre": "2026-12-28 07:40",
+     "cierra": "2026-12-28 13:15"
+    },
+    {
+     "bot": "reve-g7-e97392",
+     "fase": "en vivo",
+     "mercado": "Will Variational launch a token by December 31, 2026?",
+     "lado": "SI",
+     "entrada": 0.0215,
+     "salida": 0.01,
+     "monto": 49.9,
+     "pnl": -26.69,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-27 12:59",
+     "cierra": "2026-12-29 13:09"
+    },
+    {
+     "bot": "reve-g7-e97392",
+     "fase": "en vivo",
+     "mercado": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+     "lado": "SI",
+     "entrada": 0.055,
+     "salida": 0.01,
+     "monto": 39.47,
+     "pnl": -32.29,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-29 19:04",
+     "cierra": "2026-12-30 13:07"
+    },
+    {
+     "bot": "reve-g7-e97392",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through January 31, 2027?",
+     "lado": "SI",
+     "entrada": 0.54,
+     "salida": 0.0,
+     "monto": 34.99,
+     "pnl": -34.99,
+     "motivo": "resolucion",
+     "abre": "2027-01-01 13:05",
+     "cierra": "2027-01-02 01:10"
+    },
+    {
+     "bot": "reve-g7-e97392",
+     "fase": "en vivo",
+     "mercado": "Israeli airspace closed by January 31, 2027?",
+     "lado": "NO",
+     "entrada": 0.042,
+     "salida": 0.0,
+     "monto": 12.26,
+     "pnl": -12.26,
+     "motivo": "resolucion",
+     "abre": "2027-01-02 01:10",
+     "cierra": "2027-01-02 07:07"
+    },
+    {
+     "bot": "reve-g7-e97392",
+     "fase": "en vivo",
+     "mercado": "Will Bitcoin dip to $46,000 December 28-January 3?",
+     "lado": "SI",
+     "entrada": 0.105,
+     "salida": 0.465,
+     "monto": 31.89,
+     "pnl": 109.35,
+     "motivo": "tomar_ganancia",
+     "abre": "2027-01-01 18:57",
+     "cierra": "2027-01-02 07:07"
+    },
+    {
+     "bot": "reve-g7-e97392",
+     "fase": "en vivo",
+     "mercado": "Will Ethereum dip to $1,500 December 28-January 3?",
+     "lado": "SI",
+     "entrada": 0.11,
+     "salida": 0.465,
+     "monto": 28.77,
+     "pnl": 92.84,
+     "motivo": "tomar_ganancia",
+     "abre": "2027-01-02 01:10",
+     "cierra": "2027-01-02 07:07"
     }
    ]
   },
@@ -1122,6 +900,10 @@
     ],
     [
      1798873632,
+     500.0
+    ],
+    [
+     1798894682,
      500.0
     ]
    ],
@@ -1379,6 +1161,10 @@
     [
      1798873632,
      500.0
+    ],
+    [
+     1798894682,
+     500.0
     ]
    ],
    "suerte": {
@@ -1635,6 +1421,10 @@
     [
      1798873632,
      500.0
+    ],
+    [
+     1798894682,
+     500.0
     ]
    ],
    "suerte": {
@@ -1673,7 +1463,7 @@
    "generacion": 6,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 499.39,
+   "valor": 498.98,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -1884,13 +1674,17 @@
     [
      1798873632,
      499.39
+    ],
+    [
+     1798894682,
+     498.98
     ]
    ],
    "suerte": {
     "percentil": 0.98,
     "color": "verde",
     "n_cerradas": 55,
-    "pnl": -0.61,
+    "pnl": -1.02,
     "pnl_sin_top3": -9.06,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 98,
@@ -2077,6 +1871,574 @@
    ]
   },
   {
+   "id": "impu-g0-ce9ff5",
+   "familia": "impulso",
+   "params": {
+    "tam_pct": 0.0256,
+    "max_abiertas": 9,
+    "tomar_ganancia": 0.231,
+    "cortar_perdida": 0.834,
+    "horas_max": 168.6548,
+    "horas": 25.3498,
+    "salto": 0.1369
+   },
+   "padres": [],
+   "generacion": 0,
+   "nacido": "",
+   "etiqueta": "variedad: mejor de impulso en el historial (397 USD)",
+   "valor": 492.77,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797139235,
+     499.12
+    ],
+    [
+     1797143505,
+     500.19
+    ],
+    [
+     1797149570,
+     500.22
+    ],
+    [
+     1797169174,
+     504.7
+    ],
+    [
+     1797189991,
+     486.84
+    ],
+    [
+     1797213415,
+     490.26
+    ],
+    [
+     1797237544,
+     496.03
+    ],
+    [
+     1797257111,
+     494.82
+    ],
+    [
+     1797277102,
+     509.48
+    ],
+    [
+     1797299682,
+     511.33
+    ],
+    [
+     1797322235,
+     520.73
+    ],
+    [
+     1797342879,
+     513.41
+    ],
+    [
+     1797363555,
+     506.88
+    ],
+    [
+     1797384315,
+     563.14
+    ],
+    [
+     1797405046,
+     562.67
+    ],
+    [
+     1797426524,
+     569.64
+    ],
+    [
+     1797447340,
+     556.47
+    ],
+    [
+     1797469907,
+     559.76
+    ],
+    [
+     1797491530,
+     550.82
+    ],
+    [
+     1797512613,
+     549.33
+    ],
+    [
+     1797533783,
+     553.91
+    ],
+    [
+     1797556178,
+     568.84
+    ],
+    [
+     1797578166,
+     565.45
+    ],
+    [
+     1797599089,
+     557.01
+    ],
+    [
+     1797620285,
+     548.21
+    ],
+    [
+     1797642598,
+     551.41
+    ],
+    [
+     1797663562,
+     527.47
+    ],
+    [
+     1797685006,
+     507.57
+    ],
+    [
+     1797706278,
+     502.16
+    ],
+    [
+     1797728815,
+     503.84
+    ],
+    [
+     1797750119,
+     488.53
+    ],
+    [
+     1797771578,
+     498.2
+    ],
+    [
+     1797793020,
+     502.31
+    ],
+    [
+     1797817135,
+     511.87
+    ],
+    [
+     1797838614,
+     519.88
+    ],
+    [
+     1797858925,
+     518.78
+    ],
+    [
+     1797879561,
+     545.34
+    ],
+    [
+     1797902080,
+     532.42
+    ],
+    [
+     1797924032,
+     528.67
+    ],
+    [
+     1797945011,
+     534.59
+    ],
+    [
+     1797966174,
+     507.13
+    ],
+    [
+     1797988664,
+     513.7
+    ],
+    [
+     1798010403,
+     512.88
+    ],
+    [
+     1798031512,
+     516.58
+    ],
+    [
+     1798052536,
+     516.38
+    ],
+    [
+     1798074980,
+     517.8
+    ],
+    [
+     1798096806,
+     502.44
+    ],
+    [
+     1798117824,
+     511.59
+    ],
+    [
+     1798138710,
+     507.29
+    ],
+    [
+     1798161417,
+     497.9
+    ],
+    [
+     1798183198,
+     501.78
+    ],
+    [
+     1798203642,
+     496.48
+    ],
+    [
+     1798224988,
+     506.4
+    ],
+    [
+     1798247620,
+     510.8
+    ],
+    [
+     1798268939,
+     510.6
+    ],
+    [
+     1798289911,
+     510.31
+    ],
+    [
+     1798311246,
+     510.24
+    ],
+    [
+     1798334008,
+     510.36
+    ],
+    [
+     1798355228,
+     511.11
+    ],
+    [
+     1798376395,
+     511.29
+    ],
+    [
+     1798397643,
+     511.31
+    ],
+    [
+     1798420968,
+     511.3
+    ],
+    [
+     1798443641,
+     512.47
+    ],
+    [
+     1798463729,
+     512.22
+    ],
+    [
+     1798484472,
+     512.23
+    ],
+    [
+     1798509612,
+     513.5
+    ],
+    [
+     1798529511,
+     513.42
+    ],
+    [
+     1798549776,
+     513.64
+    ],
+    [
+     1798571092,
+     513.64
+    ],
+    [
+     1798593181,
+     513.93
+    ],
+    [
+     1798615223,
+     513.93
+    ],
+    [
+     1798636054,
+     513.93
+    ],
+    [
+     1798657241,
+     513.92
+    ],
+    [
+     1798679435,
+     514.28
+    ],
+    [
+     1798701835,
+     514.29
+    ],
+    [
+     1798722361,
+     513.76
+    ],
+    [
+     1798743427,
+     511.93
+    ],
+    [
+     1798766388,
+     502.13
+    ],
+    [
+     1798788331,
+     501.77
+    ],
+    [
+     1798808716,
+     499.59
+    ],
+    [
+     1798829865,
+     489.99
+    ],
+    [
+     1798852237,
+     482.52
+    ],
+    [
+     1798873632,
+     488.9
+    ],
+    [
+     1798894682,
+     492.77
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.98,
+    "color": "verde",
+    "n_cerradas": 107,
+    "pnl": -7.23,
+    "pnl_sin_top3": -80.63,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 98,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 116,
+   "abiertas": [
+    {
+     "mercado": "US x Iran effective ceasefire continues through December 31, 2026?",
+     "lado": "NO",
+     "entrada": 0.949,
+     "monto": 13.16,
+     "abre": "2026-12-31 13:06"
+    },
+    {
+     "mercado": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
+     "lado": "NO",
+     "entrada": 0.675,
+     "monto": 12.86,
+     "abre": "2027-01-01 07:25"
+    },
+    {
+     "mercado": "Will the average Ornn H200 rental price in January 2027 be above $5.00?",
+     "lado": "NO",
+     "entrada": 0.655,
+     "monto": 12.84,
+     "abre": "2027-01-01 13:05"
+    },
+    {
+     "mercado": "Will Bitcoin reach $52,000 December 28-January 3?",
+     "lado": "NO",
+     "entrada": 0.845,
+     "monto": 12.81,
+     "abre": "2027-01-01 13:05"
+    },
+    {
+     "mercado": "Will OpenAI's valuation hit (LOW) $800B by December 31?",
+     "lado": "NO",
+     "entrada": 0.99,
+     "monto": 12.39,
+     "abre": "2027-01-02 01:10"
+    },
+    {
+     "mercado": "Will the price of Bitcoin be above $50,000 on January 2?",
+     "lado": "NO",
+     "entrada": 0.835,
+     "monto": 12.39,
+     "abre": "2027-01-02 01:10"
+    },
+    {
+     "mercado": "Will Ethereum reach $1,700 December 28-January 3?",
+     "lado": "NO",
+     "entrada": 0.965,
+     "monto": 12.38,
+     "abre": "2027-01-02 01:10"
+    },
+    {
+     "mercado": "Texas vs. Wake Forest: O/U 45.5",
+     "lado": "SI",
+     "entrada": 0.64,
+     "monto": 12.53,
+     "abre": "2027-01-02 07:07"
+    },
+    {
+     "mercado": "Will the average Ornn B200 rental price in January 2027 be above $7.50?",
+     "lado": "NO",
+     "entrada": 0.595,
+     "monto": 12.63,
+     "abre": "2027-01-02 12:58"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will Edmundo González be the leader of Venezuela end of 2026?",
+     "lado": "NO",
+     "entrada": 0.99,
+     "salida": 0.9795,
+     "monto": 12.89,
+     "pnl": -0.14,
+     "motivo": "horas_max",
+     "abre": "2026-12-24 07:20",
+     "cierra": "2026-12-31 13:06"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will Bitcoin reach $52,500 in December?",
+     "lado": "SI",
+     "entrada": 0.2445,
+     "salida": 0.01,
+     "monto": 13.13,
+     "pnl": -12.6,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-31 18:57",
+     "cierra": "2027-01-01 01:19"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will Variational launch a token by December 31, 2026?",
+     "lado": "NO",
+     "entrada": 0.99,
+     "salida": 1.0,
+     "monto": 12.71,
+     "pnl": 0.13,
+     "motivo": "resolucion",
+     "abre": "2026-12-25 13:00",
+     "cierra": "2027-01-01 07:25"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will Elon Musk post 320-339 tweets from December 25 to January 1, 2027?",
+     "lado": "SI",
+     "entrada": 0.5145,
+     "salida": 0.0,
+     "monto": 12.83,
+     "pnl": -12.83,
+     "motivo": "resolucion",
+     "abre": "2027-01-01 13:05",
+     "cierra": "2027-01-01 18:57"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $50,000 on January 1?",
+     "lado": "NO",
+     "entrada": 0.865,
+     "salida": 1.0,
+     "monto": 12.81,
+     "pnl": 2.0,
+     "motivo": "resolucion",
+     "abre": "2027-01-01 13:05",
+     "cierra": "2027-01-01 18:57"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through January 31, 2027?",
+     "lado": "NO",
+     "entrada": 0.695,
+     "salida": 1.0,
+     "monto": 12.55,
+     "pnl": 5.51,
+     "motivo": "resolucion",
+     "abre": "2027-01-01 18:57",
+     "cierra": "2027-01-02 01:10"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will Elon Musk post 340-359 tweets from December 25 to January 1, 2027?",
+     "lado": "SI",
+     "entrada": 0.99,
+     "salida": 1.0,
+     "monto": 12.54,
+     "pnl": 0.13,
+     "motivo": "resolucion",
+     "abre": "2027-01-01 18:57",
+     "cierra": "2027-01-02 01:10"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "US x Iran effective ceasefire continues through January 2, 2027?",
+     "lado": "SI",
+     "entrada": 0.835,
+     "salida": 0.01,
+     "monto": 12.8,
+     "pnl": -12.64,
+     "motivo": "cortar_perdida",
+     "abre": "2027-01-01 13:05",
+     "cierra": "2027-01-02 01:10"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Israeli airspace closed by January 31, 2027?",
+     "lado": "SI",
+     "entrada": 0.99,
+     "salida": 1.0,
+     "monto": 12.39,
+     "pnl": 0.13,
+     "motivo": "resolucion",
+     "abre": "2027-01-02 01:10",
+     "cierra": "2027-01-02 07:07"
+    },
+    {
+     "bot": "impu-g0-ce9ff5",
+     "fase": "en vivo",
+     "mercado": "Will Elon Musk post 190-214 tweets from December 31 to January 2, 2027?",
+     "lado": "SI",
+     "entrada": 0.328,
+     "salida": 0.574,
+     "monto": 12.37,
+     "pnl": 9.28,
+     "motivo": "tomar_ganancia",
+     "abre": "2027-01-02 01:10",
+     "cierra": "2027-01-02 12:58"
+    }
+   ]
+  },
+  {
    "id": "sorp-g12-2d0b3d",
    "familia": "sorpresa",
    "params": {
@@ -2096,7 +2458,7 @@
    "generacion": 12,
    "nacido": "2026-12-27 07:07",
    "etiqueta": "nació en vivo",
-   "valor": 492.39,
+   "valor": 490.46,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -2195,13 +2557,17 @@
     [
      1798873632,
      492.39
+    ],
+    [
+     1798894682,
+     490.46
     ]
    ],
    "suerte": {
     "percentil": 0.97,
     "color": "gris",
     "n_cerradas": 20,
-    "pnl": -7.61,
+    "pnl": -9.54,
     "pnl_sin_top3": -102.96,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 97,
@@ -2391,7 +2757,7 @@
    "generacion": 5,
    "nacido": "2026-05-31 15:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 489.15,
+   "valor": 489.05,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -2734,16 +3100,20 @@
     [
      1798873632,
      489.15
+    ],
+    [
+     1798894682,
+     489.05
     ]
    ],
    "suerte": {
-    "percentil": 0.96,
+    "percentil": 0.97,
     "color": "verde",
     "n_cerradas": 54,
-    "pnl": -10.85,
+    "pnl": -10.95,
     "pnl_sin_top3": -19.97,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 96,
+    "le_gano_a": 97,
     "de": 100
    },
    "aprobado": false,
@@ -2920,570 +3290,6 @@
    ]
   },
   {
-   "id": "impu-g0-ce9ff5",
-   "familia": "impulso",
-   "params": {
-    "tam_pct": 0.0256,
-    "max_abiertas": 9,
-    "tomar_ganancia": 0.231,
-    "cortar_perdida": 0.834,
-    "horas_max": 168.6548,
-    "horas": 25.3498,
-    "salto": 0.1369
-   },
-   "padres": [],
-   "generacion": 0,
-   "nacido": "",
-   "etiqueta": "variedad: mejor de impulso en el historial (397 USD)",
-   "valor": 488.9,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797139235,
-     499.12
-    ],
-    [
-     1797143505,
-     500.19
-    ],
-    [
-     1797149570,
-     500.22
-    ],
-    [
-     1797169174,
-     504.7
-    ],
-    [
-     1797189991,
-     486.84
-    ],
-    [
-     1797213415,
-     490.26
-    ],
-    [
-     1797237544,
-     496.03
-    ],
-    [
-     1797257111,
-     494.82
-    ],
-    [
-     1797277102,
-     509.48
-    ],
-    [
-     1797299682,
-     511.33
-    ],
-    [
-     1797322235,
-     520.73
-    ],
-    [
-     1797342879,
-     513.41
-    ],
-    [
-     1797363555,
-     506.88
-    ],
-    [
-     1797384315,
-     563.14
-    ],
-    [
-     1797405046,
-     562.67
-    ],
-    [
-     1797426524,
-     569.64
-    ],
-    [
-     1797447340,
-     556.47
-    ],
-    [
-     1797469907,
-     559.76
-    ],
-    [
-     1797491530,
-     550.82
-    ],
-    [
-     1797512613,
-     549.33
-    ],
-    [
-     1797533783,
-     553.91
-    ],
-    [
-     1797556178,
-     568.84
-    ],
-    [
-     1797578166,
-     565.45
-    ],
-    [
-     1797599089,
-     557.01
-    ],
-    [
-     1797620285,
-     548.21
-    ],
-    [
-     1797642598,
-     551.41
-    ],
-    [
-     1797663562,
-     527.47
-    ],
-    [
-     1797685006,
-     507.57
-    ],
-    [
-     1797706278,
-     502.16
-    ],
-    [
-     1797728815,
-     503.84
-    ],
-    [
-     1797750119,
-     488.53
-    ],
-    [
-     1797771578,
-     498.2
-    ],
-    [
-     1797793020,
-     502.31
-    ],
-    [
-     1797817135,
-     511.87
-    ],
-    [
-     1797838614,
-     519.88
-    ],
-    [
-     1797858925,
-     518.78
-    ],
-    [
-     1797879561,
-     545.34
-    ],
-    [
-     1797902080,
-     532.42
-    ],
-    [
-     1797924032,
-     528.67
-    ],
-    [
-     1797945011,
-     534.59
-    ],
-    [
-     1797966174,
-     507.13
-    ],
-    [
-     1797988664,
-     513.7
-    ],
-    [
-     1798010403,
-     512.88
-    ],
-    [
-     1798031512,
-     516.58
-    ],
-    [
-     1798052536,
-     516.38
-    ],
-    [
-     1798074980,
-     517.8
-    ],
-    [
-     1798096806,
-     502.44
-    ],
-    [
-     1798117824,
-     511.59
-    ],
-    [
-     1798138710,
-     507.29
-    ],
-    [
-     1798161417,
-     497.9
-    ],
-    [
-     1798183198,
-     501.78
-    ],
-    [
-     1798203642,
-     496.48
-    ],
-    [
-     1798224988,
-     506.4
-    ],
-    [
-     1798247620,
-     510.8
-    ],
-    [
-     1798268939,
-     510.6
-    ],
-    [
-     1798289911,
-     510.31
-    ],
-    [
-     1798311246,
-     510.24
-    ],
-    [
-     1798334008,
-     510.36
-    ],
-    [
-     1798355228,
-     511.11
-    ],
-    [
-     1798376395,
-     511.29
-    ],
-    [
-     1798397643,
-     511.31
-    ],
-    [
-     1798420968,
-     511.3
-    ],
-    [
-     1798443641,
-     512.47
-    ],
-    [
-     1798463729,
-     512.22
-    ],
-    [
-     1798484472,
-     512.23
-    ],
-    [
-     1798509612,
-     513.5
-    ],
-    [
-     1798529511,
-     513.42
-    ],
-    [
-     1798549776,
-     513.64
-    ],
-    [
-     1798571092,
-     513.64
-    ],
-    [
-     1798593181,
-     513.93
-    ],
-    [
-     1798615223,
-     513.93
-    ],
-    [
-     1798636054,
-     513.93
-    ],
-    [
-     1798657241,
-     513.92
-    ],
-    [
-     1798679435,
-     514.28
-    ],
-    [
-     1798701835,
-     514.29
-    ],
-    [
-     1798722361,
-     513.76
-    ],
-    [
-     1798743427,
-     511.93
-    ],
-    [
-     1798766388,
-     502.13
-    ],
-    [
-     1798788331,
-     501.77
-    ],
-    [
-     1798808716,
-     499.59
-    ],
-    [
-     1798829865,
-     489.99
-    ],
-    [
-     1798852237,
-     482.52
-    ],
-    [
-     1798873632,
-     488.9
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.96,
-    "color": "verde",
-    "n_cerradas": 106,
-    "pnl": -11.1,
-    "pnl_sin_top3": -89.91,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 96,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 115,
-   "abiertas": [
-    {
-     "mercado": "US x Iran effective ceasefire continues through December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.949,
-     "monto": 13.16,
-     "abre": "2026-12-31 13:06"
-    },
-    {
-     "mercado": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
-     "lado": "NO",
-     "entrada": 0.675,
-     "monto": 12.86,
-     "abre": "2027-01-01 07:25"
-    },
-    {
-     "mercado": "Will the average Ornn H200 rental price in January 2027 be above $5.00?",
-     "lado": "NO",
-     "entrada": 0.655,
-     "monto": 12.84,
-     "abre": "2027-01-01 13:05"
-    },
-    {
-     "mercado": "Will Bitcoin reach $52,000 December 28-January 3?",
-     "lado": "NO",
-     "entrada": 0.845,
-     "monto": 12.81,
-     "abre": "2027-01-01 13:05"
-    },
-    {
-     "mercado": "Will OpenAI's valuation hit (LOW) $800B by December 31?",
-     "lado": "NO",
-     "entrada": 0.99,
-     "monto": 12.39,
-     "abre": "2027-01-02 01:10"
-    },
-    {
-     "mercado": "Will the price of Bitcoin be above $50,000 on January 2?",
-     "lado": "NO",
-     "entrada": 0.835,
-     "monto": 12.39,
-     "abre": "2027-01-02 01:10"
-    },
-    {
-     "mercado": "Will Ethereum reach $1,700 December 28-January 3?",
-     "lado": "NO",
-     "entrada": 0.965,
-     "monto": 12.38,
-     "abre": "2027-01-02 01:10"
-    },
-    {
-     "mercado": "Will Elon Musk post 190-214 tweets from December 31 to January 2, 2027?",
-     "lado": "SI",
-     "entrada": 0.328,
-     "monto": 12.37,
-     "abre": "2027-01-02 01:10"
-    },
-    {
-     "mercado": "Texas vs. Wake Forest: O/U 45.5",
-     "lado": "SI",
-     "entrada": 0.64,
-     "monto": 12.53,
-     "abre": "2027-01-02 07:07"
-    }
-   ],
-   "ultimas_cerradas": [
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.99,
-     "salida": 1.0,
-     "monto": 13.1,
-     "pnl": 0.13,
-     "motivo": "resolucion",
-     "abre": "2026-12-24 13:10",
-     "cierra": "2026-12-31 01:10"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will Edmundo González be the leader of Venezuela end of 2026?",
-     "lado": "NO",
-     "entrada": 0.99,
-     "salida": 0.9795,
-     "monto": 12.89,
-     "pnl": -0.14,
-     "motivo": "horas_max",
-     "abre": "2026-12-24 07:20",
-     "cierra": "2026-12-31 13:06"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will Bitcoin reach $52,500 in December?",
-     "lado": "SI",
-     "entrada": 0.2445,
-     "salida": 0.01,
-     "monto": 13.13,
-     "pnl": -12.6,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-31 18:57",
-     "cierra": "2027-01-01 01:19"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will Variational launch a token by December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.99,
-     "salida": 1.0,
-     "monto": 12.71,
-     "pnl": 0.13,
-     "motivo": "resolucion",
-     "abre": "2026-12-25 13:00",
-     "cierra": "2027-01-01 07:25"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 320-339 tweets from December 25 to January 1, 2027?",
-     "lado": "SI",
-     "entrada": 0.5145,
-     "salida": 0.0,
-     "monto": 12.83,
-     "pnl": -12.83,
-     "motivo": "resolucion",
-     "abre": "2027-01-01 13:05",
-     "cierra": "2027-01-01 18:57"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will the price of Bitcoin be above $50,000 on January 1?",
-     "lado": "NO",
-     "entrada": 0.865,
-     "salida": 1.0,
-     "monto": 12.81,
-     "pnl": 2.0,
-     "motivo": "resolucion",
-     "abre": "2027-01-01 13:05",
-     "cierra": "2027-01-01 18:57"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Israel x Iran ceasefire continues through January 31, 2027?",
-     "lado": "NO",
-     "entrada": 0.695,
-     "salida": 1.0,
-     "monto": 12.55,
-     "pnl": 5.51,
-     "motivo": "resolucion",
-     "abre": "2027-01-01 18:57",
-     "cierra": "2027-01-02 01:10"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 340-359 tweets from December 25 to January 1, 2027?",
-     "lado": "SI",
-     "entrada": 0.99,
-     "salida": 1.0,
-     "monto": 12.54,
-     "pnl": 0.13,
-     "motivo": "resolucion",
-     "abre": "2027-01-01 18:57",
-     "cierra": "2027-01-02 01:10"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "US x Iran effective ceasefire continues through January 2, 2027?",
-     "lado": "SI",
-     "entrada": 0.835,
-     "salida": 0.01,
-     "monto": 12.8,
-     "pnl": -12.64,
-     "motivo": "cortar_perdida",
-     "abre": "2027-01-01 13:05",
-     "cierra": "2027-01-02 01:10"
-    },
-    {
-     "bot": "impu-g0-ce9ff5",
-     "fase": "en vivo",
-     "mercado": "Israeli airspace closed by January 31, 2027?",
-     "lado": "SI",
-     "entrada": 0.99,
-     "salida": 1.0,
-     "monto": 12.39,
-     "pnl": 0.13,
-     "motivo": "resolucion",
-     "abre": "2027-01-02 01:10",
-     "cierra": "2027-01-02 07:07"
-    }
-   ]
-  },
-  {
    "id": "sorp-g12-e9e263",
    "familia": "sorpresa",
    "params": {
@@ -3503,7 +3309,7 @@
    "generacion": 12,
    "nacido": "2026-12-27 07:07",
    "etiqueta": "nació en vivo",
-   "valor": 485.42,
+   "valor": 484.22,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -3602,16 +3408,20 @@
     [
      1798873632,
      485.42
+    ],
+    [
+     1798894682,
+     484.22
     ]
    ],
    "suerte": {
-    "percentil": 0.95,
+    "percentil": 0.96,
     "color": "gris",
     "n_cerradas": 12,
-    "pnl": -14.58,
+    "pnl": -15.78,
     "pnl_sin_top3": -59.81,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 95,
+    "le_gano_a": 96,
     "de": 100
    },
    "aprobado": false,
@@ -3786,7 +3596,7 @@
    "generacion": 7,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 482.59,
+   "valor": 483.23,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -3997,13 +3807,17 @@
     [
      1798873632,
      482.59
+    ],
+    [
+     1798894682,
+     483.23
     ]
    ],
    "suerte": {
     "percentil": 0.95,
     "color": "gris",
     "n_cerradas": 6,
-    "pnl": -17.41,
+    "pnl": -16.77,
     "pnl_sin_top3": -25.21,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 95,
@@ -4129,7 +3943,7 @@
    "generacion": 7,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 472.44,
+   "valor": 472.64,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -4340,16 +4154,20 @@
     [
      1798873632,
      472.44
+    ],
+    [
+     1798894682,
+     472.64
     ]
    ],
    "suerte": {
-    "percentil": 0.9,
+    "percentil": 0.91,
     "color": "gris",
     "n_cerradas": 15,
-    "pnl": -27.56,
+    "pnl": -27.36,
     "pnl_sin_top3": -31.84,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 90,
+    "le_gano_a": 91,
     "de": 100
    },
    "aprobado": false,
@@ -4493,566 +4311,6 @@
      "pnl": 1.59,
      "motivo": "resolucion",
      "abre": "2027-01-02 01:10",
-     "cierra": "2027-01-02 07:07"
-    }
-   ]
-  },
-  {
-   "id": "cier-g4-4f2d47",
-   "familia": "cierre_cercano",
-   "params": {
-    "tam_pct": 0.02,
-    "max_abiertas": 7,
-    "tomar_ganancia": 0.2714,
-    "cortar_perdida": 0.6531,
-    "horas_max": 1967.7445,
-    "horas_cierre": 97.7322,
-    "p_min": 0.7815
-   },
-   "padres": [
-    "cier-g3-aaf915"
-   ],
-   "generacion": 4,
-   "nacido": "2026-05-31 15:00",
-   "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 470.71,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797138516,
-     500.0
-    ],
-    [
-     1797138708,
-     498.43
-    ],
-    [
-     1797139235,
-     498.6
-    ],
-    [
-     1797143505,
-     496.81
-    ],
-    [
-     1797149570,
-     496.75
-    ],
-    [
-     1797169174,
-     497.46
-    ],
-    [
-     1797189991,
-     500.13
-    ],
-    [
-     1797213415,
-     495.15
-    ],
-    [
-     1797237544,
-     503.86
-    ],
-    [
-     1797257111,
-     500.81
-    ],
-    [
-     1797277102,
-     498.53
-    ],
-    [
-     1797299682,
-     498.67
-    ],
-    [
-     1797322235,
-     502.41
-    ],
-    [
-     1797342879,
-     503.2
-    ],
-    [
-     1797363555,
-     506.75
-    ],
-    [
-     1797384315,
-     488.38
-    ],
-    [
-     1797405046,
-     488.15
-    ],
-    [
-     1797426524,
-     489.18
-    ],
-    [
-     1797447340,
-     487.67
-    ],
-    [
-     1797469907,
-     487.93
-    ],
-    [
-     1797491530,
-     489.61
-    ],
-    [
-     1797512613,
-     491.15
-    ],
-    [
-     1797533783,
-     482.24
-    ],
-    [
-     1797556178,
-     480.81
-    ],
-    [
-     1797578166,
-     486.41
-    ],
-    [
-     1797599089,
-     482.2
-    ],
-    [
-     1797620285,
-     484.36
-    ],
-    [
-     1797642598,
-     477.38
-    ],
-    [
-     1797663562,
-     473.42
-    ],
-    [
-     1797685006,
-     474.23
-    ],
-    [
-     1797706278,
-     476.69
-    ],
-    [
-     1797728815,
-     478.16
-    ],
-    [
-     1797750119,
-     482.28
-    ],
-    [
-     1797771578,
-     482.29
-    ],
-    [
-     1797793020,
-     481.44
-    ],
-    [
-     1797817135,
-     481.69
-    ],
-    [
-     1797838614,
-     480.81
-    ],
-    [
-     1797858925,
-     480.87
-    ],
-    [
-     1797879561,
-     480.37
-    ],
-    [
-     1797902080,
-     483.3
-    ],
-    [
-     1797924032,
-     480.52
-    ],
-    [
-     1797945011,
-     480.93
-    ],
-    [
-     1797966174,
-     481.65
-    ],
-    [
-     1797988664,
-     484.24
-    ],
-    [
-     1798010403,
-     487.02
-    ],
-    [
-     1798031512,
-     487.04
-    ],
-    [
-     1798052536,
-     487.05
-    ],
-    [
-     1798074980,
-     487.63
-    ],
-    [
-     1798096806,
-     491.88
-    ],
-    [
-     1798117824,
-     490.8
-    ],
-    [
-     1798138710,
-     491.94
-    ],
-    [
-     1798161417,
-     491.99
-    ],
-    [
-     1798183198,
-     492.89
-    ],
-    [
-     1798203642,
-     493.84
-    ],
-    [
-     1798224988,
-     495.44
-    ],
-    [
-     1798247620,
-     496.73
-    ],
-    [
-     1798268939,
-     496.75
-    ],
-    [
-     1798289911,
-     497.51
-    ],
-    [
-     1798311246,
-     497.66
-    ],
-    [
-     1798334008,
-     498.08
-    ],
-    [
-     1798355228,
-     497.83
-    ],
-    [
-     1798376395,
-     498.49
-    ],
-    [
-     1798397643,
-     498.7
-    ],
-    [
-     1798420968,
-     499.22
-    ],
-    [
-     1798443641,
-     499.49
-    ],
-    [
-     1798463729,
-     499.75
-    ],
-    [
-     1798484472,
-     498.32
-    ],
-    [
-     1798509612,
-     500.77
-    ],
-    [
-     1798529511,
-     500.32
-    ],
-    [
-     1798549776,
-     500.94
-    ],
-    [
-     1798571092,
-     500.92
-    ],
-    [
-     1798593181,
-     501.58
-    ],
-    [
-     1798615223,
-     501.96
-    ],
-    [
-     1798636054,
-     502.08
-    ],
-    [
-     1798657241,
-     501.85
-    ],
-    [
-     1798679435,
-     501.34
-    ],
-    [
-     1798701835,
-     503.43
-    ],
-    [
-     1798722361,
-     503.75
-    ],
-    [
-     1798743427,
-     503.59
-    ],
-    [
-     1798766388,
-     504.27
-    ],
-    [
-     1798788331,
-     504.6
-    ],
-    [
-     1798808716,
-     503.45
-    ],
-    [
-     1798829865,
-     495.02
-    ],
-    [
-     1798852237,
-     479.37
-    ],
-    [
-     1798873632,
-     470.71
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.9,
-    "color": "amarillo",
-    "n_cerradas": 76,
-    "pnl": -29.29,
-    "pnl_sin_top3": -36.36,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 90,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 83,
-   "abiertas": [
-    {
-     "mercado": "Will Bitcoin reach $52,000 December 28-January 3?",
-     "lado": "NO",
-     "entrada": 0.845,
-     "monto": 10.08,
-     "abre": "2027-01-01 13:05"
-    },
-    {
-     "mercado": "Will FC Barcelona win on 2027-01-02?",
-     "lado": "SI",
-     "entrada": 0.865,
-     "monto": 9.9,
-     "abre": "2027-01-01 18:57"
-    },
-    {
-     "mercado": "Will New York Giants win the 2026 NFC East?",
-     "lado": "SI",
-     "entrada": 0.825,
-     "monto": 9.6,
-     "abre": "2027-01-02 01:10"
-    },
-    {
-     "mercado": "Will the Los Angeles Rams make the 2027 NFL Playoffs?",
-     "lado": "NO",
-     "entrada": 0.984,
-     "monto": 9.6,
-     "abre": "2027-01-02 01:10"
-    },
-    {
-     "mercado": "Will Ipswich Town FC win on 2027-01-02?",
-     "lado": "NO",
-     "entrada": 0.978,
-     "monto": 9.59,
-     "abre": "2027-01-02 01:10"
-    },
-    {
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.965,
-     "monto": 9.42,
-     "abre": "2027-01-02 07:07"
-    },
-    {
-     "mercado": "255-259 votes for Hakeem Jeffries to be Speaker on first ballot?",
-     "lado": "SI",
-     "entrada": 0.95,
-     "monto": 9.42,
-     "abre": "2027-01-02 07:07"
-    }
-   ],
-   "ultimas_cerradas": [
-    {
-     "bot": "cier-g4-4f2d47",
-     "fase": "en vivo",
-     "mercado": "Russia military action against an EU country by December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.988,
-     "salida": 1.0,
-     "monto": 10.02,
-     "pnl": 0.12,
-     "motivo": "resolucion",
-     "abre": "2026-12-29 02:00",
-     "cierra": "2027-01-01 13:05"
-    },
-    {
-     "bot": "cier-g4-4f2d47",
-     "fase": "en vivo",
-     "mercado": "Will Israel strike 4 countries in 2026?",
-     "lado": "SI",
-     "entrada": 0.978,
-     "salida": 1.0,
-     "monto": 10.04,
-     "pnl": 0.23,
-     "motivo": "resolucion",
-     "abre": "2026-12-30 01:13",
-     "cierra": "2027-01-01 13:05"
-    },
-    {
-     "bot": "cier-g4-4f2d47",
-     "fase": "en vivo",
-     "mercado": "Will the price of Bitcoin be above $48,000 on January 1?",
-     "lado": "SI",
-     "entrada": 0.93,
-     "salida": 1.0,
-     "monto": 10.09,
-     "pnl": 0.76,
-     "motivo": "resolucion",
-     "abre": "2027-01-01 13:05",
-     "cierra": "2027-01-01 18:57"
-    },
-    {
-     "bot": "cier-g4-4f2d47",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 340-359 tweets from December 25 to January 1, 2027?",
-     "lado": "NO",
-     "entrada": 0.8465,
-     "salida": 0.01,
-     "monto": 10.09,
-     "pnl": -9.97,
-     "motivo": "cortar_perdida",
-     "abre": "2027-01-01 13:05",
-     "cierra": "2027-01-01 18:57"
-    },
-    {
-     "bot": "cier-g4-4f2d47",
-     "fase": "en vivo",
-     "mercado": "Spurs vs. Wizards",
-     "lado": "SI",
-     "entrada": 0.845,
-     "salida": 1.0,
-     "monto": 9.92,
-     "pnl": 1.82,
-     "motivo": "resolucion",
-     "abre": "2027-01-01 18:57",
-     "cierra": "2027-01-02 01:10"
-    },
-    {
-     "bot": "cier-g4-4f2d47",
-     "fase": "en vivo",
-     "mercado": "Will Everton FC win on 2027-01-01?",
-     "lado": "NO",
-     "entrada": 0.825,
-     "salida": 1.0,
-     "monto": 9.91,
-     "pnl": 2.1,
-     "motivo": "resolucion",
-     "abre": "2027-01-01 18:57",
-     "cierra": "2027-01-02 01:10"
-    },
-    {
-     "bot": "cier-g4-4f2d47",
-     "fase": "en vivo",
-     "mercado": "Israel x Iran ceasefire continues through January 4, 2027?",
-     "lado": "SI",
-     "entrada": 0.805,
-     "salida": 0.0,
-     "monto": 10.08,
-     "pnl": -10.08,
-     "motivo": "resolucion",
-     "abre": "2027-01-01 13:05",
-     "cierra": "2027-01-02 01:10"
-    },
-    {
-     "bot": "cier-g4-4f2d47",
-     "fase": "en vivo",
-     "mercado": "US x Iran effective ceasefire continues through January 2, 2027?",
-     "lado": "SI",
-     "entrada": 0.835,
-     "salida": 0.01,
-     "monto": 10.07,
-     "pnl": -9.95,
-     "motivo": "cortar_perdida",
-     "abre": "2027-01-01 13:05",
-     "cierra": "2027-01-02 01:10"
-    },
-    {
-     "bot": "cier-g4-4f2d47",
-     "fase": "en vivo",
-     "mercado": "Mavericks vs. Rockets",
-     "lado": "NO",
-     "entrada": 0.885,
-     "salida": 0.0,
-     "monto": 9.6,
-     "pnl": -9.6,
-     "motivo": "resolucion",
-     "abre": "2027-01-02 01:10",
-     "cierra": "2027-01-02 07:07"
-    },
-    {
-     "bot": "cier-g4-4f2d47",
-     "fase": "en vivo",
-     "mercado": "BYU vs. Georgia",
-     "lado": "NO",
-     "entrada": 0.915,
-     "salida": 1.0,
-     "monto": 9.91,
-     "pnl": 0.92,
-     "motivo": "resolucion",
-     "abre": "2027-01-01 18:57",
      "cierra": "2027-01-02 07:07"
     }
    ]
@@ -5408,16 +4666,20 @@
     [
      1798873632,
      470.46
+    ],
+    [
+     1798894682,
+     470.46
     ]
    ],
    "suerte": {
-    "percentil": 0.9,
+    "percentil": 0.91,
     "color": "gris",
     "n_cerradas": 21,
     "pnl": -29.54,
     "pnl_sin_top3": -34.4,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 90,
+    "le_gano_a": 91,
     "de": 100
    },
    "aprobado": false,
@@ -5558,6 +4820,570 @@
    ]
   },
   {
+   "id": "cier-g4-4f2d47",
+   "familia": "cierre_cercano",
+   "params": {
+    "tam_pct": 0.02,
+    "max_abiertas": 7,
+    "tomar_ganancia": 0.2714,
+    "cortar_perdida": 0.6531,
+    "horas_max": 1967.7445,
+    "horas_cierre": 97.7322,
+    "p_min": 0.7815
+   },
+   "padres": [
+    "cier-g3-aaf915"
+   ],
+   "generacion": 4,
+   "nacido": "2026-05-31 15:00",
+   "etiqueta": "en prueba (no aprobó historial)",
+   "valor": 470.19,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1797138516,
+     500.0
+    ],
+    [
+     1797138708,
+     498.43
+    ],
+    [
+     1797139235,
+     498.6
+    ],
+    [
+     1797143505,
+     496.81
+    ],
+    [
+     1797149570,
+     496.75
+    ],
+    [
+     1797169174,
+     497.46
+    ],
+    [
+     1797189991,
+     500.13
+    ],
+    [
+     1797213415,
+     495.15
+    ],
+    [
+     1797237544,
+     503.86
+    ],
+    [
+     1797257111,
+     500.81
+    ],
+    [
+     1797277102,
+     498.53
+    ],
+    [
+     1797299682,
+     498.67
+    ],
+    [
+     1797322235,
+     502.41
+    ],
+    [
+     1797342879,
+     503.2
+    ],
+    [
+     1797363555,
+     506.75
+    ],
+    [
+     1797384315,
+     488.38
+    ],
+    [
+     1797405046,
+     488.15
+    ],
+    [
+     1797426524,
+     489.18
+    ],
+    [
+     1797447340,
+     487.67
+    ],
+    [
+     1797469907,
+     487.93
+    ],
+    [
+     1797491530,
+     489.61
+    ],
+    [
+     1797512613,
+     491.15
+    ],
+    [
+     1797533783,
+     482.24
+    ],
+    [
+     1797556178,
+     480.81
+    ],
+    [
+     1797578166,
+     486.41
+    ],
+    [
+     1797599089,
+     482.2
+    ],
+    [
+     1797620285,
+     484.36
+    ],
+    [
+     1797642598,
+     477.38
+    ],
+    [
+     1797663562,
+     473.42
+    ],
+    [
+     1797685006,
+     474.23
+    ],
+    [
+     1797706278,
+     476.69
+    ],
+    [
+     1797728815,
+     478.16
+    ],
+    [
+     1797750119,
+     482.28
+    ],
+    [
+     1797771578,
+     482.29
+    ],
+    [
+     1797793020,
+     481.44
+    ],
+    [
+     1797817135,
+     481.69
+    ],
+    [
+     1797838614,
+     480.81
+    ],
+    [
+     1797858925,
+     480.87
+    ],
+    [
+     1797879561,
+     480.37
+    ],
+    [
+     1797902080,
+     483.3
+    ],
+    [
+     1797924032,
+     480.52
+    ],
+    [
+     1797945011,
+     480.93
+    ],
+    [
+     1797966174,
+     481.65
+    ],
+    [
+     1797988664,
+     484.24
+    ],
+    [
+     1798010403,
+     487.02
+    ],
+    [
+     1798031512,
+     487.04
+    ],
+    [
+     1798052536,
+     487.05
+    ],
+    [
+     1798074980,
+     487.63
+    ],
+    [
+     1798096806,
+     491.88
+    ],
+    [
+     1798117824,
+     490.8
+    ],
+    [
+     1798138710,
+     491.94
+    ],
+    [
+     1798161417,
+     491.99
+    ],
+    [
+     1798183198,
+     492.89
+    ],
+    [
+     1798203642,
+     493.84
+    ],
+    [
+     1798224988,
+     495.44
+    ],
+    [
+     1798247620,
+     496.73
+    ],
+    [
+     1798268939,
+     496.75
+    ],
+    [
+     1798289911,
+     497.51
+    ],
+    [
+     1798311246,
+     497.66
+    ],
+    [
+     1798334008,
+     498.08
+    ],
+    [
+     1798355228,
+     497.83
+    ],
+    [
+     1798376395,
+     498.49
+    ],
+    [
+     1798397643,
+     498.7
+    ],
+    [
+     1798420968,
+     499.22
+    ],
+    [
+     1798443641,
+     499.49
+    ],
+    [
+     1798463729,
+     499.75
+    ],
+    [
+     1798484472,
+     498.32
+    ],
+    [
+     1798509612,
+     500.77
+    ],
+    [
+     1798529511,
+     500.32
+    ],
+    [
+     1798549776,
+     500.94
+    ],
+    [
+     1798571092,
+     500.92
+    ],
+    [
+     1798593181,
+     501.58
+    ],
+    [
+     1798615223,
+     501.96
+    ],
+    [
+     1798636054,
+     502.08
+    ],
+    [
+     1798657241,
+     501.85
+    ],
+    [
+     1798679435,
+     501.34
+    ],
+    [
+     1798701835,
+     503.43
+    ],
+    [
+     1798722361,
+     503.75
+    ],
+    [
+     1798743427,
+     503.59
+    ],
+    [
+     1798766388,
+     504.27
+    ],
+    [
+     1798788331,
+     504.6
+    ],
+    [
+     1798808716,
+     503.45
+    ],
+    [
+     1798829865,
+     495.02
+    ],
+    [
+     1798852237,
+     479.37
+    ],
+    [
+     1798873632,
+     470.71
+    ],
+    [
+     1798894682,
+     470.19
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.91,
+    "color": "amarillo",
+    "n_cerradas": 76,
+    "pnl": -29.81,
+    "pnl_sin_top3": -36.36,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 91,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 83,
+   "abiertas": [
+    {
+     "mercado": "Will Bitcoin reach $52,000 December 28-January 3?",
+     "lado": "NO",
+     "entrada": 0.845,
+     "monto": 10.08,
+     "abre": "2027-01-01 13:05"
+    },
+    {
+     "mercado": "Will FC Barcelona win on 2027-01-02?",
+     "lado": "SI",
+     "entrada": 0.865,
+     "monto": 9.9,
+     "abre": "2027-01-01 18:57"
+    },
+    {
+     "mercado": "Will New York Giants win the 2026 NFC East?",
+     "lado": "SI",
+     "entrada": 0.825,
+     "monto": 9.6,
+     "abre": "2027-01-02 01:10"
+    },
+    {
+     "mercado": "Will the Los Angeles Rams make the 2027 NFL Playoffs?",
+     "lado": "NO",
+     "entrada": 0.984,
+     "monto": 9.6,
+     "abre": "2027-01-02 01:10"
+    },
+    {
+     "mercado": "Will Ipswich Town FC win on 2027-01-02?",
+     "lado": "NO",
+     "entrada": 0.978,
+     "monto": 9.59,
+     "abre": "2027-01-02 01:10"
+    },
+    {
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.965,
+     "monto": 9.42,
+     "abre": "2027-01-02 07:07"
+    },
+    {
+     "mercado": "255-259 votes for Hakeem Jeffries to be Speaker on first ballot?",
+     "lado": "SI",
+     "entrada": 0.95,
+     "monto": 9.42,
+     "abre": "2027-01-02 07:07"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Russia military action against an EU country by December 31, 2026?",
+     "lado": "NO",
+     "entrada": 0.988,
+     "salida": 1.0,
+     "monto": 10.02,
+     "pnl": 0.12,
+     "motivo": "resolucion",
+     "abre": "2026-12-29 02:00",
+     "cierra": "2027-01-01 13:05"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Will Israel strike 4 countries in 2026?",
+     "lado": "SI",
+     "entrada": 0.978,
+     "salida": 1.0,
+     "monto": 10.04,
+     "pnl": 0.23,
+     "motivo": "resolucion",
+     "abre": "2026-12-30 01:13",
+     "cierra": "2027-01-01 13:05"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $48,000 on January 1?",
+     "lado": "SI",
+     "entrada": 0.93,
+     "salida": 1.0,
+     "monto": 10.09,
+     "pnl": 0.76,
+     "motivo": "resolucion",
+     "abre": "2027-01-01 13:05",
+     "cierra": "2027-01-01 18:57"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Will Elon Musk post 340-359 tweets from December 25 to January 1, 2027?",
+     "lado": "NO",
+     "entrada": 0.8465,
+     "salida": 0.01,
+     "monto": 10.09,
+     "pnl": -9.97,
+     "motivo": "cortar_perdida",
+     "abre": "2027-01-01 13:05",
+     "cierra": "2027-01-01 18:57"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Spurs vs. Wizards",
+     "lado": "SI",
+     "entrada": 0.845,
+     "salida": 1.0,
+     "monto": 9.92,
+     "pnl": 1.82,
+     "motivo": "resolucion",
+     "abre": "2027-01-01 18:57",
+     "cierra": "2027-01-02 01:10"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Will Everton FC win on 2027-01-01?",
+     "lado": "NO",
+     "entrada": 0.825,
+     "salida": 1.0,
+     "monto": 9.91,
+     "pnl": 2.1,
+     "motivo": "resolucion",
+     "abre": "2027-01-01 18:57",
+     "cierra": "2027-01-02 01:10"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through January 4, 2027?",
+     "lado": "SI",
+     "entrada": 0.805,
+     "salida": 0.0,
+     "monto": 10.08,
+     "pnl": -10.08,
+     "motivo": "resolucion",
+     "abre": "2027-01-01 13:05",
+     "cierra": "2027-01-02 01:10"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "US x Iran effective ceasefire continues through January 2, 2027?",
+     "lado": "SI",
+     "entrada": 0.835,
+     "salida": 0.01,
+     "monto": 10.07,
+     "pnl": -9.95,
+     "motivo": "cortar_perdida",
+     "abre": "2027-01-01 13:05",
+     "cierra": "2027-01-02 01:10"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "Mavericks vs. Rockets",
+     "lado": "NO",
+     "entrada": 0.885,
+     "salida": 0.0,
+     "monto": 9.6,
+     "pnl": -9.6,
+     "motivo": "resolucion",
+     "abre": "2027-01-02 01:10",
+     "cierra": "2027-01-02 07:07"
+    },
+    {
+     "bot": "cier-g4-4f2d47",
+     "fase": "en vivo",
+     "mercado": "BYU vs. Georgia",
+     "lado": "NO",
+     "entrada": 0.915,
+     "salida": 1.0,
+     "monto": 9.91,
+     "pnl": 0.92,
+     "motivo": "resolucion",
+     "abre": "2027-01-01 18:57",
+     "cierra": "2027-01-02 07:07"
+    }
+   ]
+  },
+  {
    "id": "cier-g7-3d97a6",
    "familia": "cierre_cercano",
    "params": {
@@ -5577,7 +5403,7 @@
    "generacion": 7,
    "nacido": "2026-12-27 07:07",
    "etiqueta": "nació en vivo",
-   "valor": 470.34,
+   "valor": 470.19,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -5676,16 +5502,20 @@
     [
      1798873632,
      470.34
+    ],
+    [
+     1798894682,
+     470.19
     ]
    ],
    "suerte": {
-    "percentil": 0.9,
+    "percentil": 0.91,
     "color": "gris",
     "n_cerradas": 13,
-    "pnl": -29.66,
+    "pnl": -29.81,
     "pnl_sin_top3": -40.22,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 90,
+    "le_gano_a": 91,
     "de": 100
    },
    "aprobado": false,
@@ -5879,7 +5709,7 @@
    "generacion": 4,
    "nacido": "2026-01-27 00:00",
    "etiqueta": "en prueba (no aprobó historial)",
-   "valor": 468.94,
+   "valor": 468.84,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -6222,16 +6052,20 @@
     [
      1798873632,
      468.94
+    ],
+    [
+     1798894682,
+     468.84
     ]
    ],
    "suerte": {
-    "percentil": 0.9,
+    "percentil": 0.91,
     "color": "amarillo",
     "n_cerradas": 47,
-    "pnl": -31.06,
+    "pnl": -31.16,
     "pnl_sin_top3": -38.37,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 90,
+    "le_gano_a": 91,
     "de": 100
    },
    "aprobado": false,
@@ -6427,7 +6261,7 @@
    "generacion": 6,
    "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 467.18,
+   "valor": 466.84,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -6638,16 +6472,20 @@
     [
      1798873632,
      467.18
+    ],
+    [
+     1798894682,
+     466.84
     ]
    ],
    "suerte": {
-    "percentil": 0.9,
+    "percentil": 0.91,
     "color": "amarillo",
     "n_cerradas": 48,
-    "pnl": -32.82,
+    "pnl": -33.16,
     "pnl_sin_top3": -42.67,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 90,
+    "le_gano_a": 91,
     "de": 100
    },
    "aprobado": false,
@@ -6824,386 +6662,6 @@
    ]
   },
   {
-   "id": "volu-g7-38d066",
-   "familia": "volumen",
-   "params": {
-    "tam_pct": 0.0555,
-    "max_abiertas": 14,
-    "tomar_ganancia": 1.5,
-    "cortar_perdida": 0.1789,
-    "horas_max": 12,
-    "memoria": 0.4827,
-    "freno_racha": 0.4516,
-    "act_min": 116011.1843,
-    "p_min": 0.8343
-   },
-   "padres": [
-    "volu-g6-25cf00"
-   ],
-   "generacion": 7,
-   "nacido": "2026-12-20 07:01",
-   "etiqueta": "nació en vivo",
-   "valor": 461.02,
-   "nivel_vida": "normal",
-   "vivo": true,
-   "curva": [
-    [
-     1797771578,
-     500.0
-    ],
-    [
-     1797793020,
-     500.0
-    ],
-    [
-     1797817135,
-     498.87
-    ],
-    [
-     1797838614,
-     499.11
-    ],
-    [
-     1797858925,
-     504.16
-    ],
-    [
-     1797879561,
-     502.92
-    ],
-    [
-     1797902080,
-     502.38
-    ],
-    [
-     1797924032,
-     502.0
-    ],
-    [
-     1797945011,
-     500.91
-    ],
-    [
-     1797966174,
-     500.77
-    ],
-    [
-     1797988664,
-     500.77
-    ],
-    [
-     1798010403,
-     500.77
-    ],
-    [
-     1798031512,
-     500.77
-    ],
-    [
-     1798052536,
-     500.77
-    ],
-    [
-     1798074980,
-     500.77
-    ],
-    [
-     1798096806,
-     500.31
-    ],
-    [
-     1798117824,
-     500.31
-    ],
-    [
-     1798138710,
-     500.54
-    ],
-    [
-     1798161417,
-     500.08
-    ],
-    [
-     1798183198,
-     500.08
-    ],
-    [
-     1798203642,
-     499.64
-    ],
-    [
-     1798224988,
-     498.78
-    ],
-    [
-     1798247620,
-     479.23
-    ],
-    [
-     1798268939,
-     479.23
-    ],
-    [
-     1798289911,
-     479.23
-    ],
-    [
-     1798311246,
-     479.23
-    ],
-    [
-     1798334008,
-     479.23
-    ],
-    [
-     1798355228,
-     479.23
-    ],
-    [
-     1798376395,
-     479.23
-    ],
-    [
-     1798397643,
-     479.23
-    ],
-    [
-     1798420968,
-     479.23
-    ],
-    [
-     1798443641,
-     478.76
-    ],
-    [
-     1798463729,
-     479.06
-    ],
-    [
-     1798484472,
-     478.98
-    ],
-    [
-     1798509612,
-     478.2
-    ],
-    [
-     1798529511,
-     478.2
-    ],
-    [
-     1798549776,
-     478.2
-    ],
-    [
-     1798571092,
-     478.2
-    ],
-    [
-     1798593181,
-     478.2
-    ],
-    [
-     1798615223,
-     478.2
-    ],
-    [
-     1798636054,
-     478.2
-    ],
-    [
-     1798657241,
-     478.2
-    ],
-    [
-     1798679435,
-     477.76
-    ],
-    [
-     1798701835,
-     476.89
-    ],
-    [
-     1798722361,
-     458.55
-    ],
-    [
-     1798743427,
-     458.55
-    ],
-    [
-     1798766388,
-     458.55
-    ],
-    [
-     1798788331,
-     458.55
-    ],
-    [
-     1798808716,
-     458.55
-    ],
-    [
-     1798829865,
-     458.2
-    ],
-    [
-     1798852237,
-     458.36
-    ],
-    [
-     1798873632,
-     461.02
-    ]
-   ],
-   "suerte": {
-    "percentil": 0.88,
-    "color": "gris",
-    "n_cerradas": 15,
-    "pnl": -38.98,
-    "pnl_sin_top3": -44.77,
-    "sigue_ganando_sin_top3": false,
-    "le_gano_a": 88,
-    "de": 100
-   },
-   "aprobado": false,
-   "graduado": false,
-   "n_entradas": 15,
-   "abiertas": [],
-   "ultimas_cerradas": [
-    {
-     "bot": "volu-g7-38d066",
-     "fase": "en vivo",
-     "mercado": "Israel x Iran ceasefire continues through December 31?",
-     "lado": "SI",
-     "entrada": 0.955,
-     "salida": 0.885,
-     "monto": 26.02,
-     "pnl": -1.91,
-     "motivo": "horas_max",
-     "abre": "2026-12-22 01:14",
-     "cierra": "2026-12-22 19:02"
-    },
-    {
-     "bot": "volu-g7-38d066",
-     "fase": "en vivo",
-     "mercado": "US x Iran effective ceasefire continues through December 25, 2026?",
-     "lado": "SI",
-     "entrada": 0.955,
-     "salida": 0.925,
-     "monto": 22.14,
-     "pnl": -0.7,
-     "motivo": "horas_max",
-     "abre": "2026-12-24 07:20",
-     "cierra": "2026-12-25 01:16"
-    },
-    {
-     "bot": "volu-g7-38d066",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026?",
-     "lado": "NO",
-     "entrada": 0.9885,
-     "salida": 1.0,
-     "monto": 20.22,
-     "pnl": 0.24,
-     "motivo": "resolucion",
-     "abre": "2026-12-25 18:56",
-     "cierra": "2026-12-26 01:13"
-    },
-    {
-     "bot": "volu-g7-38d066",
-     "fase": "en vivo",
-     "mercado": "Dota 2: Yellow Submarine vs 4Pirates - Game 2 Winner",
-     "lado": "SI",
-     "entrada": 0.91,
-     "salida": 0.0,
-     "monto": 20.2,
-     "pnl": -20.2,
-     "motivo": "resolucion",
-     "abre": "2026-12-25 18:56",
-     "cierra": "2026-12-26 01:13"
-    },
-    {
-     "bot": "volu-g7-38d066",
-     "fase": "en vivo",
-     "mercado": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-     "lado": "NO",
-     "entrada": 0.915,
-     "salida": 0.875,
-     "monto": 20.23,
-     "pnl": -0.88,
-     "motivo": "horas_max",
-     "abre": "2026-12-25 13:00",
-     "cierra": "2026-12-26 01:13"
-    },
-    {
-     "bot": "volu-g7-38d066",
-     "fase": "en vivo",
-     "mercado": "Israel x Iran ceasefire continues through December 28?",
-     "lado": "SI",
-     "entrada": 0.979,
-     "salida": 1.0,
-     "monto": 22.99,
-     "pnl": 0.49,
-     "motivo": "resolucion",
-     "abre": "2026-12-28 07:40",
-     "cierra": "2026-12-29 02:00"
-    },
-    {
-     "bot": "volu-g7-38d066",
-     "fase": "en vivo",
-     "mercado": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-     "lado": "SI",
-     "entrada": 0.905,
-     "salida": 0.845,
-     "monto": 23.01,
-     "pnl": -1.53,
-     "motivo": "horas_max",
-     "abre": "2026-12-28 13:15",
-     "cierra": "2026-12-29 02:00"
-    },
-    {
-     "bot": "volu-g7-38d066",
-     "fase": "en vivo",
-     "mercado": "US x Iran effective ceasefire continues through December 31, 2026?",
-     "lado": "SI",
-     "entrada": 0.95,
-     "salida": 0.051,
-     "monto": 20.76,
-     "pnl": -19.65,
-     "motivo": "cortar_perdida",
-     "abre": "2026-12-31 01:10",
-     "cierra": "2026-12-31 13:06"
-    },
-    {
-     "bot": "volu-g7-38d066",
-     "fase": "en vivo",
-     "mercado": "BYU vs. Georgia",
-     "lado": "NO",
-     "entrada": 0.905,
-     "salida": 1.0,
-     "monto": 22.02,
-     "pnl": 2.31,
-     "motivo": "resolucion",
-     "abre": "2027-01-02 01:10",
-     "cierra": "2027-01-02 07:07"
-    },
-    {
-     "bot": "volu-g7-38d066",
-     "fase": "en vivo",
-     "mercado": "Israel x Iran ceasefire continues through January 1, 2027?",
-     "lado": "SI",
-     "entrada": 0.949,
-     "salida": 0.958,
-     "monto": 16.69,
-     "pnl": 0.16,
-     "motivo": "horas_max",
-     "abre": "2027-01-01 18:57",
-     "cierra": "2027-01-02 07:07"
-    }
-   ]
-  },
-  {
    "id": "favo-g8-207bbe",
    "familia": "favorito",
    "params": {
@@ -7223,7 +6681,7 @@
    "generacion": 8,
    "nacido": "2025-07-27 12:00",
    "etiqueta": "entrenado 4 años: mejor de favorito en el examen (508 USD)",
-   "valor": 458.4,
+   "valor": 460.83,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -7554,16 +7012,20 @@
     [
      1798873632,
      458.4
+    ],
+    [
+     1798894682,
+     460.83
     ]
    ],
    "suerte": {
-    "percentil": 0.85,
+    "percentil": 0.88,
     "color": "gris",
     "n_cerradas": 12,
-    "pnl": -41.6,
+    "pnl": -39.17,
     "pnl_sin_top3": -43.28,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 85,
+    "le_gano_a": 88,
     "de": 100
    },
    "aprobado": false,
@@ -7782,311 +7244,392 @@
    ]
   },
   {
-   "id": "cier-g7-7c42ae",
-   "familia": "cierre_cercano",
+   "id": "volu-g7-38d066",
+   "familia": "volumen",
    "params": {
-    "tam_pct": 0.0238,
-    "max_abiertas": 6,
-    "tomar_ganancia": 0.2616,
-    "cortar_perdida": 0.7711,
-    "horas_max": 2000,
-    "memoria": 0.5074,
-    "freno_racha": 0.7899,
-    "horas_cierre": 106.7437,
-    "p_min": 0.7696
+    "tam_pct": 0.0555,
+    "max_abiertas": 14,
+    "tomar_ganancia": 1.5,
+    "cortar_perdida": 0.1789,
+    "horas_max": 12,
+    "memoria": 0.4827,
+    "freno_racha": 0.4516,
+    "act_min": 116011.1843,
+    "p_min": 0.8343
    },
    "padres": [
-    "cier-g6-c003ec"
+    "volu-g6-25cf00"
    ],
    "generacion": 7,
-   "nacido": "2026-12-27 07:07",
+   "nacido": "2026-12-20 07:01",
    "etiqueta": "nació en vivo",
-   "valor": 456.76,
+   "valor": 460.49,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
     [
-     1798376395,
-     498.99
+     1797771578,
+     500.0
     ],
     [
-     1798397643,
+     1797793020,
+     500.0
+    ],
+    [
+     1797817135,
      498.87
     ],
     [
+     1797838614,
+     499.11
+    ],
+    [
+     1797858925,
+     504.16
+    ],
+    [
+     1797879561,
+     502.92
+    ],
+    [
+     1797902080,
+     502.38
+    ],
+    [
+     1797924032,
+     502.0
+    ],
+    [
+     1797945011,
+     500.91
+    ],
+    [
+     1797966174,
+     500.77
+    ],
+    [
+     1797988664,
+     500.77
+    ],
+    [
+     1798010403,
+     500.77
+    ],
+    [
+     1798031512,
+     500.77
+    ],
+    [
+     1798052536,
+     500.77
+    ],
+    [
+     1798074980,
+     500.77
+    ],
+    [
+     1798096806,
+     500.31
+    ],
+    [
+     1798117824,
+     500.31
+    ],
+    [
+     1798138710,
+     500.54
+    ],
+    [
+     1798161417,
+     500.08
+    ],
+    [
+     1798183198,
+     500.08
+    ],
+    [
+     1798203642,
+     499.64
+    ],
+    [
+     1798224988,
+     498.78
+    ],
+    [
+     1798247620,
+     479.23
+    ],
+    [
+     1798268939,
+     479.23
+    ],
+    [
+     1798289911,
+     479.23
+    ],
+    [
+     1798311246,
+     479.23
+    ],
+    [
+     1798334008,
+     479.23
+    ],
+    [
+     1798355228,
+     479.23
+    ],
+    [
+     1798376395,
+     479.23
+    ],
+    [
+     1798397643,
+     479.23
+    ],
+    [
      1798420968,
-     498.67
+     479.23
     ],
     [
      1798443641,
-     488.57
+     478.76
     ],
     [
      1798463729,
-     488.57
+     479.06
     ],
     [
      1798484472,
-     489.13
+     478.98
     ],
     [
      1798509612,
-     489.7
+     478.2
     ],
     [
      1798529511,
-     489.28
+     478.2
     ],
     [
      1798549776,
-     489.9
+     478.2
     ],
     [
      1798571092,
-     489.91
+     478.2
     ],
     [
      1798593181,
-     490.56
+     478.2
     ],
     [
      1798615223,
-     490.91
+     478.2
     ],
     [
      1798636054,
-     491.02
+     478.2
     ],
     [
      1798657241,
-     490.8
+     478.2
     ],
     [
      1798679435,
-     490.3
+     477.76
     ],
     [
      1798701835,
-     492.4
+     476.89
     ],
     [
      1798722361,
-     492.77
+     458.55
     ],
     [
      1798743427,
-     492.59
+     458.55
     ],
     [
      1798766388,
-     493.28
+     458.55
     ],
     [
      1798788331,
-     493.68
+     458.55
     ],
     [
      1798808716,
-     492.31
+     458.55
     ],
     [
      1798829865,
-     482.86
+     458.2
     ],
     [
      1798852237,
-     464.24
+     458.36
     ],
     [
      1798873632,
-     456.76
+     461.02
+    ],
+    [
+     1798894682,
+     460.49
     ]
    ],
    "suerte": {
-    "percentil": 0.85,
+    "percentil": 0.88,
     "color": "gris",
-    "n_cerradas": 19,
-    "pnl": -43.24,
-    "pnl_sin_top3": -48.87,
+    "n_cerradas": 15,
+    "pnl": -39.51,
+    "pnl_sin_top3": -44.77,
     "sigue_ganando_sin_top3": false,
-    "le_gano_a": 85,
+    "le_gano_a": 88,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 25,
+   "n_entradas": 16,
    "abiertas": [
     {
-     "mercado": "Will Bitcoin reach $52,000 December 28-January 3?",
-     "lado": "NO",
-     "entrada": 0.845,
-     "monto": 11.74,
-     "abre": "2027-01-01 13:05"
-    },
-    {
-     "mercado": "Will New York Giants win the 2026 NFC East?",
+     "mercado": "US x Cuba effective ceasefire continues through January 5, 2027?",
      "lado": "SI",
-     "entrada": 0.825,
-     "monto": 8.44,
-     "abre": "2027-01-02 01:10"
-    },
-    {
-     "mercado": "Will the Los Angeles Rams make the 2027 NFL Playoffs?",
-     "lado": "NO",
-     "entrada": 0.984,
-     "monto": 8.44,
-     "abre": "2027-01-02 01:10"
-    },
-    {
-     "mercado": "Chiefs vs. Chargers",
-     "lado": "SI",
-     "entrada": 0.795,
-     "monto": 8.43,
-     "abre": "2027-01-02 01:10"
-    },
-    {
-     "mercado": "Exact Score: Any Other Score?",
-     "lado": "NO",
-     "entrada": 0.965,
-     "monto": 10.88,
-     "abre": "2027-01-02 07:07"
-    },
-    {
-     "mercado": "255-259 votes for Hakeem Jeffries to be Speaker on first ballot?",
-     "lado": "SI",
-     "entrada": 0.95,
-     "monto": 10.88,
-     "abre": "2027-01-02 07:07"
+     "entrada": 0.87,
+     "monto": 23.12,
+     "abre": "2027-01-02 12:58"
     }
    ],
    "ultimas_cerradas": [
     {
-     "bot": "cier-g7-7c42ae",
+     "bot": "volu-g7-38d066",
      "fase": "en vivo",
-     "mercado": "Iran full airspace closure by December 31?",
+     "mercado": "Israel x Iran ceasefire continues through December 31?",
+     "lado": "SI",
+     "entrada": 0.955,
+     "salida": 0.885,
+     "monto": 26.02,
+     "pnl": -1.91,
+     "motivo": "horas_max",
+     "abre": "2026-12-22 01:14",
+     "cierra": "2026-12-22 19:02"
+    },
+    {
+     "bot": "volu-g7-38d066",
+     "fase": "en vivo",
+     "mercado": "US x Iran effective ceasefire continues through December 25, 2026?",
+     "lado": "SI",
+     "entrada": 0.955,
+     "salida": 0.925,
+     "monto": 22.14,
+     "pnl": -0.7,
+     "motivo": "horas_max",
+     "abre": "2026-12-24 07:20",
+     "cierra": "2026-12-25 01:16"
+    },
+    {
+     "bot": "volu-g7-38d066",
+     "fase": "en vivo",
+     "mercado": "Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026?",
      "lado": "NO",
-     "entrada": 0.9725,
+     "entrada": 0.9885,
      "salida": 1.0,
-     "monto": 11.66,
-     "pnl": 0.33,
+     "monto": 20.22,
+     "pnl": 0.24,
      "motivo": "resolucion",
-     "abre": "2026-12-29 02:00",
-     "cierra": "2027-01-01 13:05"
+     "abre": "2026-12-25 18:56",
+     "cierra": "2026-12-26 01:13"
     },
     {
-     "bot": "cier-g7-7c42ae",
+     "bot": "volu-g7-38d066",
      "fase": "en vivo",
-     "mercado": "Will Israel strike 4 countries in 2026?",
+     "mercado": "Dota 2: Yellow Submarine vs 4Pirates - Game 2 Winner",
      "lado": "SI",
-     "entrada": 0.978,
-     "salida": 1.0,
-     "monto": 11.68,
-     "pnl": 0.26,
-     "motivo": "resolucion",
-     "abre": "2026-12-30 01:13",
-     "cierra": "2027-01-01 13:05"
-    },
-    {
-     "bot": "cier-g7-7c42ae",
-     "fase": "en vivo",
-     "mercado": "Will the price of Bitcoin be above $48,000 on January 1?",
-     "lado": "SI",
-     "entrada": 0.93,
-     "salida": 1.0,
-     "monto": 11.74,
-     "pnl": 0.88,
-     "motivo": "resolucion",
-     "abre": "2027-01-01 13:05",
-     "cierra": "2027-01-01 18:57"
-    },
-    {
-     "bot": "cier-g7-7c42ae",
-     "fase": "en vivo",
-     "mercado": "Will Elon Musk post 340-359 tweets from December 25 to January 1, 2027?",
-     "lado": "NO",
-     "entrada": 0.8465,
-     "salida": 0.01,
-     "monto": 11.75,
-     "pnl": -11.61,
-     "motivo": "cortar_perdida",
-     "abre": "2027-01-01 13:05",
-     "cierra": "2027-01-01 18:57"
-    },
-    {
-     "bot": "cier-g7-7c42ae",
-     "fase": "en vivo",
-     "mercado": "Spurs vs. Wizards",
-     "lado": "SI",
-     "entrada": 0.845,
-     "salida": 1.0,
-     "monto": 10.15,
-     "pnl": 1.86,
-     "motivo": "resolucion",
-     "abre": "2027-01-01 18:57",
-     "cierra": "2027-01-02 01:10"
-    },
-    {
-     "bot": "cier-g7-7c42ae",
-     "fase": "en vivo",
-     "mercado": "Will Everton FC win on 2027-01-01?",
-     "lado": "NO",
-     "entrada": 0.825,
-     "salida": 1.0,
-     "monto": 10.14,
-     "pnl": 2.15,
-     "motivo": "resolucion",
-     "abre": "2027-01-01 18:57",
-     "cierra": "2027-01-02 01:10"
-    },
-    {
-     "bot": "cier-g7-7c42ae",
-     "fase": "en vivo",
-     "mercado": "Israel x Iran ceasefire continues through January 4, 2027?",
-     "lado": "SI",
-     "entrada": 0.805,
+     "entrada": 0.91,
      "salida": 0.0,
-     "monto": 11.73,
-     "pnl": -11.73,
+     "monto": 20.2,
+     "pnl": -20.2,
      "motivo": "resolucion",
-     "abre": "2027-01-01 13:05",
-     "cierra": "2027-01-02 01:10"
+     "abre": "2026-12-25 18:56",
+     "cierra": "2026-12-26 01:13"
     },
     {
-     "bot": "cier-g7-7c42ae",
+     "bot": "volu-g7-38d066",
      "fase": "en vivo",
-     "mercado": "US x Iran effective ceasefire continues through January 2, 2027?",
-     "lado": "SI",
-     "entrada": 0.835,
-     "salida": 0.01,
-     "monto": 11.72,
-     "pnl": -11.58,
-     "motivo": "cortar_perdida",
-     "abre": "2027-01-01 13:05",
-     "cierra": "2027-01-02 01:10"
-    },
-    {
-     "bot": "cier-g7-7c42ae",
-     "fase": "en vivo",
-     "mercado": "Mavericks vs. Rockets",
+     "mercado": "Will there be no change in Fed interest rates after the January 2027 meeting?",
      "lado": "NO",
-     "entrada": 0.885,
-     "salida": 0.0,
-     "monto": 8.44,
-     "pnl": -8.44,
+     "entrada": 0.915,
+     "salida": 0.875,
+     "monto": 20.23,
+     "pnl": -0.88,
+     "motivo": "horas_max",
+     "abre": "2026-12-25 13:00",
+     "cierra": "2026-12-26 01:13"
+    },
+    {
+     "bot": "volu-g7-38d066",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through December 28?",
+     "lado": "SI",
+     "entrada": 0.979,
+     "salida": 1.0,
+     "monto": 22.99,
+     "pnl": 0.49,
+     "motivo": "resolucion",
+     "abre": "2026-12-28 07:40",
+     "cierra": "2026-12-29 02:00"
+    },
+    {
+     "bot": "volu-g7-38d066",
+     "fase": "en vivo",
+     "mercado": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+     "lado": "SI",
+     "entrada": 0.905,
+     "salida": 0.845,
+     "monto": 23.01,
+     "pnl": -1.53,
+     "motivo": "horas_max",
+     "abre": "2026-12-28 13:15",
+     "cierra": "2026-12-29 02:00"
+    },
+    {
+     "bot": "volu-g7-38d066",
+     "fase": "en vivo",
+     "mercado": "US x Iran effective ceasefire continues through December 31, 2026?",
+     "lado": "SI",
+     "entrada": 0.95,
+     "salida": 0.051,
+     "monto": 20.76,
+     "pnl": -19.65,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-31 01:10",
+     "cierra": "2026-12-31 13:06"
+    },
+    {
+     "bot": "volu-g7-38d066",
+     "fase": "en vivo",
+     "mercado": "BYU vs. Georgia",
+     "lado": "NO",
+     "entrada": 0.905,
+     "salida": 1.0,
+     "monto": 22.02,
+     "pnl": 2.31,
      "motivo": "resolucion",
      "abre": "2027-01-02 01:10",
      "cierra": "2027-01-02 07:07"
     },
     {
-     "bot": "cier-g7-7c42ae",
+     "bot": "volu-g7-38d066",
      "fase": "en vivo",
-     "mercado": "BYU vs. Georgia",
-     "lado": "NO",
-     "entrada": 0.915,
-     "salida": 1.0,
-     "monto": 10.14,
-     "pnl": 0.94,
-     "motivo": "resolucion",
+     "mercado": "Israel x Iran ceasefire continues through January 1, 2027?",
+     "lado": "SI",
+     "entrada": 0.949,
+     "salida": 0.958,
+     "monto": 16.69,
+     "pnl": 0.16,
+     "motivo": "horas_max",
      "abre": "2027-01-01 18:57",
      "cierra": "2027-01-02 07:07"
     }
@@ -8110,7 +7653,7 @@
    "generacion": 1,
    "nacido": "",
    "etiqueta": "variedad: mejor de favorito en el historial (384 USD)",
-   "valor": 456.35,
+   "valor": 457.04,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -8445,13 +7988,17 @@
     [
      1798873632,
      456.35
+    ],
+    [
+     1798894682,
+     457.04
     ]
    ],
    "suerte": {
     "percentil": 0.85,
     "color": "amarillo",
     "n_cerradas": 202,
-    "pnl": -43.65,
+    "pnl": -42.96,
     "pnl_sin_top3": -45.31,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 85,
@@ -8680,6 +8227,321 @@
    ]
   },
   {
+   "id": "cier-g7-7c42ae",
+   "familia": "cierre_cercano",
+   "params": {
+    "tam_pct": 0.0238,
+    "max_abiertas": 6,
+    "tomar_ganancia": 0.2616,
+    "cortar_perdida": 0.7711,
+    "horas_max": 2000,
+    "memoria": 0.5074,
+    "freno_racha": 0.7899,
+    "horas_cierre": 106.7437,
+    "p_min": 0.7696
+   },
+   "padres": [
+    "cier-g6-c003ec"
+   ],
+   "generacion": 7,
+   "nacido": "2026-12-27 07:07",
+   "etiqueta": "nació en vivo",
+   "valor": 456.31,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1798376395,
+     498.99
+    ],
+    [
+     1798397643,
+     498.87
+    ],
+    [
+     1798420968,
+     498.67
+    ],
+    [
+     1798443641,
+     488.57
+    ],
+    [
+     1798463729,
+     488.57
+    ],
+    [
+     1798484472,
+     489.13
+    ],
+    [
+     1798509612,
+     489.7
+    ],
+    [
+     1798529511,
+     489.28
+    ],
+    [
+     1798549776,
+     489.9
+    ],
+    [
+     1798571092,
+     489.91
+    ],
+    [
+     1798593181,
+     490.56
+    ],
+    [
+     1798615223,
+     490.91
+    ],
+    [
+     1798636054,
+     491.02
+    ],
+    [
+     1798657241,
+     490.8
+    ],
+    [
+     1798679435,
+     490.3
+    ],
+    [
+     1798701835,
+     492.4
+    ],
+    [
+     1798722361,
+     492.77
+    ],
+    [
+     1798743427,
+     492.59
+    ],
+    [
+     1798766388,
+     493.28
+    ],
+    [
+     1798788331,
+     493.68
+    ],
+    [
+     1798808716,
+     492.31
+    ],
+    [
+     1798829865,
+     482.86
+    ],
+    [
+     1798852237,
+     464.24
+    ],
+    [
+     1798873632,
+     456.76
+    ],
+    [
+     1798894682,
+     456.31
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.84,
+    "color": "gris",
+    "n_cerradas": 19,
+    "pnl": -43.69,
+    "pnl_sin_top3": -48.87,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 84,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 25,
+   "abiertas": [
+    {
+     "mercado": "Will Bitcoin reach $52,000 December 28-January 3?",
+     "lado": "NO",
+     "entrada": 0.845,
+     "monto": 11.74,
+     "abre": "2027-01-01 13:05"
+    },
+    {
+     "mercado": "Will New York Giants win the 2026 NFC East?",
+     "lado": "SI",
+     "entrada": 0.825,
+     "monto": 8.44,
+     "abre": "2027-01-02 01:10"
+    },
+    {
+     "mercado": "Will the Los Angeles Rams make the 2027 NFL Playoffs?",
+     "lado": "NO",
+     "entrada": 0.984,
+     "monto": 8.44,
+     "abre": "2027-01-02 01:10"
+    },
+    {
+     "mercado": "Chiefs vs. Chargers",
+     "lado": "SI",
+     "entrada": 0.795,
+     "monto": 8.43,
+     "abre": "2027-01-02 01:10"
+    },
+    {
+     "mercado": "Exact Score: Any Other Score?",
+     "lado": "NO",
+     "entrada": 0.965,
+     "monto": 10.88,
+     "abre": "2027-01-02 07:07"
+    },
+    {
+     "mercado": "255-259 votes for Hakeem Jeffries to be Speaker on first ballot?",
+     "lado": "SI",
+     "entrada": 0.95,
+     "monto": 10.88,
+     "abre": "2027-01-02 07:07"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "cier-g7-7c42ae",
+     "fase": "en vivo",
+     "mercado": "Iran full airspace closure by December 31?",
+     "lado": "NO",
+     "entrada": 0.9725,
+     "salida": 1.0,
+     "monto": 11.66,
+     "pnl": 0.33,
+     "motivo": "resolucion",
+     "abre": "2026-12-29 02:00",
+     "cierra": "2027-01-01 13:05"
+    },
+    {
+     "bot": "cier-g7-7c42ae",
+     "fase": "en vivo",
+     "mercado": "Will Israel strike 4 countries in 2026?",
+     "lado": "SI",
+     "entrada": 0.978,
+     "salida": 1.0,
+     "monto": 11.68,
+     "pnl": 0.26,
+     "motivo": "resolucion",
+     "abre": "2026-12-30 01:13",
+     "cierra": "2027-01-01 13:05"
+    },
+    {
+     "bot": "cier-g7-7c42ae",
+     "fase": "en vivo",
+     "mercado": "Will the price of Bitcoin be above $48,000 on January 1?",
+     "lado": "SI",
+     "entrada": 0.93,
+     "salida": 1.0,
+     "monto": 11.74,
+     "pnl": 0.88,
+     "motivo": "resolucion",
+     "abre": "2027-01-01 13:05",
+     "cierra": "2027-01-01 18:57"
+    },
+    {
+     "bot": "cier-g7-7c42ae",
+     "fase": "en vivo",
+     "mercado": "Will Elon Musk post 340-359 tweets from December 25 to January 1, 2027?",
+     "lado": "NO",
+     "entrada": 0.8465,
+     "salida": 0.01,
+     "monto": 11.75,
+     "pnl": -11.61,
+     "motivo": "cortar_perdida",
+     "abre": "2027-01-01 13:05",
+     "cierra": "2027-01-01 18:57"
+    },
+    {
+     "bot": "cier-g7-7c42ae",
+     "fase": "en vivo",
+     "mercado": "Spurs vs. Wizards",
+     "lado": "SI",
+     "entrada": 0.845,
+     "salida": 1.0,
+     "monto": 10.15,
+     "pnl": 1.86,
+     "motivo": "resolucion",
+     "abre": "2027-01-01 18:57",
+     "cierra": "2027-01-02 01:10"
+    },
+    {
+     "bot": "cier-g7-7c42ae",
+     "fase": "en vivo",
+     "mercado": "Will Everton FC win on 2027-01-01?",
+     "lado": "NO",
+     "entrada": 0.825,
+     "salida": 1.0,
+     "monto": 10.14,
+     "pnl": 2.15,
+     "motivo": "resolucion",
+     "abre": "2027-01-01 18:57",
+     "cierra": "2027-01-02 01:10"
+    },
+    {
+     "bot": "cier-g7-7c42ae",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through January 4, 2027?",
+     "lado": "SI",
+     "entrada": 0.805,
+     "salida": 0.0,
+     "monto": 11.73,
+     "pnl": -11.73,
+     "motivo": "resolucion",
+     "abre": "2027-01-01 13:05",
+     "cierra": "2027-01-02 01:10"
+    },
+    {
+     "bot": "cier-g7-7c42ae",
+     "fase": "en vivo",
+     "mercado": "US x Iran effective ceasefire continues through January 2, 2027?",
+     "lado": "SI",
+     "entrada": 0.835,
+     "salida": 0.01,
+     "monto": 11.72,
+     "pnl": -11.58,
+     "motivo": "cortar_perdida",
+     "abre": "2027-01-01 13:05",
+     "cierra": "2027-01-02 01:10"
+    },
+    {
+     "bot": "cier-g7-7c42ae",
+     "fase": "en vivo",
+     "mercado": "Mavericks vs. Rockets",
+     "lado": "NO",
+     "entrada": 0.885,
+     "salida": 0.0,
+     "monto": 8.44,
+     "pnl": -8.44,
+     "motivo": "resolucion",
+     "abre": "2027-01-02 01:10",
+     "cierra": "2027-01-02 07:07"
+    },
+    {
+     "bot": "cier-g7-7c42ae",
+     "fase": "en vivo",
+     "mercado": "BYU vs. Georgia",
+     "lado": "NO",
+     "entrada": 0.915,
+     "salida": 1.0,
+     "monto": 10.14,
+     "pnl": 0.94,
+     "motivo": "resolucion",
+     "abre": "2027-01-01 18:57",
+     "cierra": "2027-01-02 07:07"
+    }
+   ]
+  },
+  {
    "id": "impu-g21-bd90b8",
    "familia": "impulso",
    "params": {
@@ -8699,7 +8561,7 @@
    "generacion": 21,
    "nacido": "2025-06-07 00:00",
    "etiqueta": "entrenado 4 años: mejor de impulso en el examen (466 USD)",
-   "valor": 454.62,
+   "valor": 454.56,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -9030,13 +8892,17 @@
     [
      1798873632,
      454.62
+    ],
+    [
+     1798894682,
+     454.56
     ]
    ],
    "suerte": {
     "percentil": 0.83,
     "color": "amarillo",
     "n_cerradas": 33,
-    "pnl": -45.38,
+    "pnl": -45.44,
     "pnl_sin_top3": -72.77,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 83,
@@ -9221,7 +9087,7 @@
    "generacion": 4,
    "nacido": "2025-04-08 00:00",
    "etiqueta": "entrenado 4 años: mejor de cierre_cercano en el examen (472 USD)",
-   "valor": 451.92,
+   "valor": 453.62,
    "nivel_vida": "normal",
    "vivo": true,
    "curva": [
@@ -9552,21 +9418,25 @@
     [
      1798873632,
      451.92
+    ],
+    [
+     1798894682,
+     453.62
     ]
    ],
    "suerte": {
     "percentil": 0.83,
     "color": "amarillo",
-    "n_cerradas": 120,
-    "pnl": -48.08,
-    "pnl_sin_top3": -54.49,
+    "n_cerradas": 121,
+    "pnl": -46.38,
+    "pnl_sin_top3": -53.18,
     "sigue_ganando_sin_top3": false,
     "le_gano_a": 83,
     "de": 100
    },
    "aprobado": false,
    "graduado": false,
-   "n_entradas": 126,
+   "n_entradas": 127,
    "abiertas": [
     {
      "mercado": "Israel x Iran ceasefire continues through January 1, 2027?",
@@ -9590,13 +9460,6 @@
      "abre": "2027-01-02 07:07"
     },
     {
-     "mercado": "Will Elon Musk post 215-239 tweets from December 31 to January 2, 2027?",
-     "lado": "NO",
-     "entrada": 0.856,
-     "monto": 9.05,
-     "abre": "2027-01-02 07:07"
-    },
-    {
      "mercado": "Map Handicap: BIG (-1.5) vs 1113 (+1.5)",
      "lado": "SI",
      "entrada": 0.83,
@@ -9609,22 +9472,16 @@
      "entrada": 0.935,
      "monto": 9.04,
      "abre": "2027-01-02 07:07"
+    },
+    {
+     "mercado": "Will RCD Espanyol de Barcelona win on 2027-01-02?",
+     "lado": "NO",
+     "entrada": 0.955,
+     "monto": 9.08,
+     "abre": "2027-01-02 12:58"
     }
    ],
    "ultimas_cerradas": [
-    {
-     "bot": "cier-g4-17d30f",
-     "fase": "en vivo",
-     "mercado": "US x Iran effective ceasefire continues through December 31, 2026?",
-     "lado": "NO",
-     "entrada": 0.895,
-     "salida": 0.9785,
-     "monto": 9.28,
-     "pnl": 0.87,
-     "motivo": "tomar_ganancia",
-     "abre": "2026-12-31 18:57",
-     "cierra": "2027-01-01 01:19"
-    },
     {
      "bot": "cier-g4-17d30f",
      "fase": "en vivo",
@@ -9739,6 +9596,274 @@
      "monto": 9.21,
      "pnl": 0.31,
      "motivo": "resolucion",
+     "abre": "2027-01-02 01:10",
+     "cierra": "2027-01-02 07:07"
+    },
+    {
+     "bot": "cier-g4-17d30f",
+     "fase": "en vivo",
+     "mercado": "Will Elon Musk post 215-239 tweets from December 31 to January 2, 2027?",
+     "lado": "NO",
+     "entrada": 0.8555,
+     "salida": 0.9795,
+     "monto": 9.05,
+     "pnl": 1.31,
+     "motivo": "tomar_ganancia",
+     "abre": "2027-01-02 07:07",
+     "cierra": "2027-01-02 12:58"
+    }
+   ]
+  },
+  {
+   "id": "reve-g7-d1b5e5",
+   "familia": "reversion",
+   "params": {
+    "tam_pct": 0.1356,
+    "max_abiertas": 3,
+    "tomar_ganancia": 0.7571,
+    "cortar_perdida": 0.6744,
+    "horas_max": 1877.4799,
+    "memoria": 0.5761,
+    "freno_racha": 0.3452,
+    "horas": 65.2971,
+    "caida": 0.3
+   },
+   "padres": [
+    "reve-g6-29a9b4"
+   ],
+   "generacion": 7,
+   "nacido": "2026-12-27 07:07",
+   "etiqueta": "nació en vivo",
+   "valor": 412.96,
+   "nivel_vida": "normal",
+   "vivo": true,
+   "curva": [
+    [
+     1798376395,
+     436.93
+    ],
+    [
+     1798397643,
+     436.93
+    ],
+    [
+     1798420968,
+     436.93
+    ],
+    [
+     1798443641,
+     384.27
+    ],
+    [
+     1798463729,
+     377.68
+    ],
+    [
+     1798484472,
+     377.68
+    ],
+    [
+     1798509612,
+     377.68
+    ],
+    [
+     1798529511,
+     377.68
+    ],
+    [
+     1798549776,
+     404.49
+    ],
+    [
+     1798571092,
+     386.61
+    ],
+    [
+     1798593181,
+     412.53
+    ],
+    [
+     1798615223,
+     382.14
+    ],
+    [
+     1798636054,
+     364.26
+    ],
+    [
+     1798657241,
+     364.26
+    ],
+    [
+     1798679435,
+     364.26
+    ],
+    [
+     1798701835,
+     364.26
+    ],
+    [
+     1798722361,
+     364.26
+    ],
+    [
+     1798743427,
+     364.26
+    ],
+    [
+     1798766388,
+     364.26
+    ],
+    [
+     1798788331,
+     364.26
+    ],
+    [
+     1798808716,
+     364.26
+    ],
+    [
+     1798829865,
+     353.95
+    ],
+    [
+     1798852237,
+     298.01
+    ],
+    [
+     1798873632,
+     553.81
+    ],
+    [
+     1798894682,
+     412.96
+    ]
+   ],
+   "suerte": {
+    "percentil": 0.45,
+    "color": "gris",
+    "n_cerradas": 7,
+    "pnl": -87.04,
+    "pnl_sin_top3": -177.46,
+    "sigue_ganando_sin_top3": false,
+    "le_gano_a": 45,
+    "de": 100
+   },
+   "aprobado": false,
+   "graduado": false,
+   "n_entradas": 10,
+   "abiertas": [
+    {
+     "mercado": "Iran leadership change by February 28, 2027?",
+     "lado": "NO",
+     "entrada": 0.3,
+     "monto": 31.96,
+     "abre": "2027-01-02 07:07"
+    },
+    {
+     "mercado": "Adelaide 36ers vs. South East Melbourne Phoenix",
+     "lado": "SI",
+     "entrada": 0.021,
+     "monto": 74.37,
+     "abre": "2027-01-02 12:58"
+    },
+    {
+     "mercado": "Big Bash League: Sydney Thunder vs Perth Scorchers",
+     "lado": "NO",
+     "entrada": 0.02,
+     "monto": 64.53,
+     "abre": "2027-01-02 12:58"
+    }
+   ],
+   "ultimas_cerradas": [
+    {
+     "bot": "reve-g7-d1b5e5",
+     "fase": "en vivo",
+     "mercado": "US strike on Cuba by December 31?",
+     "lado": "NO",
+     "entrada": 0.0225,
+     "salida": 0.0,
+     "monto": 59.25,
+     "pnl": -59.25,
+     "motivo": "resolucion",
+     "abre": "2026-12-28 07:40",
+     "cierra": "2026-12-28 13:15"
+    },
+    {
+     "bot": "reve-g7-d1b5e5",
+     "fase": "en vivo",
+     "mercado": "Will Variational launch a token by December 31, 2026?",
+     "lado": "SI",
+     "entrada": 0.0215,
+     "salida": 0.01,
+     "monto": 67.8,
+     "pnl": -36.27,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-27 12:59",
+     "cierra": "2026-12-29 13:09"
+    },
+    {
+     "bot": "reve-g7-d1b5e5",
+     "fase": "en vivo",
+     "mercado": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+     "lado": "SI",
+     "entrada": 0.055,
+     "salida": 0.01,
+     "monto": 49.17,
+     "pnl": -40.23,
+     "motivo": "cortar_perdida",
+     "abre": "2026-12-29 19:04",
+     "cierra": "2026-12-30 13:07"
+    },
+    {
+     "bot": "reve-g7-d1b5e5",
+     "fase": "en vivo",
+     "mercado": "Israel x Iran ceasefire continues through January 31, 2027?",
+     "lado": "SI",
+     "entrada": 0.345,
+     "salida": 0.0,
+     "monto": 41.72,
+     "pnl": -41.72,
+     "motivo": "resolucion",
+     "abre": "2027-01-01 18:57",
+     "cierra": "2027-01-02 01:10"
+    },
+    {
+     "bot": "reve-g7-d1b5e5",
+     "fase": "en vivo",
+     "mercado": "Israeli airspace closed by January 31, 2027?",
+     "lado": "NO",
+     "entrada": 0.042,
+     "salida": 0.0,
+     "monto": 14.16,
+     "pnl": -14.16,
+     "motivo": "resolucion",
+     "abre": "2027-01-02 01:10",
+     "cierra": "2027-01-02 07:07"
+    },
+    {
+     "bot": "reve-g7-d1b5e5",
+     "fase": "en vivo",
+     "mercado": "Will Bitcoin dip to $46,000 December 28-January 3?",
+     "lado": "SI",
+     "entrada": 0.105,
+     "salida": 0.465,
+     "monto": 41.44,
+     "pnl": 142.09,
+     "motivo": "tomar_ganancia",
+     "abre": "2027-01-01 18:57",
+     "cierra": "2027-01-02 07:07"
+    },
+    {
+     "bot": "reve-g7-d1b5e5",
+     "fase": "en vivo",
+     "mercado": "Will Ethereum dip to $1,500 December 28-January 3?",
+     "lado": "SI",
+     "entrada": 0.11,
+     "salida": 0.465,
+     "monto": 32.68,
+     "pnl": 105.47,
+     "motivo": "tomar_ganancia",
      "abre": "2027-01-02 01:10",
      "cierra": "2027-01-02 07:07"
     }
@@ -10714,102 +10839,6 @@
   {
    "hora": "2027-01-02 01:10",
    "bot": "favo-g1-c4c2e2",
-   "accion": "VENDER",
-   "lado": "NO",
-   "mercado": "Will the average Ornn B200 rental price in February 2027 be above $9.50?",
-   "mercado_id": "7277917",
-   "monto": 11.41,
-   "precio": 0.905,
-   "motivo": "horas_max",
-   "graduado": false
-  },
-  {
-   "hora": "2027-01-02 01:10",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "VENDER",
-   "lado": "NO",
-   "mercado": "Will the average Ornn H100 rental price in January 2027 be above $2.90?",
-   "mercado_id": "7278005",
-   "monto": 11.45,
-   "precio": 0.885,
-   "motivo": "horas_max",
-   "graduado": false
-  },
-  {
-   "hora": "2027-01-02 01:10",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "VENDER",
-   "lado": "NO",
-   "mercado": "Will the average Ornn H100 rental price in February 2027 be above $3.20?",
-   "mercado_id": "7278015",
-   "monto": 11.4,
-   "precio": 0.885,
-   "motivo": "horas_max",
-   "graduado": false
-  },
-  {
-   "hora": "2027-01-02 01:10",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "VENDER",
-   "lado": "NO",
-   "mercado": "Will the average Ornn H200 rental price in February 2027 be above $7.00?",
-   "mercado_id": "7362362",
-   "monto": 11.4,
-   "precio": 0.905,
-   "motivo": "horas_max",
-   "graduado": false
-  },
-  {
-   "hora": "2027-01-02 01:10",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "VENDER",
-   "lado": "NO",
-   "mercado": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
-   "mercado_id": "7362370",
-   "monto": 11.44,
-   "precio": 0.925,
-   "motivo": "horas_max",
-   "graduado": false
-  },
-  {
-   "hora": "2027-01-02 01:10",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Detroit Lions win the 2027 NFL NFC Championship?",
-   "mercado_id": "1361059",
-   "monto": 11.36,
-   "precio": 0.901,
-   "motivo": "favorito",
-   "graduado": false
-  },
-  {
-   "hora": "2027-01-02 01:10",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Jaxson Smith-Njigba win the 2026 NFL MVP?",
-   "mercado_id": "1747734",
-   "monto": 11.36,
-   "precio": 0.871,
-   "motivo": "favorito",
-   "graduado": false
-  },
-  {
-   "hora": "2027-01-02 01:10",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Texas Longhorns win the 2027 CFP National Championship?",
-   "mercado_id": "1919738",
-   "monto": 11.35,
-   "precio": 0.907,
-   "motivo": "favorito",
-   "graduado": false
-  },
-  {
-   "hora": "2027-01-02 01:10",
-   "bot": "favo-g1-c4c2e2",
    "accion": "COMPRAR",
    "lado": "NO",
    "mercado": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?",
@@ -11429,6 +11458,102 @@
    "monto": 14.26,
    "precio": 0.945,
    "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 12:58",
+   "bot": "impu-g0-ce9ff5",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "Will Elon Musk post 190-214 tweets from December 31 to January 2, 2027?",
+   "mercado_id": "8094170",
+   "monto": 12.37,
+   "precio": 0.594,
+   "motivo": "tomar_ganancia",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 12:58",
+   "bot": "impu-g0-ce9ff5",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will the average Ornn B200 rental price in January 2027 be above $7.50?",
+   "mercado_id": "7277906",
+   "monto": 12.63,
+   "precio": 0.575,
+   "motivo": "impulso",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 12:58",
+   "bot": "volu-g7-38d066",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "US x Cuba effective ceasefire continues through January 5, 2027?",
+   "mercado_id": "8123291",
+   "monto": 23.12,
+   "precio": 0.85,
+   "motivo": "volumen",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 12:58",
+   "bot": "cier-g4-17d30f",
+   "accion": "VENDER",
+   "lado": "NO",
+   "mercado": "Will Elon Musk post 215-239 tweets from December 31 to January 2, 2027?",
+   "mercado_id": "8094171",
+   "monto": 9.05,
+   "precio": 1.0,
+   "motivo": "tomar_ganancia",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 12:58",
+   "bot": "cier-g4-17d30f",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will RCD Espanyol de Barcelona win on 2027-01-02?",
+   "mercado_id": "8040897",
+   "monto": 9.08,
+   "precio": 0.935,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 12:58",
+   "bot": "reve-g7-e97392",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Adelaide 36ers vs. South East Melbourne Phoenix",
+   "mercado_id": "8049449",
+   "monto": 55.39,
+   "precio": 0.001,
+   "motivo": "reversion",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 12:58",
+   "bot": "reve-g7-d1b5e5",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Adelaide 36ers vs. South East Melbourne Phoenix",
+   "mercado_id": "8049449",
+   "monto": 74.37,
+   "precio": 0.001,
+   "motivo": "reversion",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 12:58",
+   "bot": "reve-g7-d1b5e5",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Big Bash League: Sydney Thunder vs Perth Scorchers",
+   "mercado_id": "8137624",
+   "monto": 64.53,
+   "precio": 0.0,
+   "motivo": "reversion",
    "graduado": false
   }
  ],
