@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T06:50:31.397146+00:00",
+ "actualizado": "2027-01-02T07:51:01.275551+00:00",
  "inicio": "2026-12-13T08:24:07.122838+00:00",
  "bots": [
   {
@@ -18,13 +18,13 @@
     "min_horas_desde_fin": 0.1384,
     "horas_max_desde_fin": 18.4938
    },
-   "valor": 184309.09,
+   "valor": 179132.62,
    "abiertas": 7,
    "cerradas": 563,
    "ganadas": 549,
    "perdidas": 14,
    "suerte": {
-    "pnl": 183809.09,
+    "pnl": 178632.62,
     "percentil": 1.0,
     "color": "verde",
     "n_cerradas": 563,
@@ -181,34 +181,21 @@
     "min_horas_desde_fin": 0.2305,
     "horas_max_desde_fin": 19.5024
    },
-   "valor": 13885.59,
-   "abiertas": 4,
-   "cerradas": 519,
+   "valor": 13835.48,
+   "abiertas": 3,
+   "cerradas": 520,
    "ganadas": 471,
-   "perdidas": 48,
+   "perdidas": 49,
    "suerte": {
-    "pnl": 13385.59,
+    "pnl": 13335.48,
     "percentil": 0.0,
     "color": "rojo",
-    "n_cerradas": 519,
+    "n_cerradas": 520,
     "le_gano_a": 0,
     "de": 50
    },
    "muerto": null,
    "ultimas": [
-    {
-     "bot": "caza-g1-0f844f",
-     "fase": "en vivo",
-     "mercado": "Jalen Duren: Rebounds O/U 7.5",
-     "lado": "NO",
-     "entrada": 0.9095,
-     "salida": 1.0,
-     "monto": 1426.83,
-     "pnl": 141.98,
-     "motivo": "resolucion",
-     "abre": "2027-01-02 03:44",
-     "cierra": "2027-01-02 04:44"
-    },
     {
      "bot": "caza-g1-0f844f",
      "fase": "en vivo",
@@ -325,6 +312,19 @@
      "motivo": "resolucion",
      "abre": "2027-01-02 04:44",
      "cierra": "2027-01-02 06:50"
+    },
+    {
+     "bot": "caza-g1-0f844f",
+     "fase": "en vivo",
+     "mercado": "Stephon Castle: Rebounds O/U 1.5",
+     "lado": "SI",
+     "entrada": 0.9292,
+     "salida": 0.6438,
+     "monto": 61.2,
+     "pnl": -18.8,
+     "motivo": "cortar_perdida",
+     "abre": "2027-01-02 01:53",
+     "cierra": "2027-01-02 07:51"
     }
    ]
   },
@@ -344,13 +344,13 @@
     "min_horas_desde_fin": 0.0479,
     "horas_max_desde_fin": 18.8561
    },
-   "valor": 1963.45,
-   "abiertas": 7,
+   "valor": 1909.81,
+   "abiertas": 8,
    "cerradas": 144,
    "ganadas": 138,
    "perdidas": 6,
    "suerte": {
-    "pnl": 1463.45,
+    "pnl": 1409.81,
     "percentil": 0.0,
     "color": "rojo",
     "n_cerradas": 144,
@@ -493,6 +493,24 @@
   }
  ],
  "senales": [
+  {
+   "t": "2027-01-02 07:51",
+   "bot": "caza-g2-778514",
+   "accion": "COMPRAR",
+   "mercado_id": "8181599",
+   "lado": "NO",
+   "precio": 0.86,
+   "monto": 253.47,
+   "pregunta": "Set 2 Winner: Aishi Das vs Gabriela Knutson"
+  },
+  {
+   "t": "2027-01-02 07:51",
+   "bot": "caza-g1-0f844f",
+   "accion": "VENDER",
+   "mercado_id": "8169252",
+   "lado": "SI",
+   "motivo": "cortar_perdida"
+  },
   {
    "t": "2027-01-02 06:50",
    "bot": "caza-g0-1ca35c",
@@ -1068,26 +1086,6 @@
    "precio": 0.89,
    "monto": 25749.66,
    "pregunta": "Stephon Castle: Points O/U 9.5"
-  },
-  {
-   "t": "2027-01-02 00:52",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "8168388",
-   "lado": "SI",
-   "precio": 0.9,
-   "monto": 25825.62,
-   "pregunta": "Trae Young: Assists O/U 7.5"
-  },
-  {
-   "t": "2027-01-02 00:52",
-   "bot": "caza-g0-1ca35c",
-   "accion": "COMPRAR",
-   "mercado_id": "8167778",
-   "lado": "NO",
-   "precio": 0.98,
-   "monto": 25847.7,
-   "pregunta": "UTR: Chase Ferguson vs. Jeremy Beale"
   }
  ],
  "radar": {
