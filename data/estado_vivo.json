@@ -525,7 +525,7 @@
  ],
  "libros": {
   "cier-g6-c003ec": {
-   "efectivo": 453.3467385972769,
+   "efectivo": 443.7022427601523,
    "posiciones": {
     "8085121": {
      "lado": "NO",
@@ -534,20 +534,9 @@
      "monto": 10.65744752699757,
      "t_abre": 1798808716,
      "event_id": "1629305",
-     "ultimo": 0.967,
+     "ultimo": 0.959,
      "pregunta": "Will Bitcoin reach $52,000 December 28-January 3?",
      "categoria": "cripto"
-    },
-    "7973112": {
-     "lado": "NO",
-     "acciones": 10.343858469207678,
-     "entrada": 0.915,
-     "monto": 9.464630499325025,
-     "t_abre": 1798829865,
-     "event_id": "1599202",
-     "ultimo": 0.885,
-     "pregunta": "BYU vs. Georgia",
-     "categoria": "deportes"
     },
     "1447965": {
      "lado": "SI",
@@ -567,19 +556,8 @@
      "monto": 8.180799276748978,
      "t_abre": 1798852237,
      "event_id": "448179",
-     "ultimo": 0.9635,
+     "ultimo": 0.958,
      "pregunta": "Will the Los Angeles Rams make the 2027 NFL Playoffs?",
-     "categoria": "deportes"
-    },
-    "7908854": {
-     "lado": "NO",
-     "acciones": 9.240809123618948,
-     "entrada": 0.885,
-     "monto": 8.17811607440277,
-     "t_abre": 1798852237,
-     "event_id": "1583731",
-     "ultimo": 0.865,
-     "pregunta": "Mavericks vs. Rockets",
      "categoria": "deportes"
     },
     "7936357": {
@@ -589,9 +567,31 @@
      "monto": 8.175135211158908,
      "t_abre": 1798852237,
      "event_id": "1590242",
-     "ultimo": 0.775,
+     "ultimo": 0.785,
      "pregunta": "Chiefs vs. Chargers",
      "categoria": "deportes"
+    },
+    "6212375": {
+     "lado": "NO",
+     "acciones": 10.358807165387814,
+     "entrada": 0.965,
+     "monto": 9.99624891459924,
+     "t_abre": 1798873632,
+     "event_id": "1253812",
+     "ultimo": 0.945,
+     "pregunta": "Exact Score: Any Other Score?",
+     "categoria": "deportes"
+    },
+    "6702803": {
+     "lado": "SI",
+     "acciones": 10.51800567550851,
+     "entrada": 0.9500000000000001,
+     "monto": 9.992105391733086,
+     "t_abre": 1798873632,
+     "event_id": "1317156",
+     "ultimo": 0.93,
+     "pregunta": "255-259 votes for Hakeem Jeffries to be Speaker on first ballot?",
+     "categoria": "otros"
     }
    },
    "cerradas": [
@@ -1283,6 +1283,32 @@
      "motivo": "cortar_perdida",
      "t_abre": 1798808716,
      "t_cierra": 1798852237
+    },
+    {
+     "mercado_id": "7908854",
+     "pregunta": "Mavericks vs. Rockets",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.885,
+     "salida": 0.0,
+     "monto": 8.17811607440277,
+     "pnl": -8.17811607440277,
+     "motivo": "resolucion",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
+    },
+    {
+     "mercado_id": "7973112",
+     "pregunta": "BYU vs. Georgia",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.915,
+     "salida": 1.0,
+     "monto": 9.464630499325025,
+     "pnl": 0.8792279698826526,
+     "motivo": "resolucion",
+     "t_abre": 1798829865,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -1489,10 +1515,14 @@
     [
      1798852237,
      506.66
+    ],
+    [
+     1798873632,
+     499.39
     ]
    ],
    "muerto": null,
-   "n_entradas": 59,
+   "n_entradas": 61,
    "operados": [
     "1107878",
     "1117222",
@@ -1502,6 +1532,8 @@
     "3128768",
     "3399468",
     "5214935",
+    "6212375",
+    "6702803",
     "678747",
     "7485809",
     "7503886",
@@ -1556,7 +1588,7 @@
    ]
   },
   "cier-g6-45c34d": {
-   "efectivo": 425.0361294166484,
+   "efectivo": 414.83253748749934,
    "posiciones": {
     "8085121": {
      "lado": "NO",
@@ -1565,20 +1597,9 @@
      "monto": 11.74474618042769,
      "t_abre": 1798808716,
      "event_id": "1629305",
-     "ultimo": 0.967,
+     "ultimo": 0.959,
      "pregunta": "Will Bitcoin reach $52,000 December 28-January 3?",
      "categoria": "cripto"
-    },
-    "7973112": {
-     "lado": "NO",
-     "acciones": 11.4891871002716,
-     "entrada": 0.915,
-     "monto": 10.512606196748514,
-     "t_abre": 1798829865,
-     "event_id": "1599202",
-     "ultimo": 0.885,
-     "pregunta": "BYU vs. Georgia",
-     "categoria": "deportes"
     },
     "1447965": {
      "lado": "SI",
@@ -1598,20 +1619,31 @@
      "monto": 9.113883597944223,
      "t_abre": 1798852237,
      "event_id": "448179",
-     "ultimo": 0.9635,
+     "ultimo": 0.958,
      "pregunta": "Will the Los Angeles Rams make the 2027 NFL Playoffs?",
      "categoria": "deportes"
     },
-    "7908854": {
+    "6212375": {
      "lado": "NO",
-     "acciones": 10.2941618786215,
-     "entrada": 0.885,
-     "monto": 9.110333262580028,
-     "t_abre": 1798852237,
-     "event_id": "1583731",
-     "ultimo": 0.865,
-     "pregunta": "Mavericks vs. Rockets",
+     "acciones": 11.242484736963023,
+     "entrada": 0.965,
+     "monto": 10.848997771169318,
+     "t_abre": 1798873632,
+     "event_id": "1253812",
+     "ultimo": 0.945,
+     "pregunta": "Exact Score: Any Other Score?",
      "categoria": "deportes"
+    },
+    "6702803": {
+     "lado": "SI",
+     "acciones": 11.414506587633017,
+     "entrada": 0.9500000000000001,
+     "monto": 10.843781258251367,
+     "t_abre": 1798873632,
+     "event_id": "1317156",
+     "ultimo": 0.93,
+     "pregunta": "255-259 votes for Hakeem Jeffries to be Speaker on first ballot?",
+     "categoria": "otros"
     }
    },
    "cerradas": [
@@ -2212,6 +2244,32 @@
      "motivo": "cortar_perdida",
      "t_abre": 1798808716,
      "t_cierra": 1798852237
+    },
+    {
+     "mercado_id": "7908854",
+     "pregunta": "Mavericks vs. Rockets",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.885,
+     "salida": 0.0,
+     "monto": 9.110333262580028,
+     "pnl": -9.110333262580028,
+     "motivo": "resolucion",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
+    },
+    {
+     "mercado_id": "7973112",
+     "pregunta": "BYU vs. Georgia",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.915,
+     "salida": 1.0,
+     "monto": 10.512606196748514,
+     "pnl": 0.9765809035230859,
+     "motivo": "resolucion",
+     "t_abre": 1798829865,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -2418,10 +2476,14 @@
     [
      1798852237,
      475.37
+    ],
+    [
+     1798873632,
+     467.18
     ]
    ],
    "muerto": null,
-   "n_entradas": 51,
+   "n_entradas": 53,
    "operados": [
     "1107582",
     "1107878",
@@ -2431,6 +2493,8 @@
     "2431412",
     "3399468",
     "5214935",
+    "6212375",
+    "6702803",
     "678747",
     "7485809",
     "7503886",
@@ -2477,7 +2541,7 @@
    ]
   },
   "impu-g0-ce9ff5": {
-   "efectivo": 370.04764048531695,
+   "efectivo": 370.0367180027785,
    "posiciones": {
     "7488575": {
      "lado": "NO",
@@ -2486,7 +2550,7 @@
      "monto": 13.159277390560867,
      "t_abre": 1798722361,
      "event_id": "1486517",
-     "ultimo": 0.9995,
+     "ultimo": 0.9985,
      "pregunta": "US x Iran effective ceasefire continues through December 31, 2026?",
      "categoria": "politica"
     },
@@ -2497,7 +2561,7 @@
      "monto": 12.8550782596971,
      "t_abre": 1798788331,
      "event_id": "1445760",
-     "ultimo": 0.595,
+     "ultimo": 0.625,
      "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
      "categoria": "otros"
     },
@@ -2508,7 +2572,7 @@
      "monto": 12.83557662986313,
      "t_abre": 1798808716,
      "event_id": "1461526",
-     "ultimo": 0.615,
+     "ultimo": 0.635,
      "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $5.00?",
      "categoria": "otros"
     },
@@ -2519,7 +2583,7 @@
      "monto": 12.805196120438831,
      "t_abre": 1798808716,
      "event_id": "1629305",
-     "ultimo": 0.967,
+     "ultimo": 0.959,
      "pregunta": "Will Bitcoin reach $52,000 December 28-January 3?",
      "categoria": "cripto"
     },
@@ -2534,17 +2598,6 @@
      "pregunta": "Will OpenAI's valuation hit (LOW) $800B by December 31?",
      "categoria": "otros"
     },
-    "7658217": {
-     "lado": "SI",
-     "acciones": 12.514930891336933,
-     "entrada": 0.99,
-     "monto": 12.389781582423563,
-     "t_abre": 1798852237,
-     "event_id": "1030155",
-     "ultimo": 0.978,
-     "pregunta": "Israeli airspace closed by January 31, 2027?",
-     "categoria": "otros"
-    },
     "8057184": {
      "lado": "NO",
      "acciones": 14.833457479824844,
@@ -2552,7 +2605,7 @@
      "monto": 12.385936995653744,
      "t_abre": 1798852237,
      "event_id": "1621472",
-     "ultimo": 0.815,
+     "ultimo": 0.9765,
      "pregunta": "Will the price of Bitcoin be above $50,000 on January 2?",
      "categoria": "cripto"
     },
@@ -2563,7 +2616,7 @@
      "monto": 12.378342265424072,
      "t_abre": 1798852237,
      "event_id": "1629350",
-     "ultimo": 0.945,
+     "ultimo": 0.94,
      "pregunta": "Will Ethereum reach $1,700 December 28-January 3?",
      "categoria": "cripto"
     },
@@ -2574,9 +2627,20 @@
      "monto": 12.371774689009671,
      "t_abre": 1798852237,
      "event_id": "1631849",
-     "ultimo": 0.308,
+     "ultimo": 0.3965,
      "pregunta": "Will Elon Musk post 190-214 tweets from December 31 to January 2, 2027?",
      "categoria": "otros"
+    },
+    "7973214": {
+     "lado": "SI",
+     "acciones": 19.57164589668019,
+     "entrada": 0.64,
+     "monto": 12.525853373875323,
+     "t_abre": 1798873632,
+     "event_id": "1599203",
+     "ultimo": 0.62,
+     "pregunta": "Texas vs. Wake Forest: O/U 45.5",
+     "categoria": "deportes"
     }
    },
    "cerradas": [
@@ -3944,6 +4008,19 @@
      "motivo": "cortar_perdida",
      "t_abre": 1798808716,
      "t_cierra": 1798852237
+    },
+    {
+     "mercado_id": "7658217",
+     "pregunta": "Israeli airspace closed by January 31, 2027?",
+     "lado": "SI",
+     "categoria": "otros",
+     "entrada": 0.99,
+     "salida": 1.0,
+     "monto": 12.389781582423563,
+     "pnl": 0.12514930891336995,
+     "motivo": "resolucion",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -4274,10 +4351,14 @@
     [
      1798852237,
      482.52
+    ],
+    [
+     1798873632,
+     488.9
     ]
    ],
    "muerto": null,
-   "n_entradas": 114,
+   "n_entradas": 115,
    "operados": [
     "1105740",
     "1107582",
@@ -4383,6 +4464,7 @@
     "7967464",
     "7967994",
     "7971080",
+    "7973214",
     "7978154",
     "7978155",
     "7993639",
@@ -4396,7 +4478,7 @@
    ]
   },
   "cier-g5-6e6981": {
-   "efectivo": 437.10233190683516,
+   "efectivo": 438.1656552715757,
    "posiciones": {
     "8085121": {
      "lado": "NO",
@@ -4405,7 +4487,7 @@
      "monto": 10.073434932337745,
      "t_abre": 1798808716,
      "event_id": "1629305",
-     "ultimo": 0.967,
+     "ultimo": 0.959,
      "pregunta": "Will Bitcoin reach $52,000 December 28-January 3?",
      "categoria": "cripto"
     },
@@ -4416,20 +4498,9 @@
      "monto": 10.068666442428947,
      "t_abre": 1798808716,
      "event_id": "1633543",
-     "ultimo": 0.8,
+     "ultimo": 0.87,
      "pregunta": "US x Cuba effective ceasefire continues through January 5, 2027?",
      "categoria": "politica"
-    },
-    "7973112": {
-     "lado": "NO",
-     "acciones": 10.850385995850573,
-     "entrada": 0.915,
-     "monto": 9.928103186203275,
-     "t_abre": 1798829865,
-     "event_id": "1599202",
-     "ultimo": 0.885,
-     "pregunta": "BYU vs. Georgia",
-     "categoria": "deportes"
     },
     "1447965": {
      "lado": "SI",
@@ -4449,8 +4520,19 @@
      "monto": 9.751450647976268,
      "t_abre": 1798852237,
      "event_id": "448179",
-     "ultimo": 0.9635,
+     "ultimo": 0.958,
      "pregunta": "Will the Los Angeles Rams make the 2027 NFL Playoffs?",
+     "categoria": "deportes"
+    },
+    "6212375": {
+     "lado": "NO",
+     "acciones": 10.142033814621788,
+     "entrada": 0.965,
+     "monto": 9.787062631110025,
+     "t_abre": 1798873632,
+     "event_id": "1253812",
+     "ultimo": 0.945,
+     "pregunta": "Exact Score: Any Other Score?",
      "categoria": "deportes"
     }
    },
@@ -5143,6 +5225,19 @@
      "motivo": "resolucion",
      "t_abre": 1798808716,
      "t_cierra": 1798852237
+    },
+    {
+     "mercado_id": "7973112",
+     "pregunta": "BYU vs. Georgia",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.915,
+     "salida": 1.0,
+     "monto": 9.928103186203275,
+     "pnl": 0.9222828096472977,
+     "motivo": "resolucion",
+     "t_abre": 1798829865,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -5481,10 +5576,14 @@
     [
      1798852237,
      487.37
+    ],
+    [
+     1798873632,
+     489.15
     ]
    ],
    "muerto": null,
-   "n_entradas": 58,
+   "n_entradas": 59,
    "operados": [
     "1107582",
     "1107878",
@@ -5498,6 +5597,7 @@
     "5214935",
     "5673503",
     "5727013",
+    "6212375",
     "6439062",
     "678747",
     "7181819",
@@ -5888,6 +5988,10 @@
     [
      1798852237,
      503.9
+    ],
+    [
+     1798873632,
+     503.9
     ]
    ],
    "muerto": null,
@@ -5897,7 +6001,7 @@
    ]
   },
   "volu-g7-81f9a5": {
-   "efectivo": 399.58548418394145,
+   "efectivo": 428.26973050559053,
    "posiciones": {
     "3215013": {
      "lado": "SI",
@@ -5906,7 +6010,7 @@
      "monto": 27.285001219348672,
      "t_abre": 1798529511,
      "event_id": "770451",
-     "ultimo": 0.915,
+     "ultimo": 0.905,
      "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
      "categoria": "economia"
     },
@@ -5917,20 +6021,9 @@
      "monto": 25.93410951695884,
      "t_abre": 1798829865,
      "event_id": "1525658",
-     "ultimo": 0.966,
+     "ultimo": 0.978,
      "pregunta": "Israel x Iran ceasefire continues through January 1, 2027?",
      "categoria": "politica"
-    },
-    "7973112": {
-     "lado": "NO",
-     "acciones": 28.684246321649063,
-     "entrada": 0.905,
-     "monto": 25.959242921092404,
-     "t_abre": 1798852237,
-     "event_id": "7973112",
-     "ultimo": 0.885,
-     "pregunta": "BYU vs. Georgia",
-     "categoria": "deportes"
     }
    },
    "cerradas": [
@@ -5998,6 +6091,19 @@
      "motivo": "resolucion",
      "t_abre": 1797945011,
      "t_cierra": 1798766388
+    },
+    {
+     "mercado_id": "7973112",
+     "pregunta": "BYU vs. Georgia",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.905,
+     "salida": 1.0,
+     "monto": 25.959242921092404,
+     "pnl": 2.725003400556659,
+     "motivo": "resolucion",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -6204,6 +6310,10 @@
     [
      1798852237,
      479.26
+    ],
+    [
+     1798873632,
+     482.59
     ]
    ],
    "muerto": null,
@@ -6427,6 +6537,10 @@
     [
      1798852237,
      500.0
+    ],
+    [
+     1798873632,
+     500.0
     ]
    ],
    "muerto": null,
@@ -6640,6 +6754,10 @@
     ],
     [
      1798852237,
+     500.0
+    ],
+    [
+     1798873632,
      500.0
     ]
    ],
@@ -6855,6 +6973,10 @@
     [
      1798852237,
      500.0
+    ],
+    [
+     1798873632,
+     500.0
     ]
    ],
    "muerto": null,
@@ -6862,7 +6984,7 @@
    "operados": []
   },
   "cier-g4-4f2d47": {
-   "efectivo": 411.0152412155533,
+   "efectivo": 403.0100809912122,
    "posiciones": {
     "8085121": {
      "lado": "NO",
@@ -6871,20 +6993,9 @@
      "monto": 10.083551865881773,
      "t_abre": 1798808716,
      "event_id": "1629305",
-     "ultimo": 0.967,
+     "ultimo": 0.959,
      "pregunta": "Will Bitcoin reach $52,000 December 28-January 3?",
      "categoria": "cripto"
-    },
-    "7973112": {
-     "lado": "NO",
-     "acciones": 10.835013385288365,
-     "entrada": 0.915,
-     "monto": 9.914037247538854,
-     "t_abre": 1798829865,
-     "event_id": "1599202",
-     "ultimo": 0.885,
-     "pregunta": "BYU vs. Georgia",
-     "categoria": "deportes"
     },
     "8040899": {
      "lado": "SI",
@@ -6915,19 +7026,8 @@
      "monto": 9.599547727352086,
      "t_abre": 1798852237,
      "event_id": "448179",
-     "ultimo": 0.9635,
+     "ultimo": 0.958,
      "pregunta": "Will the Los Angeles Rams make the 2027 NFL Playoffs?",
-     "categoria": "deportes"
-    },
-    "7908854": {
-     "lado": "NO",
-     "acciones": 10.842535015047531,
-     "entrada": 0.885,
-     "monto": 9.595643488317066,
-     "t_abre": 1798852237,
-     "event_id": "1583731",
-     "ultimo": 0.865,
-     "pregunta": "Mavericks vs. Rockets",
      "categoria": "deportes"
     },
     "8037378": {
@@ -6937,9 +7037,31 @@
      "monto": 9.591306474311047,
      "t_abre": 1798852237,
      "event_id": "1616618",
-     "ultimo": 0.958,
+     "ultimo": 0.9595,
      "pregunta": "Will Ipswich Town FC win on 2027-01-02?",
      "categoria": "deportes"
+    },
+    "6212375": {
+     "lado": "NO",
+     "acciones": 9.763771563862718,
+     "entrada": 0.965,
+     "monto": 9.422039559127523,
+     "t_abre": 1798873632,
+     "event_id": "1253812",
+     "ultimo": 0.945,
+     "pregunta": "Exact Score: Any Other Score?",
+     "categoria": "deportes"
+    },
+    "6702803": {
+     "lado": "SI",
+     "acciones": 9.913825316317869,
+     "entrada": 0.9500000000000001,
+     "monto": 9.418134050501976,
+     "t_abre": 1798873632,
+     "event_id": "1317156",
+     "ultimo": 0.93,
+     "pregunta": "255-259 votes for Hakeem Jeffries to be Speaker on first ballot?",
+     "categoria": "otros"
     }
    },
    "cerradas": [
@@ -7904,6 +8026,32 @@
      "motivo": "cortar_perdida",
      "t_abre": 1798808716,
      "t_cierra": 1798852237
+    },
+    {
+     "mercado_id": "7908854",
+     "pregunta": "Mavericks vs. Rockets",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.885,
+     "salida": 0.0,
+     "monto": 9.595643488317066,
+     "pnl": -9.595643488317066,
+     "motivo": "resolucion",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
+    },
+    {
+     "mercado_id": "7973112",
+     "pregunta": "BYU vs. Georgia",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.915,
+     "salida": 1.0,
+     "monto": 9.914037247538854,
+     "pnl": 0.9209761377495109,
+     "motivo": "resolucion",
+     "t_abre": 1798829865,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -8242,10 +8390,14 @@
     [
      1798852237,
      479.37
+    ],
+    [
+     1798873632,
+     470.71
     ]
    ],
    "muerto": null,
-   "n_entradas": 81,
+   "n_entradas": 83,
    "operados": [
     "1107878",
     "1117222",
@@ -8262,7 +8414,9 @@
     "5673503",
     "5673504",
     "5727013",
+    "6212375",
     "6439061",
+    "6702803",
     "678747",
     "7181819",
     "7366995",
@@ -8331,7 +8485,7 @@
    ]
   },
   "volu-g7-a40110": {
-   "efectivo": 440.0435714391165,
+   "efectivo": 456.811532636158,
    "posiciones": {
     "8139999": {
      "lado": "SI",
@@ -8340,20 +8494,9 @@
      "monto": 15.166245257420728,
      "t_abre": 1798829865,
      "event_id": "1525658",
-     "ultimo": 0.966,
+     "ultimo": 0.978,
      "pregunta": "Israel x Iran ceasefire continues through January 1, 2027?",
      "categoria": "politica"
-    },
-    "7973112": {
-     "lado": "NO",
-     "acciones": 16.76796119704154,
-     "entrada": 0.905,
-     "monto": 15.175004883322593,
-     "t_abre": 1798852237,
-     "event_id": "7973112",
-     "ultimo": 0.885,
-     "pregunta": "BYU vs. Georgia",
-     "categoria": "deportes"
     }
    },
    "cerradas": [
@@ -8538,6 +8681,19 @@
      "motivo": "cortar_perdida",
      "t_abre": 1798679435,
      "t_cierra": 1798722361
+    },
+    {
+     "mercado_id": "7973112",
+     "pregunta": "BYU vs. Georgia",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.905,
+     "salida": 1.0,
+     "monto": 15.175004883322593,
+     "pnl": 1.5929563137189469,
+     "motivo": "resolucion",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -8744,6 +8900,10 @@
     [
      1798852237,
      470.32
+    ],
+    [
+     1798873632,
+     472.44
     ]
    ],
    "muerto": null,
@@ -8768,31 +8928,8 @@
    ]
   },
   "volu-g6-25cf00": {
-   "efectivo": 443.5662567210734,
-   "posiciones": {
-    "8139999": {
-     "lado": "SI",
-     "acciones": 13.400053830021335,
-     "entrada": 0.9490000000000001,
-     "monto": 12.716651084690248,
-     "t_abre": 1798829865,
-     "event_id": "1525658",
-     "ultimo": 0.966,
-     "pregunta": "Israel x Iran ceasefire continues through January 1, 2027?",
-     "categoria": "politica"
-    },
-    "7973112": {
-     "lado": "NO",
-     "acciones": 14.058373141509566,
-     "entrada": 0.905,
-     "monto": 12.722827693066158,
-     "t_abre": 1798852237,
-     "event_id": "7973112",
-     "ultimo": 0.885,
-     "pregunta": "BYU vs. Georgia",
-     "categoria": "deportes"
-    }
-   },
+   "efectivo": 470.4618814317434,
+   "posiciones": {},
    "cerradas": [
     {
      "mercado_id": "3128886",
@@ -9040,6 +9177,32 @@
      "motivo": "cortar_perdida",
      "t_abre": 1798679435,
      "t_cierra": 1798722361
+    },
+    {
+     "mercado_id": "7973112",
+     "pregunta": "BYU vs. Georgia",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.905,
+     "salida": 1.0,
+     "monto": 12.722827693066158,
+     "pnl": 1.3355454484434084,
+     "motivo": "resolucion",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
+    },
+    {
+     "mercado_id": "8139999",
+     "pregunta": "Israel x Iran ceasefire continues through January 1, 2027?",
+     "lado": "SI",
+     "categoria": "politica",
+     "entrada": 0.9490000000000001,
+     "salida": 0.958,
+     "monto": 12.716651084690248,
+     "pnl": 0.12060048447018978,
+     "motivo": "horas_max",
+     "t_abre": 1798829865,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -9366,6 +9529,10 @@
     [
      1798852237,
      468.95
+    ],
+    [
+     1798873632,
+     470.46
     ]
    ],
    "muerto": null,
@@ -9395,31 +9562,8 @@
    ]
   },
   "volu-g7-38d066": {
-   "efectivo": 419.84285384074417,
-   "posiciones": {
-    "8139999": {
-     "lado": "SI",
-     "acciones": 17.5885623620515,
-     "entrada": 0.9490000000000001,
-     "monto": 16.691545681586877,
-     "t_abre": 1798829865,
-     "event_id": "1525658",
-     "ultimo": 0.966,
-     "pregunta": "Israel x Iran ceasefire continues through January 1, 2027?",
-     "categoria": "politica"
-    },
-    "7973112": {
-     "lado": "NO",
-     "acciones": 24.32705913292848,
-     "entrada": 0.905,
-     "monto": 22.015988515300275,
-     "t_abre": 1798852237,
-     "event_id": "7973112",
-     "ultimo": 0.885,
-     "pregunta": "BYU vs. Georgia",
-     "categoria": "deportes"
-    }
-   },
+   "efectivo": 461.019755716518,
+   "posiciones": {},
    "cerradas": [
     {
      "mercado_id": "7807995",
@@ -9589,6 +9733,32 @@
      "motivo": "cortar_perdida",
      "t_abre": 1798679435,
      "t_cierra": 1798722361
+    },
+    {
+     "mercado_id": "7973112",
+     "pregunta": "BYU vs. Georgia",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.905,
+     "salida": 1.0,
+     "monto": 22.015988515300275,
+     "pnl": 2.3110706176282036,
+     "motivo": "resolucion",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
+    },
+    {
+     "mercado_id": "8139999",
+     "pregunta": "Israel x Iran ceasefire continues through January 1, 2027?",
+     "lado": "SI",
+     "categoria": "politica",
+     "entrada": 0.9490000000000001,
+     "salida": 0.958,
+     "monto": 16.691545681586877,
+     "pnl": 0.15829706125845888,
+     "motivo": "horas_max",
+     "t_abre": 1798829865,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -9795,6 +9965,10 @@
     [
      1798852237,
      458.36
+    ],
+    [
+     1798873632,
+     461.02
     ]
    ],
    "muerto": null,
@@ -9838,7 +10012,7 @@
      "monto": 24.425050451260105,
      "t_abre": 1798766388,
      "event_id": "770451",
-     "ultimo": 0.925,
+     "ultimo": 0.915,
      "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
      "categoria": "economia"
     },
@@ -9871,7 +10045,7 @@
      "monto": 24.382401815041234,
      "t_abre": 1798788331,
      "event_id": "1445760",
-     "ultimo": 0.935,
+     "ultimo": 0.94,
      "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
      "categoria": "otros"
     },
@@ -9893,7 +10067,7 @@
      "monto": 24.31947631808914,
      "t_abre": 1798808716,
      "event_id": "134937",
-     "ultimo": 0.903,
+     "ultimo": 0.915,
      "pregunta": "5kt meteor strike in 2026?",
      "categoria": "otros"
     },
@@ -9915,7 +10089,7 @@
      "monto": 24.263860535732334,
      "t_abre": 1798808716,
      "event_id": "699735",
-     "ultimo": 0.89,
+     "ultimo": 0.845,
      "pregunta": "US announces end of Iranian blockade by January 31, 2027?",
      "categoria": "otros"
     },
@@ -10424,6 +10598,10 @@
     [
      1798852237,
      459.4
+    ],
+    [
+     1798873632,
+     458.4
     ]
    ],
    "muerto": null,
@@ -10455,19 +10633,8 @@
    ]
   },
   "cier-g4-5e9953": {
-   "efectivo": 369.695239150763,
+   "efectivo": 371.5679194668629,
    "posiciones": {
-    "7973112": {
-     "lado": "NO",
-     "acciones": 22.477759638767207,
-     "entrada": 0.915,
-     "monto": 20.567150069471996,
-     "t_abre": 1798829865,
-     "event_id": "1599202",
-     "ultimo": 0.885,
-     "pregunta": "BYU vs. Georgia",
-     "categoria": "deportes"
-    },
     "8085117": {
      "lado": "NO",
      "acciones": 20.786458873555038,
@@ -10475,7 +10642,7 @@
      "monto": 20.547414596509157,
      "t_abre": 1798829865,
      "event_id": "1629305",
-     "ultimo": 0.979,
+     "ultimo": 0.987,
      "pregunta": "Will Bitcoin reach $54,000 December 28-January 3?",
      "categoria": "cripto"
     },
@@ -10486,7 +10653,7 @@
      "monto": 20.529164085618174,
      "t_abre": 1798829865,
      "event_id": "1633543",
-     "ultimo": 0.8,
+     "ultimo": 0.87,
      "pregunta": "US x Cuba effective ceasefire continues through January 5, 2027?",
      "categoria": "politica"
     },
@@ -10497,7 +10664,7 @@
      "monto": 20.509678025005016,
      "t_abre": 1798829865,
      "event_id": "1525658",
-     "ultimo": 0.966,
+     "ultimo": 0.978,
      "pregunta": "Israel x Iran ceasefire continues through January 1, 2027?",
      "categoria": "politica"
     },
@@ -10508,8 +10675,19 @@
      "monto": 16.661831003921677,
      "t_abre": 1798852237,
      "event_id": "448179",
-     "ultimo": 0.9635,
+     "ultimo": 0.958,
      "pregunta": "Will the Los Angeles Rams make the 2027 NFL Playoffs?",
+     "categoria": "deportes"
+    },
+    "6212375": {
+     "lado": "NO",
+     "acciones": 21.35241380587284,
+     "entrada": 0.965,
+     "monto": 20.60507932266729,
+     "t_abre": 1798873632,
+     "event_id": "1253812",
+     "ultimo": 0.945,
+     "pregunta": "Exact Score: Any Other Score?",
      "categoria": "deportes"
     }
    },
@@ -11111,6 +11289,19 @@
      "motivo": "resolucion",
      "t_abre": 1798808716,
      "t_cierra": 1798852237
+    },
+    {
+     "mercado_id": "7973112",
+     "pregunta": "BYU vs. Georgia",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.915,
+     "salida": 1.0,
+     "monto": 20.567150069471996,
+     "pnl": 1.910609569295211,
+     "motivo": "resolucion",
+     "t_abre": 1798829865,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -11449,10 +11640,14 @@
     [
      1798852237,
      464.89
+    ],
+    [
+     1798873632,
+     468.94
     ]
    ],
    "muerto": null,
-   "n_entradas": 51,
+   "n_entradas": 52,
    "operados": [
     "1107582",
     "1107878",
@@ -11465,6 +11660,7 @@
     "5214935",
     "5673503",
     "5727013",
+    "6212375",
     "6439061",
     "678747",
     "7181819",
@@ -11508,19 +11704,8 @@
    ]
   },
   "favo-g1-c4c2e2": {
-   "efectivo": 322.4147296915044,
+   "efectivo": 323.6160308989068,
    "posiciones": {
-    "7973112": {
-     "lado": "NO",
-     "acciones": 12.52463878891598,
-     "entrada": 0.915,
-     "monto": 11.460044491858122,
-     "t_abre": 1798829865,
-     "event_id": "1599202",
-     "ultimo": 0.885,
-     "pregunta": "BYU vs. Georgia",
-     "categoria": "deportes"
-    },
     "1361059": {
      "lado": "NO",
      "acciones": 12.336602315264965,
@@ -11539,7 +11724,7 @@
      "monto": 11.355891777610664,
      "t_abre": 1798852237,
      "event_id": "315364",
-     "ultimo": 0.8705,
+     "ultimo": 0.871,
      "pregunta": "Will Jaxson Smith-Njigba win the 2026 NFL MVP?",
      "categoria": "deportes"
     },
@@ -11550,7 +11735,7 @@
      "monto": 11.349566654284786,
      "t_abre": 1798852237,
      "event_id": "357914",
-     "ultimo": 0.907,
+     "ultimo": 0.9075,
      "pregunta": "Will Texas Longhorns win the 2027 CFP National Championship?",
      "categoria": "otros"
     },
@@ -11572,7 +11757,7 @@
      "monto": 11.33757146484106,
      "t_abre": 1798852237,
      "event_id": "1445720",
-     "ultimo": 0.885,
+     "ultimo": 0.865,
      "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
      "categoria": "otros"
     },
@@ -11594,7 +11779,7 @@
      "monto": 11.325346650827775,
      "t_abre": 1798852237,
      "event_id": "1445749",
-     "ultimo": 0.895,
+     "ultimo": 0.885,
      "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $8.50?",
      "categoria": "otros"
     },
@@ -11616,7 +11801,7 @@
      "monto": 11.313266359863302,
      "t_abre": 1798852237,
      "event_id": "1445760",
-     "ultimo": 0.935,
+     "ultimo": 0.94,
      "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
      "categoria": "otros"
     },
@@ -11640,6 +11825,17 @@
      "event_id": "1461526",
      "ultimo": 0.865,
      "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $5.50?",
+     "categoria": "otros"
+    },
+    "6702803": {
+     "lado": "SI",
+     "acciones": 11.919302717382724,
+     "entrada": 0.9500000000000001,
+     "monto": 11.323337581513588,
+     "t_abre": 1798873632,
+     "event_id": "1317156",
+     "ultimo": 0.93,
+     "pregunta": "255-259 votes for Hakeem Jeffries to be Speaker on first ballot?",
      "categoria": "otros"
     }
    },
@@ -14256,6 +14452,19 @@
      "motivo": "horas_max",
      "t_abre": 1798788331,
      "t_cierra": 1798852237
+    },
+    {
+     "mercado_id": "7973112",
+     "pregunta": "BYU vs. Georgia",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.915,
+     "salida": 1.0,
+     "monto": 11.460044491858122,
+     "pnl": 1.064594297057857,
+     "motivo": "resolucion",
+     "t_abre": 1798829865,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -14586,10 +14795,14 @@
     [
      1798852237,
      455.45
+    ],
+    [
+     1798873632,
+     456.35
     ]
    ],
    "muerto": null,
-   "n_entradas": 213,
+   "n_entradas": 214,
    "operados": [
     "1073747",
     "1090496",
@@ -14632,6 +14845,7 @@
     "6439062",
     "6439063",
     "6439064",
+    "6702803",
     "678414",
     "678447",
     "678747",
@@ -14807,19 +15021,8 @@
    ]
   },
   "cier-g4-17d30f": {
-   "efectivo": 424.7457607091946,
+   "efectivo": 398.63649824886375,
    "posiciones": {
-    "7973112": {
-     "lado": "NO",
-     "acciones": 9.626578777957361,
-     "entrada": 0.915,
-     "monto": 8.808319581830986,
-     "t_abre": 1798829865,
-     "event_id": "1599202",
-     "ultimo": 0.885,
-     "pregunta": "BYU vs. Georgia",
-     "categoria": "deportes"
-    },
     "8139999": {
      "lado": "SI",
      "acciones": 9.27344165182485,
@@ -14827,30 +15030,63 @@
      "monto": 8.800496127581784,
      "t_abre": 1798829865,
      "event_id": "1525658",
-     "ultimo": 0.966,
+     "ultimo": 0.978,
      "pregunta": "Israel x Iran ceasefire continues through January 1, 2027?",
      "categoria": "politica"
     },
-    "7908854": {
-     "lado": "NO",
-     "acciones": 10.410057992941441,
-     "entrada": 0.885,
-     "monto": 9.212901323753176,
-     "t_abre": 1798852237,
-     "event_id": "1583731",
-     "ultimo": 0.865,
-     "pregunta": "Mavericks vs. Rockets",
+    "8037376": {
+     "lado": "SI",
+     "acciones": 10.353367774900423,
+     "entrada": 0.875,
+     "monto": 9.059196803037871,
+     "t_abre": 1798873632,
+     "event_id": "1616618",
+     "ultimo": 0.855,
+     "pregunta": "Will Arsenal FC win on 2027-01-02?",
      "categoria": "deportes"
     },
-    "8168209": {
+    "8057180": {
+     "lado": "SI",
+     "acciones": 10.565992363976559,
+     "entrada": 0.857,
+     "monto": 9.05505545592791,
+     "t_abre": 1798873632,
+     "event_id": "1621472",
+     "ultimo": 0.837,
+     "pregunta": "Will the price of Bitcoin be above $46,000 on January 2?",
+     "categoria": "cripto"
+    },
+    "8094171": {
      "lado": "NO",
-     "acciones": 9.518074729256846,
-     "entrada": 0.9675,
-     "monto": 9.208737300555999,
-     "t_abre": 1798852237,
-     "event_id": "1649332",
-     "ultimo": 0.9475,
-     "pregunta": "Will Bitcoin dip to $45,000 on January 1?",
+     "acciones": 10.579578093491898,
+     "entrada": 0.8555,
+     "monto": 9.05082905898232,
+     "t_abre": 1798873632,
+     "event_id": "1631849",
+     "ultimo": 0.8355,
+     "pregunta": "Will Elon Musk post 215-239 tweets from December 31 to January 2, 2027?",
+     "categoria": "otros"
+    },
+    "8137782": {
+     "lado": "SI",
+     "acciones": 10.899514732222798,
+     "entrada": 0.8300000000000001,
+     "monto": 9.046597227744924,
+     "t_abre": 1798873632,
+     "event_id": "1640884",
+     "ultimo": 0.81,
+     "pregunta": "Map Handicap: BIG (-1.5) vs 1113 (+1.5)",
+     "categoria": "deportes"
+    },
+    "8161166": {
+     "lado": "NO",
+     "acciones": 9.67084216240859,
+     "entrada": 0.935,
+     "monto": 9.042237421852032,
+     "t_abre": 1798873632,
+     "event_id": "1647127",
+     "ultimo": 0.915,
+     "pregunta": "Bitcoin Up or Down on January 2?",
      "categoria": "cripto"
     }
    },
@@ -16375,6 +16611,45 @@
      "motivo": "resolucion",
      "t_abre": 1798829865,
      "t_cierra": 1798852237
+    },
+    {
+     "mercado_id": "7908854",
+     "pregunta": "Mavericks vs. Rockets",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.885,
+     "salida": 0.0,
+     "monto": 9.212901323753176,
+     "pnl": -9.212901323753176,
+     "motivo": "resolucion",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
+    },
+    {
+     "mercado_id": "7973112",
+     "pregunta": "BYU vs. Georgia",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.915,
+     "salida": 1.0,
+     "monto": 8.808319581830986,
+     "pnl": 0.818259196126375,
+     "motivo": "resolucion",
+     "t_abre": 1798829865,
+     "t_cierra": 1798873632
+    },
+    {
+     "mercado_id": "8168209",
+     "pregunta": "Will Bitcoin dip to $45,000 on January 1?",
+     "lado": "NO",
+     "categoria": "cripto",
+     "entrada": 0.9675,
+     "salida": 1.0,
+     "monto": 9.208737300555999,
+     "pnl": 0.3093374287008466,
+     "motivo": "resolucion",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -16701,10 +16976,14 @@
     [
      1798852237,
      460.25
+    ],
+    [
+     1798873632,
+     451.92
     ]
    ],
    "muerto": null,
-   "n_entradas": 121,
+   "n_entradas": 126,
    "operados": [
     "2772252",
     "3553896",
@@ -16824,13 +17103,18 @@
     "8000641",
     "8014607",
     "8028157",
+    "8037376",
     "8039294",
+    "8057180",
+    "8094171",
+    "8137782",
     "8139999",
+    "8161166",
     "8168209"
    ]
   },
   "impu-g21-bd90b8": {
-   "efectivo": 436.51622318616813,
+   "efectivo": 430.8503913756447,
    "posiciones": {
     "7488575": {
      "lado": "NO",
@@ -16839,7 +17123,7 @@
      "monto": 8.475184930513112,
      "t_abre": 1798722361,
      "event_id": "1486517",
-     "ultimo": 0.9995,
+     "ultimo": 0.9985,
      "pregunta": "US x Iran effective ceasefire continues through December 31, 2026?",
      "categoria": "politica"
     },
@@ -16850,19 +17134,19 @@
      "monto": 9.12523602144402,
      "t_abre": 1798829865,
      "event_id": "1629305",
-     "ultimo": 0.967,
+     "ultimo": 0.959,
      "pregunta": "Will Bitcoin reach $52,000 December 28-January 3?",
      "categoria": "cripto"
     },
-    "7908854": {
-     "lado": "NO",
-     "acciones": 8.75980021932231,
-     "entrada": 0.885,
-     "monto": 7.752423194100244,
-     "t_abre": 1798852237,
-     "event_id": "1583731",
-     "ultimo": 0.865,
-     "pregunta": "Mavericks vs. Rockets",
+    "7973214": {
+     "lado": "SI",
+     "acciones": 8.852862203942887,
+     "entrada": 0.64,
+     "monto": 5.665831810523448,
+     "t_abre": 1798873632,
+     "event_id": "1599203",
+     "ultimo": 0.62,
+     "pregunta": "Texas vs. Wake Forest: O/U 45.5",
      "categoria": "deportes"
     }
    },
@@ -17282,6 +17566,19 @@
      "motivo": "resolucion",
      "t_abre": 1798788331,
      "t_cierra": 1798852237
+    },
+    {
+     "mercado_id": "7908854",
+     "pregunta": "Mavericks vs. Rockets",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.885,
+     "salida": 0.0,
+     "monto": 7.752423194100244,
+     "pnl": -7.752423194100244,
+     "motivo": "resolucion",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -17608,10 +17905,14 @@
     [
      1798852237,
      462.46
+    ],
+    [
+     1798873632,
+     454.62
     ]
    ],
    "muerto": null,
-   "n_entradas": 35,
+   "n_entradas": 36,
    "operados": [
     "1107582",
     "1339768",
@@ -17645,13 +17946,14 @@
     "7908854",
     "7949922",
     "7957359",
+    "7973214",
     "7993639",
     "8039294",
     "8085121"
    ]
   },
   "sorp-g12-2d0b3d": {
-   "efectivo": 438.0760971734181,
+   "efectivo": 468.5064947732666,
    "posiciones": {
     "1361061": {
      "lado": "SI",
@@ -17671,7 +17973,7 @@
      "monto": 8.552182566149762,
      "t_abre": 1798571092,
      "event_id": "770451",
-     "ultimo": 0.075,
+     "ultimo": 0.085,
      "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
      "categoria": "economia"
     },
@@ -17686,16 +17988,16 @@
      "pregunta": "Will the Fed Pause-Hike-Hike in the next three decisions (Oct-Dec-Jan)?",
      "categoria": "economia"
     },
-    "7908854": {
+    "3585429": {
      "lado": "SI",
-     "acciones": 37.093441614517644,
-     "entrada": 0.155,
-     "monto": 5.749483450250235,
-     "t_abre": 1798852237,
-     "event_id": "1583731",
-     "ultimo": 0.135,
-     "pregunta": "Mavericks vs. Rockets",
-     "categoria": "deportes"
+     "acciones": 149.73132617234026,
+     "entrada": 0.0445,
+     "monto": 6.663044014669142,
+     "t_abre": 1798873632,
+     "event_id": "192962",
+     "ultimo": 0.0245,
+     "pregunta": "Tesla and SpaceX merger officially announced by January 31, 2027?",
+     "categoria": "otros"
     }
    },
    "cerradas": [
@@ -17945,6 +18247,19 @@
      "motivo": "resolucion",
      "t_abre": 1798829865,
      "t_cierra": 1798852237
+    },
+    {
+     "mercado_id": "7908854",
+     "pregunta": "Mavericks vs. Rockets",
+     "lado": "SI",
+     "categoria": "deportes",
+     "entrada": 0.155,
+     "salida": 1.0,
+     "monto": 5.749483450250235,
+     "pnl": 31.34395816426741,
+     "motivo": "resolucion",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -18039,10 +18354,14 @@
     [
      1798852237,
      462.71
+    ],
+    [
+     1798873632,
+     492.39
     ]
    ],
    "muerto": null,
-   "n_entradas": 23,
+   "n_entradas": 24,
    "operados": [
     "1090496",
     "1107307",
@@ -18060,6 +18379,7 @@
     "2431414",
     "3215012",
     "3399468",
+    "3585429",
     "5154351",
     "678747",
     "700396",
@@ -18090,7 +18410,7 @@
      "monto": 8.714616618389242,
      "t_abre": 1798549776,
      "event_id": "770451",
-     "ultimo": 0.075,
+     "ultimo": 0.085,
      "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
      "categoria": "economia"
     }
@@ -18345,6 +18665,10 @@
     [
      1798852237,
      484.82
+    ],
+    [
+     1798873632,
+     485.42
     ]
    ],
    "muerto": null,
@@ -18367,7 +18691,7 @@
    ]
   },
   "reve-g7-e97392": {
-   "efectivo": 252.96304490085168,
+   "efectivo": 440.2464752833066,
    "posiciones": {
     "8123291": {
      "lado": "NO",
@@ -18376,42 +18700,31 @@
      "monto": 34.87396404585911,
      "t_abre": 1798808716,
      "event_id": "1633543",
-     "ultimo": 0.19999999999999996,
+     "ultimo": 0.13,
      "pregunta": "US x Cuba effective ceasefire continues through January 5, 2027?",
      "categoria": "politica"
     },
-    "8085129": {
-     "lado": "SI",
-     "acciones": 303.7535924105359,
-     "entrada": 0.10500000000000001,
-     "monto": 31.894127203106272,
-     "t_abre": 1798829865,
-     "event_id": "1629305",
-     "ultimo": 0.075,
-     "pregunta": "Will Bitcoin dip to $46,000 December 28-January 3?",
-     "categoria": "cripto"
-    },
-    "7658217": {
+    "8114513": {
      "lado": "NO",
-     "acciones": 291.9304026406906,
-     "entrada": 0.04200000000000002,
-     "monto": 12.261076910909013,
-     "t_abre": 1798852237,
-     "event_id": "1030155",
-     "ultimo": 0.02200000000000002,
-     "pregunta": "Israeli airspace closed by January 31, 2027?",
+     "acciones": 74.53202371950437,
+     "entrada": 0.30000000000000004,
+     "monto": 22.359607115851315,
+     "t_abre": 1798873632,
+     "event_id": "255195",
+     "ultimo": 0.28,
+     "pregunta": "Iran leadership change by February 28, 2027?",
      "categoria": "otros"
     },
-    "8085207": {
+    "8179629": {
      "lado": "SI",
-     "acciones": 261.5334807921045,
-     "entrada": 0.11,
-     "monto": 28.768682887131494,
-     "t_abre": 1798852237,
-     "event_id": "1629350",
-     "ultimo": 0.09,
-     "pregunta": "Will Ethereum dip to $1,500 December 28-January 3?",
-     "categoria": "cripto"
+     "acciones": 226.44872996136826,
+     "entrada": 0.235,
+     "monto": 53.215451540921535,
+     "t_abre": 1798873632,
+     "event_id": "1652143",
+     "ultimo": 0.215,
+     "pregunta": "ASB Classic, Qualification: Justina Mikulskyte vs Emiliana Arango",
+     "categoria": "deportes"
     }
    },
    "cerradas": [
@@ -18466,6 +18779,45 @@
      "motivo": "resolucion",
      "t_abre": 1798808716,
      "t_cierra": 1798852237
+    },
+    {
+     "mercado_id": "7658217",
+     "pregunta": "Israeli airspace closed by January 31, 2027?",
+     "lado": "NO",
+     "categoria": "otros",
+     "entrada": 0.04200000000000002,
+     "salida": 0.0,
+     "monto": 12.261076910909013,
+     "pnl": -12.261076910909013,
+     "motivo": "resolucion",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
+    },
+    {
+     "mercado_id": "8085129",
+     "pregunta": "Will Bitcoin dip to $46,000 December 28-January 3?",
+     "lado": "SI",
+     "categoria": "cripto",
+     "entrada": 0.10500000000000001,
+     "salida": 0.46499999999999997,
+     "monto": 31.894127203106272,
+     "pnl": 109.3512932677929,
+     "motivo": "tomar_ganancia",
+     "t_abre": 1798829865,
+     "t_cierra": 1798873632
+    },
+    {
+     "mercado_id": "8085207",
+     "pregunta": "Will Ethereum dip to $1,500 December 28-January 3?",
+     "lado": "SI",
+     "categoria": "cripto",
+     "entrada": 0.11,
+     "salida": 0.46499999999999997,
+     "monto": 28.768682887131494,
+     "pnl": 92.8443856811971,
+     "motivo": "tomar_ganancia",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -18560,10 +18912,14 @@
     [
      1798852237,
      334.77
+    ],
+    [
+     1798873632,
+     528.69
     ]
    ],
    "muerto": null,
-   "n_entradas": 8,
+   "n_entradas": 10,
    "operados": [
     "1107582",
     "690683",
@@ -18572,44 +18928,24 @@
     "7669610",
     "8085129",
     "8085207",
-    "8123291"
+    "8114513",
+    "8123291",
+    "8179629"
    ]
   },
   "reve-g7-d1b5e5": {
-   "efectivo": 234.25457539571562,
+   "efectivo": 523.980090036548,
    "posiciones": {
-    "8085129": {
-     "lado": "SI",
-     "acciones": 394.70150105936546,
-     "entrada": 0.10500000000000001,
-     "monto": 41.44365761123338,
-     "t_abre": 1798829865,
-     "event_id": "1629305",
-     "ultimo": 0.075,
-     "pregunta": "Will Bitcoin dip to $46,000 December 28-January 3?",
-     "categoria": "cripto"
-    },
-    "7658217": {
+    "8114513": {
      "lado": "NO",
-     "acciones": 337.1460106808658,
-     "entrada": 0.04200000000000002,
-     "monto": 14.160132448596372,
-     "t_abre": 1798852237,
-     "event_id": "1030155",
-     "ultimo": 0.02200000000000002,
-     "pregunta": "Israeli airspace closed by January 31, 2027?",
+     "acciones": 106.51884508666613,
+     "entrada": 0.30000000000000004,
+     "monto": 31.955653525999846,
+     "t_abre": 1798873632,
+     "event_id": "255195",
+     "ultimo": 0.28,
+     "pregunta": "Iran leadership change by February 28, 2027?",
      "categoria": "otros"
-    },
-    "8085207": {
-     "lado": "SI",
-     "acciones": 297.08595736392977,
-     "entrada": 0.11,
-     "monto": 32.679455310032274,
-     "t_abre": 1798852237,
-     "event_id": "1629350",
-     "ultimo": 0.09,
-     "pregunta": "Will Ethereum dip to $1,500 December 28-January 3?",
-     "categoria": "cripto"
     }
    },
    "cerradas": [
@@ -18664,6 +19000,45 @@
      "motivo": "resolucion",
      "t_abre": 1798829865,
      "t_cierra": 1798852237
+    },
+    {
+     "mercado_id": "7658217",
+     "pregunta": "Israeli airspace closed by January 31, 2027?",
+     "lado": "NO",
+     "categoria": "otros",
+     "entrada": 0.04200000000000002,
+     "salida": 0.0,
+     "monto": 14.160132448596372,
+     "pnl": -14.160132448596372,
+     "motivo": "resolucion",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
+    },
+    {
+     "mercado_id": "8085129",
+     "pregunta": "Will Bitcoin dip to $46,000 December 28-January 3?",
+     "lado": "SI",
+     "categoria": "cripto",
+     "entrada": 0.10500000000000001,
+     "salida": 0.46499999999999997,
+     "monto": 41.44365761123338,
+     "pnl": 142.09254038137152,
+     "motivo": "tomar_ganancia",
+     "t_abre": 1798829865,
+     "t_cierra": 1798873632
+    },
+    {
+     "mercado_id": "8085207",
+     "pregunta": "Will Ethereum dip to $1,500 December 28-January 3?",
+     "lado": "SI",
+     "categoria": "cripto",
+     "entrada": 0.11,
+     "salida": 0.46499999999999997,
+     "monto": 32.679455310032274,
+     "pnl": 105.46551486419506,
+     "motivo": "tomar_ganancia",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -18758,10 +19133,14 @@
     [
      1798852237,
      298.01
+    ],
+    [
+     1798873632,
+     553.81
     ]
    ],
    "muerto": null,
-   "n_entradas": 7,
+   "n_entradas": 8,
    "operados": [
     "1107582",
     "690683",
@@ -18769,11 +19148,12 @@
     "7658217",
     "7669610",
     "8085129",
-    "8085207"
+    "8085207",
+    "8114513"
    ]
   },
   "cier-g7-7c42ae": {
-   "efectivo": 408.022377623683,
+   "efectivo": 397.3464044729092,
    "posiciones": {
     "8085121": {
      "lado": "NO",
@@ -18782,20 +19162,9 @@
      "monto": 11.737157924264377,
      "t_abre": 1798808716,
      "event_id": "1629305",
-     "ultimo": 0.967,
+     "ultimo": 0.959,
      "pregunta": "Will Bitcoin reach $52,000 December 28-January 3?",
      "categoria": "cripto"
-    },
-    "7973112": {
-     "lado": "NO",
-     "acciones": 11.082136921305539,
-     "entrada": 0.915,
-     "monto": 10.140155282994568,
-     "t_abre": 1798829865,
-     "event_id": "1599202",
-     "ultimo": 0.885,
-     "pregunta": "BYU vs. Georgia",
-     "categoria": "deportes"
     },
     "1447965": {
      "lado": "SI",
@@ -18815,19 +19184,8 @@
      "monto": 8.441103048318999,
      "t_abre": 1798852237,
      "event_id": "448179",
-     "ultimo": 0.9635,
+     "ultimo": 0.958,
      "pregunta": "Will the Los Angeles Rams make the 2027 NFL Playoffs?",
-     "categoria": "deportes"
-    },
-    "7908854": {
-     "lado": "NO",
-     "acciones": 9.53444721538018,
-     "entrada": 0.885,
-     "monto": 8.43798578561146,
-     "t_abre": 1798852237,
-     "event_id": "1583731",
-     "ultimo": 0.865,
-     "pregunta": "Mavericks vs. Rockets",
      "categoria": "deportes"
     },
     "7936357": {
@@ -18837,9 +19195,31 @@
      "monto": 8.434522852644294,
      "t_abre": 1798852237,
      "event_id": "1590242",
-     "ultimo": 0.775,
+     "ultimo": 0.785,
      "pregunta": "Chiefs vs. Chargers",
      "categoria": "deportes"
+    },
+    "6212375": {
+     "lado": "NO",
+     "acciones": 11.276413287463289,
+     "entrada": 0.965,
+     "monto": 10.881738822402074,
+     "t_abre": 1798873632,
+     "event_id": "1253812",
+     "ultimo": 0.945,
+     "pregunta": "Exact Score: Any Other Score?",
+     "categoria": "deportes"
+    },
+    "6702803": {
+     "lado": "SI",
+     "acciones": 11.448811841765517,
+     "entrada": 0.9500000000000001,
+     "monto": 10.876371249677241,
+     "t_abre": 1798873632,
+     "event_id": "1317156",
+     "ultimo": 0.93,
+     "pregunta": "255-259 votes for Hakeem Jeffries to be Speaker on first ballot?",
+     "categoria": "otros"
     }
    },
    "cerradas": [
@@ -19063,6 +19443,32 @@
      "motivo": "cortar_perdida",
      "t_abre": 1798808716,
      "t_cierra": 1798852237
+    },
+    {
+     "mercado_id": "7908854",
+     "pregunta": "Mavericks vs. Rockets",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.885,
+     "salida": 0.0,
+     "monto": 8.43798578561146,
+     "pnl": -8.43798578561146,
+     "motivo": "resolucion",
+     "t_abre": 1798852237,
+     "t_cierra": 1798873632
+    },
+    {
+     "mercado_id": "7973112",
+     "pregunta": "BYU vs. Georgia",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.915,
+     "salida": 1.0,
+     "monto": 10.140155282994568,
+     "pnl": 0.9419816383109705,
+     "motivo": "resolucion",
+     "t_abre": 1798829865,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -19157,10 +19563,14 @@
     [
      1798852237,
      464.24
+    ],
+    [
+     1798873632,
+     456.76
     ]
    ],
    "muerto": null,
-   "n_entradas": 23,
+   "n_entradas": 25,
    "operados": [
     "1107582",
     "1107878",
@@ -19170,6 +19580,8 @@
     "2431412",
     "3128768",
     "3399468",
+    "6212375",
+    "6702803",
     "678747",
     "7908836",
     "7908854",
@@ -19188,7 +19600,7 @@
    ]
   },
   "cier-g7-3d97a6": {
-   "efectivo": 397.642001464276,
+   "efectivo": 398.1301338793781,
    "posiciones": {
     "8085121": {
      "lado": "NO",
@@ -19197,7 +19609,7 @@
      "monto": 14.910462969822156,
      "t_abre": 1798808716,
      "event_id": "1629305",
-     "ultimo": 0.967,
+     "ultimo": 0.959,
      "pregunta": "Will Bitcoin reach $52,000 December 28-January 3?",
      "categoria": "cripto"
     },
@@ -19208,20 +19620,9 @@
      "monto": 14.888119127030853,
      "t_abre": 1798808716,
      "event_id": "1633543",
-     "ultimo": 0.8,
+     "ultimo": 0.87,
      "pregunta": "US x Cuba effective ceasefire continues through January 5, 2027?",
      "categoria": "politica"
-    },
-    "7973112": {
-     "lado": "NO",
-     "acciones": 14.7483587129477,
-     "entrada": 0.915,
-     "monto": 13.494748222347146,
-     "t_abre": 1798829865,
-     "event_id": "1599202",
-     "ultimo": 0.885,
-     "pregunta": "BYU vs. Georgia",
-     "categoria": "deportes"
     },
     "1447965": {
      "lado": "SI",
@@ -19241,8 +19642,19 @@
      "monto": 13.26472176183522,
      "t_abre": 1798852237,
      "event_id": "448179",
-     "ultimo": 0.9635,
+     "ultimo": 0.958,
      "pregunta": "Will the Los Angeles Rams make the 2027 NFL Playoffs?",
+     "categoria": "deportes"
+    },
+    "6212375": {
+     "lado": "NO",
+     "acciones": 14.77743657807835,
+     "entrada": 0.965,
+     "monto": 14.260226297845607,
+     "t_abre": 1798873632,
+     "event_id": "1253812",
+     "ultimo": 0.945,
+     "pregunta": "Exact Score: Any Other Score?",
      "categoria": "deportes"
     }
    },
@@ -19402,6 +19814,19 @@
      "motivo": "resolucion",
      "t_abre": 1798808716,
      "t_cierra": 1798852237
+    },
+    {
+     "mercado_id": "7973112",
+     "pregunta": "BYU vs. Georgia",
+     "lado": "NO",
+     "categoria": "deportes",
+     "entrada": 0.915,
+     "salida": 1.0,
+     "monto": 13.494748222347146,
+     "pnl": 1.253610490600554,
+     "motivo": "resolucion",
+     "t_abre": 1798829865,
+     "t_cierra": 1798873632
     }
    ],
    "curva": [
@@ -19496,10 +19921,14 @@
     [
      1798852237,
      467.85
+    ],
+    [
+     1798873632,
+     470.34
     ]
    ],
    "muerto": null,
-   "n_entradas": 17,
+   "n_entradas": 18,
    "operados": [
     "1107582",
     "1107878",
@@ -19509,6 +19938,7 @@
     "2431412",
     "3128768",
     "3399468",
+    "6212375",
     "6999516",
     "7687065",
     "7908836",
@@ -19522,10 +19952,10 @@
   }
  },
  "azar": {
-  "p_entrada": 0.0020739064856711916,
+  "p_entrada": 0.0018887362637362637,
   "libros": {
    "azar0": {
-    "efectivo": 404.5565579372386,
+    "efectivo": 361.1140068010651,
     "posiciones": {
      "1361061": {
       "lado": "NO",
@@ -19556,8 +19986,41 @@
       "monto": 14.900578812591148,
       "t_abre": 1798829865,
       "event_id": "1445760",
-      "ultimo": 0.0345,
+      "ultimo": 0.035,
       "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
+      "categoria": "otros"
+     },
+     "1192820": {
+      "lado": "NO",
+      "acciones": 535.2446556104013,
+      "entrada": 0.02749999999999995,
+      "monto": 14.719228029286011,
+      "t_abre": 1798873632,
+      "event_id": "166383",
+      "ultimo": 0.007499999999999951,
+      "pregunta": "Will China’s 2026 annual GDP growth (Y/Y) be between 4.0% and 5.0%?",
+      "categoria": "economia"
+     },
+     "2155357": {
+      "lado": "NO",
+      "acciones": 14.689674643393413,
+      "entrada": 0.978,
+      "monto": 14.366501801238758,
+      "t_abre": 1798873632,
+      "event_id": "448179",
+      "ultimo": 0.958,
+      "pregunta": "Will the Los Angeles Rams make the 2027 NFL Playoffs?",
+      "categoria": "deportes"
+     },
+     "7277664": {
+      "lado": "NO",
+      "acciones": 15.354889096950545,
+      "entrada": 0.935,
+      "monto": 14.356821305648761,
+      "t_abre": 1798873632,
+      "event_id": "1445721",
+      "ultimo": 0.915,
+      "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $12.00?",
       "categoria": "otros"
      }
     },
@@ -20081,21 +20544,28 @@
      [
       1798852237,
       446.58
+     ],
+     [
+      1798873632,
+      435.41
      ]
     ],
     "muerto": null,
-    "n_entradas": 17,
+    "n_entradas": 20,
     "operados": [
      "1105749",
      "1107878",
      "1119647",
+     "1192820",
      "1361061",
      "1393068",
      "1731346",
+     "2155357",
      "4570987",
      "616914",
      "637910",
      "678409",
+     "7277664",
      "7278003",
      "7442386",
      "7491741",
@@ -20106,7 +20576,7 @@
     ]
    },
    "azar1": {
-    "efectivo": 380.87763098114385,
+    "efectivo": 370.76015575066555,
     "posiciones": {
      "1073738": {
       "lado": "SI",
@@ -20117,6 +20587,17 @@
       "event_id": "134928",
       "ultimo": 0.013,
       "pregunta": "Major meteor strike (10kt+) in 2026?",
+      "categoria": "otros"
+     },
+     "7277903": {
+      "lado": "NO",
+      "acciones": 10.484430290651089,
+      "entrada": 0.965,
+      "monto": 10.1174752304783,
+      "t_abre": 1798873632,
+      "event_id": "1445749",
+      "ultimo": 0.945,
+      "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $9.00?",
       "categoria": "otros"
      }
     },
@@ -20744,10 +21225,14 @@
      [
       1798852237,
       384.87
+     ],
+     [
+      1798873632,
+      384.66
      ]
     ],
     "muerto": null,
-    "n_entradas": 23,
+    "n_entradas": 24,
     "operados": [
      "1073738",
      "1090496",
@@ -20766,6 +21251,7 @@
      "701553",
      "703257",
      "716942",
+     "7277903",
      "7644635",
      "7673305",
      "7770285",
@@ -20775,7 +21261,7 @@
     ]
    },
    "azar2": {
-    "efectivo": 429.0847147291607,
+    "efectivo": 435.7859596394483,
     "posiciones": {
      "3215010": {
       "lado": "NO",
@@ -20787,17 +21273,6 @@
       "ultimo": 0.9965,
       "pregunta": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
       "categoria": "economia"
-     },
-     "8085105": {
-      "lado": "SI",
-      "acciones": 670.1244910287614,
-      "entrada": 0.021500000000000002,
-      "monto": 14.407676557118373,
-      "t_abre": 1798852237,
-      "event_id": "1629305",
-      "ultimo": 0.0015,
-      "pregunta": "Will Bitcoin reach $60,000 December 28-January 3?",
-      "categoria": "cripto"
      }
     },
     "cerradas": [
@@ -20995,6 +21470,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1798808716,
       "t_cierra": 1798829865
+     },
+     {
+      "mercado_id": "8085105",
+      "pregunta": "Will Bitcoin reach $60,000 December 28-January 3?",
+      "lado": "SI",
+      "categoria": "cripto",
+      "entrada": 0.021500000000000002,
+      "salida": 0.01,
+      "monto": 14.407676557118373,
+      "pnl": -7.706431646830759,
+      "motivo": "cortar_perdida",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -21333,6 +21821,10 @@
      [
       1798852237,
       449.22
+     ],
+     [
+      1798873632,
+      454.92
      ]
     ],
     "muerto": null,
@@ -21358,7 +21850,7 @@
     ]
    },
    "azar3": {
-    "efectivo": 367.11705581636045,
+    "efectivo": 380.0525131076355,
     "posiciones": {
      "7278002": {
       "lado": "NO",
@@ -21367,31 +21859,9 @@
       "monto": 13.17196138876872,
       "t_abre": 1798808716,
       "event_id": "1445760",
-      "ultimo": 0.9745,
+      "ultimo": 0.9795,
       "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.20?",
       "categoria": "otros"
-     },
-     "678413": {
-      "lado": "SI",
-      "acciones": 642.2137592166652,
-      "entrada": 0.0205,
-      "monto": 13.165382063941637,
-      "t_abre": 1798852237,
-      "event_id": "79831",
-      "ultimo": 0.0005,
-      "pregunta": "Will The Odyssey be the top grossing movie of 2026?",
-      "categoria": "otros"
-     },
-     "8168209": {
-      "lado": "NO",
-      "acciones": 6.513319699108382,
-      "entrada": 0.9675,
-      "monto": 6.30163680888736,
-      "t_abre": 1798852237,
-      "event_id": "1649332",
-      "ultimo": 0.9475,
-      "pregunta": "Will Bitcoin dip to $45,000 on January 1?",
-      "categoria": "cripto"
      }
     },
     "cerradas": [
@@ -21667,6 +22137,32 @@
       "motivo": "resolucion",
       "t_abre": 1798420968,
       "t_cierra": 1798808716
+     },
+     {
+      "mercado_id": "8168209",
+      "pregunta": "Will Bitcoin dip to $45,000 on January 1?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.9675,
+      "salida": 1.0,
+      "monto": 6.30163680888736,
+      "pnl": 0.21168289022102194,
+      "motivo": "resolucion",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
+     },
+     {
+      "mercado_id": "678413",
+      "pregunta": "Will The Odyssey be the top grossing movie of 2026?",
+      "lado": "SI",
+      "categoria": "otros",
+      "entrada": 0.0205,
+      "salida": 0.01,
+      "monto": 13.165382063941637,
+      "pnl": -6.743244471774985,
+      "motivo": "cortar_perdida",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -22005,6 +22501,10 @@
      [
       1798852237,
       386.58
+     ],
+     [
+      1798873632,
+      393.09
      ]
     ],
     "muerto": null,
@@ -22046,7 +22546,7 @@
       "monto": 13.126266467568032,
       "t_abre": 1798808716,
       "event_id": "1445760",
-      "ultimo": 0.9655,
+      "ultimo": 0.965,
       "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
       "categoria": "otros"
      }
@@ -22597,6 +23097,10 @@
      [
       1798852237,
       398.28
+     ],
+     [
+      1798873632,
+      398.27
      ]
     ],
     "muerto": null,
@@ -22631,7 +23135,7 @@
       "monto": 10.243206629861925,
       "t_abre": 1798484472,
       "event_id": "770451",
-      "ultimo": 0.989,
+      "ultimo": 0.9855,
       "pregunta": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
       "categoria": "economia"
      }
@@ -23299,6 +23803,10 @@
      [
       1798852237,
       323.81
+     ],
+     [
+      1798873632,
+      323.77
      ]
     ],
     "muerto": null,
@@ -23333,20 +23841,8 @@
     ]
    },
    "azar6": {
-    "efectivo": 453.33713524466594,
-    "posiciones": {
-     "678411": {
-      "lado": "SI",
-      "acciones": 622.9581410110475,
-      "entrada": 0.0205,
-      "monto": 12.770641890726473,
-      "t_abre": 1798852237,
-      "event_id": "79831",
-      "ultimo": 0.0005,
-      "pregunta": "Will Star Wars: The Mandalorian and Grogu be the top grossing movie of 2026?",
-      "categoria": "otros"
-     }
-    },
+    "efectivo": 459.5667166547764,
+    "posiciones": {},
     "cerradas": [
      {
       "mercado_id": "676742",
@@ -23529,6 +24025,19 @@
       "motivo": "resolucion",
       "t_abre": 1797139235,
       "t_cierra": 1798808716
+     },
+     {
+      "mercado_id": "678411",
+      "pregunta": "Will Star Wars: The Mandalorian and Grogu be the top grossing movie of 2026?",
+      "lado": "SI",
+      "categoria": "otros",
+      "entrada": 0.0205,
+      "salida": 0.01,
+      "monto": 12.770641890726473,
+      "pnl": -6.541060480615998,
+      "motivo": "cortar_perdida",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -23867,6 +24376,10 @@
      [
       1798852237,
       453.65
+     ],
+     [
+      1798873632,
+      459.57
      ]
     ],
     "muerto": null,
@@ -23890,7 +24403,7 @@
     ]
    },
    "azar7": {
-    "efectivo": 368.90149964613465,
+    "efectivo": 455.7356626593248,
     "posiciones": {
      "2264328": {
       "lado": "NO",
@@ -23899,7 +24412,7 @@
       "monto": 16.770908650584637,
       "t_abre": 1797728815,
       "event_id": "486199",
-      "ultimo": 0.9995,
+      "ultimo": 0.999,
       "pregunta": "Russia x Ukraine ceasefire by December 31, 2026?",
       "categoria": "politica"
      },
@@ -23921,7 +24434,7 @@
       "monto": 14.400677224944259,
       "t_abre": 1798808716,
       "event_id": "1445720",
-      "ultimo": 0.7150000000000001,
+      "ultimo": 0.6950000000000001,
       "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.00?",
       "categoria": "otros"
      },
@@ -23935,17 +24448,6 @@
       "ultimo": 0.014,
       "pregunta": "US imports Russian diesel by January 31?",
       "categoria": "otros"
-     },
-     "7908854": {
-      "lado": "SI",
-      "acciones": 86.83416301319015,
-      "entrada": 0.155,
-      "monto": 13.459295267044473,
-      "t_abre": 1798852237,
-      "event_id": "1583731",
-      "ultimo": 0.135,
-      "pregunta": "Mavericks vs. Rockets",
-      "categoria": "deportes"
      }
     },
     "cerradas": [
@@ -24130,6 +24632,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1798808716,
       "t_cierra": 1798829865
+     },
+     {
+      "mercado_id": "7908854",
+      "pregunta": "Mavericks vs. Rockets",
+      "lado": "SI",
+      "categoria": "deportes",
+      "entrada": 0.155,
+      "salida": 1.0,
+      "monto": 13.459295267044473,
+      "pnl": 73.37486774614568,
+      "motivo": "resolucion",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -24468,6 +24983,10 @@
      [
       1798852237,
       430.43
+     ],
+     [
+      1798873632,
+      505.16
      ]
     ],
     "muerto": null,
@@ -24495,7 +25014,7 @@
     ]
    },
    "azar8": {
-    "efectivo": 380.7564783526448,
+    "efectivo": 374.31167829176627,
     "posiciones": {
      "1361061": {
       "lado": "SI",
@@ -24515,8 +25034,19 @@
       "monto": 6.443120167033119,
       "t_abre": 1798829865,
       "event_id": "1461526",
-      "ultimo": 0.615,
+      "ultimo": 0.635,
       "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $5.00?",
+      "categoria": "otros"
+     },
+     "1919738": {
+      "lado": "SI",
+      "acciones": 57.28711165225387,
+      "entrada": 0.1125,
+      "monto": 6.444800060878561,
+      "t_abre": 1798873632,
+      "event_id": "357914",
+      "ultimo": 0.0925,
+      "pregunta": "Will Texas Longhorns win the 2027 CFP National Championship?",
       "categoria": "otros"
      }
     },
@@ -25001,16 +25531,21 @@
      [
       1798852237,
       395.29
+     ],
+     [
+      1798873632,
+      394.35
      ]
     ],
     "muerto": null,
-    "n_entradas": 13,
+    "n_entradas": 14,
     "operados": [
      "1105743",
      "1107582",
      "1361061",
      "1393070",
      "1469743",
+     "1919738",
      "2374271",
      "2696747",
      "3215011",
@@ -25031,20 +25566,9 @@
       "monto": 12.819840563038785,
       "t_abre": 1798788331,
       "event_id": "699735",
-      "ultimo": 0.89,
+      "ultimo": 0.845,
       "pregunta": "US announces end of Iranian blockade by January 31, 2027?",
       "categoria": "otros"
-     },
-     "7908861": {
-      "lado": "NO",
-      "acciones": 23.026740543349533,
-      "entrada": 0.275,
-      "monto": 6.332353649421122,
-      "t_abre": 1798852237,
-      "event_id": "1583732",
-      "ultimo": 0.255,
-      "pregunta": "Celtics vs. Jazz",
-      "categoria": "deportes"
      }
     },
     "cerradas": [
@@ -25268,6 +25792,19 @@
       "motivo": "resolucion",
       "t_abre": 1798463729,
       "t_cierra": 1798808716
+     },
+     {
+      "mercado_id": "7908861",
+      "pregunta": "Celtics vs. Jazz",
+      "lado": "NO",
+      "categoria": "deportes",
+      "entrada": 0.275,
+      "salida": 0.0,
+      "monto": 6.332353649421122,
+      "pnl": -6.332353649421122,
+      "motivo": "resolucion",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -25606,6 +26143,10 @@
      [
       1798852237,
       388.14
+     ],
+     [
+      1798873632,
+      381.64
      ]
     ],
     "muerto": null,
@@ -25633,7 +26174,7 @@
     ]
    },
    "azar10": {
-    "efectivo": 354.6937170320508,
+    "efectivo": 424.1796893323656,
     "posiciones": {
      "7278002": {
       "lado": "NO",
@@ -25642,7 +26183,7 @@
       "monto": 12.08339638829521,
       "t_abre": 1798808716,
       "event_id": "1445760",
-      "ultimo": 0.9745,
+      "ultimo": 0.9795,
       "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.20?",
       "categoria": "otros"
      },
@@ -25667,28 +26208,6 @@
       "ultimo": 0.0185,
       "pregunta": "Strait of Hormuz traffic returns to normal by January 31, 2027?",
       "categoria": "otros"
-     },
-     "8057180": {
-      "lado": "NO",
-      "acciones": 485.9158902119916,
-      "entrada": 0.028000000000000008,
-      "monto": 13.605644925935769,
-      "t_abre": 1798852237,
-      "event_id": "1621472",
-      "ultimo": 0.008000000000000007,
-      "pregunta": "Will the price of Bitcoin be above $46,000 on January 2?",
-      "categoria": "cripto"
-     },
-     "8168204": {
-      "lado": "SI",
-      "acciones": 54.22623001749415,
-      "entrada": 0.245,
-      "monto": 13.285426354286066,
-      "t_abre": 1798852237,
-      "event_id": "1649332",
-      "ultimo": 0.225,
-      "pregunta": "Will Bitcoin reach $50,000 on January 1?",
-      "categoria": "cripto"
      }
     },
     "cerradas": [
@@ -25925,6 +26444,32 @@
       "motivo": "resolucion",
       "t_abre": 1797599089,
       "t_cierra": 1798852237
+     },
+     {
+      "mercado_id": "8168204",
+      "pregunta": "Will Bitcoin reach $50,000 on January 1?",
+      "lado": "SI",
+      "categoria": "cripto",
+      "entrada": 0.245,
+      "salida": 0.0,
+      "monto": 13.285426354286066,
+      "pnl": -13.285426354286066,
+      "motivo": "resolucion",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
+     },
+     {
+      "mercado_id": "8057180",
+      "pregunta": "Will the price of Bitcoin be above $46,000 on January 2?",
+      "lado": "NO",
+      "categoria": "cripto",
+      "entrada": 0.028000000000000008,
+      "salida": 0.14300000000000004,
+      "monto": 13.605644925935769,
+      "pnl": 55.88032737437906,
+      "motivo": "tomar_ganancia",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -26263,6 +26808,10 @@
      [
       1798852237,
       402.12
+     ],
+     [
+      1798873632,
+      455.57
      ]
     ],
     "muerto": null,
@@ -26303,7 +26852,7 @@
       "monto": 14.296891803777287,
       "t_abre": 1798852237,
       "event_id": "192962",
-      "ultimo": 0.9485,
+      "ultimo": 0.9465,
       "pregunta": "Tesla and SpaceX merger officially announced by February 28, 2027?",
       "categoria": "otros"
      }
@@ -26854,6 +27403,10 @@
      [
       1798852237,
       433.6
+     ],
+     [
+      1798873632,
+      433.57
      ]
     ],
     "muerto": null,
@@ -26888,7 +27441,7 @@
       "monto": 20.007116842105265,
       "t_abre": 1797149570,
       "event_id": "486199",
-      "ultimo": 0.9995,
+      "ultimo": 0.999,
       "pregunta": "Russia x Ukraine ceasefire by December 31, 2026?",
       "categoria": "politica"
      },
@@ -26899,20 +27452,9 @@
       "monto": 10.794234230844436,
       "t_abre": 1798852237,
       "event_id": "1445760",
-      "ultimo": 0.745,
+      "ultimo": 0.775,
       "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
       "categoria": "otros"
-     },
-     "8163704": {
-      "lado": "NO",
-      "acciones": 21.357317746489358,
-      "entrada": 0.505,
-      "monto": 10.785445461977126,
-      "t_abre": 1798852237,
-      "event_id": "1583732",
-      "ultimo": 0.485,
-      "pregunta": "Spread: Celtics (-8.5)",
-      "categoria": "deportes"
      }
     },
     "cerradas": [
@@ -27175,6 +27717,19 @@
       "motivo": "cortar_perdida",
       "t_abre": 1798808716,
       "t_cierra": 1798829865
+     },
+     {
+      "mercado_id": "8163704",
+      "pregunta": "Spread: Celtics (-8.5)",
+      "lado": "NO",
+      "categoria": "deportes",
+      "entrada": 0.505,
+      "salida": 0.0,
+      "monto": 10.785445461977126,
+      "pnl": -10.785445461977126,
+      "motivo": "resolucion",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -27513,6 +28068,10 @@
      [
       1798852237,
       345.89
+     ],
+     [
+      1798873632,
+      335.94
      ]
     ],
     "muerto": null,
@@ -27575,7 +28134,7 @@
       "monto": 17.60906023235485,
       "t_abre": 1797491530,
       "event_id": "143633",
-      "ultimo": 0.9995,
+      "ultimo": 0.9975,
       "pregunta": "US strike on Colombia by December 31?",
       "categoria": "otros"
      },
@@ -28098,6 +28657,10 @@
      [
       1798852237,
       383.27
+     ],
+     [
+      1798873632,
+      383.23
      ]
     ],
     "muerto": null,
@@ -28132,7 +28695,7 @@
       "monto": 14.62230045199196,
       "t_abre": 1798788331,
       "event_id": "1445760",
-      "ultimo": 0.745,
+      "ultimo": 0.775,
       "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
       "categoria": "otros"
      },
@@ -28680,6 +29243,10 @@
      [
       1798852237,
       443.01
+     ],
+     [
+      1798873632,
+      443.56
      ]
     ],
     "muerto": null,
@@ -28705,7 +29272,7 @@
     ]
    },
    "azar15": {
-    "efectivo": 325.2931866680125,
+    "efectivo": 310.0201207996105,
     "posiciones": {
      "1747741": {
       "lado": "NO",
@@ -28717,6 +29284,28 @@
       "ultimo": 0.9995,
       "pregunta": "Will Baker Mayfield win the 2026 NFL MVP?",
       "categoria": "deportes"
+     },
+     "7278008": {
+      "lado": "NO",
+      "acciones": 15.828005048761641,
+      "entrada": 0.44500000000000006,
+      "monto": 7.043462246698931,
+      "t_abre": 1798873632,
+      "event_id": "1445760",
+      "ultimo": 0.42500000000000004,
+      "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.60?",
+      "categoria": "otros"
+     },
+     "8085117": {
+      "lado": "NO",
+      "acciones": 8.312730931013196,
+      "entrada": 0.99,
+      "monto": 8.229603621703063,
+      "t_abre": 1798873632,
+      "event_id": "1629305",
+      "ultimo": 0.987,
+      "pregunta": "Will Bitcoin reach $54,000 December 28-January 3?",
+      "categoria": "cripto"
      }
     },
     "cerradas": [
@@ -29382,10 +29971,14 @@
      [
       1798852237,
       334.54
+     ],
+     [
+      1798873632,
+      334.2
      ]
     ],
     "muerto": null,
-    "n_entradas": 26,
+    "n_entradas": 28,
     "operados": [
      "1057916",
      "1105744",
@@ -29401,6 +29994,7 @@
      "616903",
      "678414",
      "701495",
+     "7278008",
      "7373957",
      "7570997",
      "7650745",
@@ -29412,7 +30006,8 @@
      "7760865",
      "7775519",
      "7882853",
-     "7957355"
+     "7957355",
+     "8085117"
     ]
    },
    "azar16": {
@@ -30068,6 +30663,10 @@
      [
       1798852237,
       336.11
+     ],
+     [
+      1798873632,
+      336.11
      ]
     ],
     "muerto": null,
@@ -30100,7 +30699,7 @@
     ]
    },
    "azar17": {
-    "efectivo": 332.30242866718095,
+    "efectivo": 335.1757550895749,
     "posiciones": {
      "703257": {
       "lado": "NO",
@@ -30120,7 +30719,7 @@
       "monto": 9.19321857110602,
       "t_abre": 1798549776,
       "event_id": "770451",
-      "ultimo": 0.925,
+      "ultimo": 0.915,
       "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "categoria": "economia"
      },
@@ -30146,16 +30745,16 @@
       "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $7.00?",
       "categoria": "otros"
      },
-     "8165526": {
-      "lado": "NO",
-      "acciones": 12.804247508041643,
-      "entrada": 0.99,
-      "monto": 12.676205032961226,
-      "t_abre": 1798852237,
-      "event_id": "1648333",
-      "ultimo": 0.9995,
-      "pregunta": "US x Iran effective ceasefire continues through January 4, 2027?",
-      "categoria": "politica"
+     "7277666": {
+      "lado": "SI",
+      "acciones": 25.141572368728287,
+      "entrada": 0.395,
+      "monto": 9.930921085647674,
+      "t_abre": 1798873632,
+      "event_id": "1445721",
+      "ultimo": 0.375,
+      "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
+      "categoria": "otros"
      }
     },
     "cerradas": [
@@ -30392,6 +30991,19 @@
       "motivo": "resolucion",
       "t_abre": 1797663562,
       "t_cierra": 1798808716
+     },
+     {
+      "mercado_id": "8165526",
+      "pregunta": "US x Iran effective ceasefire continues through January 4, 2027?",
+      "lado": "NO",
+      "categoria": "politica",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 12.676205032961226,
+      "pnl": 0.12804247508041655,
+      "motivo": "resolucion",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -30730,10 +31342,14 @@
      [
       1798852237,
       384.83
+     ],
+     [
+      1798873632,
+      384.23
      ]
     ],
     "muerto": null,
-    "n_entradas": 23,
+    "n_entradas": 24,
     "operados": [
      "1057883",
      "1294368",
@@ -30747,6 +31363,7 @@
      "567689",
      "690214",
      "703257",
+     "7277666",
      "7362362",
      "7374009",
      "7442272",
@@ -30770,31 +31387,9 @@
       "monto": 13.482479977236403,
       "t_abre": 1798788331,
       "event_id": "770451",
-      "ultimo": 0.925,
+      "ultimo": 0.915,
       "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "categoria": "economia"
-     },
-     "8168204": {
-      "lado": "SI",
-      "acciones": 50.67544267156821,
-      "entrada": 0.245,
-      "monto": 12.415483454534211,
-      "t_abre": 1798852237,
-      "event_id": "1649332",
-      "ultimo": 0.225,
-      "pregunta": "Will Bitcoin reach $50,000 on January 1?",
-      "categoria": "cripto"
-     },
-     "8179591": {
-      "lado": "SI",
-      "acciones": 604.0936207359929,
-      "entrada": 0.0205,
-      "monto": 12.383919225087855,
-      "t_abre": 1798852237,
-      "event_id": "1652134",
-      "ultimo": 0.0005,
-      "pregunta": "ASB Classic, Qualification: Irene Burillo Escorihuela vs Mai Hontama",
-      "categoria": "deportes"
      }
     },
     "cerradas": [
@@ -31018,6 +31613,32 @@
       "motivo": "cortar_perdida",
       "t_abre": 1798808716,
       "t_cierra": 1798829865
+     },
+     {
+      "mercado_id": "8168204",
+      "pregunta": "Will Bitcoin reach $50,000 on January 1?",
+      "lado": "SI",
+      "categoria": "cripto",
+      "entrada": 0.245,
+      "salida": 0.0,
+      "monto": 12.415483454534211,
+      "pnl": -12.415483454534211,
+      "motivo": "resolucion",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
+     },
+     {
+      "mercado_id": "8179591",
+      "pregunta": "ASB Classic, Qualification: Irene Burillo Escorihuela vs Mai Hontama",
+      "lado": "SI",
+      "categoria": "deportes",
+      "entrada": 0.0205,
+      "salida": 0.0,
+      "monto": 12.383919225087855,
+      "pnl": -12.383919225087855,
+      "motivo": "resolucion",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -31356,6 +31977,10 @@
      [
       1798852237,
       385.56
+     ],
+     [
+      1798873632,
+      373.71
      ]
     ],
     "muerto": null,
@@ -31393,7 +32018,7 @@
       "monto": 19.521318707744683,
       "t_abre": 1797143505,
       "event_id": "276527",
-      "ultimo": 0.9985,
+      "ultimo": 0.9995,
       "pregunta": "Bab el-Mandeb Strait effectively closed by December 31?",
       "categoria": "otros"
      },
@@ -31404,7 +32029,7 @@
       "monto": 13.405105804767325,
       "t_abre": 1798463729,
       "event_id": "770451",
-      "ultimo": 0.075,
+      "ultimo": 0.085,
       "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "categoria": "economia"
      },
@@ -31914,6 +32539,10 @@
      [
       1798852237,
       446.77
+     ],
+     [
+      1798873632,
+      447.86
      ]
     ],
     "muerto": null,
@@ -31946,7 +32575,7 @@
       "monto": 19.182528943210645,
       "t_abre": 1797189991,
       "event_id": "276527",
-      "ultimo": 0.9985,
+      "ultimo": 0.9995,
       "pregunta": "Bab el-Mandeb Strait effectively closed by December 31?",
       "categoria": "otros"
      },
@@ -31957,7 +32586,7 @@
       "monto": 10.366449820985855,
       "t_abre": 1798443641,
       "event_id": "48802",
-      "ultimo": 0.9965,
+      "ultimo": 0.9945,
       "pregunta": "US recession by end of 2026?",
       "categoria": "economia"
      }
@@ -32573,6 +33202,10 @@
      [
       1798852237,
       347.77
+     ],
+     [
+      1798873632,
+      347.77
      ]
     ],
     "muerto": null,
@@ -33161,6 +33794,10 @@
      [
       1798852237,
       427.8
+     ],
+     [
+      1798873632,
+      427.8
      ]
     ],
     "muerto": null,
@@ -33693,6 +34330,10 @@
      ],
      [
       1798852237,
+      450.69
+     ],
+     [
+      1798873632,
       450.69
      ]
     ],
@@ -34392,6 +35033,10 @@
      [
       1798852237,
       279.07
+     ],
+     [
+      1798873632,
+      279.07
      ]
     ],
     "muerto": null,
@@ -34426,7 +35071,7 @@
     ]
    },
    "azar24": {
-    "efectivo": 356.88243874919675,
+    "efectivo": 395.2554790051795,
     "posiciones": {
      "1107307": {
       "lado": "NO",
@@ -34435,7 +35080,7 @@
       "monto": 18.124877955786378,
       "t_abre": 1797257111,
       "event_id": "143633",
-      "ultimo": 0.9995,
+      "ultimo": 0.9975,
       "pregunta": "US strike on Colombia by December 31?",
       "categoria": "otros"
      },
@@ -34449,17 +35094,6 @@
       "ultimo": 0.9995,
       "pregunta": "Will OpenAI's valuation hit (LOW) $700B by December 31?",
       "categoria": "otros"
-     },
-     "8180173": {
-      "lado": "NO",
-      "acciones": 38.373040255982744,
-      "entrada": 0.345,
-      "monto": 13.238698888314046,
-      "t_abre": 1798852237,
-      "event_id": "1652184",
-      "ultimo": 0.32499999999999996,
-      "pregunta": "Brisbane International, Qualification: Soon-Woo Kwon vs Henrique Rocha",
-      "categoria": "deportes"
      }
     },
     "cerradas": [
@@ -34670,6 +35304,19 @@
       "motivo": "resolucion",
       "t_abre": 1797139235,
       "t_cierra": 1798808716
+     },
+     {
+      "mercado_id": "8180173",
+      "pregunta": "Brisbane International, Qualification: Soon-Woo Kwon vs Henrique Rocha",
+      "lado": "NO",
+      "categoria": "deportes",
+      "entrada": 0.345,
+      "salida": 1.0,
+      "monto": 13.238698888314046,
+      "pnl": 25.134341367668696,
+      "motivo": "resolucion",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -35008,6 +35655,10 @@
      [
       1798852237,
       401.01
+     ],
+     [
+      1798873632,
+      426.88
      ]
     ],
     "muerto": null,
@@ -35035,7 +35686,7 @@
     ]
    },
    "azar25": {
-    "efectivo": 411.49856036348683,
+    "efectivo": 419.22414170959615,
     "posiciones": {
      "678414": {
       "lado": "SI",
@@ -35055,19 +35706,8 @@
       "monto": 18.308033531468983,
       "t_abre": 1797599089,
       "event_id": "486199",
-      "ultimo": 0.9995,
+      "ultimo": 0.999,
       "pregunta": "Russia x Ukraine ceasefire by December 31, 2026?",
-      "categoria": "politica"
-     },
-     "637910": {
-      "lado": "SI",
-      "acciones": 772.5581346109307,
-      "entrada": 0.0205,
-      "monto": 15.83744175952408,
-      "t_abre": 1798852237,
-      "event_id": "60692",
-      "ultimo": 0.0005,
-      "pregunta": "Mitch McConnell steps down from Senate before his term ends?",
       "categoria": "politica"
      },
      "8094171": {
@@ -35077,7 +35717,7 @@
       "monto": 15.328325948815475,
       "t_abre": 1798852237,
       "event_id": "1631849",
-      "ultimo": 0.121,
+      "ultimo": 0.1645,
       "pregunta": "Will Elon Musk post 215-239 tweets from December 31 to January 2, 2027?",
       "categoria": "otros"
      }
@@ -35238,6 +35878,19 @@
       "motivo": "resolucion",
       "t_abre": 1798529511,
       "t_cierra": 1798808716
+     },
+     {
+      "mercado_id": "637910",
+      "pregunta": "Mitch McConnell steps down from Senate before his term ends?",
+      "lado": "SI",
+      "categoria": "politica",
+      "entrada": 0.0205,
+      "salida": 0.01,
+      "monto": 15.83744175952408,
+      "pnl": -8.111860413414773,
+      "motivo": "cortar_perdida",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -35576,6 +36229,10 @@
      [
       1798852237,
       463.03
+     ],
+     [
+      1798873632,
+      475.08
      ]
     ],
     "muerto": null,
@@ -36180,6 +36837,10 @@
      [
       1798852237,
       434.97
+     ],
+     [
+      1798873632,
+      434.97
      ]
     ],
     "muerto": null,
@@ -36207,8 +36868,31 @@
     ]
    },
    "azar27": {
-    "efectivo": 442.10874737936643,
-    "posiciones": {},
+    "efectivo": 414.9522694621535,
+    "posiciones": {
+     "8085109": {
+      "lado": "SI",
+      "acciones": 611.9475981456197,
+      "entrada": 0.0225,
+      "monto": 13.768820958276443,
+      "t_abre": 1798873632,
+      "event_id": "1629305",
+      "ultimo": 0.0025,
+      "pregunta": "Will Bitcoin reach $58,000 December 28-January 3?",
+      "categoria": "cripto"
+     },
+     "8179656": {
+      "lado": "SI",
+      "acciones": 18.2144992638592,
+      "entrada": 0.735,
+      "monto": 13.387656958936512,
+      "t_abre": 1798873632,
+      "event_id": "1652146",
+      "ultimo": 0.715,
+      "pregunta": "Brisbane International, Qualification: Maria Timofeeva vs Jil Teichmann",
+      "categoria": "deportes"
+     }
+    },
     "cerradas": [
      {
       "mercado_id": "2853074",
@@ -36820,10 +37504,14 @@
      [
       1798852237,
       442.11
+     ],
+     [
+      1798873632,
+      429.51
      ]
     ],
     "muerto": null,
-    "n_entradas": 21,
+    "n_entradas": 23,
     "operados": [
      "1105741",
      "1105745",
@@ -36845,7 +37533,9 @@
      "7681550",
      "7734507",
      "7829907",
-     "7992742"
+     "7992742",
+     "8085109",
+     "8179656"
     ]
    },
    "azar28": {
@@ -37358,6 +38048,10 @@
      [
       1798852237,
       413.58
+     ],
+     [
+      1798873632,
+      413.58
      ]
     ],
     "muerto": null,
@@ -37388,7 +38082,7 @@
       "monto": 19.313668562645468,
       "t_abre": 1797143505,
       "event_id": "770451",
-      "ultimo": 0.925,
+      "ultimo": 0.915,
       "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "categoria": "economia"
      },
@@ -37399,7 +38093,7 @@
       "monto": 13.873323081757622,
       "t_abre": 1798829865,
       "event_id": "1445760",
-      "ultimo": 0.065,
+      "ultimo": 0.06,
       "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
       "categoria": "otros"
      },
@@ -37410,7 +38104,7 @@
       "monto": 13.77663716913306,
       "t_abre": 1798852237,
       "event_id": "1445749",
-      "ultimo": 0.19799999999999995,
+      "ultimo": 0.1795,
       "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $7.00?",
       "categoria": "otros"
      }
@@ -37909,6 +38603,10 @@
      [
       1798852237,
       463.86
+     ],
+     [
+      1798873632,
+      461.63
      ]
     ],
     "muerto": null,
@@ -37932,7 +38630,7 @@
     ]
    },
    "azar30": {
-    "efectivo": 371.12082830119624,
+    "efectivo": 358.3833438843782,
     "posiciones": {
      "678414": {
       "lado": "SI",
@@ -37944,6 +38642,17 @@
       "ultimo": 0.9995,
       "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
       "categoria": "otros"
+     },
+     "7936359": {
+      "lado": "NO",
+      "acciones": 16.870840287176243,
+      "entrada": 0.755,
+      "monto": 12.737484416818063,
+      "t_abre": 1798873632,
+      "event_id": "1590244",
+      "ultimo": 0.735,
+      "pregunta": "Commanders vs. Jaguars",
+      "categoria": "deportes"
      }
     },
     "cerradas": [
@@ -38557,10 +39266,14 @@
      [
       1798852237,
       386.57
+     ],
+     [
+      1798873632,
+      386.23
      ]
     ],
     "muerto": null,
-    "n_entradas": 22,
+    "n_entradas": 23,
     "operados": [
      "1087104",
      "1105740",
@@ -38583,7 +39296,8 @@
      "701553",
      "7638294",
      "7650753",
-     "7819121"
+     "7819121",
+     "7936359"
     ]
    },
    "azar31": {
@@ -38596,7 +39310,7 @@
       "monto": 15.145808235151831,
       "t_abre": 1798852237,
       "event_id": "1445721",
-      "ultimo": 0.365,
+      "ultimo": 0.375,
       "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
       "categoria": "otros"
      },
@@ -38607,7 +39321,7 @@
       "monto": 15.11988333222465,
       "t_abre": 1798852237,
       "event_id": "1445760",
-      "ultimo": 0.9655,
+      "ultimo": 0.965,
       "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
       "categoria": "otros"
      }
@@ -39106,6 +39820,10 @@
      [
       1798852237,
       458.57
+     ],
+     [
+      1798873632,
+      458.95
      ]
     ],
     "muerto": null,
@@ -39128,8 +39846,20 @@
     ]
    },
    "azar32": {
-    "efectivo": 380.0944190206387,
-    "posiciones": {},
+    "efectivo": 367.57030791390866,
+    "posiciones": {
+     "678414": {
+      "lado": "SI",
+      "acciones": 12.6506172795253,
+      "entrada": 0.99,
+      "monto": 12.524111106730047,
+      "t_abre": 1798873632,
+      "event_id": "79831",
+      "ultimo": 0.9995,
+      "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+      "categoria": "otros"
+     }
+    },
     "cerradas": [
      {
       "mercado_id": "1163699",
@@ -39728,10 +40458,14 @@
      [
       1798852237,
       380.09
+     ],
+     [
+      1798873632,
+      380.21
      ]
     ],
     "muerto": null,
-    "n_entradas": 20,
+    "n_entradas": 21,
     "operados": [
      "1057883",
      "1105742",
@@ -39746,6 +40480,7 @@
      "616905",
      "6367369",
      "6439062",
+     "678414",
      "678447",
      "701493",
      "7330445",
@@ -39765,7 +40500,7 @@
       "monto": 17.5195107926718,
       "t_abre": 1797299682,
       "event_id": "770451",
-      "ultimo": 0.08499999999999996,
+      "ultimo": 0.09499999999999997,
       "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "categoria": "economia"
      },
@@ -39776,7 +40511,7 @@
       "monto": 16.80467948395705,
       "t_abre": 1797363555,
       "event_id": "143633",
-      "ultimo": 0.9995,
+      "ultimo": 0.9975,
       "pregunta": "US strike on Colombia by December 31?",
       "categoria": "otros"
      },
@@ -39798,7 +40533,7 @@
       "monto": 12.926603899582888,
       "t_abre": 1798268939,
       "event_id": "276527",
-      "ultimo": 0.9985,
+      "ultimo": 0.9995,
       "pregunta": "Bab el-Mandeb Strait effectively closed by December 31?",
       "categoria": "otros"
      },
@@ -39820,7 +40555,7 @@
       "monto": 12.351251027064276,
       "t_abre": 1798852237,
       "event_id": "1599203",
-      "ultimo": 0.475,
+      "ultimo": 0.465,
       "pregunta": "Spread: Texas (-3.5)",
       "categoria": "deportes"
      }
@@ -40319,6 +41054,10 @@
      [
       1798852237,
       374.35
+     ],
+     [
+      1798873632,
+      374.82
      ]
     ],
     "muerto": null,
@@ -40906,6 +41645,10 @@
      [
       1798852237,
       395.73
+     ],
+     [
+      1798873632,
+      395.73
      ]
     ],
     "muerto": null,
@@ -40940,7 +41683,7 @@
       "monto": 16.771420131395598,
       "t_abre": 1797685006,
       "event_id": "770451",
-      "ultimo": 0.915,
+      "ultimo": 0.905,
       "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "categoria": "economia"
      }
@@ -41478,6 +42221,10 @@
      [
       1798852237,
       435.35
+     ],
+     [
+      1798873632,
+      435.15
      ]
     ],
     "muerto": null,
@@ -42010,6 +42757,10 @@
      [
       1798852237,
       421.49
+     ],
+     [
+      1798873632,
+      421.49
      ]
     ],
     "muerto": null,
@@ -42031,7 +42782,7 @@
     ]
    },
    "azar37": {
-    "efectivo": 411.7346477464319,
+    "efectivo": 383.853984160708,
     "posiciones": {
      "678407": {
       "lado": "NO",
@@ -42054,16 +42805,27 @@
       "pregunta": "Mitch McConnell steps down from Senate before his term ends?",
       "categoria": "politica"
      },
-     "8180168": {
+     "7278005": {
       "lado": "SI",
-      "acciones": 29.11760800086078,
-      "entrada": 0.525,
-      "monto": 15.28674420045191,
-      "t_abre": 1798852237,
-      "event_id": "1652179",
-      "ultimo": 0.505,
-      "pregunta": "Brisbane International, Qualification: Toby Samuel vs Stefano Travaglia",
-      "categoria": "deportes"
+      "acciones": 103.50048506107976,
+      "entrada": 0.135,
+      "monto": 13.972565483245768,
+      "t_abre": 1798873632,
+      "event_id": "1445760",
+      "ultimo": 0.115,
+      "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.90?",
+      "categoria": "otros"
+     },
+     "8046470": {
+      "lado": "SI",
+      "acciones": 272.70780593094344,
+      "entrada": 0.051000000000000004,
+      "monto": 13.908098102478116,
+      "t_abre": 1798873632,
+      "event_id": "1619157",
+      "ultimo": 0.031,
+      "pregunta": "Will Elon Musk post 320-339 tweets from December 29 to January 5, 2027?",
+      "categoria": "otros"
      }
     },
     "cerradas": [
@@ -42234,6 +42996,19 @@
       "motivo": "resolucion",
       "t_abre": 1797169174,
       "t_cierra": 1798808716
+     },
+     {
+      "mercado_id": "8180168",
+      "pregunta": "Brisbane International, Qualification: Toby Samuel vs Stefano Travaglia",
+      "lado": "SI",
+      "categoria": "deportes",
+      "entrada": 0.525,
+      "salida": 0.0,
+      "monto": 15.28674420045191,
+      "pnl": -15.28674420045191,
+      "motivo": "resolucion",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -42572,10 +43347,14 @@
      [
       1798852237,
       463.36
+     ],
+     [
+      1798873632,
+      441.13
      ]
     ],
     "muerto": null,
-    "n_entradas": 16,
+    "n_entradas": 18,
     "operados": [
      "1119647",
      "1388704",
@@ -42587,16 +43366,18 @@
      "676741",
      "678407",
      "703257",
+     "7278005",
      "7491738",
      "7547086",
      "7638288",
      "7668115",
      "788518",
+     "8046470",
      "8180168"
     ]
    },
    "azar38": {
-    "efectivo": 405.6024663773521,
+    "efectivo": 391.6049237757703,
     "posiciones": {
      "678407": {
       "lado": "NO",
@@ -42607,6 +43388,17 @@
       "event_id": "79831",
       "ultimo": 0.9995,
       "pregunta": "Will Wicked: For Good be the top grossing movie of 2026?",
+      "categoria": "otros"
+     },
+     "8046469": {
+      "lado": "SI",
+      "acciones": 491.1418456695348,
+      "entrada": 0.0285,
+      "monto": 13.997542601581742,
+      "t_abre": 1798873632,
+      "event_id": "1619157",
+      "ultimo": 0.0085,
+      "pregunta": "Will Elon Musk post 300-319 tweets from December 29 to January 5, 2027?",
       "categoria": "otros"
      }
     },
@@ -43130,10 +43922,14 @@
      [
       1798852237,
       424.81
+     ],
+     [
+      1798873632,
+      414.99
      ]
     ],
     "muerto": null,
-    "n_entradas": 15,
+    "n_entradas": 16,
     "operados": [
      "1057349",
      "1105755",
@@ -43149,11 +43945,12 @@
      "7597093",
      "7650801",
      "7729926",
+     "8046469",
      "997488"
     ]
    },
    "azar39": {
-    "efectivo": 400.5807126565563,
+    "efectivo": 386.4754135589912,
     "posiciones": {
      "7277918": {
       "lado": "SI",
@@ -43162,7 +43959,7 @@
       "monto": 14.12833228693208,
       "t_abre": 1798852237,
       "event_id": "1445750",
-      "ultimo": 0.145,
+      "ultimo": 0.155,
       "pregunta": "Will the average Ornn B200 rental price in February 2027 be above $9.00?",
       "categoria": "otros"
      },
@@ -43173,9 +43970,20 @@
       "monto": 14.071904584040634,
       "t_abre": 1798852237,
       "event_id": "143567",
-      "ultimo": 0.875,
+      "ultimo": 0.905,
       "pregunta": "Miguel Díaz-Canel out as leader of Cuba by January 31, 2027?",
       "categoria": "otros"
+     },
+     "8042603": {
+      "lado": "SI",
+      "acciones": 303.33976553903364,
+      "entrada": 0.0465,
+      "monto": 14.105299097565064,
+      "t_abre": 1798873632,
+      "event_id": "1617906",
+      "ultimo": 0.0265,
+      "pregunta": "Exact Score: Any Other Score?",
+      "categoria": "deportes"
      }
     },
     "cerradas": [
@@ -43724,10 +44532,14 @@
      [
       1798852237,
       426.75
+     ],
+     [
+      1798873632,
+      422.02
      ]
     ],
     "muerto": null,
-    "n_entradas": 18,
+    "n_entradas": 19,
     "operados": [
      "1115301",
      "1144471",
@@ -43746,33 +44558,23 @@
      "7748255",
      "7799408",
      "7808005",
+     "8042603",
      "8087889"
     ]
    },
    "azar40": {
-    "efectivo": 413.6591546585714,
+    "efectivo": 408.4248620703221,
     "posiciones": {
-     "678409": {
+     "1747734": {
       "lado": "SI",
-      "acciones": 710.9820511300868,
-      "entrada": 0.0205,
-      "monto": 14.575132048166779,
-      "t_abre": 1798852237,
-      "event_id": "79831",
-      "ultimo": 0.0005,
-      "pregunta": "Will Scream 7 be the top grossing movie of 2026?",
-      "categoria": "otros"
-     },
-     "8173505": {
-      "lado": "NO",
-      "acciones": 284.9817146762032,
-      "entrada": 0.049499999999999975,
-      "monto": 14.10659487647205,
-      "t_abre": 1798852237,
-      "event_id": "1030155",
-      "ultimo": 0.02949999999999997,
-      "pregunta": "Israeli airspace closed by January 15, 2027?",
-      "categoria": "otros"
+      "acciones": 82.84639664127675,
+      "entrada": 0.149,
+      "monto": 12.344113099550237,
+      "t_abre": 1798873632,
+      "event_id": "315364",
+      "ultimo": 0.129,
+      "pregunta": "Will Jaxson Smith-Njigba win the 2026 NFL MVP?",
+      "categoria": "deportes"
      }
     },
     "cerradas": [
@@ -43944,6 +44746,32 @@
       "motivo": "resolucion",
       "t_abre": 1797149570,
       "t_cierra": 1798852237
+     },
+     {
+      "mercado_id": "8173505",
+      "pregunta": "Israeli airspace closed by January 15, 2027?",
+      "lado": "NO",
+      "categoria": "otros",
+      "entrada": 0.049499999999999975,
+      "salida": 0.0,
+      "monto": 14.10659487647205,
+      "pnl": -14.10659487647205,
+      "motivo": "resolucion",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
+     },
+     {
+      "mercado_id": "678409",
+      "pregunta": "Will Scream 7 be the top grossing movie of 2026?",
+      "lado": "SI",
+      "categoria": "otros",
+      "entrada": 0.0205,
+      "salida": 0.01,
+      "monto": 14.575132048166779,
+      "pnl": -7.465311536865911,
+      "motivo": "cortar_perdida",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -44282,13 +45110,18 @@
      [
       1798852237,
       422.42
+     ],
+     [
+      1798873632,
+      419.11
      ]
     ],
     "muerto": null,
-    "n_entradas": 15,
+    "n_entradas": 16,
     "operados": [
      "1107582",
      "1343220",
+     "1747734",
      "1796138",
      "2154920",
      "4713373",
@@ -44876,6 +45709,10 @@
      [
       1798852237,
       442.05
+     ],
+     [
+      1798873632,
+      442.05
      ]
     ],
     "muerto": null,
@@ -44911,7 +45748,7 @@
       "monto": 18.903795335132735,
       "t_abre": 1797237544,
       "event_id": "770451",
-      "ultimo": 0.925,
+      "ultimo": 0.915,
       "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "categoria": "economia"
      },
@@ -45471,6 +46308,10 @@
      [
       1798852237,
       418.76
+     ],
+     [
+      1798873632,
+      418.53
      ]
     ],
     "muerto": null,
@@ -46071,6 +46912,10 @@
      [
       1798852237,
       402.17
+     ],
+     [
+      1798873632,
+      402.17
      ]
     ],
     "muerto": null,
@@ -46097,7 +46942,7 @@
     ]
    },
    "azar44": {
-    "efectivo": 455.9264361597249,
+    "efectivo": 439.9012556784366,
     "posiciones": {
      "7278009": {
       "lado": "NO",
@@ -46106,7 +46951,7 @@
       "monto": 16.08042192902203,
       "t_abre": 1798829865,
       "event_id": "1445760",
-      "ultimo": 0.22499999999999998,
+      "ultimo": 0.235,
       "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
       "categoria": "otros"
      },
@@ -46117,8 +46962,19 @@
       "monto": 16.018086646367763,
       "t_abre": 1798852237,
       "event_id": "448179",
-      "ultimo": 0.9635,
+      "ultimo": 0.958,
       "pregunta": "Will the Los Angeles Rams make the 2027 NFL Playoffs?",
+      "categoria": "deportes"
+     },
+     "8101478": {
+      "lado": "SI",
+      "acciones": 188.53153507398034,
+      "entrada": 0.085,
+      "monto": 16.02518048128833,
+      "t_abre": 1798873632,
+      "event_id": "1633335",
+      "ultimo": 0.065,
+      "pregunta": "Exact Score: Any Other Score?",
       "categoria": "deportes"
      }
     },
@@ -46681,10 +47537,14 @@
      [
       1798852237,
       485.81
+     ],
+     [
+      1798873632,
+      482.58
      ]
     ],
     "muerto": null,
-    "n_entradas": 19,
+    "n_entradas": 20,
     "operados": [
      "1119647",
      "1811265",
@@ -46704,7 +47564,8 @@
      "7488574",
      "7491744",
      "7650761",
-     "7745883"
+     "7745883",
+     "8101478"
     ]
    },
    "azar45": {
@@ -47203,6 +48064,10 @@
      [
       1798852237,
       423.06
+     ],
+     [
+      1798873632,
+      423.06
      ]
     ],
     "muerto": null,
@@ -47223,7 +48088,7 @@
     ]
    },
    "azar46": {
-    "efectivo": 342.4482114445601,
+    "efectivo": 361.4276871031987,
     "posiciones": {
      "3074712": {
       "lado": "SI",
@@ -47235,28 +48100,6 @@
       "ultimo": 0.69,
       "pregunta": "Will Jaxon Smith-Njigba win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?",
       "categoria": "deportes"
-     },
-     "637910": {
-      "lado": "SI",
-      "acciones": 631.7770385007956,
-      "entrada": 0.0205,
-      "monto": 12.95142928926631,
-      "t_abre": 1798852237,
-      "event_id": "60692",
-      "ultimo": 0.0005,
-      "pregunta": "Mitch McConnell steps down from Senate before his term ends?",
-      "categoria": "politica"
-     },
-     "7658217": {
-      "lado": "SI",
-      "acciones": 12.661705273630592,
-      "entrada": 0.99,
-      "monto": 12.535088220894286,
-      "t_abre": 1798852237,
-      "event_id": "1030155",
-      "ultimo": 0.978,
-      "pregunta": "Israeli airspace closed by January 31, 2027?",
-      "categoria": "otros"
      },
      "7973170": {
       "lado": "SI",
@@ -47543,6 +48386,32 @@
       "motivo": "resolucion",
       "t_abre": 1798766388,
       "t_cierra": 1798852237
+     },
+     {
+      "mercado_id": "7658217",
+      "pregunta": "Israeli airspace closed by January 31, 2027?",
+      "lado": "SI",
+      "categoria": "otros",
+      "entrada": 0.99,
+      "salida": 1.0,
+      "monto": 12.535088220894286,
+      "pnl": 0.12661705273630552,
+      "motivo": "resolucion",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
+     },
+     {
+      "mercado_id": "637910",
+      "pregunta": "Mitch McConnell steps down from Senate before his term ends?",
+      "lado": "SI",
+      "categoria": "politica",
+      "entrada": 0.0205,
+      "salida": 0.01,
+      "monto": 12.95142928926631,
+      "pnl": -6.633658904258354,
+      "motivo": "cortar_perdida",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -47881,6 +48750,10 @@
      [
       1798852237,
       379.88
+     ],
+     [
+      1798873632,
+      386.16
      ]
     ],
     "muerto": null,
@@ -48434,6 +49307,10 @@
      [
       1798852237,
       421.17
+     ],
+     [
+      1798873632,
+      421.17
      ]
     ],
     "muerto": null,
@@ -48476,7 +49353,7 @@
       "monto": 18.909013365558234,
       "t_abre": 1797149570,
       "event_id": "143633",
-      "ultimo": 0.9995,
+      "ultimo": 0.9975,
       "pregunta": "US strike on Colombia by December 31?",
       "categoria": "otros"
      }
@@ -48975,6 +49852,10 @@
      [
       1798852237,
       479.58
+     ],
+     [
+      1798873632,
+      479.54
      ]
     ],
     "muerto": null,
@@ -48997,7 +49878,7 @@
     ]
    },
    "azar49": {
-    "efectivo": 366.4061406258099,
+    "efectivo": 359.7668382934834,
     "posiciones": {
      "7362370": {
       "lado": "SI",
@@ -49043,17 +49924,6 @@
       "pregunta": "Will OpenAI's valuation hit (LOW) $600B by December 31?",
       "categoria": "otros"
      },
-     "4370962": {
-      "lado": "SI",
-      "acciones": 686.570399241762,
-      "entrada": 0.021500000000000002,
-      "monto": 14.761263583697884,
-      "t_abre": 1798852237,
-      "event_id": "989016",
-      "ultimo": 0.0015,
-      "pregunta": "Will NEC finish first in UEL league phase?",
-      "categoria": "otros"
-     },
      "7277652": {
       "lado": "SI",
       "acciones": 348.9954558682332,
@@ -49061,9 +49931,20 @@
       "monto": 14.308813690597562,
       "t_abre": 1798852237,
       "event_id": "1445720",
-      "ultimo": 0.021,
+      "ultimo": 0.0225,
       "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $12.00?",
       "categoria": "otros"
+     },
+     "8123292": {
+      "lado": "NO",
+      "acciones": 73.00003418780598,
+      "entrada": 0.18500000000000003,
+      "monto": 13.505006324744109,
+      "t_abre": 1798873632,
+      "event_id": "1633543",
+      "ultimo": 0.16500000000000004,
+      "pregunta": "US x Cuba effective ceasefire continues through January 8, 2027?",
+      "categoria": "politica"
      }
     },
     "cerradas": [
@@ -49222,6 +50103,19 @@
       "motivo": "resolucion",
       "t_abre": 1798509612,
       "t_cierra": 1798829865
+     },
+     {
+      "mercado_id": "4370962",
+      "pregunta": "Will NEC finish first in UEL league phase?",
+      "lado": "SI",
+      "categoria": "otros",
+      "entrada": 0.021500000000000002,
+      "salida": 0.01,
+      "monto": 14.761263583697884,
+      "pnl": -7.895559591280264,
+      "motivo": "cortar_perdida",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -49560,10 +50454,14 @@
      [
       1798852237,
       427.28
+     ],
+     [
+      1798873632,
+      432.18
      ]
     ],
     "muerto": null,
-    "n_entradas": 18,
+    "n_entradas": 19,
     "operados": [
      "1144471",
      "1163699",
@@ -49582,7 +50480,8 @@
      "7612997",
      "7762431",
      "7770281",
-     "7799465"
+     "7799465",
+     "8123292"
     ]
    },
    "azar50": {
@@ -50132,6 +51031,10 @@
      [
       1798852237,
       436.96
+     ],
+     [
+      1798873632,
+      436.96
      ]
     ],
     "muerto": null,
@@ -50156,7 +51059,7 @@
     ]
    },
    "azar51": {
-    "efectivo": 449.8185746383207,
+    "efectivo": 434.37246102638176,
     "posiciones": {
      "3215010": {
       "lado": "NO",
@@ -50168,6 +51071,17 @@
       "ultimo": 0.9965,
       "pregunta": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
       "categoria": "economia"
+     },
+     "7029324": {
+      "lado": "SI",
+      "acciones": 401.1977561542578,
+      "entrada": 0.0385,
+      "monto": 15.446113611938923,
+      "t_abre": 1798873632,
+      "event_id": "1383700",
+      "ultimo": 0.0185,
+      "pregunta": "Strait of Hormuz traffic returns to normal by January 31, 2027?",
+      "categoria": "otros"
      }
     },
     "cerradas": [
@@ -50676,10 +51590,14 @@
      [
       1798852237,
       468.77
+     ],
+     [
+      1798873632,
+      460.75
      ]
     ],
     "muerto": null,
-    "n_entradas": 14,
+    "n_entradas": 15,
     "operados": [
      "1105741",
      "2264328",
@@ -50689,6 +51607,7 @@
      "6439060",
      "665480",
      "701493",
+     "7029324",
      "7330445",
      "7485804",
      "7596117",
@@ -50698,7 +51617,7 @@
     ]
    },
    "azar52": {
-    "efectivo": 409.2218841715308,
+    "efectivo": 416.307933386744,
     "posiciones": {
      "3215011": {
       "lado": "NO",
@@ -50721,17 +51640,6 @@
       "ultimo": 0.0185,
       "pregunta": "Strait of Hormuz traffic returns to normal by January 31, 2027?",
       "categoria": "otros"
-     },
-     "8057186": {
-      "lado": "SI",
-      "acciones": 708.6049215213229,
-      "entrada": 0.021,
-      "monto": 14.880703351947783,
-      "t_abre": 1798852237,
-      "event_id": "1621472",
-      "ultimo": 0.001,
-      "pregunta": "Will the price of Bitcoin be above $52,000 on January 2?",
-      "categoria": "cripto"
      }
     },
     "cerradas": [
@@ -50864,6 +51772,19 @@
       "motivo": "resolucion",
       "t_abre": 1797139235,
       "t_cierra": 1798852237
+     },
+     {
+      "mercado_id": "8057186",
+      "pregunta": "Will the price of Bitcoin be above $52,000 on January 2?",
+      "lado": "SI",
+      "categoria": "cripto",
+      "entrada": 0.021,
+      "salida": 0.01,
+      "monto": 14.880703351947783,
+      "pnl": -7.794654136734554,
+      "motivo": "cortar_perdida",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -51202,6 +52123,10 @@
      [
       1798852237,
       437.44
+     ],
+     [
+      1798873632,
+      443.82
      ]
     ],
     "muerto": null,
@@ -51243,7 +52168,7 @@
       "monto": 10.150555941259354,
       "t_abre": 1798852237,
       "event_id": "1445720",
-      "ultimo": 0.795,
+      "ultimo": 0.785,
       "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $9.00?",
       "categoria": "otros"
      }
@@ -51884,6 +52809,10 @@
      [
       1798852237,
       342.45
+     ],
+     [
+      1798873632,
+      342.33
      ]
     ],
     "muerto": null,
@@ -51917,7 +52846,7 @@
     ]
    },
    "azar54": {
-    "efectivo": 377.64993325626574,
+    "efectivo": 365.74100045279147,
     "posiciones": {
      "609655": {
       "lado": "NO",
@@ -51926,7 +52855,7 @@
       "monto": 13.241959064218634,
       "t_abre": 1798788331,
       "event_id": "48802",
-      "ultimo": 0.9965,
+      "ultimo": 0.9945,
       "pregunta": "US recession by end of 2026?",
       "categoria": "economia"
      },
@@ -51939,6 +52868,17 @@
       "event_id": "79831",
       "ultimo": 0.9995,
       "pregunta": "Will Toy Story 5 be the top grossing movie of 2026?",
+      "categoria": "otros"
+     },
+     "5999362": {
+      "lado": "SI",
+      "acciones": 12.321710091540917,
+      "entrada": 0.9665,
+      "monto": 11.908932803474297,
+      "t_abre": 1798873632,
+      "event_id": "1226870",
+      "ultimo": 0.9465,
+      "pregunta": "Will Tesla deliver between 500000 and 525000 vehicles in Q4 2026",
       "categoria": "otros"
      }
     },
@@ -52553,10 +53493,14 @@
      [
       1798852237,
       402.1
+     ],
+     [
+      1798873632,
+      401.82
      ]
     ],
     "muerto": null,
-    "n_entradas": 23,
+    "n_entradas": 24,
     "operados": [
      "1090496",
      "1105748",
@@ -52567,6 +53511,7 @@
      "1469737",
      "3215073",
      "573656",
+     "5999362",
      "609655",
      "678410",
      "678412",
@@ -52584,8 +53529,20 @@
     ]
    },
    "azar55": {
-    "efectivo": 422.17639947913233,
-    "posiciones": {},
+    "efectivo": 408.26568711629494,
+    "posiciones": {
+     "8137782": {
+      "lado": "NO",
+      "acciones": 66.24148744208293,
+      "entrada": 0.20999999999999994,
+      "monto": 13.91071236283741,
+      "t_abre": 1798873632,
+      "event_id": "1640884",
+      "ultimo": 0.18999999999999995,
+      "pregunta": "Map Handicap: BIG (-1.5) vs 1113 (+1.5)",
+      "categoria": "deportes"
+     }
+    },
     "cerradas": [
      {
       "mercado_id": "665531",
@@ -53169,10 +54126,14 @@
      [
       1798852237,
       422.18
+     ],
+     [
+      1798873632,
+      420.85
      ]
     ],
     "muerto": null,
-    "n_entradas": 19,
+    "n_entradas": 20,
     "operados": [
      "1057883",
      "1107307",
@@ -53192,6 +54153,7 @@
      "694936",
      "694938",
      "7393476",
+     "8137782",
      "948958"
     ]
    },
@@ -53796,6 +54758,10 @@
      [
       1798852237,
       409.54
+     ],
+     [
+      1798873632,
+      409.54
      ]
     ],
     "muerto": null,
@@ -53833,7 +54799,7 @@
       "monto": 14.465515322497565,
       "t_abre": 1798829865,
       "event_id": "192962",
-      "ultimo": 0.9485,
+      "ultimo": 0.9465,
       "pregunta": "Tesla and SpaceX merger officially announced by February 28, 2027?",
       "categoria": "otros"
      },
@@ -54356,6 +55322,10 @@
      [
       1798852237,
       438.46
+     ],
+     [
+      1798873632,
+      438.43
      ]
     ],
     "muerto": null,
@@ -54379,7 +55349,7 @@
     ]
    },
    "azar58": {
-    "efectivo": 441.65893060963947,
+    "efectivo": 425.2796912320904,
     "posiciones": {
      "678408": {
       "lado": "NO",
@@ -54412,6 +55382,17 @@
       "ultimo": 0.385,
       "pregunta": "Texas vs. Wake Forest",
       "categoria": "deportes"
+     },
+     "8085117": {
+      "lado": "SI",
+      "acciones": 496.3405871984566,
+      "entrada": 0.033,
+      "monto": 16.37923937754907,
+      "t_abre": 1798873632,
+      "event_id": "1629305",
+      "ultimo": 0.013,
+      "pregunta": "Will Bitcoin reach $54,000 December 28-January 3?",
+      "categoria": "cripto"
      }
     },
     "cerradas": [
@@ -54934,10 +55915,14 @@
      [
       1798852237,
       497.09
+     ],
+     [
+      1798873632,
+      487.17
      ]
     ],
     "muerto": null,
-    "n_entradas": 17,
+    "n_entradas": 18,
     "operados": [
      "1115301",
      "1321561",
@@ -54955,7 +55940,8 @@
      "7722009",
      "7784095",
      "7833865",
-     "7973170"
+     "7973170",
+     "8085117"
     ]
    },
    "azar59": {
@@ -54979,7 +55965,7 @@
       "monto": 13.59751456181939,
       "t_abre": 1798808716,
       "event_id": "1633543",
-      "ultimo": 0.29500000000000004,
+      "ultimo": 0.275,
       "pregunta": "US x Cuba effective ceasefire continues through January 15, 2027?",
       "categoria": "politica"
      },
@@ -55515,6 +56501,10 @@
      [
       1798852237,
       409.77
+     ],
+     [
+      1798873632,
+      409.02
      ]
     ],
     "muerto": null,
@@ -55540,7 +56530,7 @@
     ]
    },
    "azar60": {
-    "efectivo": 350.00362929902116,
+    "efectivo": 337.71327121719764,
     "posiciones": {
      "2176270": {
       "lado": "NO",
@@ -55562,6 +56552,17 @@
       "event_id": "741440",
       "ultimo": 0.69,
       "pregunta": "Will Jaxon Smith-Njigba win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?",
+      "categoria": "deportes"
+     },
+     "8062584": {
+      "lado": "NO",
+      "acciones": 12.464866208745947,
+      "entrada": 0.986,
+      "monto": 12.290358081823504,
+      "t_abre": 1798873632,
+      "event_id": "1622655",
+      "ultimo": 0.966,
+      "pregunta": "Exact Score: Any Other Score?",
       "categoria": "deportes"
      }
     },
@@ -56163,10 +57164,14 @@
      [
       1798852237,
       373.0
+     ],
+     [
+      1798873632,
+      372.75
      ]
     ],
     "muerto": null,
-    "n_entradas": 22,
+    "n_entradas": 23,
     "operados": [
      "1090496",
      "1105744",
@@ -56189,11 +57194,12 @@
      "7596125",
      "7673299",
      "7778426",
-     "7957359"
+     "7957359",
+     "8062584"
     ]
    },
    "azar61": {
-    "efectivo": 355.18766543194033,
+    "efectivo": 342.9527340464474,
     "posiciones": {
      "678416": {
       "lado": "NO",
@@ -56215,6 +57221,17 @@
       "event_id": "1445720",
       "ultimo": 0.42500000000000004,
       "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $9.50?",
+      "categoria": "otros"
+     },
+     "8046470": {
+      "lado": "NO",
+      "acciones": 12.371012523248654,
+      "entrada": 0.989,
+      "monto": 12.234931385492919,
+      "t_abre": 1798873632,
+      "event_id": "1619157",
+      "ultimo": 0.969,
+      "pregunta": "Will Elon Musk post 320-339 tweets from December 29 to January 5, 2027?",
       "categoria": "otros"
      }
     },
@@ -56803,10 +57820,14 @@
      [
       1798852237,
       371.32
+     ],
+     [
+      1798873632,
+      371.07
      ]
     ],
     "muerto": null,
-    "n_entradas": 21,
+    "n_entradas": 22,
     "operados": [
      "1105742",
      "1144471",
@@ -56828,7 +57849,8 @@
      "7596115",
      "7650745",
      "7780416",
-     "7940116"
+     "7940116",
+     "8046470"
     ]
    },
    "azar62": {
@@ -57362,6 +58384,10 @@
      [
       1798852237,
       430.1
+     ],
+     [
+      1798873632,
+      430.1
      ]
     ],
     "muerto": null,
@@ -57385,7 +58411,7 @@
     ]
    },
    "azar63": {
-    "efectivo": 392.76981862225813,
+    "efectivo": 379.5323450817124,
     "posiciones": {
      "678689": {
       "lado": "NO",
@@ -57397,6 +58423,28 @@
       "ultimo": 0.9995,
       "pregunta": "Will 2026 be the fourth-hottest year on record?",
       "categoria": "otros"
+     },
+     "7936327": {
+      "lado": "NO",
+      "acciones": 10.943008230906269,
+      "entrada": 0.605,
+      "monto": 6.620519979698293,
+      "t_abre": 1798873632,
+      "event_id": "1590212",
+      "ultimo": 0.585,
+      "pregunta": "Giants vs. Cowboys",
+      "categoria": "deportes"
+     },
+     "8062406": {
+      "lado": "SI",
+      "acciones": 152.1138749620097,
+      "entrada": 0.0435,
+      "monto": 6.6169535608474215,
+      "t_abre": 1798873632,
+      "event_id": "1622614",
+      "ultimo": 0.0235,
+      "pregunta": "Exact Score: Any Other Score?",
+      "categoria": "deportes"
      }
     },
     "cerradas": [
@@ -57945,10 +58993,14 @@
      [
       1798852237,
       406.28
+     ],
+     [
+      1798873632,
+      403.02
      ]
     ],
     "muerto": null,
-    "n_entradas": 17,
+    "n_entradas": 19,
     "operados": [
      "1107582",
      "1323083",
@@ -57966,7 +59018,9 @@
      "7667460",
      "7762431",
      "7807916",
-     "8014607"
+     "7936327",
+     "8014607",
+     "8062406"
     ]
    },
    "azar64": {
@@ -58518,6 +59572,10 @@
      [
       1798852237,
       387.52
+     ],
+     [
+      1798873632,
+      387.52
      ]
     ],
     "muerto": null,
@@ -58542,7 +59600,7 @@
     ]
    },
    "azar65": {
-    "efectivo": 362.7812506947375,
+    "efectivo": 350.4632886126838,
     "posiciones": {
      "2853074": {
       "lado": "NO",
@@ -58551,7 +59609,7 @@
       "monto": 19.60078292377735,
       "t_abre": 1797143505,
       "event_id": "276527",
-      "ultimo": 0.9985,
+      "ultimo": 0.9995,
       "pregunta": "Bab el-Mandeb Strait effectively closed by December 31?",
       "categoria": "otros"
      },
@@ -58562,7 +59620,7 @@
       "monto": 15.666908793347432,
       "t_abre": 1797838614,
       "event_id": "770451",
-      "ultimo": 0.075,
+      "ultimo": 0.085,
       "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "categoria": "economia"
      },
@@ -58586,6 +59644,17 @@
       "event_id": "1445761",
       "ultimo": 0.46499999999999997,
       "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $2.60?",
+      "categoria": "otros"
+     },
+     "1088912": {
+      "lado": "NO",
+      "acciones": 12.442385941468364,
+      "entrada": 0.99,
+      "monto": 12.31796208205368,
+      "t_abre": 1798873632,
+      "event_id": "139270",
+      "ultimo": 0.988,
+      "pregunta": "1 megaton meteor strike in 2026?",
       "categoria": "otros"
      }
     },
@@ -59083,12 +60152,17 @@
      [
       1798852237,
       414.91
+     ],
+     [
+      1798873632,
+      415.85
      ]
     ],
     "muerto": null,
-    "n_entradas": 16,
+    "n_entradas": 17,
     "operados": [
      "1057916",
+     "1088912",
      "1105753",
      "1119647",
      "1323083",
@@ -59107,7 +60181,7 @@
     ]
    },
    "azar66": {
-    "efectivo": 349.94156242645374,
+    "efectivo": 342.1057619016648,
     "posiciones": {
      "2853074": {
       "lado": "NO",
@@ -59116,7 +60190,7 @@
       "monto": 6.9506280611772775,
       "t_abre": 1798484472,
       "event_id": "276527",
-      "ultimo": 0.9985,
+      "ultimo": 0.9995,
       "pregunta": "Bab el-Mandeb Strait effectively closed by December 31?",
       "categoria": "otros"
      },
@@ -59127,8 +60201,19 @@
       "monto": 7.917155029532688,
       "t_abre": 1798852237,
       "event_id": "259355",
-      "ultimo": 0.0485,
+      "ultimo": 0.036,
       "pregunta": "Cuban regime falls by January 31, 2027?",
+      "categoria": "otros"
+     },
+     "7029324": {
+      "lado": "NO",
+      "acciones": 7.914950025039381,
+      "entrada": 0.99,
+      "monto": 7.835800524788987,
+      "t_abre": 1798873632,
+      "event_id": "1383700",
+      "ultimo": 0.9815,
+      "pregunta": "Strait of Hormuz traffic returns to normal by January 31, 2027?",
       "categoria": "otros"
      }
     },
@@ -59730,10 +60815,14 @@
      [
       1798852237,
       362.56
+     ],
+     [
+      1798873632,
+      361.05
      ]
     ],
     "muerto": null,
-    "n_entradas": 22,
+    "n_entradas": 23,
     "operados": [
      "1105755",
      "1107582",
@@ -59749,6 +60838,7 @@
      "677396",
      "6949180",
      "701503",
+     "7029324",
      "7366995",
      "7442272",
      "7597024",
@@ -60308,6 +61398,10 @@
      [
       1798852237,
       478.84
+     ],
+     [
+      1798873632,
+      478.84
      ]
     ],
     "muerto": null,
@@ -60332,7 +61426,7 @@
     ]
    },
    "azar68": {
-    "efectivo": 428.87008057587997,
+    "efectivo": 434.3377185130795,
     "posiciones": {
      "2264328": {
       "lado": "NO",
@@ -60341,20 +61435,9 @@
       "monto": 14.993612885615361,
       "t_abre": 1798808716,
       "event_id": "2264328",
-      "ultimo": 0.9995,
+      "ultimo": 0.999,
       "pregunta": "Russia x Ukraine ceasefire by December 31, 2026?",
       "categoria": "politica"
-     },
-     "1919757": {
-      "lado": "SI",
-      "acciones": 546.7637937199554,
-      "entrada": 0.0205,
-      "monto": 11.208657771259087,
-      "t_abre": 1798852237,
-      "event_id": "357914",
-      "ultimo": 0.0005,
-      "pregunta": "Will Iowa Hawkeyes win the 2027 CFP National Championship?",
-      "categoria": "otros"
      }
     },
     "cerradas": [
@@ -60565,6 +61648,19 @@
       "motivo": "resolucion",
       "t_abre": 1797213415,
       "t_cierra": 1798829865
+     },
+     {
+      "mercado_id": "1919757",
+      "pregunta": "Will Iowa Hawkeyes win the 2027 CFP National Championship?",
+      "lado": "SI",
+      "categoria": "otros",
+      "entrada": 0.0205,
+      "salida": 0.01,
+      "monto": 11.208657771259087,
+      "pnl": -5.741019834059533,
+      "motivo": "cortar_perdida",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -60903,6 +61999,10 @@
      [
       1798852237,
       444.28
+     ],
+     [
+      1798873632,
+      449.47
      ]
     ],
     "muerto": null,
@@ -60938,7 +62038,7 @@
       "monto": 5.485452868423322,
       "t_abre": 1798615223,
       "event_id": "770451",
-      "ultimo": 0.075,
+      "ultimo": 0.085,
       "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "categoria": "economia"
      },
@@ -60949,7 +62049,7 @@
       "monto": 12.069431657941893,
       "t_abre": 1798808716,
       "event_id": "48802",
-      "ultimo": 0.9965,
+      "ultimo": 0.9945,
       "pregunta": "US recession by end of 2026?",
       "categoria": "economia"
      },
@@ -60960,7 +62060,7 @@
       "monto": 7.494684543174049,
       "t_abre": 1798808716,
       "event_id": "1445720",
-      "ultimo": 0.115,
+      "ultimo": 0.135,
       "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
       "categoria": "otros"
      }
@@ -61537,6 +62637,10 @@
      [
       1798852237,
       365.78
+     ],
+     [
+      1798873632,
+      367.36
      ]
     ],
     "muerto": null,
@@ -61586,7 +62690,7 @@
       "monto": 16.784203915169893,
       "t_abre": 1797706278,
       "event_id": "770451",
-      "ultimo": 0.915,
+      "ultimo": 0.905,
       "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "categoria": "economia"
      },
@@ -61597,7 +62701,7 @@
       "monto": 10.83784696287682,
       "t_abre": 1798829865,
       "event_id": "1445760",
-      "ultimo": 0.775,
+      "ultimo": 0.765,
       "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
       "categoria": "otros"
      }
@@ -62109,6 +63213,10 @@
      [
       1798852237,
       400.6
+     ],
+     [
+      1798873632,
+      400.26
      ]
     ],
     "muerto": null,
@@ -62641,6 +63749,10 @@
      [
       1798852237,
       433.93
+     ],
+     [
+      1798873632,
+      433.93
      ]
     ],
     "muerto": null,
@@ -62662,7 +63774,7 @@
     ]
    },
    "azar72": {
-    "efectivo": 405.76177545074165,
+    "efectivo": 392.77311433858597,
     "posiciones": {
      "7362370": {
       "lado": "SI",
@@ -62675,16 +63787,16 @@
       "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
       "categoria": "otros"
      },
-     "8168202": {
-      "lado": "SI",
-      "acciones": 676.6809273022635,
-      "entrada": 0.021,
-      "monto": 14.210299473347535,
-      "t_abre": 1798852237,
-      "event_id": "1649332",
-      "ultimo": 0.001,
-      "pregunta": "Will Bitcoin reach $52,000 on January 1?",
-      "categoria": "cripto"
+     "1747716": {
+      "lado": "NO",
+      "acciones": 15.536675971478097,
+      "entrada": 0.8360000000000001,
+      "monto": 12.98866111215569,
+      "t_abre": 1798873632,
+      "event_id": "315364",
+      "ultimo": 0.8160000000000001,
+      "pregunta": "Will Josh Allen win the 2026 NFL MVP?",
+      "categoria": "deportes"
      }
     },
     "cerradas": [
@@ -62882,6 +63994,19 @@
       "motivo": "resolucion",
       "t_abre": 1797138516,
       "t_cierra": 1798808716
+     },
+     {
+      "mercado_id": "8168202",
+      "pregunta": "Will Bitcoin reach $52,000 on January 1?",
+      "lado": "SI",
+      "categoria": "cripto",
+      "entrada": 0.021,
+      "salida": 0.0,
+      "monto": 14.210299473347535,
+      "pnl": -14.210299473347535,
+      "motivo": "resolucion",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -63220,10 +64345,14 @@
      [
       1798852237,
       417.73
+     ],
+     [
+      1798873632,
+      416.75
      ]
     ],
     "muerto": null,
-    "n_entradas": 17,
+    "n_entradas": 18,
     "operados": [
      "1059772",
      "1105744",
@@ -63233,6 +64362,7 @@
      "1343220",
      "1469737",
      "1731346",
+     "1747716",
      "2374271",
      "616913",
      "677396",
@@ -63246,19 +64376,7 @@
    },
    "azar73": {
     "efectivo": 433.8124786654264,
-    "posiciones": {
-     "8168209": {
-      "lado": "SI",
-      "acciones": 203.87807458553547,
-      "entrada": 0.0725,
-      "monto": 14.78116040745132,
-      "t_abre": 1798852237,
-      "event_id": "1649332",
-      "ultimo": 0.0525,
-      "pregunta": "Will Bitcoin dip to $45,000 on January 1?",
-      "categoria": "cripto"
-     }
-    },
+    "posiciones": {},
     "cerradas": [
      {
       "mercado_id": "7442272",
@@ -63467,6 +64585,19 @@
       "motivo": "resolucion",
       "t_abre": 1798808716,
       "t_cierra": 1798852237
+     },
+     {
+      "mercado_id": "8168209",
+      "pregunta": "Will Bitcoin dip to $45,000 on January 1?",
+      "lado": "SI",
+      "categoria": "cripto",
+      "entrada": 0.0725,
+      "salida": 0.0,
+      "monto": 14.78116040745132,
+      "pnl": -14.78116040745132,
+      "motivo": "resolucion",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -63805,6 +64936,10 @@
      [
       1798852237,
       444.52
+     ],
+     [
+      1798873632,
+      433.81
      ]
     ],
     "muerto": null,
@@ -63839,7 +64974,7 @@
       "monto": 14.270185140170032,
       "t_abre": 1798829865,
       "event_id": "143567",
-      "ultimo": 0.875,
+      "ultimo": 0.905,
       "pregunta": "Miguel Díaz-Canel out as leader of Cuba by January 31, 2027?",
       "categoria": "otros"
      }
@@ -64377,6 +65512,10 @@
      [
       1798852237,
       432.31
+     ],
+     [
+      1798873632,
+      432.78
      ]
     ],
     "muerto": null,
@@ -64410,7 +65549,7 @@
       "monto": 13.184598800675648,
       "t_abre": 1798311246,
       "event_id": "770451",
-      "ultimo": 0.075,
+      "ultimo": 0.085,
       "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "categoria": "economia"
      }
@@ -65052,6 +66191,10 @@
      [
       1798852237,
       341.74
+     ],
+     [
+      1798873632,
+      342.8
      ]
     ],
     "muerto": null,
@@ -65084,7 +66227,7 @@
     ]
    },
    "azar76": {
-    "efectivo": 339.3476268561604,
+    "efectivo": 365.26815442576435,
     "posiciones": {
      "7278015": {
       "lado": "NO",
@@ -65104,7 +66247,7 @@
       "monto": 13.379886912762943,
       "t_abre": 1798852237,
       "event_id": "48802",
-      "ultimo": 0.9965,
+      "ultimo": 0.9945,
       "pregunta": "US recession by end of 2026?",
       "categoria": "economia"
      },
@@ -65115,7 +66258,7 @@
       "monto": 13.382781495873589,
       "t_abre": 1798852237,
       "event_id": "1445720",
-      "ultimo": 0.795,
+      "ultimo": 0.785,
       "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $9.00?",
       "categoria": "otros"
      },
@@ -65126,20 +66269,9 @@
       "monto": 13.371960326541345,
       "t_abre": 1798852237,
       "event_id": "1445721",
-      "ultimo": 0.365,
+      "ultimo": 0.375,
       "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
       "categoria": "otros"
-     },
-     "8175899": {
-      "lado": "NO",
-      "acciones": 25.920527569603966,
-      "entrada": 0.515,
-      "monto": 13.349071698346043,
-      "t_abre": 1798852237,
-      "event_id": "1583731",
-      "ultimo": 0.495,
-      "pregunta": "Mavericks vs. Rockets: O/U 219.5",
-      "categoria": "deportes"
      }
     },
     "cerradas": [
@@ -65389,6 +66521,19 @@
       "motivo": "resolucion",
       "t_abre": 1798808716,
       "t_cierra": 1798829865
+     },
+     {
+      "mercado_id": "8175899",
+      "pregunta": "Mavericks vs. Rockets: O/U 219.5",
+      "lado": "NO",
+      "categoria": "deportes",
+      "entrada": 0.515,
+      "salida": 1.0,
+      "monto": 13.349071698346043,
+      "pnl": 12.571455871257923,
+      "motivo": "resolucion",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -65727,6 +66872,10 @@
      [
       1798852237,
       404.61
+     ],
+     [
+      1798873632,
+      417.86
      ]
     ],
     "muerto": null,
@@ -65768,7 +66917,7 @@
       "monto": 18.88731678800251,
       "t_abre": 1797213415,
       "event_id": "770451",
-      "ultimo": 0.915,
+      "ultimo": 0.905,
       "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "categoria": "economia"
      },
@@ -66354,6 +67503,10 @@
      [
       1798852237,
       497.75
+     ],
+     [
+      1798873632,
+      497.51
      ]
     ],
     "muerto": null,
@@ -66977,6 +68130,10 @@
      [
       1798852237,
       381.1
+     ],
+     [
+      1798873632,
+      381.1
      ]
     ],
     "muerto": null,
@@ -67024,7 +68181,7 @@
       "monto": 13.504912979786189,
       "t_abre": 1798808716,
       "event_id": "1445760",
-      "ultimo": 0.9655,
+      "ultimo": 0.965,
       "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
       "categoria": "otros"
      },
@@ -67625,6 +68782,10 @@
      [
       1798852237,
       409.42
+     ],
+     [
+      1798873632,
+      409.41
      ]
     ],
     "muerto": null,
@@ -68170,6 +69331,10 @@
      [
       1798852237,
       482.17
+     ],
+     [
+      1798873632,
+      482.17
      ]
     ],
     "muerto": null,
@@ -68212,7 +69377,7 @@
       "monto": 13.805083626069163,
       "t_abre": 1798852237,
       "event_id": "255195",
-      "ultimo": 0.69,
+      "ultimo": 0.72,
       "pregunta": "Iran leadership change by February 28, 2027?",
       "categoria": "otros"
      }
@@ -68750,6 +69915,10 @@
      [
       1798852237,
       418.58
+     ],
+     [
+      1798873632,
+      419.17
      ]
     ],
     "muerto": null,
@@ -68775,8 +69944,20 @@
     ]
    },
    "azar82": {
-    "efectivo": 384.3422298001074,
-    "posiciones": {},
+    "efectivo": 372.37246132076655,
+    "posiciones": {
+     "7155713": {
+      "lado": "NO",
+      "acciones": 13.837882635076163,
+      "entrada": 0.865,
+      "monto": 11.96976847934088,
+      "t_abre": 1798873632,
+      "event_id": "699735",
+      "ultimo": 0.845,
+      "pregunta": "US announces end of Iranian blockade by January 31, 2027?",
+      "categoria": "otros"
+     }
+    },
     "cerradas": [
      {
       "mercado_id": "1343219",
@@ -69362,10 +70543,14 @@
      [
       1798852237,
       384.34
+     ],
+     [
+      1798873632,
+      384.07
      ]
     ],
     "muerto": null,
-    "n_entradas": 19,
+    "n_entradas": 20,
     "operados": [
      "1059772",
      "1105742",
@@ -69383,26 +70568,15 @@
      "701492",
      "701495",
      "701549",
+     "7155713",
      "7491740",
      "7978156",
      "997488"
     ]
    },
    "azar83": {
-    "efectivo": 494.85766792016176,
-    "posiciones": {
-     "678688": {
-      "lado": "SI",
-      "acciones": 822.4943678584647,
-      "entrada": 0.0205,
-      "monto": 16.861134541098526,
-      "t_abre": 1798852237,
-      "event_id": "79905",
-      "ultimo": 0.0005,
-      "pregunta": "Will 2026 be the third-hottest year on record?",
-      "categoria": "otros"
-     }
-    },
+    "efectivo": 503.0826115987464,
+    "posiciones": {},
     "cerradas": [
      {
       "mercado_id": "1131170",
@@ -69637,6 +70811,19 @@
       "motivo": "resolucion",
       "t_abre": 1797139235,
       "t_cierra": 1798852237
+     },
+     {
+      "mercado_id": "678688",
+      "pregunta": "Will 2026 be the third-hottest year on record?",
+      "lado": "SI",
+      "categoria": "otros",
+      "entrada": 0.0205,
+      "salida": 0.01,
+      "monto": 16.861134541098526,
+      "pnl": -8.636190862513878,
+      "motivo": "cortar_perdida",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -69975,6 +71162,10 @@
      [
       1798852237,
       495.27
+     ],
+     [
+      1798873632,
+      503.08
      ]
     ],
     "muerto": null,
@@ -70002,7 +71193,7 @@
     ]
    },
    "azar84": {
-    "efectivo": 407.6827122498297,
+    "efectivo": 392.96405269104713,
     "posiciones": {
      "1361061": {
       "lado": "SI",
@@ -70022,7 +71213,7 @@
       "monto": 14.735570087294713,
       "t_abre": 1798852237,
       "event_id": "192962",
-      "ultimo": 0.9485,
+      "ultimo": 0.9465,
       "pregunta": "Tesla and SpaceX merger officially announced by February 28, 2027?",
       "categoria": "otros"
      },
@@ -70035,6 +71226,17 @@
       "event_id": "1445760",
       "ultimo": 0.978,
       "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.30?",
+      "categoria": "otros"
+     },
+     "7277647": {
+      "lado": "SI",
+      "acciones": 516.4441950450024,
+      "entrada": 0.0285,
+      "monto": 14.718659558782567,
+      "t_abre": 1798873632,
+      "event_id": "1445720",
+      "ultimo": 0.0085,
+      "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $14.50?",
       "categoria": "otros"
      }
     },
@@ -70532,10 +71734,14 @@
      [
       1798852237,
       446.73
+     ],
+     [
+      1798873632,
+      436.37
      ]
     ],
     "muerto": null,
-    "n_entradas": 15,
+    "n_entradas": 16,
     "operados": [
      "1057916",
      "1107878",
@@ -70548,6 +71754,7 @@
      "3585431",
      "5178321",
      "616912",
+     "7277647",
      "7278001",
      "7491737",
      "7650785",
@@ -70564,7 +71771,7 @@
       "monto": 19.620630622209866,
       "t_abre": 1797169174,
       "event_id": "770451",
-      "ultimo": 0.989,
+      "ultimo": 0.9855,
       "pregunta": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
       "categoria": "economia"
      },
@@ -70575,7 +71782,7 @@
       "monto": 13.193000280604645,
       "t_abre": 1798138710,
       "event_id": "48802",
-      "ultimo": 0.9965,
+      "ultimo": 0.9945,
       "pregunta": "US recession by end of 2026?",
       "categoria": "economia"
      },
@@ -71163,6 +72370,10 @@
      [
       1798852237,
       415.19
+     ],
+     [
+      1798873632,
+      415.09
      ]
     ],
     "muerto": null,
@@ -71828,6 +73039,10 @@
      [
       1798852237,
       350.57
+     ],
+     [
+      1798873632,
+      350.57
      ]
     ],
     "muerto": null,
@@ -71868,7 +73083,7 @@
       "monto": 14.153581696657046,
       "t_abre": 1798808716,
       "event_id": "1445750",
-      "ultimo": 0.35,
+      "ultimo": 0.355,
       "pregunta": "Will the average Ornn B200 rental price in February 2027 be above $8.00?",
       "categoria": "otros"
      }
@@ -72419,6 +73634,10 @@
      [
       1798852237,
       428.26
+     ],
+     [
+      1798873632,
+      428.44
      ]
     ],
     "muerto": null,
@@ -72453,7 +73672,7 @@
       "monto": 16.719846432155233,
       "t_abre": 1797384315,
       "event_id": "770451",
-      "ultimo": 0.075,
+      "ultimo": 0.085,
       "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "categoria": "economia"
      },
@@ -72464,7 +73683,7 @@
       "monto": 11.720121366012933,
       "t_abre": 1798808716,
       "event_id": "1445720",
-      "ultimo": 0.979,
+      "ultimo": 0.9775,
       "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $12.00?",
       "categoria": "otros"
      }
@@ -72950,6 +74169,10 @@
      [
       1798852237,
       395.71
+     ],
+     [
+      1798873632,
+      396.47
      ]
     ],
     "muerto": null,
@@ -73610,6 +74833,10 @@
      [
       1798852237,
       324.97
+     ],
+     [
+      1798873632,
+      324.97
      ]
     ],
     "muerto": null,
@@ -73650,7 +74877,7 @@
       "monto": 14.535316768902517,
       "t_abre": 1798509612,
       "event_id": "486199",
-      "ultimo": 0.9995,
+      "ultimo": 0.999,
       "pregunta": "Russia x Ukraine ceasefire by December 31, 2026?",
       "categoria": "politica"
      },
@@ -74276,6 +75503,10 @@
      ],
      [
       1798852237,
+      490.96
+     ],
+     [
+      1798873632,
       490.96
      ]
     ],
@@ -74908,6 +76139,10 @@
      [
       1798852237,
       386.24
+     ],
+     [
+      1798873632,
+      386.24
      ]
     ],
     "muerto": null,
@@ -74956,7 +76191,7 @@
       "monto": 16.977363595521343,
       "t_abre": 1797384315,
       "event_id": "143633",
-      "ultimo": 0.9995,
+      "ultimo": 0.9975,
       "pregunta": "US strike on Colombia by December 31?",
       "categoria": "otros"
      },
@@ -75544,6 +76779,10 @@
      [
       1798852237,
       364.47
+     ],
+     [
+      1798873632,
+      364.43
      ]
     ],
     "muerto": null,
@@ -75573,18 +76812,18 @@
     ]
    },
    "azar93": {
-    "efectivo": 402.906013207344,
+    "efectivo": 416.8392579094035,
     "posiciones": {
-     "8179594": {
+     "4370942": {
       "lado": "NO",
-      "acciones": 26.656492867522708,
-      "entrada": 0.515,
-      "monto": 13.728093826774195,
-      "t_abre": 1798852237,
-      "event_id": "1652137",
-      "ultimo": 0.495,
-      "pregunta": "Brisbane International, Qualification: Olivia Gadecki vs Noma Noha Akugue",
-      "categoria": "deportes"
+      "acciones": 12.851765823700244,
+      "entrada": 0.99,
+      "monto": 12.723248165463241,
+      "t_abre": 1798873632,
+      "event_id": "989016",
+      "ultimo": 0.9985,
+      "pregunta": "Will Union Saint-Gilloise finish first in UEL league phase?",
+      "categoria": "otros"
      }
     },
     "cerradas": [
@@ -75795,6 +77034,19 @@
       "motivo": "resolucion",
       "t_abre": 1797169174,
       "t_cierra": 1798829865
+     },
+     {
+      "mercado_id": "8179594",
+      "pregunta": "Brisbane International, Qualification: Olivia Gadecki vs Noma Noha Akugue",
+      "lado": "NO",
+      "categoria": "deportes",
+      "entrada": 0.515,
+      "salida": 1.0,
+      "monto": 13.728093826774195,
+      "pnl": 12.928399040748513,
+      "motivo": "resolucion",
+      "t_abre": 1798852237,
+      "t_cierra": 1798873632
      }
     ],
     "curva": [
@@ -76133,10 +77385,14 @@
      [
       1798852237,
       416.1
+     ],
+     [
+      1798873632,
+      429.67
      ]
     ],
     "muerto": null,
-    "n_entradas": 17,
+    "n_entradas": 18,
     "operados": [
      "1105748",
      "1107307",
@@ -76145,6 +77401,7 @@
      "1343219",
      "2299952",
      "2431412",
+     "4370942",
      "4418549",
      "616906",
      "616910",
@@ -76167,7 +77424,7 @@
       "monto": 12.043821611197206,
       "t_abre": 1798808716,
       "event_id": "770451",
-      "ultimo": 0.915,
+      "ultimo": 0.905,
       "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "categoria": "economia"
      },
@@ -76178,7 +77435,7 @@
       "monto": 8.385377540991097,
       "t_abre": 1798808716,
       "event_id": "1445721",
-      "ultimo": 0.635,
+      "ultimo": 0.625,
       "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
       "categoria": "otros"
      },
@@ -76777,6 +78034,10 @@
      [
       1798852237,
       361.18
+     ],
+     [
+      1798873632,
+      360.92
      ]
     ],
     "muerto": null,
@@ -76807,7 +78068,7 @@
     ]
    },
    "azar95": {
-    "efectivo": 428.7433134328331,
+    "efectivo": 413.9167996763071,
     "posiciones": {
      "678418": {
       "lado": "NO",
@@ -76818,6 +78079,17 @@
       "event_id": "79831",
       "ultimo": 0.9995,
       "pregunta": "Will Project Hail Mary be the top grossing movie of 2026?"
+     },
+     "7362380": {
+      "lado": "NO",
+      "acciones": 46.62425709599368,
+      "entrada": 0.31800000000000006,
+      "monto": 14.826513756525992,
+      "t_abre": 1798873632,
+      "event_id": "1461526",
+      "ultimo": 0.29800000000000004,
+      "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $4.50?",
+      "categoria": "otros"
      }
     },
     "cerradas": [
@@ -77379,10 +78651,14 @@
      [
       1798852237,
       449.97
+     ],
+     [
+      1798873632,
+      449.04
      ]
     ],
     "muerto": null,
-    "n_entradas": 18,
+    "n_entradas": 19,
     "operados": [
      "1059772",
      "2155000",
@@ -77395,6 +78671,7 @@
      "678418",
      "6884119",
      "6949180",
+     "7362380",
      "7366995",
      "7469675",
      "7651691",
@@ -77435,7 +78712,7 @@
       "monto": 12.002290914795712,
       "t_abre": 1798463729,
       "event_id": "770451",
-      "ultimo": 0.08499999999999996,
+      "ultimo": 0.09499999999999997,
       "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "categoria": "economia"
      }
@@ -77919,6 +79196,10 @@
      [
       1798852237,
       462.52
+     ],
+     [
+      1798873632,
+      463.41
      ]
     ],
     "muerto": null,
@@ -77950,7 +79231,7 @@
       "monto": 14.679711976595263,
       "t_abre": 1798852237,
       "event_id": "1445749",
-      "ultimo": 0.895,
+      "ultimo": 0.885,
       "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $8.50?",
       "categoria": "otros"
      }
@@ -78475,6 +79756,10 @@
      [
       1798852237,
       445.19
+     ],
+     [
+      1798873632,
+      445.03
      ]
     ],
     "muerto": null,
@@ -78507,7 +79792,7 @@
       "monto": 11.732767507894305,
       "t_abre": 1798852237,
       "event_id": "150178",
-      "ultimo": 0.72,
+      "ultimo": 0.7150000000000001,
       "pregunta": "Will China's annual inflation in 2026 be between 0.6% and 1.0%?",
       "categoria": "economia"
      },
@@ -78518,7 +79803,7 @@
       "monto": 11.722891842068911,
       "t_abre": 1798852237,
       "event_id": "1445749",
-      "ultimo": 0.19799999999999995,
+      "ultimo": 0.1795,
       "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $7.00?",
       "categoria": "otros"
      },
@@ -78529,7 +79814,7 @@
       "monto": 11.68939715651107,
       "t_abre": 1798852237,
       "event_id": "1445760",
-      "ultimo": 0.0255,
+      "ultimo": 0.0205,
       "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.20?",
       "categoria": "otros"
      }
@@ -79132,6 +80417,10 @@
      [
       1798852237,
       370.2
+     ],
+     [
+      1798873632,
+      367.84
      ]
     ],
     "muerto": null,
@@ -79671,6 +80960,10 @@
      ],
      [
       1798852237,
+      428.5
+     ],
+     [
+      1798873632,
       428.5
      ]
     ],
@@ -80659,354 +81952,6 @@
   }
  ],
  "senales": [
-  {
-   "hora": "2026-12-24 07:20",
-   "bot": "cier-g4-4f2d47",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Elon Musk post 340-359 tweets from December 18 to December 25, 2026?",
-   "mercado_id": "7829909",
-   "monto": 9.85,
-   "precio": 0.968,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 07:20",
-   "bot": "cier-g4-4f2d47",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Exact Score: Any Other Score?",
-   "mercado_id": "7907110",
-   "monto": 9.84,
-   "precio": 0.96,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 07:20",
-   "bot": "cier-g4-17d30f",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will the price of Bitcoin be above $48,000 on December 24?",
-   "mercado_id": "7882172",
-   "monto": 10.0,
-   "precio": 0.8,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 07:20",
-   "bot": "impu-g21-bd90b8",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Will the price of Bitcoin be above $44,000 on December 24?",
-   "mercado_id": "7882168",
-   "monto": 5.71,
-   "precio": 0.983,
-   "motivo": "impulso",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 07:20",
-   "bot": "sorp-g11-a39c9e",
-   "accion": "VENDER",
-   "lado": "SI",
-   "mercado": "Russia x Ukraine ceasefire by December 31, 2026?",
-   "mercado_id": "2264328",
-   "monto": 5.54,
-   "precio": 0.026,
-   "motivo": "cortar_perdida",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 07:20",
-   "bot": "cier-g5-b572f3",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Elon Musk post 340-359 tweets from December 18 to December 25, 2026?",
-   "mercado_id": "7829909",
-   "monto": 22.91,
-   "precio": 0.968,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 07:20",
-   "bot": "sorp-g12-160c55",
-   "accion": "VENDER",
-   "lado": "NO",
-   "mercado": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-   "mercado_id": "1105744",
-   "monto": 5.14,
-   "precio": 0.006,
-   "motivo": "cortar_perdida",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 07:20",
-   "bot": "sorp-g12-160c55",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "mercado_id": "1339768",
-   "monto": 11.03,
-   "precio": 0.093,
-   "motivo": "sorpresa",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 07:20",
-   "bot": "volu-g7-38d066",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "US x Iran effective ceasefire continues through December 25, 2026?",
-   "mercado_id": "7745903",
-   "monto": 22.14,
-   "precio": 0.935,
-   "motivo": "volumen",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 07:20",
-   "bot": "cier-g6-c003ec",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Elon Musk post 340-359 tweets from December 18 to December 25, 2026?",
-   "mercado_id": "7829909",
-   "monto": 10.42,
-   "precio": 0.968,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 07:20",
-   "bot": "cier-g6-c003ec",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Exact Score: Any Other Score?",
-   "mercado_id": "7905494",
-   "monto": 10.42,
-   "precio": 0.966,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 07:20",
-   "bot": "cier-g6-45c34d",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Elon Musk post 340-359 tweets from December 18 to December 25, 2026?",
-   "mercado_id": "7829909",
-   "monto": 12.03,
-   "precio": 0.968,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 07:20",
-   "bot": "cier-g6-45c34d",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will the price of Bitcoin be above $48,000 on December 24?",
-   "mercado_id": "7882172",
-   "monto": 12.03,
-   "precio": 0.8,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 13:10",
-   "bot": "impu-g0-ce9ff5",
-   "accion": "VENDER",
-   "lado": "SI",
-   "mercado": "Will the Fed’s lower bound reach 0.5% or lower before 2027?",
-   "mercado_id": "690209",
-   "monto": 12.9,
-   "precio": 0.344,
-   "motivo": "tomar_ganancia",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 13:10",
-   "bot": "impu-g0-ce9ff5",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Exact Score: Any Other Score?",
-   "mercado_id": "7993639",
-   "monto": 13.1,
-   "precio": 0.99,
-   "motivo": "impulso",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 13:10",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will the price of Bitcoin be above $50,000 on December 24?",
-   "mercado_id": "7882174",
-   "monto": 12.04,
-   "precio": 0.937,
-   "motivo": "favorito",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 18:58",
-   "bot": "cier-g5-6e6981",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?",
-   "mercado_id": "7657955",
-   "monto": 10.08,
-   "precio": 0.805,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 18:58",
-   "bot": "impu-g0-ce9ff5",
-   "accion": "COMPRAR",
-   "lado": "SI",
-   "mercado": "Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026?",
-   "mercado_id": "7829911",
-   "monto": 13.02,
-   "precio": 0.415,
-   "motivo": "impulso",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 18:58",
-   "bot": "impu-g0-ce9ff5",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will \"Avengers: Doomsday\" gross at least $130M on its 2nd weekend?",
-   "mercado_id": "7967464",
-   "monto": 13.0,
-   "precio": 0.475,
-   "motivo": "impulso",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 18:58",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "VENDER",
-   "lado": "NO",
-   "mercado": "Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026?",
-   "mercado_id": "7829913",
-   "monto": 12.03,
-   "precio": 0.909,
-   "motivo": "horas_max",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 18:58",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "VENDER",
-   "lado": "NO",
-   "mercado": "Will Bitcoin dip to $42,000 December 21-27?",
-   "mercado_id": "7957378",
-   "monto": 12.03,
-   "precio": 0.97,
-   "motivo": "horas_max",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 18:58",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "VENDER",
-   "lado": "NO",
-   "mercado": "Will Max Martin attend Taylor Swift's wedding?",
-   "mercado_id": "941765",
-   "monto": 12.02,
-   "precio": 0.951,
-   "motivo": "horas_max",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 18:58",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Bitcoin dip to $44,000 December 21-27?",
-   "mercado_id": "7957375",
-   "monto": 12.06,
-   "precio": 0.915,
-   "motivo": "favorito",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 18:58",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Ethereum dip to $1,400 December 21-27?",
-   "mercado_id": "7957410",
-   "monto": 12.06,
-   "precio": 0.9,
-   "motivo": "favorito",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 18:58",
-   "bot": "favo-g1-c4c2e2",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Cedric Doumbe win by decision?",
-   "mercado_id": "7966118",
-   "monto": 12.05,
-   "precio": 0.905,
-   "motivo": "favorito",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 18:58",
-   "bot": "cier-g4-4f2d47",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?",
-   "mercado_id": "7657955",
-   "monto": 9.84,
-   "precio": 0.805,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 18:58",
-   "bot": "cier-g4-5e9953",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Exact Score: Any Other Score?",
-   "mercado_id": "7905494",
-   "monto": 20.65,
-   "precio": 0.966,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 18:58",
-   "bot": "cier-g4-17d30f",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Will Doumbe win by KO/TKO/DQ?",
-   "mercado_id": "7966116",
-   "monto": 9.44,
-   "precio": 0.85,
-   "motivo": "cierre_cercano",
-   "graduado": false
-  },
-  {
-   "hora": "2026-12-24 18:58",
-   "bot": "impu-g21-bd90b8",
-   "accion": "COMPRAR",
-   "lado": "NO",
-   "mercado": "Exact Score: Any Other Score?",
-   "mercado_id": "7949922",
-   "monto": 9.29,
-   "precio": 0.985,
-   "motivo": "impulso",
-   "graduado": false
-  },
   {
    "hora": "2026-12-24 18:58",
    "bot": "reve-g6-958ada",
@@ -86656,6 +87601,354 @@
    "mercado_id": "2155357",
    "monto": 13.26,
    "precio": 0.964,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "cier-g6-c003ec",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "6212375",
+   "monto": 10.0,
+   "precio": 0.945,
+   "motivo": "cierre_cercano",
+   "graduado": true
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "cier-g6-c003ec",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "255-259 votes for Hakeem Jeffries to be Speaker on first ballot?",
+   "mercado_id": "6702803",
+   "monto": 9.99,
+   "precio": 0.93,
+   "motivo": "cierre_cercano",
+   "graduado": true
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "cier-g6-45c34d",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "6212375",
+   "monto": 10.85,
+   "precio": 0.945,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "cier-g6-45c34d",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "255-259 votes for Hakeem Jeffries to be Speaker on first ballot?",
+   "mercado_id": "6702803",
+   "monto": 10.84,
+   "precio": 0.93,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "impu-g0-ce9ff5",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Texas vs. Wake Forest: O/U 45.5",
+   "mercado_id": "7973214",
+   "monto": 12.53,
+   "precio": 0.62,
+   "motivo": "impulso",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "cier-g5-6e6981",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "6212375",
+   "monto": 9.79,
+   "precio": 0.945,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "6212375",
+   "monto": 9.42,
+   "precio": 0.945,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "cier-g4-4f2d47",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "255-259 votes for Hakeem Jeffries to be Speaker on first ballot?",
+   "mercado_id": "6702803",
+   "monto": 9.42,
+   "precio": 0.93,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "volu-g6-25cf00",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "Israel x Iran ceasefire continues through January 1, 2027?",
+   "mercado_id": "8139999",
+   "monto": 12.72,
+   "precio": 0.978,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "volu-g7-38d066",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "Israel x Iran ceasefire continues through January 1, 2027?",
+   "mercado_id": "8139999",
+   "monto": 16.69,
+   "precio": 0.978,
+   "motivo": "horas_max",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "cier-g4-5e9953",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "6212375",
+   "monto": 20.61,
+   "precio": 0.945,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "favo-g1-c4c2e2",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "255-259 votes for Hakeem Jeffries to be Speaker on first ballot?",
+   "mercado_id": "6702803",
+   "monto": 11.32,
+   "precio": 0.93,
+   "motivo": "favorito",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "cier-g4-17d30f",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will Arsenal FC win on 2027-01-02?",
+   "mercado_id": "8037376",
+   "monto": 9.06,
+   "precio": 0.855,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "cier-g4-17d30f",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Will the price of Bitcoin be above $46,000 on January 2?",
+   "mercado_id": "8057180",
+   "monto": 9.06,
+   "precio": 0.837,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "cier-g4-17d30f",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Will Elon Musk post 215-239 tweets from December 31 to January 2, 2027?",
+   "mercado_id": "8094171",
+   "monto": 9.05,
+   "precio": 0.836,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "cier-g4-17d30f",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Map Handicap: BIG (-1.5) vs 1113 (+1.5)",
+   "mercado_id": "8137782",
+   "monto": 9.05,
+   "precio": 0.81,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "cier-g4-17d30f",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Bitcoin Up or Down on January 2?",
+   "mercado_id": "8161166",
+   "monto": 9.04,
+   "precio": 0.915,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "impu-g21-bd90b8",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Texas vs. Wake Forest: O/U 45.5",
+   "mercado_id": "7973214",
+   "monto": 5.67,
+   "precio": 0.62,
+   "motivo": "impulso",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "sorp-g12-2d0b3d",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "Tesla and SpaceX merger officially announced by January 31, 2027?",
+   "mercado_id": "3585429",
+   "monto": 6.66,
+   "precio": 0.025,
+   "motivo": "sorpresa",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "reve-g7-e97392",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "Will Bitcoin dip to $46,000 December 28-January 3?",
+   "mercado_id": "8085129",
+   "monto": 31.89,
+   "precio": 0.485,
+   "motivo": "tomar_ganancia",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "reve-g7-e97392",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "Will Ethereum dip to $1,500 December 28-January 3?",
+   "mercado_id": "8085207",
+   "monto": 28.77,
+   "precio": 0.485,
+   "motivo": "tomar_ganancia",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "reve-g7-e97392",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Iran leadership change by February 28, 2027?",
+   "mercado_id": "8114513",
+   "monto": 22.36,
+   "precio": 0.28,
+   "motivo": "reversion",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "reve-g7-e97392",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "ASB Classic, Qualification: Justina Mikulskyte vs Emiliana Arango",
+   "mercado_id": "8179629",
+   "monto": 53.22,
+   "precio": 0.215,
+   "motivo": "reversion",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "reve-g7-d1b5e5",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "Will Bitcoin dip to $46,000 December 28-January 3?",
+   "mercado_id": "8085129",
+   "monto": 41.44,
+   "precio": 0.485,
+   "motivo": "tomar_ganancia",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "reve-g7-d1b5e5",
+   "accion": "VENDER",
+   "lado": "SI",
+   "mercado": "Will Ethereum dip to $1,500 December 28-January 3?",
+   "mercado_id": "8085207",
+   "monto": 32.68,
+   "precio": 0.485,
+   "motivo": "tomar_ganancia",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "reve-g7-d1b5e5",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Iran leadership change by February 28, 2027?",
+   "mercado_id": "8114513",
+   "monto": 31.96,
+   "precio": 0.28,
+   "motivo": "reversion",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "cier-g7-7c42ae",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "6212375",
+   "monto": 10.88,
+   "precio": 0.945,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "cier-g7-7c42ae",
+   "accion": "COMPRAR",
+   "lado": "SI",
+   "mercado": "255-259 votes for Hakeem Jeffries to be Speaker on first ballot?",
+   "mercado_id": "6702803",
+   "monto": 10.88,
+   "precio": 0.93,
+   "motivo": "cierre_cercano",
+   "graduado": false
+  },
+  {
+   "hora": "2027-01-02 07:07",
+   "bot": "cier-g7-3d97a6",
+   "accion": "COMPRAR",
+   "lado": "NO",
+   "mercado": "Exact Score: Any Other Score?",
+   "mercado_id": "6212375",
+   "monto": 14.26,
+   "precio": 0.945,
    "motivo": "cierre_cercano",
    "graduado": false
   }
